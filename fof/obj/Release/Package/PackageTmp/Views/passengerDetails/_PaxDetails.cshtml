@@ -1,0 +1,159 @@
+﻿@model DataModel.Passenger
+
+
+<div class="pax-repeat-box" style="padding: 15px;">
+    <div class="payment-container__travelers-list-item-title" style="margin: 0px 0 9px;">
+        <div class="payment-container__travelers-list-item-title-text" style="font-weight: 400;">
+            Traveler
+            <Label ID="lblPaxID">@Model.PaxId</Label>
+            | <span class="txt-theme-blue font12">
+                <Label ID="lblPaxType" class="lblPaxType">@Model.PaxType</Label>
+            </span>
+
+            <br />
+            <span style="font-size: 11px; font-weight: 300;">(primary contact must be an adult)</span>
+        </div>
+    </div>
+    <div class="" style="width: 100%; float: left; height: auto;">
+        <div class="title_dv">
+            <label><strong class="medium">Title</strong></label>
+            <select Class="form-control2 gender inp-bg tittledetail" name="dpdnTitle@(Model.PaxType)@(Model.PaxId)" ID="dpdnTitle@(Model.PaxType)@(Model.PaxId)">
+                <option Value="0">Select</option>
+                <option Value="MR">Mr</option>
+                <option Value="MRS">Mrs</option>
+                <option Value="MS">Ms</option>
+                <option Value="MISS">Miss</option>
+                <option Value="DR">Dr</option>
+                <option Value="PROF">Prof</option>
+                <option Value="REV">Rev</option>
+                <option Value="SIR">Sir</option>
+                <option Value="HON">Hon</option>
+            </select>
+            <span class="required-fields" id="ReqdpdnTitle@(Model.PaxType)@(Model.PaxId)"></span>
+        </div>
+        <div class="firstname_dv">
+            <label><strong class="medium">First + Middle Name</strong></label>
+            <input type="text" name="txtFName@(Model.PaxType)@(Model.PaxId)" onkeypress="return isCharKey(event);" ID="txtFName@(Model.PaxType)@(Model.PaxId)" Class="form-control2 firstName inp-bg" placeholder="First Name" MaxLength="60" />
+            <span class="required-fields" id="ReqtxtFName@(Model.PaxType)@(Model.PaxId)"></span>
+        </div>
+
+        <div class="lastname_dv">
+            <label><strong class="medium">Last Name</strong></label>
+            <input type="text" name="txtLName@(Model.PaxType)@(Model.PaxId)" onkeypress="return isCharKey(event);" ID="txtLName@(Model.PaxType)@(Model.PaxId)" Class="form-control2 lastName inp-bg" placeholder="Last Name" MaxLength="30" />
+            <span class="required-fields" id="ReqtxtLName@(Model.PaxType)@(Model.PaxId)"></span>
+        </div>
+
+        <div class="gender_dv margin_left_dv">
+            <label><strong class="medium">Gender</strong></label>
+            <select Class="form-control2 gender genderdetail inp-bg" name="DdlSex@(Model.PaxType)@(Model.PaxId)" ID="DdlSex@(Model.PaxType)@(Model.PaxId)">
+                <option Value="0">Select</option>
+                <option Value="M">Male</option>
+                <option Value="F">Female</option>
+            </select>
+            <span class="required-fields" id="ReqDdlSex@(Model.PaxType)@(Model.PaxId)"></span>
+        </div>
+
+        <div class="dob_dv">
+            <div class="dobday">
+                <label style="padding-top: 15px;" class="pding"><strong class="medium">Date of Birth</strong></label>
+                <select Class="form-control2 gender ddlDay inp-bg" name="DDlDay@(Model.PaxType)@(Model.PaxId)" ID="DDlDay@(Model.PaxType)@(Model.PaxId)">
+                    <option Value="">Day</option>
+                    <option Value="01">01</option>
+                    <option Value="02">02</option>
+                    <option Value="03">03</option>
+                    <option Value="04">04</option>
+                    <option Value="05">05</option>
+                    <option Value="06">06</option>
+                    <option Value="07">07</option>
+                    <option Value="08">08</option>
+                    <option Value="09">09</option>
+                    <option Value="10">10</option>
+                    <option Value="11">11</option>
+                    <option Value="12">12</option>
+                    <option Value="13">13</option>
+                    <option Value="14">14</option>
+                    <option Value="15">15</option>
+                    <option Value="16">16</option>
+                    <option Value="17">17</option>
+                    <option Value="18">18</option>
+                    <option Value="19">19</option>
+                    <option Value="20">20</option>
+                    <option Value="21">21</option>
+                    <option Value="22">22</option>
+                    <option Value="23">23</option>
+                    <option Value="24">24</option>
+                    <option Value="25">25</option>
+                    <option Value="26">26</option>
+                    <option Value="27">27</option>
+                    <option Value="28">28</option>
+                    <option Value="29">29</option>
+                    <option Value="30">30</option>
+                    <option Value="31">31</option>
+                </select>
+                <span class="required-fields" id="ReqDDlDay@(Model.PaxType)@(Model.PaxId)"></span>
+            </div>
+
+            <div class="dobmonth">
+                <label style="padding-top: 15px;"><strong class="medium" style="font-weight: 400; color: #fff;">&nbsp;</strong></label>
+                <select Class="form-control2 gender ddlMonth inp-bg" name="DDLMonth@(Model.PaxType)@(Model.PaxId)" ID="DDLMonth@(Model.PaxType)@(Model.PaxId)">
+                    <option Value="">Month</option>
+                    <option value="01">01</option>
+                    <option value="02">02</option>
+                    <option value="03">03</option>
+                    <option value="04">04</option>
+                    <option value="05">05</option>
+                    <option value="06">06</option>
+                    <option value="07">07</option>
+                    <option value="08">08</option>
+                    <option value="09">09</option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                    <option value="12">12</option>
+                </select>
+                <span class="required-fields" id="ReqDDLMonth@(Model.PaxType)@(Model.PaxId)"></span>
+            </div>
+
+            <div class="dobyear">
+                <label style="padding-top: 15px;"><strong class="medium" style="font-weight: 400; color: #fff;">.</strong></label>
+                <select Class="form-control2 gender ddlYear inp-bg" name="DDLYear@(Model.PaxType)@(Model.PaxId)" ID="DDLYear@(Model.PaxType)@(Model.PaxId)">
+                    <option Value="">Year</option>
+                    @if (Model.PaxType.ToLower() == "adult")
+                    {
+                        for (int i = DateTime.Now.Year - 12; i > DateTime.Now.Year - 110; i--)
+                        {
+                            <option value="@i">@i</option>
+                        }
+                    }
+                    @if (Model.PaxType.ToLower() == "child")
+                    {
+                        for (int i = DateTime.Now.Year - 2; i > DateTime.Now.Year - 13; i--)
+                        {
+                            <option value="@i">@i</option>
+                        }
+                    }
+                    @if (Model.PaxType.ToLower() == "infant")
+                    {
+                        for (int i = DateTime.Now.Year; i > DateTime.Now.Year - 2; i--)
+                        {
+                            <option value="@i">@i</option>
+                        }
+                    }
+                </select>
+                <span class="required-fields" id="ReqDDLYear@(Model.PaxType)@(Model.PaxId)"></span>
+            </div>
+            @{ if (Model.PaxType == "Child")
+                {
+                    <small>
+                        <label ID="lblAgeLimit" Style="font-size: 10px!important; color: red">Note : Child age must be less than 12 years during the journey.</label>
+                    </small>
+                }
+                else if (Model.PaxType == "Infant")
+                {
+                    <small>
+                        <label ID="lblAgeLimit" Style="font-size: 10px!important; color: red">Note : Infant age must be less than 2 years during the journey.</label>
+                    </small>
+                }
+            }
+        </div>
+    </div>
+</div>

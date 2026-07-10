@@ -1,0 +1,754 @@
+﻿
+
+<!DOCTYPE html>
+
+<html class="no-js">
+<!--<![endif]-->
+<head>
+    @{
+        ViewBag.Title = @Html.Raw(Model.MetaTitle);
+    }
+
+    @section MetaContent{
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="@Html.Raw(Model.MetaDescription)" />
+        <meta property="og:title" content="@Html.Raw(Model.MetaTitle)" />
+        <meta property="og:description" content="@Html.Raw(Model.MetaDescription)" />
+        <meta property="og:image" content="https://www.findflightcost.com<%=imgUrl %>" />
+        <meta property="og:image:type" content="image/jpg" />
+        <meta property="og:url" content="https://www.findflightcost.com/" />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="findflightcost" />
+        <meta name="author" content="findflightcost" />
+        <meta name="robots" content="ALL" />
+        <meta name="geo.region" content="USA" />
+        <meta name="distribution" content="global" />
+        <meta name="twitter:card" content="findflightcost" />
+        <meta name="twitter:site" content=findflightcost />
+        <meta name="twitter:creator" content=findflightcost />
+        <meta name="twitter:title" content="@Html.Raw(Model.MetaTitle)" />
+        <meta name="twitter:image" content="https://www.findflightcost.com<%=imgUrl %>" />
+        <meta name="twitter:description" content="@Html.Raw(Model.MetaDescription)" />
+        <meta name="Language" content="English" />
+        <meta name="Copyright" content="findflightcost.com" />
+        <meta name="distribution" content="Global" />
+        <meta name="Robots" content="index,follow" />
+        <meta name="country" content="US" />
+    }
+    <link href="../../feb-icon.png" rel="shortcut icon" type="image/x-icon" />
+
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,700,300' rel='stylesheet' type='text/css'>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="~/ffccss/css/style.css" rel="stylesheet" />
+    <link href="~/ffccss/businessSearchwidget.css" rel="stylesheet" />
+    <link href="~/feb-icon.png" rel="shortcut icon" type="image/x-icon" />
+
+
+    <style>
+        @@media screen and (max-width:475px) and (min-width: 78px) {
+            #fh5co-header-section {
+                height: 112px !important;
+            }
+
+            .fh5co-nav-toggle {
+                top: -4px !important;
+                padding: 5px 9px 12px 9px !important;
+            }
+
+            #fh5co-logo {
+                margin-top: 8px;
+            }
+        }
+
+        #tl_popupPOSDV {
+            display: none;
+        }
+
+        .iconn {
+            height: 71px;
+        }
+
+        .spnny {
+            font-size: 13px;
+        }
+
+        .hedr {
+            font-weight: 700;
+            font-size: 15px;
+            color: #1c3b51;
+        }
+
+        .mrginl {
+            margin-left: -27px;
+        }
+
+        @@media screen and (max-width: 768px) and (min-width: 76px) {
+            .mrginl {
+                display: none;
+            }
+        }
+
+        @@media screen and (max-width: 991px) and (min-width: 768px) {
+            .content-top-head {
+                display: none;
+            }
+        }
+
+        .whychooseus {
+            margin-top: 6px;
+            background: #ffffff;
+            box-shadow: 10px 10px 5px 12px lightblue;
+            /* border-bottom: 1px solid#0e5db6; */
+            box-shadow: 0px 1px 0px 1px #e0e0e0;
+        }
+
+        .whychoosebox {
+            display: flex;
+            justify-content: space-evenly;
+            padding: 1rem 0;
+        }
+
+        .whychoscontent {
+            text-align: center;
+            padding: 0 1rem;
+        }
+
+        #morecontent {
+            display: none;
+        }
+
+        #read-more-btn {
+            color: #8e458a;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+            #read-more-btn:hover {
+                text-decoration: underline !important;
+            }
+
+        #read-less-btn {
+            color: #8e458a;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+            #read-less-btn:hover {
+                text-decoration: underline !important;
+            }
+
+        .content-top-head h1 {
+            font-size: 46px;
+            color: #ffffff;
+            font-weight: 700;
+            text-transform: capitalize !important;
+        }
+
+        .content-top-head h3 {
+            color: white;
+            font-size: 15px;
+        }
+
+        .destinations h2 {
+            max-width: fit-content;
+            color: #8e458a;
+            letter-spacing: 1px;
+            font-size: 22px;
+            margin-top: 16px;
+        }
+
+        .destinations p {
+            font-size: 16px;
+        }
+
+        @@media screen and (max-width: 390px) and (min-width: 76px) {
+            .whychooseus {
+                margin-top: 6px;
+            }
+
+            .iconn {
+                height: 42px;
+            }
+        }
+
+
+
+        .fh5co-offcanvas #fh5co-wrapper {
+            overflow: visible !important;
+            z-index: 999999;
+        }
+
+        .liairline {
+            font-size: 15px!important;
+            padding: 2px 0px;
+            color: #848484;
+            cursor:pointer;
+        }
+            .liairline a:hover {
+                color: #1c3b51 !important;
+                text-decoration: underline !important;
+            }
+
+        .content-top-head h3 {
+            color: white;
+            font-size: 21px;
+            text-transform: capitalize !important;
+        }
+
+        .content-top-head h3 {
+            color: white;
+            font-size: 16px !important;
+            padding: 0px 79px 3px 2px !important;
+        }
+
+        @@media screen and (max-width:767px) and (min-width:520px) {
+
+            .submit-btn {
+                width: 57% !important;
+                top: 520px !important;
+                right: 21%;
+                height: 36px;
+            }
+
+            .mobileheader {
+                margin: 100px 0 auto !important;
+                text-align: center;
+                color: white;
+                font-size: 30px;
+                font-weight: 600;
+                line-height: 32px;
+                text-transform:capitalize;
+            }
+
+            .displh {
+                display: none;
+            }
+
+            .fh5co-cover, .fh5co-hero {
+                height: 650px !important;
+            }
+
+            .content-top-head h1 {
+                font-size: 27px !important;
+            }
+        }
+
+        @@media screen and (max-width:5199px) and (min-width:768px) {
+            .mobileheader {
+                display: none;
+            }
+        }
+
+        @@media screen and (max-width: 424px) and (min-width: 280px) {
+            .submit-btn {
+                width: 76% !important;
+                top: 535px !important;
+                right: 12%;
+            }
+        }
+
+        @@media screen and (max-width:519px) and (min-width:46px) {
+            .submit-btn {
+                width: 57% !important;
+                top: 520px !important;
+                right: 21%;
+                height: 36px;
+            }
+
+
+            .mobileheader {
+                margin: 100px 0 auto !important;
+                text-align: center;
+                color: white;
+                font-size: 24px;
+                font-weight: 600;
+                line-height: 32px;
+                text-transform: capitalize;
+            }
+
+            .submit-btn {
+                width: 57% !important;
+                top: 541px !important;
+                right: 21%;
+                height: 36px;
+            }
+
+            .fh5co-cover, .fh5co-hero {
+                height: 660px !important;
+                z-index: -1;
+                background-size: cover;
+            }
+
+            .displh {
+                display: none;
+            }
+
+            .content-top-head h1 {
+                font-size: 19px !important;
+            }
+        }
+
+        @@media screen and (max-width: 424px) and (min-width: 280px) {
+            .top-dv-img-comntain {
+                height: 700px;
+            }
+        }
+
+        .content-top-head {
+            margin-top: 284px;
+            position: absolute;
+            margin-left: 590px;
+            padding-right: 20px;
+        }
+
+            .content-top-head h2 {
+                font-size: 34px;
+                color: white;
+                font-weight: 500;
+            }
+
+            .content-top-head h3 {
+                color: white;
+                font-size: 21px;
+            }
+
+            .content-top-head span {
+                font-weight: 700;
+                font-size: 30px;
+            }
+
+        .dropdown-toggle::after {
+            display: none !important;
+        }
+
+        .fh5co-cover {
+            position: unset !important;
+        }
+
+        .fh5co-hero {
+            position: unset !important;
+        }
+
+        .fh5co-overlay {
+            position: unset !important;
+        }
+
+        .response-for {
+            width: 100%;
+            display: contents;
+        }
+
+        .mb-response {
+            width: 25%;
+            flex: 0 0 auto;
+        }
+
+        @@media screen and (max-width:424px) and (min-width:280px) {
+            #form-inputs {
+                margin-top: 96px !important;
+            }
+
+            .submit-btn {
+                top: 539px !important;
+                left: 12%
+            }
+
+            .heading-section h3 {
+                font-size: 20px;
+            }
+
+            .mb-response {
+                width: 50%;
+                display: flex;
+            } 
+        }
+
+        @@media screen and (max-width:767px) and (min-width:25px) {
+
+            #form-inputs {
+                margin-top: 28px !important;
+            }
+
+            .heading-section h3 {
+                font-size: 28px;
+            }
+
+            .mb-response {
+                width: 50%;
+                display: flex;
+            }
+        }
+
+        @@media screen and (max-width:992px) and (min-width:768px) {
+            .content-top-head {
+                display: none;
+            }
+
+            .mb-response {
+                width: 50%;
+                display: flex;
+            }
+        }
+
+        @@media screen and (max-width: 768px) and (min-width: 550px) {
+            .submit-btn {
+                width: 47% !important;
+                top: 535px !important;
+                right: 26%;
+            }
+        }
+
+        .content-top-head h1 {
+            font-size: 34px;
+            color: white;
+            font-weight: 700;
+            text-transform: capitalize !important;
+        }
+
+        #droupdownairlinee li a {
+            color: #767676;
+            padding: 5px 20px !important;
+        }
+
+            #droupdownairlinee li a:hover {
+                color: #21ced0;
+                background: none;
+            }
+
+        #fh5co-menu-wrap ul li ul {
+            width: max-content !important;
+        }
+
+
+        #morecontent {
+            display: none;
+        }
+
+        #read-more-btn {
+            color: var(--red);
+            font-size: 15px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+            #read-more-btn:hover {
+                text-decoration: underline !important;
+            }
+
+        #read-less-btn {
+            color: var(--red);
+            font-size: 15px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+            #read-less-btn:hover {
+                text-decoration: underline !important;
+            }
+
+        .description h2 {
+            text-transform: capitalize;
+            padding-bottom: 7px;
+            padding-top: 10px;
+            font-size: 21px;
+            color: #8e458a;
+            font-weight:500;
+        }
+
+        .response-for {
+            width: 100%;
+            display: flex;
+        }
+
+        h1 {
+            color: #5a5a5a;
+            font-family: "Open Sans", Arial, sans-serif;
+            font-weight: 400;
+            margin: 0px 0 10px 0 !important;
+        }
+
+        h2 {
+            color: #5a5a5a;
+            font-family: "Open Sans", Arial, sans-serif;
+            font-weight: 400;
+            margin: 0 0 0px 0 !important;
+        }
+
+        h3 {
+            color: #1c3b51;
+            font-family: "Open Sans", Arial, sans-serif;
+            font-weight: 600 !important;
+            font-size: 1.75rem !important;
+            margin: 12px 0 6px 0 !important;
+        }
+
+        p {
+            margin: 0 0 0px !important;
+        }
+
+        ul li {
+            list-style-type: disc;
+        }
+
+        h4 {
+            margin-top: 10px!important;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            font-size: 1.5rem;
+        }
+        @@media screen and (min-width:200px) and (max-width:450px){
+            .fh5co-section-gray .container .row .col-xs-6{
+                padding-left:5px;
+                padding-right:5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="fh5co-hero">
+        <div class="fh5co-cover" id="backgroundImagesDeals" style="background: url('@ViewBag.BackgroundImage') no-repeat center center; background-position: top; background-size: cover; background-repeat: no-repeat;">
+            <div class="container">
+                <h2 class="mobileheader">@*<%=BannerHeading %>*@@Html.Raw(Model.BannerHeading)</h2>
+                <div class="main-div-search-widget">
+                    <div class="search-widget">
+                        @Html.Partial("~/Views/Shared/_searchwidget.cshtml")
+                        @*<uc1:BusinessSearchWidget runat="server" ID="BusinessSearchWidget" />*@
+                    </div>
+                    <div class="content-top-head">
+                        <h1 class="displh">
+                            @*<%=BannerHeading %>*@@Html.Raw(Model.BannerHeading)
+                        </h1>
+                        <h3 class="displh">
+                            @*<%=BannerSubheading %>*@ @Html.Raw(Model.BannerSubheading)
+                        </h3>
+                        @*<%--<h2>Exclusive Chrismas Flights Offer</h2>
+                            <h3>Fly to Cancun via Dallas, USA  <span class="price">$321.07</span></h3>--%>*@
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="whychooseus">
+        <div class="container">
+            <div class="whychoosebox">
+                <div class="whychoscontent row">
+                    <div class="col-md-5">
+                        <img src="../content/images/deal.png" class="iconn" />
+                    </div>
+                    <div class="col-md-7 mrginl">
+                        <span class="hedr">Exclusive Deals</span><br />
+                        <span class="spnny">Access selected deals available with budget  </span>
+                    </div>
+                </div>
+                <div class="whychoscontent row">
+                    <div class="col-md-5">
+                        <img src="../content/images/cancelled.png" class="iconn" />
+                    </div>
+                    <div class="col-md-7 mrginl">
+                        <span class="hedr">Free Cancellation</span><br />
+                        <span class="spnny">
+                            Lock any airfare that sounds great. You don’t
+
+                        </span>
+                    </div>
+                </div>
+                <div class="whychoscontent row">
+                    <div class="col-md-5">
+                        <img src="../content/images/24-hours-service.png" class="iconn" />
+                    </div>
+                    <div class="col-md-7 mrginl">
+                        <span class="hedr">24/7 Support</span><br />
+                        <span class="spnny">Call us anytime for any assistance. We </span>
+                    </div>
+
+
+                </div>
+                <div class="whychoscontent row">
+                    <div class="col-md-5">
+                        <img src="../content/images/easy-booking.png" class="iconn" />
+                    </div>
+
+                    <div class="col-md-7 mrginl">
+                        <span class="hedr">Easy Booking</span><br />
+                        <span class="spnny">
+                            Your personal and financial information
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div id="fh5co-tours" class="fh5co-section-gray">
+        <div class="container">
+            <div class="description">
+                <div class="airwaysDesc"> 
+                    @Html.Raw(Model.MainContent)
+                    @Html.Raw(Model.Faq)
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div style="margin-bottom:15px;">
+                <h2 class="hdert">
+                   Popular Deals
+                </h2>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/christmas-flights">Chrismas Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/family-travel">Family Travel</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/last-minute-flights">Last Minute Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/round-trip-flights">Round Trip Flights</a></li>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/international-flights">International Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/weekend-getway">Weekend Getway</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/one-way-flights">One Way Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/red-eye-flights">Red Eye Flights</a></li>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/domestic-flights">Domestic Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/student-flights">Student Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/non-stop-flights">Non Stop Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/good-friday-flights">Good Friday Flights</a></li>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/military-flights">Military Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/black-friday-flights">Black Friday Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/same-day-flights">Same Day Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/cyber-monday-flights">Cyber Monday Flights</a></li>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/holidays-flights">Holidays Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/independence-day-flights">Independence Day Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/thanksgiving-flights">Thanksgiving Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/memorial-day-flights">Memorial Day Flights</a></li>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/family-flights">Family Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/labor-day-flights">Labor Day Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/new-year-flights">New Year Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/senior-citizen-flights">Senior Citizen Flights</a></li>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/presidents-day-flights">Presidents Day Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/valentine’s-day-flights">Valentine’s Day Flights</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../deals/columbus-day-flights">Columbus Day Flights</a></li>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+
+        function showReadMore() {
+            document.getElementById("dots").style.display = "none";
+            document.getElementById("morecontent").style.display = "block";
+            document.getElementById("read-more-btn").style.display = "none";
+        }
+
+        function showReadless() {
+            document.getElementById("dots").style.display = "inline";
+            document.getElementById("morecontent").style.display = "none";
+            document.getElementById("read-more-btn").style.display = "inline";
+        }
+    </script>
+     
+    <script src="/content/js/jquery.min.js"></script>
+    <!-- jQuery Easing -->
+    <script src="/content/js/jquery.easing.1.3.js"></script>
+    <!-- Bootstrap -->
+    <script src="/content/js/bootstrap.min.js"></script>
+    <!-- Waypoints -->
+    <script src="/content/js/jquery.waypoints.min.js"></script>
+    <script src="/content/js/sticky.js"></script>
+
+    <!-- Stellar -->
+    <script src="/content/js/jquery.stellar.min.js"></script>
+    <!-- Superfish -->
+    <script src="/content/js/hoverIntent.js"></script>
+    <script src="/content/js/superfish.js"></script>
+    <!-- Magnific Popup -->
+    <script src="/content/js/jquery.magnific-popup.min.js"></script>
+    <script src="/content/js/magnific-popup-options.js"></script>
+    <!-- Date Picker -->
+    <script src="/content/js/bootstrap-datepicker.min.js"></script>
+    <!-- CS Select -->
+    <script src="/content/js/classie.js"></script>
+    <script src="/content/js/selectFx.js"></script>
+
+    <!-- Main JS -->
+    <script src="/content/js/main.js"></script>
+</body>
+</html>

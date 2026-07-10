@@ -1,0 +1,961 @@
+﻿@model fof.Models.FlightSearchResult
+@using DataModel
+@{
+    Layout = null;
+}
+
+<html>
+<head>
+    <link href="~/Content/bootstrap-datepicker.min.css" rel="stylesheet" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="~/Content/waf_style.css" rel="stylesheet" />
+    <link href="~/Content/modified_style.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap-theme.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap-theme.min.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/Content/jquery-ui.css" rel="stylesheet" />
+    <script src="~/Content/js/jquery.min.js"></script>
+    <link href="~/Content/styleresult.css" rel="stylesheet" />
+
+
+    <link href="~/Content/MatrixSummary.css" rel="stylesheet" />
+    <link href="~/Content/searchresult.css" rel="stylesheet" />
+    <link href="~/Content/updatesearchresult.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="~/Content/js/bootstrap.min.js"></script>
+
+
+
+
+    <link href="~/Content/bootstrap.css" rel="stylesheet" />
+    <link href="~/Content/Site.css" rel="stylesheet" />
+    <link href="~/Content/Style.css" rel="stylesheet" />
+    <script src="~/Content/js/site.js"></script>
+    <link href="~/Content/phoneicon.css" rel="stylesheet" />
+    <link href="~/Content/modifysearch.css" rel="stylesheet" />
+    <link href="~/Content/contact.css" rel="stylesheet" />
+    <style>
+        .searchpopupmodelclose {
+            position: absolute !important;
+            right: 40px !important;
+        }
+
+            .searchpopupmodelclose:hover {
+                /* position: absolute !important;
+                right: 40px !important;*/
+                background: #1b165d !important;
+            }
+
+            .searchpopupmodelclose:hover, .searchpopupmodelclose:active, .searchpopupmodelclose:focus {
+                color: #fff;
+            }
+    </style>
+    <style>
+        @@media screen and (max-width: 767px) and (min-width: 200px) {
+
+            .navbar-default .navbar-collapse, .navbar-default .navbar-form {
+                border-color: #e7e7e7;
+                margin-top: 4px;
+                -webkit-box-shadow: none;
+                border: none;
+                background: #fff;
+                border-bottom: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="sub-header">
+        <div class="container">
+            <nav class="colorlib-nav" role="navigation">
+                <div class="top-menu">
+                    <div class="container">
+                        <div class="row">
+                            <nav class="navbar navbar-default navbar-fixed-top">
+                                <div class="container">
+                                    <div class="navbar-header">
+                                        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+                                            <span class="sr-only">Toggle navigation</span>
+                                            <span class="icon-bar"></span>
+                                            <span class="icon-bar"></span>
+                                            <span class="icon-bar"></span>
+                                        </button>
+                                        <a class="navbar-brand" href="/">
+                                            <img class="logo5mg" src="~/Images/logo.png" />
+                                        </a>
+                                    </div>
+                                    <div id="navbar" class="collapse navbar-collapse">
+
+                                        <ul class="nav navbar-nav navbar-right">
+
+                                            <li class="deislargsearch">
+                                                <div class="flexclass">
+                                                    <div class="colficheader">
+                                                        <div class="" style="display: flex;">
+                                                            @{ if (Model.modifysearch.hdnTripType == "R")
+                                                                {
+                                                                    <div role="button" tabindex="0" class="fssw fssw-trip-type fssw-hide-below-s fssw-hasValue bkkhover"><span runat="server" id="txtheadtriptype" class="fssw-value" onclick="cssmodalfadeup()">Return</span></div>
+                                                                }
+                                                                else
+                                                                {
+                                                                    <div role="button" tabindex="0" class="fssw fssw-trip-type fssw-hide-below-s fssw-hasValue bkkhover"><span runat="server" id="txtheadtriptype" class="fssw-value" onclick="cssmodalfadeup()">One Way</span></div>
+                                                                }
+                                                            }
+                                                            <div class="UgY6-location">
+
+                                                                <div role="button" tabindex="0" class="fssw fssw-location-inline fssw-hide-below-s fssw-hasValue fssw-mod-multi-values">
+                                                                    <div role="list" class="vvTc vvTc-mod-direction-default vvTc-mod-variant-single-brick-space vvTc-mod-ellipsis bkkhover">
+                                                                        <div role="listitem" class="vvTc-item">
+                                                                            <div class="vvTc-item-value" runat="server" id="txtheadflyfrom" onclick="cssmodalfadeup()"> @Model.modifysearch.origin </div>
+                                                                            <div class="vvTc-item-close">
+                                                                                <div role="button" tabindex="-1" class="vvTc-item-button" aria-label="Remove">
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <div role="listitem" tabindex="0" class="vvTc-item vvTc-mod-add-button" onclick="cssmodalfadeup()">
+                                                                            +
+                                                                        </div> 
+                                                                    </div>
+                                                                    <div class="UgY6-switch-btn ">
+                                                                        <div role="button" tabindex="0" class=" jqOP jqOP-mod-variant-mcfly jqOP-mod-size-small jqOP-mod-radius-small jqOP-mod-shape-none jqOP-mod-alignment-center jqOP-mod-responsive jqOP-mod-shrink bkkhover" aria-label="Swap departure airport and destination airport">
+                                                                            <i class="fa fa-solid fa-right-left"></i>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div role="list" class="vvTc vvTc-mod-direction-default vvTc-mod-variant-single-brick-space vvTc-mod-ellipsis bkkhover">
+                                                                        <div role="listitem" class="vvTc-item">
+                                                                            <div class="vvTc-item-value" runat="server" id="txtheadgoingto" onclick="cssmodalfadeup()"> @Model.modifysearch.destination </div>
+                                                                            <div class="vvTc-item-close">
+                                                                                <div role="button" tabindex="-1" class="vvTc-item-button" aria-label="Remove">
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <div role="listitem" tabindex="0" class="vvTc-item vvTc-mod-add-button" onclick="cssmodalfadeup()">
+                                                                            +
+                                                                        </div>
+                                                                    </div>
+                                                                </div> 
+                                                            </div>
+                                                            <div role="button" tabindex="0" class="fssw fssw-date-inline fssw-hasValue fssw-mod-multi-values bkkhover"><span runat="server" id="txtheaddate" class="fssw-value" onclick="cssmodalfadeup()">@Model.modifysearch.topheaddate</span></div>
+                                                            <div role="button" tabindex="0" class="fssw fssw-travelersCabin fssw-hide-below-m fssw-hasValue bkkhover"><span runat="server" id="txtTravellersClassType" class="fssw-value" onclick="cssmodalfadeup()"> @Model.modifysearch.btnTravellers, @Model.modifysearch.ddlclasstype</span></div>
+                                                        </div>
+
+                                                    </div>
+                                                    <div class="UgY6 UgY6-submit">
+                                                        <div class="Iqt3 Iqt3-mod-stretch Iqt3-mod-bold Button-No-Standard-Style Iqt3-mod-variant-solid Iqt3-mod-theme-progress-inverted Iqt3-mod-shape-square Iqt3-mod-shape-mod-default Iqt3-mod-spacing-default Iqt3-mod-size-medium Iqt3-mod-animation-search">
+                                                            <div class="Iqt3-button-container">
+                                                                <div class="Iqt3-button-content bkkhoverbtn" onclick="cssmodalfadeup()">
+                                                                    Modify Search
+                                                                </div>
+                                                            </div>
+                                                            <div class="Iqt3-button-focus-outline"></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="mobile-sec-edit" onclick="cssmodalfadeup()">
+                                                <div class="whitecolor">
+                                                    <div class="editmenutg">
+                                                        <div class="txtnews"><span runat="server" id="sitesearchdetail"></span></div>
+                                                        <div class="margin-top-fx">
+                                                            <span id="sitesearchdate" runat="server"> </span><span class="clknotfix"><i class="fa fa-user"></i><label id="sitesearchpax" runat="server" class="leftpaddeq"></label></span>
+
+                                                        </div>
+                                                    </div>
+                                                    <div class="editpenperdiv"><i class="fa fa-solid fa-pen"></i></div>
+                                                </div>
+                                            </li>
+                                            <li class="sectionmobiledvi">
+                                                <div class="colorlib-logo-phone">
+                                                    <a href="tel:@DataModel.WebsiteStaticData.ContactNo1" class="header-content2__call">
+
+
+                                                        <i class='fas p-5 osc-rotation'>&#xf2a0;</i>
+                                                        <div class="header-content2__call__phone-number">
+
+                                                            <span>@DataModel.WebsiteStaticData.ContactNo1</span>
+                                                        </div>
+                                                    </a>
+                                                </div>
+
+                                            </li>
+                                        </ul>
+
+                                    </div>
+
+                                </div>
+                            </nav>
+
+
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+
+
+        </div>
+    </div>
+
+    <section class="mainpd100">
+
+        <div style="display: block; width: 100%" id="" class="hidden-xs">
+
+            <!-- Filter Start-->
+            <div class="filter-main" id="myHeader">
+                <div class="container" style="margin-bottom: 0px;">
+                    <div class="mobtop">
+                    </div>
+                </div>
+            </div>
+            <!-- Filter End-->
+
+            <div class="clearfix"></div>
+
+
+        </div>
+
+    </section>
+    <div class="clearfix"></div>
+
+    <section class="" id="">
+        <div class="page-content ">
+            <div class="container">
+            </div>
+        </div>
+    </section>
+
+    <div class="clearfix"></div>
+    <section style="background: #f7f2ed; padding-top: 80px;">
+        <div class="container pt-30 pb-30">
+
+            <div class=" flight-listing no_padding_t no_padding_m  no_padding">
+
+                <!-- START: FLIGHT LIST VIEW -->
+                <div class="col-md-12 no-padding">
+
+
+                    <div class="col-md-3 no-padding">
+
+                        <div class="">
+                            <div>
+                                <div class="filters-tx">
+                                    <span> Filter Your Result  </span>
+                                    <span class="filter_sectionMin"><i class="icon-control fa fa-angle-down dvfilterall" aria-hidden="true"></i></span>
+
+                                </div>
+
+                                <ul class="filter dvAllFiltershow">
+                                    <li>
+                                        <a href="javascript:void(0);" id="dvstops">
+                                            <i class="fa fa-stop mr-10" style="margin-top: 3px; color: #374b5c;" aria-hidden="true"></i>Stops <i class="icon-control fa fa-angle-down dvistop"></i>
+                                        </a>
+                                        <div class="dropdown-menu  p-10 price-range" id="dvSecStops">
+                                            <div class="row">
+                                                <div class="col-md-12">
+                                                    <span class="pull-left" style="cursor: pointer; font-weight: 300;" id="SelectAll_stopOvers">Select All</span>
+                                                    <span class="pull-rightimp" style="cursor: pointer; font-weight: 300;" id="ClearAll_stopOvers">Clear All</span>
+                                                </div>
+                                            </div>
+                                            <div class="price-filter" style="padding-top: 10px;">
+                                                <ul class="CheckList m-0">
+                                                    @Html.Raw(Model.stopOversFilter)
+                                                </ul>
+                                            </div>
+                                            <hr />
+                                        </div>
+
+                                    </li>
+                                    <li class="dropdown">
+                                        <a href="javascript:void(0);" data-toggle="dropdown" aria-expanded="false" id="dvAirlines">
+                                            <i class="fa fa-plane mr-10" style="margin-top: 3px; color: #374b5c;" aria-hidden="true"></i>
+                                            Airlines <i class="icon-control fa fa-angle-down dviAirlines"></i>
+                                        </a>
+
+                                        <div class="dropdown-menu p-10 price-range" id="dcSecAirlines">
+                                            <div class="row">
+                                                <div class="col-md-12">
+                                                    <span class="pull-left" style="cursor: pointer; font-weight: 300;" id="SelectAll_Airlines">Select All</span>
+                                                    <span class="pull-rightimp" style="cursor: pointer; font-weight: 300;" id="ClearAll_Airlines">Clear All</span>
+                                                </div>
+                                            </div>
+                                            <div class="price-filter" style="padding-top: 10px;">
+
+                                                <ul class="CheckList m-0">
+                                                    @Html.Raw(Model.airlinesFilter)
+
+                                                </ul>
+                                            </div>
+                                            <hr />
+                                        </div>
+                                    </li>
+
+
+                                    <li class="dropdown">
+                                        <a href="javascript:void(0);" id="dvheadtimesec" data-toggle="dropdown" aria-expanded="false">
+                                            <i class="fa fa-regular fa-clock mr-10" style="margin-top: 3px; color: #374b5c;"></i>
+                                            Times <i class="icon-control fa fa-angle-down dviSectime"></i>
+                                        </a>
+                                        <div class="dropdown-menu p-10 price-range displaycontent" id="dvsectimeslap">
+                                            <div>
+                                                <div class="btn-group fleft btn-grop-btn-switch">
+                                                    <button id="MainContent_UpdateSearch_btnRound" onclick="checkTripTypeExtra('T')" type="button" class="btn btn-sm bgcolor border-color txt-black btnreturnredExtra btnbgchange">Take-off</button>
+                                                    <button id="MainContent_UpdateSearch_btnOne" onclick="checkTripTypeExtra('L')" type="button" class="btn btn-sm txt-black btnonegreyextra">Landing</button>
+
+                                                </div>
+                                                <div class="timestamptop TimeStampTakeOff TakeoffDivePerform">
+                                                    <span>Take-off from </span><span class="landdingatsc">@Html.Raw(Model.DepartureCode)</span>
+                                                    <div class="price-filter">
+
+
+                                                        <p>
+
+                                                            <span class="txttakeofforigmin"> @Html.Raw(Model.DepartureFromMin)</span><span class="txttakeofforigmax" style="float: right;">@Html.Raw(Model.DepartureFromMax)</span>
+                                                        </p>
+                                                        <div id="slider-range2" class="price-filter-range" name="rangeInput"></div>
+                                                    </div>
+                                                    @{
+                                                        if (Model.TripTypeForFilter == "RoundTrip")
+                                                        {
+                                                            <div class="paddingtop15">
+                                                                <span>Take-off from </span><span class="landdingatsc"> @Html.Raw(Model.DestinationCode)</span>
+                                                                <div class="price-filter">
+
+                                                                    <p>
+
+                                                                        <span class="txtTakOfDEtinationMin"> @Html.Raw(Model.DepartureToMin)</span><span class="txtTakOfDEtinationMax" style="float: right;">@Html.Raw(Model.DepartureToMax)</span>
+                                                                    </p>
+                                                                    <div id="slider-range3" class="price-filter-range" name="rangeInput"></div>
+                                                                </div>
+                                                            </div>
+                                                        }
+                                                    }
+
+                                                </div>
+                                                <div class="timestamptop TimeStampTakeOff  landinfAtDivePerform">
+                                                    <span>Landing at </span><span class="landdingatsc"> @Html.Raw(Model.DestinationCode)</span>
+                                                    <div class="price-filter">
+
+
+                                                        <p>
+
+                                                            <span class="txtLandingFromOriginMin"> @Html.Raw(Model.AriivalFromMin)</span><span class="txtLandingFromOriginMax" style="float: right;">@Html.Raw(Model.AriivalFromMax)</span>
+                                                        </p>
+                                                        <div id="slider-range4" class="price-filter-range" name="rangeInput"></div>
+                                                    </div>
+                                                    @{
+                                                        if (Model.TripTypeForFilter == "RoundTrip")
+                                                        {
+                                                            <div class="paddingtop15 onewayfilter">
+                                                                <span>Landing at </span><span class="landdingatsc"> @Html.Raw(Model.DepartureCode)</span>
+                                                                <div class="price-filter">
+
+                                                                    <p>
+
+                                                                        <span class="txtLandingFromDestiMin"> @Html.Raw(Model.AriivalToMin)</span><span class="txtLandingFromDestiMax" style="float: right;">@Html.Raw(Model.AriivalToMax)</span>
+                                                                    </p>
+                                                                    <div id="slider-range5" class="price-filter-range" name="rangeInput"></div>
+                                                                </div>
+                                                            </div>
+                                                        } }
+                                                </div>
+                                            </div>
+                                            <hr />
+
+                                        </div>
+
+                                    </li>
+
+                                    <li class="dropdown">
+                                        <a href="javascript:void(0);" id="dvPrice-Range" data-toggle="dropdown" aria-expanded="false">
+                                            <font style="color: #374b5c; font-weight: bold">@DataModel.WebsiteStaticData.SiteCurrency</font>
+                                            Price <i class="icon-control fa fa-angle-down dviSecPrice"></i>
+                                        </a>
+                                        <div class="dropdown-menu p-10 price-range" id="dvSecPrice">
+                                            <div class="price-filter pdleftfltr">
+                                                <p>
+                                                    <span class="txtminprice"></span><span class="txtmaxprice" style="float: right;"></span>
+                                                </p>
+                                                <div id="slider-range" class="price-filter-range" name="rangeInput"></div>
+                                            </div>
+                                            <hr />
+
+                                        </div>
+                                    </li> 
+                                </ul>
+                            </div>
+                            <div class="clearfix"></div>
+                        </div>
+                    </div>
+                    <div class="col-md-9 no-padding"> 
+                        <div class="res-matrix-wr-1"> 
+                            <div class="w-100-fl fares-table-wr">
+                                <div class="w-100-fl blu-grad fares-table-top-row">
+                                    <div class="fares-table-top-l"></div>
+                                </div>
+                                <div class="w-100-fl fares-table-cont">
+                                    <div class="fares-table-l">
+                                        <div class="fares-table-col">
+                                            @Html.Raw(Model.MatrixStops)
+                                        </div>
+                                    </div>
+                                    <div class="fares-table-r">
+                                        @Html.Raw(Model.matrixFilter)
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="clearfix"></div>
+                        </div>
+                        @Html.Raw(Model.BestFaresFilter)
+
+                        <!-- START: FLIGHT LIST VIEW -->
+                        <div id="flights">
+
+
+                            @Html.Raw(Model.fares)
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="clearfix"></div>
+                <!-- END: FLIGHT LIST VIEW -->
+
+            </div>
+            <!-- END: INDIVIDUAL LISTING AREA -->
+        </div>
+    </section>
+
+    <div id="notification" class="modal fade" role="dialog">
+        <div class="modal-dialog fullscreen-model-SW">
+
+            <!-- Modal content-->
+            <div class="modal-content">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <div class="modal-body p-0">
+
+                    <div class="popup-call">
+                        <div class="col-md-12 p-0">
+                            <div class="newsltr_Header">
+                                <div class="titleNews">Receive tailored offers, tips &amp; travel ideas from Findflightcost</div>
+                                <div class="subTitle">
+                                    Don't worry, we don't spam and<br>
+                                    you can opt out at any time.
+                                </div>
+                            </div>
+                            <div class="pop-content-message text-center">
+                                <p class="text-center">
+                                    @*<img src="content/images/agent.png" width="105" height="105">*@
+                                </p>
+                                <h3>Get in Touch With Our Travel Experts</h3>
+                                <p class="text-center">We Are Just a Call Away</p>
+                                <h1 style="font-weight: bold;" class="txt-theme-orange"><i class="fa fa-phone mr-5"></i> @DataModel.WebsiteStaticData.ContactNo1</h1>
+                            </div>
+                            <div class="clearfix"></div>
+                        </div>
+                        <div class="clearfix"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="searchbar" role="dialog" style="margin-right: -17px;">
+        <div class="modal-dialog" style="width: 100%; margin: auto;">
+
+            <!-- Modal content-->
+            <div class="modal-content">
+
+                <div class="modal-body searchpadingright">
+                    <button type="button" class="close searchpopupmodelclose" data-dismiss="modal">&times;</button>
+                    <div class="container">
+                        @Html.Partial("~/Views/Shared/_Updatesearch.cshtml", Model.modifysearch)
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui-touch-punch/0.2.3/jquery.ui.touch-punch.min.js"></script>
+
+    <script type="text/javascript">
+    jQuery(function ($) {
+
+
+
+        function showFlights(minPrice, maxPrice, datafilter) {
+            $("#flights .flight-list-v2").hide().filter(function () {
+                var price = parseInt($(this).data(datafilter));
+                return price >= minPrice && price <= maxPrice;
+
+            }).show();
+        }
+
+                        if ("@Model.TripTypeForFilter" == "RoundTrip")
+                        {
+            $(function () {
+                            var a = "@Model.DepartureToMin".split(':');
+                            var a = "@Model.DepartureToMin".split(':');
+                            var minuteMin = (+a[0]) * 60 + (+a[1]);
+
+                            var b = "@Model.DepartureToMax".split(':');
+                            var minutesMax = (+b[0]) * 60 + (+b[1]);
+
+
+                            var options3 = {
+                    range: true,
+                    min: minuteMin,
+                    max: minutesMax,
+                    values: [minuteMin, minutesMax],
+                    slide: function (event, ui) {
+                        var min = ui.values[0],
+                            max = ui.values[1];
+
+                        var Hours = Math.floor(min / 60);
+                        var module = Math.floor(min % 60);
+
+                        var Hours2 = Math.floor(max / 60);
+                        var module2 = Math.floor(max % 60);
+
+                        if ((Hours).toString().length == 1) {
+                            Hours = "0" + Hours;
+                        }
+                        if ((module).toString().length == 1) {
+                            module = "0" + module;
+                        }
+
+                        if ((Hours2).toString().length == 1) {
+                            Hours2 = "0" + Hours2;
+                        }
+                        if ((module2).toString().length == 1) {
+                            module2 = "0" + module2;
+                        }
+                        var minHours = Hours + ":" + module;
+                        var maxHours = Hours2 + ":" + module2;
+                        $(".txtTakOfDEtinationMin").text(minHours);
+                        $(".txtTakOfDEtinationMax").text(maxHours);
+
+                        showFlights(min, max, "departureto");
+                    }
+                    }, minHours, maxHours;
+                $("#slider-range3").slider(options3);
+
+                    min = $("#slider-range3").slider("values", 0);
+                    max = $("#slider-range3").slider("values", 1);
+
+                $(".txtTakOfDEtinationMin").text(minHours);
+                $(".txtTakOfDEtinationMax").text(maxHours);
+                    showFlights(min, max, "departureto");
+
+                });
+            $(function () {
+                var a = "@Model.AriivalToMin".split(':');
+                var minuteMin = (+a[0]) * 60 + (+a[1]);
+                var b = "@Model.AriivalToMax".split(':');
+                var minutesMax = (+b[0]) * 60 + (+b[1]);
+
+
+                var options5 = {
+                    range: true,
+                    min: minuteMin,
+                    max: minutesMax,
+                    values: [minuteMin, minutesMax],
+                    slide: function (event, ui) {
+                    var min = ui.values[0],
+                        max = ui.values[1];
+
+                    var Hours = Math.floor(min / 60);
+                    var module = Math.floor(min % 60);
+
+                    var Hours2 = Math.floor(max / 60);
+                    var module2 = Math.floor(max % 60);
+
+                    if ((Hours).toString().length == 1) {
+                        Hours = "0" + Hours;
+                    }
+                    if ((module).toString().length == 1) {
+                        module = "0" + module;
+                    }
+
+                    if ((Hours2).toString().length == 1) {
+                        Hours2 = "0" + Hours2;
+                    }
+                    if ((module2).toString().length == 1) {
+                        module2 = "0" + module2;
+                    }
+                    var minHours = Hours + ":" + module;
+                    var maxHours = Hours2 + ":" + module2;
+
+                        $(".txtLandingFromDestiMin").text(minHours);
+                        $(".txtLandingFromDestiMax").text(maxHours);
+                    showFlights(min, max, "arivelfrom");
+
+                }
+            }, minHours, maxHours;
+                $("#slider-range5").slider(options5);
+
+            min = $("#slider-range5").slider("values", 0);
+            max = $("#slider-range5").slider("values", 1);
+
+                $(".txtLandingFromDestiMin").text(minHours);
+                $(".txtLandingFromDestiMax").text(maxHours);
+            showFlights(min, max, "arivelfrom");
+
+            });
+        }
+
+                $(function () {
+                    var options = {
+                        range: true,
+                        min: @Model.MinValue,
+                        max: @Model.MaxValue,
+                            values: [@Model.MinValue, @Model.MaxValue],
+                                slide: function (event, ui) {
+                                    var min = ui.values[0],
+                                        max = ui.values[1];
+
+                                    $(".txtminprice").text("$" + min);
+                                    $(".txtmaxprice").text("$" + max);
+
+                                    showFlights(min, max, "price");
+                                }
+                }, min, max;
+
+                $("#slider-range").slider(options);
+
+                min = $("#slider-range").slider("values", 0);
+                max = $("#slider-range").slider("values", 1);
+                $(".txtminprice").text("$" + min);
+                $(".txtmaxprice").text("$" + max);
+
+                showFlights(min, max, "price");
+            });
+
+            $(function () {
+                var a = "@Model.DepartureFromMin".split(':');
+                var minuteMin = (+a[0]) * 60 + (+a[1]);
+
+                var b = "@Model.DepartureFromMax".split(':');
+                var minutesMax = (+b[0]) * 60 + (+b[1]);
+
+
+                var options2 = {
+                    range: true,
+                    min: minuteMin,
+                    max: minutesMax,
+                    values: [minuteMin, minutesMax],
+                    slide: function (event, ui) {
+                        var min = ui.values[0],
+                            max = ui.values[1];
+
+                        var Hours = Math.floor(min / 60);
+                        var module = Math.floor(min % 60);
+
+                        var Hours2 = Math.floor(max / 60);
+                        var module2 = Math.floor(max % 60);
+
+                        if ((Hours).toString().length == 1) {
+                            Hours = "0" + Hours;
+                        }
+                        if ((module).toString().length == 1) {
+                            module = "0" + module;
+                        }
+
+                        if ((Hours2).toString().length == 1) {
+                            Hours2 = "0" + Hours2;
+                        }
+                        if ((module2).toString().length == 1) {
+                            module2 = "0" + module2;
+                        }
+                        var minHours = Hours + ":" + module;
+                        var maxHours = Hours2 + ":" + module2;
+
+                        $(".txttakeofforigmin").text(minHours);
+                        $(".txttakeofforigmax").text(maxHours);
+                        showFlights(min, max, "departurefrom");
+
+                    }
+                }, minHours, maxHours;
+                $("#slider-range2").slider(options2);
+
+                min = $("#slider-range2").slider("values", 0);
+                max = $("#slider-range2").slider("values", 1);
+
+                $(".txttakeofforigmin").text(minHours);
+                $(".txttakeofforigmax").text(maxHours);
+                showFlights(min, max, "departurefrom");
+
+            });
+
+            $(function () {
+                var a = "@Model.AriivalFromMin".split(':');
+                var minuteMin = (+a[0]) * 60 + (+a[1]);
+
+                var b = "@Model.AriivalFromMax".split(':');
+                var minutesMax = (+b[0]) * 60 + (+b[1]);
+
+
+                var options4 = {
+                    range: true,
+                    min: minuteMin,
+                    max: minutesMax,
+                    values: [minuteMin, minutesMax],
+                    slide: function (event, ui) {
+                        var min = ui.values[0],
+                            max = ui.values[1];
+                        var Hours = Math.floor(min / 60);
+                        var module = Math.floor(min % 60);
+
+                        var Hours2 = Math.floor(max / 60);
+                        var module2 = Math.floor(max % 60);
+
+                        if ((Hours).toString().length == 1) {
+                            Hours = "0" + Hours;
+                        }
+                        if ((module).toString().length == 1) {
+                            module = "0" + module;
+                        }
+
+                        if ((Hours2).toString().length == 1) {
+                            Hours2 = "0" + Hours2;
+                        }
+                        if ((module2).toString().length == 1) {
+                            module2 = "0" + module2;
+                        }
+                        var minHours = Hours + ":" + module;
+                        var maxHours = Hours2 + ":" + module2;
+
+                        $(".txtLandingFromOriginMin").text(minHours);
+                        $(".txtLandingFromOriginMax").text(maxHours);
+                        showFlights(min, max, "arivelto");
+
+                    }
+                }, minHours, maxHours;
+                $("#slider-range4").slider(options4);
+
+                min = $("#slider-range4").slider("values", 0);
+                max = $("#slider-range4").slider("values", 1);
+
+                $(".txtLandingFromOriginMin").text(minHours);
+                $(".txtLandingFromOriginMax").text(maxHours);
+                showFlights(min, max, "arivelto");
+
+            });
+    });
+    </script>
+
+    <script type="text/javascript">
+        function filterStop(StopCode) {
+            if ($("#" + StopCode).is(':checked')) {
+                $(".clas" + StopCode).show();
+
+
+            }
+            else {
+                $(".clas" + StopCode).hide();
+
+            }
+        }
+        function filterAirlin(airCode) {
+            if ($("#" + airCode).is(':checked'))
+                $(".cls" + airCode).show();
+            else
+                $(".cls" + airCode).hide();
+        }
+
+    </script>
+    <script>
+        jQuery(function ($) {
+            $('#ClearAll_Airlines').on('click', function () {
+                $("input[name='filterAirlins']:checkbox").prop('checked', false);
+                $("#flights .flight-list-v2").hide();
+            });
+            $('#SelectAll_Airlines').on('click', function () {
+                $("input[name='filterAirlins']:checkbox").prop('checked', true);
+                $("#flights .flight-list-v2").show();
+            });
+            $('#ClearAll_stopOvers').on('click', function () {
+                $("input[name='filterStops']:checkbox").prop('checked', false);
+                $("#flights .flight-list-v2").hide();
+            });
+            $('#SelectAll_stopOvers').on('click', function () {
+                $("input[name='filterStops']:checkbox").prop('checked', true);
+                $("#flights .flight-list-v2").show();
+            });
+            $('#dvSecPrice').css("display", "contents");
+            $("#dvSecStops").css("display", "contents");
+            $("#dcSecAirlines").css("display", "contents");
+            $('.toggle-btn').on('click', function () {
+                $(this).toggleClass('active')
+            });
+            $('.filters-tx').on('click', function () {
+                if ($('.dvAllFiltershow').css('display') == 'none') {
+                    $('.dvAllFiltershow').css("display", "block");
+                    $('.dvfilterall').removeClass('rotateicon');
+                }
+                else {
+                    $('.dvAllFiltershow').css("display", "none");
+                    $('.dvfilterall').addClass('rotateicon');
+                }
+
+            });
+
+            $('#dvPrice-Range').on('click', function () {
+                if ($('#dvSecPrice').css('display') == 'none') {
+                    $('#dvSecPrice').css("display", "contents");
+                    $('.dviSecPrice').removeClass('rotateicon');
+
+                }
+                else {
+                    $('#dvSecPrice').css("display", "none");
+                    $('.dviSecPrice').addClass('rotateicon');
+                }
+            });
+            $('#dvBaggege').on('click', function () {
+                if ($('#dvSecBag').css('display') == 'none') {
+                    $('#dvSecBag').css("display", "contents");
+                    $('.dviSecBag').removeClass('rotateicon');
+
+                }
+                else {
+                    $('#dvSecBag').css("display", "none");
+                    $('.dviSecBag').addClass('rotateicon');
+                }
+            });
+            $('#dvstops').on('click', function () {
+                if ($('#dvSecStops').css('display') == 'none') {
+                    $("#dvSecStops").css("display", "contents");
+                    $('.dvistop').removeClass('rotateicon');
+
+                }
+                else {
+                    $("#dvSecStops").css("display", "none");
+                    $('.dvistop').addClass('rotateicon');
+                }
+            });
+            $('#dvAirlines').on('click', function () {
+                if ($('#dcSecAirlines').css('display') == 'none') {
+                    $("#dcSecAirlines").css("display", "contents");
+                    $('.dviAirlines').removeClass('rotateicon');
+                }
+                else {
+                    $("#dcSecAirlines").css("display", "none");
+                    $('.dviAirlines').addClass('rotateicon');
+
+                }
+            });
+            $('#dvheadtimesec').on('click', function () {
+                if ($('#dvsectimeslap').css('display') == 'none') {
+                    $("#dvsectimeslap").css("display", "contents");
+                    $('.dviSectime').removeClass('rotateicon');
+                }
+                else {
+                    $("#dvsectimeslap").css("display", "none");
+                    $('.dviSectime').addClass('rotateicon');
+
+                }
+            });
+
+        });
+    </script>
+    <script>
+        function HideFlightInfo(classInfodetail) {
+            var flightdetails = classInfodetail.replace("accordion_", "moreInfo_");
+            $("#" + flightdetails).slideToggle("slow");
+
+        }
+
+        //function HideFareInfo(classInfodetail) {
+        //    var flightdetails = classInfodetail.replace("moreFareInfo_", "moreInfo_");
+        //    if ($("#" + flightdetails).hasClass('in')) {
+        //        $("#" + flightdetails).removeClass("in");
+        //    }
+        //    else {
+        //        $("#" + flightdetails).addClass("in");
+        //    }
+        //}
+        function AirlineFilterByPriceStops(airlineName) {
+            $("#flights .flight-list-v2").hide();
+            $("." + airlineName).show();
+        }
+        function AirlineFilterByPriceStopss(airlineName) {
+            $("#flights .flight-list-v2").hide();
+        }
+
+        function showFilterFlights(minPrice, datafilter) {
+            $("#flights .flight-list-v2").hide().filter(function () {
+                var price = parseInt($(this).data(datafilter));
+                return price == minPrice;
+
+            }).show();
+        }
+
+
+        function AirlineFilterByAirlines(airlineName) {
+            $(".airlinebgclr").css("background-color", "#ffffff");
+            $("#flights .flight-list-v2").hide();
+            $("." + airlineName).show();
+            $("#" + airlineName).parent().parent("div").css("background-color", "#f0f1f5");
+        }
+
+        function checkTripTypeExtra(Extra) {
+            if (Extra == "T") {
+                $('.btnonegreyextra').removeClass('btnbgchange');
+                $('.btnreturnredExtra').addClass('btnbgchange');
+                $('.TakeoffDivePerform').show();
+                $('.landinfAtDivePerform').hide();
+
+
+            }
+            else {
+                $('.btnonegreyextra').addClass('btnbgchange');
+                $('.btnreturnredExtra').removeClass('btnbgchange');
+                $('.TakeoffDivePerform').hide();
+                $('.landinfAtDivePerform').show();
+
+            }
+        }
+        $("#bestfilter").click(function () {
+            $('.service-box1-outer').removeClass("active");
+            $(this).addClass("active");
+            $("#bestfilter").addClass("active");
+
+        });
+        $("#lowestfilter").click(function () {
+            $('.service-box1-outer').removeClass("active");
+            $(this).addClass("active");
+            $("#highestfilter").css("border", "none");
+            $("#bestfilter").css("border", "none");
+
+
+        });
+        $("#highestfilter").click(function () {
+            $('.service-box1-outer').removeClass("active");
+            $(this).addClass("active");
+
+        });
+    </script>
+    <script>
+        function cssmodalfadeup() {
+            $("#searchbar").slideToggle("slow");
+            $("#searchbar").addClass("in");
+        }
+        $(document).ready(function () {
+            $(".searchpopupmodelclose").click(function () {
+                $("#searchbar").slideToggle("slow");
+            });
+
+        });
+    </script>
+
+    <script src="~/Content/js/slider2.js"></script>
+    <script src="~/Scripts/bootstrap.js"></script>
+    <script src="~/Scripts/jquery-3.4.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui-touch-punch/0.2.3/jquery.ui.touch-punch.min.js"></script>
+</body>
+</html>

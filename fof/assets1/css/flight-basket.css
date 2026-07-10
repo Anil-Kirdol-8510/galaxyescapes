@@ -1,0 +1,947 @@
+.fixed-width {height:auto; margin:0 auto; padding:0; width:99%; position:relative;}
+.top-heading-box{width:100%; margin:0px; padding:0px; /*border-top:solid 1px #d5d5d5;*/}
+.top-heading-box:after{content:''; width:100%; height:18px; display:block; background:url(../images/topr-shadow.png) no-repeat center bottom;}
+.top-heading-box .inner-box{width:100%; height:auto; background:url url(../img/common/sortingbg.jpg) repeat center; margin:0px; padding:0px; box-shadow:0 2px 0 0 rgba(0,0,0,.08); -webkit-box-shadow:0 2px 0 0 rgba(0,0,0,.08);}
+.top-heading-box .inner-box .breadcrumb-list{width:100%; margin:0px; padding:12px 0px 8px; border-bottom:dotted 1px #d6d6d6; display:inline-block; vertical-align:top;}
+.top-heading-box .inner-box .breadcrumb-list li{font-size:15px; color:#555; float:left;}
+.top-heading-box .inner-box .breadcrumb-list i{font-size:18px; color:#777; padding:0px 10px; float:left;}
+.top-heading-box .inner-box .breadcrumb-list li.active{color:#025b9b;}
+.top-heading-box .inner-box .top-title{font-size:20px; color:#343434; font-weight:400; padding:12px 0px 14px;}
+
+.body-wrapper{width:100%; /*background:#eee;*/ clear:both; padding:20px 0px 30px; position:relative; font-family:'Exo', sans-serif; line-height:1; font-weight:400; display:inline-block; vertical-align:top;}
+.body-wrapper .left-section{width:75%; float:left; margin:0px; padding-right:25px;}
+.page-box {
+	width: 100%;
+	background: #fff;
+	position: relative;
+	z-index: 1;
+	border-radius: 4px;
+	-webkit-border-radius: 4px;
+	box-shadow: 0 0 4px 0 rgba(0,0,0,.2);
+	-webkit-box-shadow: 0 0 4px 0 rgba(0,0,0,.2);
+	display: inline-block;
+	vertical-align: top;
+	margin-bottom: 30px;
+}
+.journey-details{width:100%; margin:0px; padding:0px;}
+.summary-container{width:100%; padding:14px 0; overflow:hidden; border-bottom:dashed 1px #d0cfcf;}
+.summary-container .alogo-area{width:35%; float:left; vertical-align:middle; padding-left:15px;}
+.summary-container .alogo-area .alogo{width:27px; height:27px; margin-right:12px; display:inline-block; vertical-align:middle;}
+.summary-container .alogo-area .alogo img{width:100%; max-width:100%; border:1px solid #d2d2d2;}
+.summary-container .alogo-area .text{font-size:14px; color:#343434; font-weight:500; display:inline-block; vertical-align:middle;}
+.summary-container .alogo-area .text em{font-size:13px; color:#808080; display:inline-block; vertical-align:middle; padding-left:20px; font-style:normal; font-weight:400;}
+.summary-container .alogo-area .date_details{font-size:13px; color:#808080; display:inline-block; vertical-align:middle; padding-left:20px;}
+.summary-container .detail-area{width:50%; float:left; vertical-align:middle;}
+.summary-container .detail-area .depart-summary{width:30%; float:left; text-align:right;}
+.summary-container .detail-area .depart-summary .iata-code{font-size:16px; color:#343434; font-weight:700; text-transform:uppercase;}
+.summary-container .detail-area .depart-summary .iata-code em{font-style:normal; font-weight:700;}
+.summary-container .detail-area .divider-area{width:40%; float:left; padding:0 5%; text-align:center; position:relative; top:-5px;}
+.summary-container .detail-area .divider-area .divider{width:100%; height:1px; background:#808080; position:relative; display:inline-block;}
+.summary-container .detail-area .divider-area .divider:before{content:''; width:9px; height:9px; border:solid 1px #808080; position:absolute; top:-4px; border-radius:50%; left:-9px;}
+.summary-container .detail-area .divider-area .divider:after{content:''; width:9px; height:9px; border:solid 1px #808080; position:absolute; top:-4px; border-radius:50%; right:-9px;}
+.summary-container .detail-area .divider-area .stop-summary{font-size:11px; color:#555; padding-top:0px;font-weight: 700;}
+.summary-container .detail-area .arrive-summary{width:30%; float:left; text-align:left;}
+.summary-container .detail-area .arrive-summary .iata-code{font-size:16px; color:#343434; font-weight:700; text-transform:uppercase;}
+.summary-container .detail-area .arrive-summary .iata-code em{font-style:normal; font-weight:700;}
+.summary-container .duration{width:15%; float:right; vertical-align:middle; font-size:13px; color:#4d4d4d; text-align:right; padding-right:15px; padding-top:7px;}
+
+.page-box .toggle-box {width:100%; margin:0px; padding:0px;}
+.detail-container{width:100%; padding:1em 0px; display:inline-block; vertical-align:top;}
+.detail-container .airline-summary{width:25%; float:left; text-align:right;}
+.detail-container .airline-summary .alogo{width:100%; margin-bottom:4px;}
+.detail-container .airline-summary .alogo img{width:27px; height:27px; border:solid 1px #d2d2d2 !important;}
+.detail-container .airline-summary .airline-code{font-size:16px; color:#343434; font-weight:700; display:block;}
+.detail-container .airline-summary .airline-name{font-size:14px; color:#555; display:block; padding:6px 0px;font-weight: 500;}
+.detail-container .airline-summary .airline-number{font-size:11px; color:#808080; display:block; text-transform:uppercase; padding-bottom:5px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; padding-left:10px;font-weight: 500;}
+.detail-container .airline-summary .operated-airline{font-size:12px; color:#808080; display:block; padding-bottom:5px;}
+.detail-container .airline-summary .cabin-class{font-size:12px; color:#343434; display:block;font-weight: 500;}
+.detail-container .detail-summary{width:50%; float:left;}
+.detail-container .detail-summary .depart-info{width:100%; margin:0px; padding:0px; position:relative; display:inline-block; vertical-align:top;}
+.detail-container .detail-summary .depart-info .time-section{width:40%; float:left; position:relative; padding:0px 10px;}
+.detail-container .detail-summary .depart-info .time-section .depart-time{padding-right:16px; line-height:20px; font-size:16px; color:#343434; font-weight:500; text-align:right;font-weight: 700;}
+.detail-container .detail-summary .depart-info .time-section .depart-time em{font-size:12px; color:#e62d2d; font-weight:400; display:block; font-style:normal;}
+.detail-container .detail-summary .depart-info .time-section .depart-time:after{content:''; width:1px; height:100%; background:#808080; top:12px; right:5px; position:absolute;}
+.detail-container .detail-summary .depart-info .place-details{width:60%; float:left; padding-left:12px; line-height:20px; position:relative;}
+.detail-container .detail-summary .depart-info .place-details .rounded-circle{width:9px; height:9px; border:solid 1px #808080; position:absolute; top:4px; border-radius:50%; left:-10px;}
+.detail-container .detail-summary .depart-info .place-details .port-wrapper{width:auto; margin:0px; padding:0px;}
+.detail-container .detail-summary .depart-info .place-details .port-wrapper .port-name{font-size:15px; color:#524c61; font-weight:400;}
+.detail-container .detail-summary .depart-info .place-details .port-wrapper .port-name .iata-code{color:#343434; font-weight:700;}
+.detail-container .detail-summary .depart-info .place-details .port-wrapper .port-name em{font-size:13px; color:#555; font-weight:400; display:block; font-style:normal;font-weight: 500;}
+.detail-container .detail-summary .blank-info{width:100%; margin:0px; padding:0px; position:relative; display:inline-block; vertical-align:top;}
+.detail-container .detail-summary .blank-info .time-section{width:40%; float:left; position:relative; padding:10px 10px;}
+.detail-container .detail-summary .blank-info .time-section .depart-time{padding-right:16px; line-height:20px; font-size:16px; color:#343434; font-weight:400; text-align:right;}
+.detail-container .detail-summary .blank-info .time-section .depart-time:after{content:''; width:1px; height:100%; background:#808080; top:-8px; right:5px; position:absolute;}
+.detail-container .detail-summary .blank-info .touchdown-details{width:60%; float:left; line-height:20px; position:relative; padding:10px 0px 10px 12px;}
+.detail-container .detail-summary .blank-info .touchdown-details:before{content:''; width:1px; height:100%; background:#808080; top:0px; left:-6px; position:absolute;}
+.detail-container .detail-summary .blank-info .touchdown-details .touch-content{font-size:12px; color:#808080; font-weight:400; padding-bottom:5px; line-height:normal;}
+.detail-container .detail-summary .arrive-info{width:100%; margin:0px; padding:0px; position:relative; display:inline-block; vertical-align:top;}
+.detail-container .detail-summary .arrive-info .time-section{width:40%; float:left; position:relative; padding:0px 10px;}
+.detail-container .detail-summary .arrive-info .time-section .depart-time{padding-right:16px; line-height:20px; font-size:16px; color:#343434; font-weight:400; text-align:right;}
+.detail-container .detail-summary .arrive-info .time-section .depart-time em{font-size:12px; color:#e62d2d; font-weight:400; display:block; font-style:normal;}
+.detail-container .detail-summary .arrive-info .time-section .depart-time:after{content:''; width:1px; height:14px; background:#808080; top:-8px; right:5px; position:absolute;}
+.detail-container .detail-summary .arrive-info .place-details{width:60%; float:left; padding-left:12px; line-height:20px; position:relative;}
+.detail-container .detail-summary .arrive-info .place-details .rounded-circle{width:9px; height:9px; border:solid 1px #808080; position:absolute; top:5px; border-radius:50%; left:-10px;}
+.detail-container .detail-summary .arrive-info .place-details .port-wrapper{width:auto; margin:0px; padding:0px;}
+.detail-container .detail-summary .arrive-info .place-details .port-wrapper .port-name{font-size:15px; color:#524c61; font-weight:400;}
+.detail-container .detail-summary .arrive-info .place-details .port-wrapper .iata-code{color:#343434; font-weight:700;}
+.detail-container .detail-summary .arrive-info .place-details .port-wrapper .port-name em{font-size:13px; color:#555; font-weight:400; display:block; font-style:normal;}
+.detail-container .baggage-summary{width:25%; float:left; position:relative;}
+.detail-container .baggage-summary .baggage-details{font-size:13px; color:#07133e; cursor:pointer; display:table; padding:5px 10px; border-radius:20px; line-height:20px; box-shadow:0 0 3px 0 rgba(0,0,0,0.15); -webkit-box-shadow:0 0 3px 0 rgba(0,0,0,0.15); float:right; margin-right:15px; background: url(../img/icon/baggage.png) no-repeat left; background-position: left 6% bottom 45%; width: 64%; text-align:right;}
+.detail-container .baggage-summary .baggage-details:before{ font-size:19px; vertical-align:middle; font-weight:400; padding-right:5px;}
+.detail-container .baggage-summary .baggage-details i{font-size:19px; vertical-align:middle; font-weight:400; padding-right:5px; color:#555;}
+.detail-container .baggage-summary .buy-baggage{font-size:14px; color:#69c067; cursor:pointer; display:inline-block; margin:12px 0px 0; line-height:20px; font-weight:500; padding-left:15px; text-decoration:underline;}
+.detail-container .baggage-summary .diff-date-summary{font-size:13px; color:#343434;}
+.stopover-container{width:100%; display:inline-block; border-bottom:dashed 1px #a4a4a4 !important; height:12px; text-align:center; margin-bottom:12px; vertical-align:top;}
+.stopover-container .stopover{text-align:center; padding:0px 6px; background:#fff; line-height:20px; font-size:14px; color:#343434; display:inline-block;}
+.stopover-container .stopover:before{margin-right:5px; font-size:18px;}
+.stopover-container .stopover em{font-size:11px; color:#ca0000; padding-left:0.25em; text-transform:uppercase; font-style:normal;}
+.inbound-leg {border-top:1px solid #eee; background:#fbfbfb;}
+.inbound-leg .stopover-container .stopover{background:#fbfbfb;}
+.page-box .view-all-section{width:100%; background:none; border:none; border-top:solid 1px #e4e4e4; margin:0px; padding:12px 15px; display:table; vertical-align:top;}
+.page-box .view-all-section .fare-rules{width:auto; display:table-cell; vertical-align:top;}
+.page-box .view-all-section .fare-rules .rules_btn{font-size:15px; color:#2178b5; display:table-cell; font-weight:500; cursor:pointer;}
+.page-box .view-all-section .fare-rules .rules_btn:before{content:'\f1f7'; font-family:Material-Design-Iconic-Font; font-size:20px; padding-right:5px; margin:0px; font-weight:600; vertical-align:text-bottom;}
+.page-box .view-all-section .show-details{width:auto; display:table-cell; vertical-align:top;}
+.page-box .view-all-section .show-details .show-details_btn{font-size:15px; color:#343434; float:left; cursor:pointer; background:none; border:none; font-family:'Exo', sans-serif;}
+.page-box .view-all-section .show-details .show-details_btn i{font-size:16px; color:#343434; padding-left:3px; font-family:'FontAwesome';}
+.page-box .view-all-details{width:100%; background:none; border:none; border-top:solid 1px #e4e4e4; text-align:center; padding:12px 0px; font-size:15px; color:#343434; line-height:16px; cursor:pointer; font-family:'Exo', sans-serif; text-align:center;}
+.page-box .view-all-details i{font-size:16px; color:#343434; padding-left:3px; font-family:'FontAwesome';}
+.page-box .title{width:100%; font-size:16px; color:#343434; border-bottom:solid 1px #e0e0e0; padding:15px; font-weight:500;}
+.frm-container{width:100%; padding:15px; font-weight:400;}
+.gender-box{width:100%; margin-bottom:20px; display:inline-block; vertical-align:top;}
+.gender-box .male{width:auto; position:relative; float:left; margin-right:30px; min-width:50px;}
+.gender-box .fmale{width:auto; position:relative; float:left;}
+.gender-box .radios{position:relative;}
+.gender-box .radios input{width:100%; opacity:0; cursor:pointer;}
+.gender-box .radios label {color:#444; font-size:14px; font-weight:600; line-height: 22px; margin: 0; position: absolute; text-transform:none; left:26px; top:0px;}
+.gender-box .radios label::before {content:''; position: absolute; top:1px; width:18px; height:18px; cursor:pointer; left:-26px; box-shadow:0 0 3px rgba(0, 0, 0, 0.2) inset; -moz-box-shadow:0 0 3px rgba(0, 0, 0, 0.2) inset; -webkit-box-shadow:0 0 3px rgba(0, 0, 0, 0.2) inset; border:solid 1px #ccc; border-radius:50%;}
+.gender-box .radios :checked ~ label::after {background:#ff590b; content: ""; height:6px; width:6px; position:absolute; top:7px; left:-20px; border-radius:20px;}
+.frm-control{width:100%; margin-bottom:20px; overflow:hidden; height:auto;}
+.frm-control label{width:100%; font-size:13px; color:#555; padding-bottom:6px; font-weight:400; display: inline-block; padding-left:2px;font-weight: 500;}
+.frm-control input{width:100%; border:solid 1px #dcdcdc; border-radius:3px; -moz-border-radius:3px; -webkit-border-radius:3px; padding:0 8px; height:42px; color:#555; font-size:16px; top:0; font-family:'Exo', sans-serif; box-shadow:inset 0 0 2px rgba(0,0,0,0.15); background:#fff;}
+.frm-control .fname-box{width:30%; /*padding-right:15px;*/ position:relative; float:left;}
+.frm-control .fname-box .addit-text{font-size:11px; color:#777; padding:4px 0 0 4px; line-height:14px;}
+.frm-control .lname-box{width:35%; padding-left:15px; position:relative; float:left;}
+.dob-container{width:30%; margin:0px; padding:0px;}
+.dob-container .single-box{border:solid 1px #dcdcdc; border-radius:3px; -moz-border-radius:3px; -webkit-border-radius:3px; padding:0 8px; height:42px; color:#555; font-size:16px; box-shadow:inset 0 0 2px rgba(0,0,0,0.15); background:#fff;}
+.dob-container .single-box .date-day, .dob-container .single-box .date-month, .dob-container .single-box .date-year{position:relative; float:left; width:36px; padding:0px; margin:0px;}
+.dob-container .single-box .date-year{width:54px;}
+.dob-container .single-box .seperator{float:left; padding:0 5px; line-height:40px; color:#ccc; font-size:15px; font-weight:normal;}
+.dob-container .single-box input{box-shadow:none; border:0px; height:40px; text-align:center; padding:0; background:none;}
+.frm-control:last-child{margin-bottom:0;}
+.optional-container{width:100%; height:auto; padding:0px; overflow:hidden;}
+.optional-container .texts{width:100%; font-size:13px; color:#444; font-weight:400; cursor:pointer; padding:5px 0; position:relative;}
+.optional-container .texts i{font-size:16px; padding-right:4px; padding-left:1px; font-weight:600; vertical-align:text-bottom; color:#666;}
+.sliding-container{width:100%; background:#f2f2f2; padding:15px; position:relative; margin:10px 0 0px; /*display:none;*/}
+.select-wrapper{width:100%; position:relative; display:block;}
+.frm-control select{width:100%; border:solid 1px #dcdcdc; border-radius:3px; -moz-border-radius:3px; -webkit-border-radius:3px; padding:0 8px; height:42px; color:#555; font-size:13px; box-shadow:inset 0 0 4px rgba(0,0,0,0.15); background:#fff; font-family:'Exo', sans-serif;}
+.select-wrapper:after {position:absolute; width:30px; height:30px; content:'\f107'; color:#888; font-family:'FontAwesome'; font-style:normal; font-size:18px; padding:7px 8px; top:20px; right:3px; z-index:0; pointer-events:none; border-left:1px solid #E7E7E7; box-sizing:border-box;}
+.optional-text{margin:0px; padding:0px;}
+.optional-text li{list-style:none; width:32%; margin-right:2%; float:left;}
+.optional-text li:last-child{margin-right:0px; }
+.frm-control .flyer{width:40%;}
+select {-webkit-appearance:none; -moz-appearance:none; text-indent:1px; text-overflow:'';}
+select::-ms-expand {display:none;}
+.optional-container .frm-control{margin-bottom:15px;}
+.optional-container .frm-control:last-child{margin-bottom:0;}
+.pref{font-size:12px; color:#666; padding-top:6px; line-height:16px;}
+.add-baggage-box{width:100%; padding:15px 15px 10px; background:url url(../img/common/baggage_patterns.png) repeat center top; border-top:dashed 1px #d0cfcf; border-radius:0px 0px 4px 4px;}
+.add-baggage-box .heading{font-size:16px; color:#343434; font-weight:500; display:inline-block;}
+.add-baggage-box .heading span{font-size:13px; color:#666; font-weight:normal; padding-left:2px;}
+.add-baggage-box .body-content{width:100%; padding:15px 0px 0px; margin:0px; display:inline-block; position:relative;}
+.add-baggage-box .body-content .detail-section{width:100%; margin:0px; padding:0px;}
+.add-baggage-box .body-content .detail-section .leg-area{width:100%; position:relative; margin-bottom:10px; padding-bottom:8px; display:inline-block; border-bottom:dotted 1px #cfcfcf; vertical-align:top;}
+.add-baggage-box .body-content .detail-section .leg-area:last-child{border-bottom:none; margin-bottom:0; padding-bottom:0px;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-section{width:65%; float:left;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-details{width:100%; margin:0px; padding:0px; display:inline-block;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-details .alogo-area{width:36px; float:left; min-width:32px;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-details .alogo-area img{width:27px; height:27px; border:1px solid #d2d2d2;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-details .detail-area{width:calc(100% - 36px); margin:0px; float:left;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-details .detail-area .headings{font-size:12px; color:#444; width:100%; padding-bottom:4px;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-details .detail-area .depart-area{width:auto; float:left; font-size:14px; color:#343434;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-details .detail-area .arrive-area{width:auto; float:left; font-size:14px; color:#343434;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-details .detail-area .depart-area em{font-style:normal; display:block;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-details .detail-area .arrive-area em{font-style:normal; display:block;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-details .detail-area .depart-area strong{font-weight:500; text-transform:uppercase; display:none;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-details .detail-area .arrive-area strong{font-weight:500; text-transform:uppercase; display:none;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-details .detail-area .long-arrow{width:auto; font-size:14px; color:#343434; padding:0 10px; line-height:18px; float:left;}
+.add-baggage-box .body-content .detail-section .leg-area .button_area{width:35%; float:left; text-align:right; margin:0px; vertical-align:top; position:relative;}
+.add-baggage-box .body-content .detail-section .leg-area .button_area .bag-count{font-size:14px; color:#343434; font-weight:500; float:left; margin-top:5px;}
+.add-baggage-box .body-content .detail-section .leg-area .button_area .bag-count:before{content:'\f0f2'; font-family:'FontAwesome'; color:#5a5a5a; font-size:21px; padding-right:8px;}
+.add-baggage-box .body-content .detail-section .leg-area .button_area .add_baggage-btn{width:auto; padding:7px 16px; background-image:-moz-linear-gradient(#fff,#f2f2f2); background-image:-webkit-linear-gradient(#fff,#f2f2f2);background-image:linear-gradient(#fff,#f2f2f2); border:solid 1px #a4a4a4; border-radius:20px; text-align:center; font-size:14px; color:#ff590b; margin:0; font-family:'Exo', sans-serif; cursor:pointer; float:right;}
+.add-baggage-box .body-content .detail-section .leg-area .button_area .add_baggage-btn:hover{background:#fff;}
+.add-baggage-box .body-content .detail-section .leg-area .button_area .add_baggage-btn i{font-size:16px; font-weight:400; vertical-align:middle;}
+.add-baggage-box .body-content .detail-section .leg-area .button_area .same-section{width:100%; font-size:14px; color:#343434; line-height:36px;}
+.contact-container{width:100%; padding:0px; overflow:hidden;}
+.contact-container li{list-style:none; width:50%; padding-right:15px; float:left; padding-bottom:16px;}
+.contact-container li:nth-child(2n){padding-left:15px; padding-right:0;}
+.contact-container li:last-child{padding-bottom:0;}
+
+/*.aro{position: absolute;text-align: right;float: right; top: 95px;right: 30px;}*/
+li {
+	position: relative;
+}
+
+.aro {
+	position: absolute;
+	right: 15px;
+	top: 64%;
+	transform: translateY(-50%);
+	pointer-events: none;
+	z-index: 2;
+}
+.cp {padding: 0px;line-height: 20px; font-size: 12px; font-weight: 500; color: #555;}
+
+.insurance-title-section{width:100%; padding:15px; border-bottom:solid 1px #e0e0e0; display:inline-block; vertical-align:top;}
+.insurance-title-section .insurance-title{font-size:18px; color:#343434; font-weight:500;}
+.insurance-title-section .insurance-icon-title{width:100%; margin-top:10px;}
+.insurance-title-section .insurance-icon-title i{font-size:44px; color:#2178b5; padding-right:8px;}
+.insurance-title-section .insurance-icon-title .title-text{font-size:14px; color:#555; display:inline-block; vertical-align:top; padding-top:6px;}
+.insurance-title-section .insurance-icon-title .title-text em{display:block; font-style:normal; font-weight:500; padding-top:6px;}
+.insurance-title-section .insurance-icon-title img{width:auto; display:inline-block; padding-right:10px; max-width:100%;}
+.insurance-title-section .insurance-icon-title .icon-anim{position:relative; display:inline-block;}
+.insurance-title-section .insurance-icon-title .icon-anim span {position: absolute; opacity: 0;  top: 0;left: 0; background: -moz-linear-gradient(left, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.03) 1%, rgba(255, 255, 255, 0.6) 30%, rgba(255, 255, 255, 0.85) 50%, rgba(255, 255, 255, 0.85) 70%, rgba(255, 255, 255, 0.85) 71%, rgba(255, 255, 255, 0) 100%);    background: -webkit-gradient(linear, left top, right top, color-stop(0%, rgba(255, 255, 255, 0)), color-stop(1%, rgba(255, 255, 255, 0.03)), color-stop(30%, rgba(255, 255, 255, 0.85)), color-stop(50%, rgba(255, 255, 255, 0.85)), color-stop(70%, rgba(255, 255, 255, 0.85)), color-stop(71%, rgba(255, 255, 255, 0.85)), color-stop(100%, rgba(255, 255, 255, 0))); background: -webkit-linear-gradient(left, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.03) 1%, rgba(255, 255, 255, 0.6) 30%, rgba(255, 255, 255, 0.85) 50%, rgba(255, 255, 255, 0.85) 70%, rgba(255, 255, 255, 0.85) 71%, rgba(255, 255, 255, 0) 100%); background: -o-linear-gradient(left, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.03) 1%, rgba(255, 255, 255, 0.6) 30%, rgba(255, 255, 255, 0.85) 50%, rgba(255, 255, 255, 0.85) 70%, rgba(255, 255, 255, 0.85) 71%, rgba(255, 255, 255, 0) 100%);
+background: -ms-linear-gradient(left, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.03) 1%, rgba(255, 255, 255, 0.6) 30%, rgba(255, 255, 255, 0.85) 50%, rgba(255, 255, 255, 0.85) 70%, rgba(255, 255, 255, 0.85) 71%, rgba(255, 255, 255, 0) 100%); background: linear-gradient(to right, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.03) 1%, rgba(255, 255, 255, 0.6) 30%, rgba(255, 255, 255, 0.85) 50%, rgba(255, 255, 255, 0.85) 70%, rgba(255, 255, 255, 0.85) 71%, rgba(255, 255, 255, 0) 100%); filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#00ffffff', endColorstr='#00ffffff',GradientType=1 ); width:30%;  height: 100%;  transform: skew(-25deg, 0deg);  -webkit-transform: skew(-25deg, 0deg); -moz-transform: skew(-25deg, 0deg);  -ms-transform: skew(-25deg, 0deg);  -o-transform: skew(-25deg, 0deg);  /*  animating it  */  animation: move 1s;  animation-iteration-count: infinite; animation-delay: 1s;  -webkit-animation: move 1s;  -webkit-animation-iteration-count: infinite;  -webkit-animation-delay: 1s;  -moz-transform: skew(-10deg, 0deg);  -moz-animation: move 1s; -moz-animation-iteration-count: infinite;  -moz-animation-delay: 1s;  -ms-transform: skew(-10deg, 0deg);  -ms-animation: move 2s;  -ms-animation-iteration-count: infinite;  -ms-animation-delay: 1s; -o-transform: skew(-10deg, 0deg);  -o-animation: move 1s;  -o-animation-iteration-count: infinite; -o-animation-delay: 1s;}
+@keyframes move { 0% {left: 0; opacity: 0;} 5% {opacity: 0.3;} 48% {opacity: 0.6;} 80% {opacity: 0.0;} 100% {left: 82%;}}
+@-webkit-keyframes move { 0% {left: 0; opacity: 0;} 5% {opacity: 0.3;} 48% {opacity: 0.6;} 80% {opacity: 0.0;} 100% {left: 82%;}}
+@-moz-keyframes move { 0% {left: 0; opacity: 0;} 5% {opacity: 0.3;} 48% {opacity: 0.6;} 80% {opacity: 0.0;} 100% {left: 82%;}}
+@-o-keyframes move { 0% {left: 0; opacity: 0;} 5% {opacity: 0.3;} 48% {opacity: 0.6;} 80% {opacity: 0.0;} 100% {left: 82%;}}
+.insurance-content{width:100%; position:relative; padding:0px 15px;}
+.insurance-content .inner-area{padding:15px 0px; border-bottom:1px dotted #d6d6d6; overflow:hidden;}
+.insurance-content .inner-area:last-child{border-bottom:none;}
+.insurance-content .inner-area .head-content{width:100%; margin:0px; padding:0px; display:inline-block; vertical-align:top;}
+.insurance-content .inner-area .head-content .left-area{width:60%; float:left;}
+.insurance-content .inner-area .head-content .radios{position:relative; min-height:40px;}
+.insurance-content .inner-area .head-content .radios input{width:100%; opacity:0; cursor:pointer;}
+.insurance-content .inner-area .head-content .radios label {color:#343434; font-size:15px; font-weight:500; line-height: 22px; margin: 0; position:absolute; text-transform:none; left:26px; top:0px;}
+.insurance-content .inner-area .head-content .radios label em{font-weight:400; font-style:normal; display:block;}
+.insurance-content .inner-area .head-content .radios label::before {content:''; position: absolute; top:3px; width:18px; height:18px; cursor:pointer; left:-26px; box-shadow:0 0 3px rgba(0, 0, 0, 0.2) inset; -moz-box-shadow:0 0 3px rgba(0, 0, 0, 0.2) inset; -webkit-box-shadow:0 0 3px rgba(0, 0, 0, 0.2) inset; border:solid 1px #ccc; border-radius:50%;}
+.insurance-content .inner-area .head-content .radios :checked ~ label::after {background:#ff590b; content: ""; height:6px; width:6px; position:absolute; top:9px; left:-20px; border-radius:20px;}
+.insurance-content .inner-area .head-content .right-area{width:40%; float:left; text-align:right;}
+.insurance-content .inner-area .head-content .right-area .iprice{font-size:15px; line-height:20px; color:#343434; font-weight:500;}
+.insurance-content .inner-area .head-content .right-area .pp{font-size:13px; color:#444; padding:5px 0 0 0;}
+.insurance-content .inner-area .insurance-details{width:100%; padding:15px 0px 0px 25px; overflow:hidden;}
+.insurance-content .inner-area .insurance-details .lists{width:100%; list-style:none; margin:0px; padding:0px;}
+.insurance-content .inner-area .insurance-details .lists li{width:100%; font-size:13px; color:#555; padding:4px 0 4px 2px; float:left; font-weight:400; line-height:16px;}
+.insurance-content .inner-area .insurance-details .lists li::before{content:'\f26b'; font-family:Material-Design-Iconic-Font; color:#1dbd45; font-size:16px; padding-right:8px; margin:0px; font-weight:600;}
+.insurance-terms-text{padding:15px; background:url(../img/common/baggage_patterns.png) repeat center center; overflow:hidden; border-top:dashed 1px #d0cfcf; border-radius:0px 0px 4px 4px; -webkit-border-radius:0px 0px 4px 4px;}
+.insurance-terms-text p{font-size:11px; color:#666; padding-bottom:2px; line-height:16px;}
+.insurance-terms-text p a{color:#444; text-decoration:underline;}
+.insurance-terms-text p a:hover{color:#444; text-decoration:none;}
+.insurance-terms-text p:last-child{padding-bottom:0;}
+
+.body-wrapper .right-section{width:25%; float:left; margin:0px; padding:0px;}
+/*.trip-summary-box{width:100%; background:#fff; border-radius:4px; -webkit-border-radius:4px; box-shadow:0 0 4px 0 rgba(0,0,0,.2); -webkit-box-shadow:0 0 4px 0 rgba(0,0,0,.2); display:inline-block; vertical-align:top; margin-bottom:30px;}*/
+.trip-summary-box .image-box{width:100%; color:#fff; padding:20px 15px; position:relative; background-position:0 0; background-repeat:no-repeat; background-size:cover; border-radius:4px 4px 0 0; -webkit-border-radius:4px 4px 0 0; min-height:100px;}
+.trip-summary-box .image-box:before{content:''; position:absolute; display:block; top:0; right:0; left:0; bottom:0; background-color:rgba(0,0,0,.4); border-radius:4px 4px 0 0; -webkit-border-radius:4px 4px 0 0;}
+.trip-summary-box .image-box .image-title{font-size:16px; position:relative;}
+.trip-summary-box .image-box .image-title strong{font-weight:500; display:block; padding-top:5px; font-size:18px;}
+.trip-summary-box .trip-details{width:100%; margin:0px; padding:0px;}
+.trip-summary-box .trip-details .right-section_detail{padding:13px; border-bottom:1px dotted #d6d6d6; display:inline-block; width:100%; vertical-align:top;}
+.trip-summary-box .trip-details .right-title{font-size:14px; color:#343434; font-weight:700; padding-bottom:4px;}
+.trip-summary-box .trip-details .passenger-details{font-size:13px; color:#444;font-weight: 500;}
+.trip-summary-box .trip-details .detailed-section{width:100%; margin:0px; padding:5px 0px; overflow:hidden; line-height:normal;font-weight: 500;}
+.trip-summary-box .trip-details .detailed-section .items{font-size:13px; color:#444; float:left;}
+.trip-summary-box .trip-details .detailed-section .value{font-size:13px; color:#444; float:right; text-align:right;}
+.trip-summary-box .trip-details .detailed-section:last-child{padding-bottom:0px;}
+.trip-summary-box .trip-details .addon-title{font-size:13px; color:#343434; font-weight:500; padding:5px 0px;}
+.trip-summary-box .trip-details .total-price-details{width:100%; margin:0px; padding:15px 13px; display:inline-block; vertical-align:top;}
+.trip-summary-box .trip-details .total-price-details .price-text{font-size:24px; color:#343434; float:left;font-weight: 700;}
+.trip-summary-box .trip-details .total-price-details .price-value{font-size:24px; color:#ee5c27; float:right; font-weight:700;}
+.right-journey-summary{width:100%; margin:0px; padding:0px 0px 10px; border-bottom:dashed 1px #cfcfcf; overflow:hidden;}
+.right-journey-summary:last-child{padding:10px 0px 0px; border-bottom:none;}
+.right-journey-summary .top-area{width:100%; margin:0px; padding:0px; display:inline-block; vertical-align:top;}
+.right-journey-summary .top-area .way-summary{width:auto; float:left; font-size:14px; color:#444; font-weight:500; line-height:normal;}
+.right-journey-summary .top-area .way-summary em{font-style:normal; font-size:13px; color:#808080; font-weight:400; display:block;}
+.right-journey-summary .top-area .time-summary{width:auto; float:right; font-size:13px; color:#444; line-height:normal; text-align:right;}
+.right-journey-summary .top-area .time-summary em{font-style:normal; font-size:13px; color:#808080; display:block;}
+.right-journey-summary .detailed-area{width:100%; margin:0px; padding:10px 0px 0px; display:inline-block; vertical-align:top;}
+.right-journey-summary .detailed-area .depart{width:35%; font-size:16px; color:#343434; text-transform:uppercase; float:left;}
+.right-journey-summary .detailed-area .depart em{font-style:normal; font-weight:500;}
+.right-journey-summary .detailed-area .divider-area{width:30%; float:left; padding:0 5%; text-align:center; position:relative; top:-5px;}
+.right-journey-summary .detailed-area .divider-area .divider{width:100%; height:1px; background:#808080; position:relative; display:inline-block;}
+.right-journey-summary .detailed-area .divider-area .divider:before{content:''; width:9px; height:9px; border:solid 1px #808080; position:absolute; top:-4px; border-radius:50%; left:-9px;}
+.right-journey-summary .detailed-area .divider-area .divider:after{content:''; width:9px; height:9px; border:solid 1px #808080; position:absolute; top:-4px; border-radius:50%; right:-9px;}
+.right-journey-summary .detailed-area .arrive{width:35%; font-size:16px; color:#343434; text-transform:uppercase; float:left; text-align:right;}
+.right-journey-summary .detailed-area .arrive em{font-style:normal; font-weight:500;}
+.call-us_banner{width:100%; height:auto; padding:8px 5px 8px 84px; position:relative; background:#fff; border-radius:20px; -webkit-border-radius:20px;}
+.call-us_banner .img-area{width:75px; height:75px;  position:absolute; top:-10px; left:0px; }
+.call-us_banner .img-area img{max-width:100%; border-radius:50%; border:solid 2px #fff; box-shadow:0 0 4px 0 rgba(0,0,0,.4); -webkit-box-shadow:0 0 4px 0 rgba(0,0,0,.4);}
+.call-us_banner .call-text{font-size:14px; color:#343434; line-height:normal;font-weight: 500;}
+.call-us_banner .call-text span{font-size:18px; font-weight:500; display:block;}
+.flexible-box{width:100%; background:url(https://www.carltonleisure.com/pictures/sortingbg.jpg) repeat center; margin:30px 0 0px; padding:0px; border:solid 1px #e2e2e2; border-radius:4px; -webkit-border-radius:4px;}
+.flexible-box .heading{font-size:16px; color:#343434; font-weight:500; padding:10px 13px; border-bottom:1px dotted #d6d6d6; font-style:italic;}
+.flexible-box .heading:before{content:'\f145'; font-family:'FontAwesome'; font-size:21px; padding-right:3px; font-style:normal;}
+.flexible-box .flexible-content{width:100%; padding:10px 13px; display:inline-block; vertical-align:top;} 
+.flexible-box .flexible-content .flexi-list{list-style:none; margin:0px; padding:0px;}
+.flexible-box .flexible-content .flexi-list li{width:100%; font-size:12px; color:#555; padding:3px 0; float:left; font-weight:400; line-height:16px;}
+.flexible-box .flexible-content .flexi-list li::before{content:'\f26b'; font-family:Material-Design-Iconic-Font; color:#555; font-size:14px; padding-right:5px;}
+.flexible-box .flexible-content .read-more{width:100%; font-size:13px; color:#025b9b; font-style:italic; float:right; text-align:right;}
+.flexible-box .flexible-content .read-more a{color:#025b9b; text-decoration:none;}
+.flexible-box .flexible-content .read-more a:hover{color:#025b9b; text-decoration:underline;}
+.flexible-box .flexible-content .note-text{font-size:11px; font-style:italic; color:#999; display:inline-block;}
+.flexible-box .flexible-content .button-area{width:100%; margin:10px 0 0; padding:0px; display:inline-block; vertical-align:top;}
+.flexible-box .flexible-content .button-area .flexi-price{font-size:16px; color:#343434; font-weight:500; float:left; padding-top:10px;}
+.flexible-box .flexible-content .button-area .flexi-btn{width:auto; padding:7px 16px; background-image:-moz-linear-gradient(#fff,#f2f2f2); background-image:-webkit-linear-gradient(#fff,#f2f2f2);background-image:linear-gradient(#fff,#f2f2f2); border:solid 1px #a4a4a4; border-radius:20px; text-align:center; font-size:14px; color:#ff590b; margin:0; font-family:'Exo', sans-serif; cursor:pointer; float:right;}
+.flexible-box .flexible-content .button-area .flexi-btn:hover{background:#fff;}
+
+/*============================================================================*/
+
+.left-heading_panel{width:100%; margin:0 0 20px; padding:0px; display:inline-block; vertical-align:top;}
+.left-heading_panel .heading-text{font-size:24px; color:#585858; font-weight:300; float:left; padding-top:5px;}
+.left-heading_panel .trip-details_btn{width:auto; padding:7px 16px; background-image:-moz-linear-gradient(#fff,#f2f2f2); background-image:-webkit-linear-gradient(#fff,#f2f2f2);background-image:linear-gradient(#fff,#f2f2f2); border:solid 1px #a4a4a4; border-radius:20px; text-align:center; font-size:17px; color:#ff590b; margin:0; font-family:'Exo', sans-serif; cursor:pointer; float:right;}
+.left-heading_panel .trip-details_btn:hover{background:#fff;}
+.left-heading_panel .trip-details_btn i{font-size:21px; font-weight:400; vertical-align:middle;}
+
+.car-slider-section{width:100%; height:auto; padding:20px 0 0px; overflow:hidden;}
+#car-slider .owl-item {padding:0 15px; border-right:solid 1px #e6e6e6;}
+.owl-carousel .owl-wrapper-outer{margin-right:2px; width:auto !important;}
+.car-slider-content{width:100%; height:auto; overflow:hidden;}
+.car-slider-content .top-wrapper{width:100%; margin:0px; padding:0px; display:inline-block; vertical-align:top; position:relative;}
+.car-slider-content .top-wrapper .car-name{font-size:15px; color:#343434; text-align:left; float:left;}
+.car-slider-content .top-wrapper .car-name small{font-size:13px;}
+.car-slider-content .top-wrapper .supplier-logo{margin:10px 0px 0px;}
+.car-slider-content .top-wrapper .supplier-logo img{width:60px;}
+.car-slider-content .top-wrapper .car-type{font-size:13px; color:#fff; background:#7199ca; padding:3px 5px; display:inline-block; font-weight:300; float:right; border-radius:2px; -moz-border-radius:2px; -webkit-border-radius:2px; -webkit-user-select:none; -moz-user-select:none; -ms-user-select:none; user-select:none;}
+.car-slider-content .image-area{width:100%; background:#fff; overflow:hidden; text-align:center; position:relative;}
+.car-slider-content .image-area img{max-width:210px; max-height:100%; width:auto; display:inline-block;}
+.car-mid-content-container{width:100%; margin:0 auto; text-align:center; display:inline-block; vertical-align:top;}
+.carDetails-luggage{margin:0; padding:0px; display:block; font-size:13px; list-style:none; text-align:center;}
+.carDetails-luggage li{color:#343434; display:inline-block; line-height:20px; font-weight:400;}
+.carDetails-luggage li em{font-style:normal; color:#666; font-weight:normal; padding:0 4px;}
+.carDetails-ticker{margin:0; padding-bottom:6px; display:block; font-size:13px; list-style:none; text-align:center;}
+.carDetails-ticker li{color:#343434; display:inline-block; font-weight:400; padding:8px 0 0 0;}
+.carDetails-ticker li em{font-style:normal; color:#666; font-weight:normal; padding:0 4px;}
+.car-mid-content-container .inclusion{font-size:14px; color:#7199ca; font-weight:400; padding:10px 0; cursor:pointer; float:left; width:50%; text-align:left; padding-left:1px;}
+.car-mid-content-container .inclusion:before{content:'\f046'; font-family:'FontAwesome'; padding-right:2px;}
+.car-mid-content-container .inclusion:last-child{text-align:right;}
+.car-slider-content .add-car_btn{width:100%; background:#f6fafd; padding:10px 0px; margin:10px 0px; text-align:center; color:#3e679c; font-size:15px; font-weight:400; cursor:pointer; font-family: 'Exo', sans-serif; appearance:none; -webkit-appearance:none; -moz-appearance:none; border:solid 1px #b6cae6; border-radius:2px; -moz-border-radius:2px; -webkit-border-radius:2px;}
+.car-slider-content .add-car_btn:hover{background:#0090ff; border:solid 1px #0090ff; text-align:center; color:#fff; border-radius:2px; -moz-border-radius:2px; -webkit-border-radius:2px;}
+.car-slider-content .tncs{width:100%; font-size:13px; text-align:center; padding-top:4px;}
+.car-slider-content .tncs a{color:#343434; text-decoration:none; cursor:pointer;}
+.car-slider-content .tncs a:hover{color:#333; text-decoration:underline;}
+#car-slider.owl-theme .owl-nav{position:absolute; margin-top:0; top:30%; width:100%;}
+#car-slider.owl-theme .owl-nav [class*="owl-"]{background:#417cc4; color: #fff; display: inline-block; font-size: 20px; height:60px; line-height:58px; padding: 0; text-align: center; width:30px; opacity:1; z-index:1; cursor:pointer;}
+#car-slider.owl-carousel .owl-nav .owl-next{color: #fff; font-size:36px; position: absolute; right:-5px; box-shadow:0 2px 3px 0 #333; -moz-box-shadow:0 2px 3px 0 #333; -webkit-box-shadow:0 2px 3px 0 #333; border-radius: 30px 0 0 30px; -moz-border-radius: 30px 0 0 30px; -webkit-border-radius: 30px 0 0 30px;}
+#car-slider.owl-carousel .owl-nav .owl-prev{color: #fff; font-size:36px; left: -5px; position: absolute; box-shadow:1px 3px 3px 0 #333; -moz-box-shadow:1px 3px 3px 0 #333; -webkit-box-shadow:1px 3px 3px 0 #333; border-radius: 0 30px 30px 0; -moz-border-radius: 0 30px 30px 0; -moz-border-radius: 0 30px 30px 0;}
+#car-slider.owl-carousel .owl-nav .owl-next.fa{padding-left:8px;}
+#car-slider.owl-carousel .owl-nav .owl-prev.fa{padding-right:5px;}
+.owl-theme .owl-nav .disabled {opacity: 0.6 !important; cursor: default;}
+#car-slider.owl-theme .owl-dots {border-top:solid 1px #e6e6e6; padding:0.3125em 0; margin-top:1.25em;}
+#car-slider.owl-theme .owl-dots span{background:#0090ff; opacity:0.5; margin:5px 4px; width:10px; height:10px; cursor:pointer;}
+#car-slider.owl-theme .owl-dots .owl-dot.active span, #banner-slider.owl-theme .owl-dots .owl-dot:hover span{opacity:1;}
+.car-bottom-content{width:100%; padding:12px 15px; border-top:solid 1px #e0e0e0;}
+.car-tnc-content{font-size:12px; color:#777; font-weight:400; line-height:18px; padding-bottom:6px;}
+.car-protect{font-size:12px; color:#333; font-weight:400; line-height:18px;}
+.change-btn_section{position:absolute; top:16px; right:15px; font-size:13px; color:#666; font-weight:400; font-style:italic; cursor:pointer;}
+.change-btn_section i{padding-right:2px;}
+.add-car_top{width:100%; padding:15px 15px 10px; display:inline-block; vertical-align:top; position:relative; border-bottom:solid 1px #e0e0e0; margin-bottom:15px;}
+.add-car_top .image-area{width:200px; float:left; position:relative; padding-right:25px;}
+.add-car_top .image-area img{width:auto; max-width:100%; overflow:hidden;}
+.add-car_top .detail-area{width:auto; float:left;}
+.add-car_top .detail-area .cname{font-size:14px; color:#343434; text-transform:uppercase; padding:10px 0px;}
+.add-car_top .detail-area .cname small{font-size:13px; text-transform:capitalize;}
+.add-car_top .detail-area .select-driver{width:auto; margin:0px; padding:0px;}
+.add-car_top .detail-area .select-driver label{width:100%; font-size:13px; color:#343434; padding-bottom:8px; font-weight:400; display: inline-block; padding-left:2px;}
+.add-car_top .detail-area .select-driver select{width:100%; border:solid 1px #dcdcdc; border-radius:3px; -moz-border-radius:3px; -webkit-border-radius:3px; padding:0 8px; height:42px; color:#555; font-size:13px; box-shadow:inset 0 0 4px rgba(0,0,0,0.15); background:#fff; font-family:'Exo', sans-serif; min-width:320px;}
+.add-car_top .detail-area .supplier-logo{position:absolute; top:20px; right:15px;}
+.add-car_top .detail-area .supplier-logo img{width:60px;}
+.add-car_details{width:100%; margin:0px; padding:0px 15px 20px; display:inline-block; vertical-align:top;}
+.add-car_details li{width:100%; padding:7px 0px; border-bottom:dotted 1px #d6d6d6; overflow:hidden; line-height:normal;}
+.add-car_details li .left-text{font-size:13px; color:#555; float:left;}
+.add-car_details li .right-text{font-size:14px; color:#555; float:right;}
+.add-car_addons{width:100%; padding:12px 15px 15px; background:url(https://www.carltonleisure.com/pictures/baggage_patterns.png) repeat center center; border-top:dashed 1px #d0cfcf;}
+.add-car_addons .head-text{font-size:20px; color:#343434; font-weight:500; line-height:normal;}
+.add-car_addons .head-text span{font-weight:400;}
+.add-car_addons .checkbox-area{width:100%; margin:0px ; padding:0px; display:inline-block; vertical-align:top;}
+.add-car_addons .checkbox-area .checkbox {left:0; margin:0; width:auto; min-height:20px; position:relative; float:left;}
+.add-car_addons .checkbox-area .checkbox input{opacity:0; margin:0 !important; position:inherit !important; width:auto; height:20px; cursor:pointer;}
+.add-car_addons .checkbox-area .checkbox label {padding-left:15px; line-height:16px; font-size:20px; color:#343434; font-weight:500; position:relative;}
+.add-car_addons .checkbox-area .checkbox label span{font-weight:400;}
+.add-car_addons .checkbox-area .checkbox label::before {background-clip:padding-box; border:1px solid #999; border-radius:4px; -webkit-border-radius:4px; -moz-border-radius:4px; content:' '; cursor:pointer; height:22px; left:-16px; line-height:17px; position: absolute; top:1px; width:22px; font-weight:400; background:#fff;}
+.add-car_addons .checkbox-area .checkbox :checked ~ label::before {content:"\f00c"; font-family:'FontAwesome'; font-size:16px; text-align:center; color:#ff590b; line-height:21px;}
+.add-car_addons .checkbox-area .addons-price{font-size:20px; color:#025b9b; font-weight:500; line-height:normal; float:right;}
+.add-car_addons .addons-price{font-size:16px; color:#343434; font-weight:500; line-height:normal; padding:2px 0 0 32px;}
+.add-car_addons .detail-area{width:100%; margin:6px 0px 0px; padding:0px; overflow:hidden;}
+.add-car_addons .detail-area .texts{width:75%; float:left;}
+.add-car_addons .detail-area .texts p{font-size:13px; color:#444; line-height:18px; text-align:left;}
+.add-car_addons .detail-area .texts a{color:#025b9b; font-size:14px; text-decoration:underline; font-weight:500; padding-top:5px; display:inline-block;}
+.add-car_addons .detail-area .texts a:hover{color:#025b9b; text-decoration:none;}
+.add-car_addons .detail-area .btn-area{width:25%; float:left; text-align:right;}
+.add-car_addons .detail-area .btn-area .btn-section{width:auto; min-width:150px; background:#f6f6f6; background:-moz-linear-gradient(top,  #f6f6f6 0%, #ffffff 100%); background:-webkit-linear-gradient(top,  #f6f6f6 0%,#ffffff 100%); background:linear-gradient(to bottom,  #f6f6f6 0%,#ffffff 100%); border:solid 1px #dfdfdf; border-radius:20px; -webkit-border-radius:20px; display:inline-block;}
+.add-car_addons .detail-area .btn-area .btn-section label{width:50%; padding:10px 14px; border-right:solid 1px #dfdfdf; font-size:14px; color:#343434; float:left; text-align:left; cursor:pointer;}
+.add-car_addons .detail-area .btn-area .btn-section label:last-child{border-right:none;}
+.add-car_addons .detail-area .btn-area .btn-section label i{font-size:16px; color:#aaa; padding-right:4px;}
+.add-car_addons .detail-area .btn-area .btn-section label.yes-active i{color:#1fb70e;}
+.add-car_addons .detail-area .btn-area .btn-section label.no-active i{color:#f30808;}
+.add-car_addons .detail-area .btn-area .btn-section label:hover{background:#fff; border-radius:20px 0px 0px 20px;}
+.add-car_addons .detail-area .btn-area .btn-section label:last-child:hover{border-radius:0px 20px 20px 0px;}
+.parking-slider-section{width:100%; height:auto; padding:20px 0 0px; overflow:hidden;}
+#parking-slider .owl-item {padding:0 15px; border-right:solid 1px #e6e6e6;}
+.parking-content{width:100%; height:auto; overflow:hidden; text-align:center;}
+.parking-content .provider{width:100%; font-size:15px; color:#343434; font-weight:400; line-height:normal; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+.parking-content .image-area{width:auto; overflow:hidden; text-align:center; position:relative; margin:15px 0;}
+.parking-content .image-area img{max-width:100%; max-height:80px; width:auto; display:inline-block;}
+.parking-content .short_content{width:100%; min-height:50px; font-size:13px; color:#555; line-height:18px;}
+.parking-content .transfer_content{width:100%; min-height:40px; font-size:13px; color:#555; line-height:18px; border-top:dotted 1px #d6d6d6; padding:12px 0px 6px;}
+.parking-content .transfer_content strong{font-weight:500;}
+.parking-content .add-park_btn{width:100%; background:#f6fafd; padding:10px 0px; margin:10px 0px; text-align:center; color:#3e679c; font-size:15px; font-weight:400; cursor:pointer; font-family:'Exo', sans-serif; appearance:none; -webkit-appearance:none; -moz-appearance:none; border:solid 1px #b6cae6; border-radius:2px; -moz-border-radius:2px; -webkit-border-radius:2px;}
+.parking-content .add-park_btn:hover{background:#0090ff; border:solid 1px #0090ff; text-align:center; color:#fff; border-radius:2px; -moz-border-radius:2px; -webkit-border-radius:2px;}
+.parking-content .more_btn{font-size:13px; display:inline-block; padding-top:4px; cursor:pointer; color:#343434;}
+.parking-content .more_btn:hover{color:#333; text-decoration:underline;}
+#parking-slider.owl-theme .owl-nav{position:absolute; margin-top:0; top:18%; width:100%;}
+#parking-slider.owl-theme .owl-nav [class*="owl-"]{background:#417cc4; color:#fff; display:inline-block; font-size:20px; height:60px; line-height:58px; padding:0; text-align: center; width:30px; opacity:1; z-index:1; cursor:pointer;}
+#parking-slider.owl-carousel .owl-nav .owl-next{color: #fff; font-size:36px; position: absolute; right:-5px; box-shadow:0 2px 3px 0 #333; -moz-box-shadow:0 2px 3px 0 #333; -webkit-box-shadow:0 2px 3px 0 #333; border-radius: 30px 0 0 30px; -moz-border-radius: 30px 0 0 30px; -webkit-border-radius: 30px 0 0 30px;}
+#parking-slider.owl-carousel .owl-nav .owl-prev{color:#fff; font-size:36px; left: -5px; position: absolute; box-shadow:1px 3px 3px 0 #333; -moz-box-shadow:1px 3px 3px 0 #333; -webkit-box-shadow:1px 3px 3px 0 #333; border-radius:0 30px 30px 0; -moz-border-radius:0 30px 30px 0; -moz-border-radius:0 30px 30px 0;}
+#parking-slider.owl-carousel .owl-nav .owl-next.fa{padding-left:8px;}
+#parking-slider.owl-carousel .owl-nav .owl-prev.fa{padding-right:5px;}
+.owl-theme .owl-nav .disabled {opacity: 0.6 !important; cursor: default;}
+#parking-slider.owl-theme .owl-dots {border-top:solid 1px #e6e6e6; padding:8px 0; margin-top:15px;}
+#parking-slider.owl-theme .owl-dots span{background:#0090ff; opacity:0.5; margin:5px 4px; width:10px; height:10px; cursor:pointer;}
+#parking-slider.owl-theme .owl-dots .owl-dot.active span, #banner-slider.owl-theme .owl-dots .owl-dot:hover span{opacity:1;}
+.add-park_top{width:100%; padding:15px 15px 20px; display:inline-block; vertical-align:top; position:relative; border-bottom:solid 1px #e0e0e0; margin-bottom:15px;}
+.add-park_top .image-area{width:auto; float:left; position:relative; padding-right:40px;}
+.add-park_top .image-area img{width:auto; max-width:150px; overflow:hidden;}
+.add-park_top .detail-area{width:auto; float:left;}
+.add-park_top .detail-area .provider{font-size:14px; color:#343434; padding:2px 0px 8px;}
+.add-park_top .detail-area .park-reg{width:auto; margin:0px; padding:0px;}
+.add-park_top .detail-area .park-reg label{width:100%; font-size:14px; color:#343434; padding-bottom:8px; font-weight:400; display:inline-block;}
+.add-park_top .detail-area .park-reg input{width:100%; border:solid 1px #dcdcdc; border-radius:3px; -moz-border-radius:3px; -webkit-border-radius:3px; padding:0 8px; height:42px; color:#555; font-size:13px; top:0; font-family:'Exo', sans-serif; box-shadow:inset 0 0 4px rgba(0,0,0,0.15); background:#fff;}
+.add-park_details{width:100%; margin:0px; padding:0px 15px 20px; display:inline-block; vertical-align:top;}
+.add-park_details li{width:100%; padding:7px 0px; border-bottom:dotted 1px #d6d6d6; overflow:hidden; line-height:normal;}
+.add-park_details li .left-text{font-size:13px; color:#555; float:left;}
+.add-park_details li .right-text{font-size:14px; color:#555; float:right;}
+
+.transfer-container{width:100%; margin:0px; padding:0px;}
+.transfer-search-box{width:100%; padding:15px; margin:0px; display:inline-block; vertical-align:top;}
+.transfer-search-box p{font-size:14px; color:#444; padding-bottom:16px; line-height:18px;}
+.transfer-search-box .search-bar{width:100%; margin:0px; padding:0px;}
+.transfer-search-box .search-bar .search-box{width:auto; float:left; position:relative;}
+.transfer-search-box .search-bar .search-box input{width:100%; border:solid 1px #dcdcdc; border-radius:3px 0px 0px 3px; -moz-border-radius:3px 0px 0px 3px; -webkit-border-radius:3px 0px 0px 3px; padding:0 6px 0px 30px; height:42px; color:#555; font-size:13px; font-family:'Exo', sans-serif; box-shadow:inset 0 0 4px rgba(0,0,0,0.15); background:#fff; min-width:375px;}
+.transfer-search-box .search-bar .search-box i{font-size:21px; color:#ff590b; position:absolute; left:12px; line-height:42px; pointer-events:none; top:0; z-index:10;}
+.transfer-search-box .search-bar .showme_btn{width:auto; float:left; background:#2178b5; border:none; border-radius:0px 3px 3px 0px; -webkit-border-radius:0px 3px 3px 0px; position:relative; left:-5px; padding:0 20px; color:#fff; font-size:16px; font-weight:500; line-height:42px; font-family:'Exo', sans-serif; cursor:pointer;}
+.transfer-search-box .search-bar .showme_btn i{font-size:18px; padding-right:3px;}
+.transfer-search-box .search-bar .showme_btn:hover{background:#1b84cd;}
+.transfer-content-box{width:100%; margin:0px; padding:0px; display:inline-block; vertical-align:top; border-top:dotted 1px #d6d6d6;}
+.transfer-content-box .transfer-content{width:100%; float:left; margin:0px; padding:0px;}
+.transfer-content-box .transfer-content li{width:100%; padding:15px; border-bottom:dotted 1px #d6d6d6; display:inline-block; vertical-align:text-bottom;}
+.transfer-content-box .transfer-content li:last-child {border-bottom:none;}
+.transfer-content-box .transfer-content li .radios{padding-left:28px; width:50%; position:relative; float:left; padding-right:10px;}
+.transfer-content-box .transfer-content li .radios input{opacity:0; position:absolute; margin-left:-20px;}
+.transfer-content-box .transfer-content li .radios label{width:100%; position:relative; cursor:pointer; display:table;}
+.transfer-content-box .transfer-content li .radios label::before {content:''; position: absolute; top:-2px; width:18px; height:18px; cursor:pointer; left:-28px; box-shadow:0 0 3px rgba(0, 0, 0, 0.2) inset; -moz-box-shadow:0 0 3px rgba(0, 0, 0, 0.2) inset; -webkit-box-shadow:0 0 3px rgba(0, 0, 0, 0.2) inset; border:solid 1px #ccc; border-radius:50%;}
+.transfer-content-box .transfer-content li .radios :checked ~ label::after {background:#ff590b; content: ""; height:6px; width:6px; position:absolute; top:4px; left:-22px; border-radius:20px;}
+.transfer-content-box .transfer-content li .radios label .list-content{width:auto; display:table-cell; padding-right:5px;}
+.transfer-content-box .transfer-content li .radios label .list-content .name-price{font-size:15px; color:#343434;}
+.transfer-content-box .transfer-content li .radios label .list-content .name-price em{font-style:normal; font-weight:500; padding-left:4px;}
+.transfer-content-box .transfer-content li .radios label .list-content .round-text{font-size:13px; color:#555; padding:6px 0px;}
+.transfer-content-box .transfer-content li .radios label .list-content .cancel-text{font-size:13px; color:#7ec303; padding-bottom:8px;}
+.transfer-content-box .transfer-content li .radios label .list-content .est-time{font-size:14px; color:#666;}
+.transfer-content-box .transfer-content li .radios label .list-content .est-time i{color:#666; font-size:21px; padding-right:5px; vertical-align:text-bottom; margin-top:3px;}
+.transfer-content-box .transfer-content li .radios label .list-img{width:auto; vertical-align:middle; text-align:right; display:table-cell;}
+.transfer-content-box .transfer-content li .radios label .list-img img{width:auto; max-height:60px;}
+.transfer-content-box .transfer-content li .transfer-list{padding-left:10px; width:50%; position:relative; float:left; border-left:dotted 1px #d6d6d6;}
+.transfer-content-box .transfer-content li .transfer-list li{padding:2px 0px; font-size:13px; color:#444; line-height:18px; border-bottom:none;}
+.transfer-content-box .transfer-content li .transfer-list li:before{content:'\f10c'; font-family:'FontAwesome'; padding-right:6px; font-size:10px; color:#666;}
+.transfer-content-box .map-box{width:42%; float:right; margin:0px; padding:0px;}
+.transfer-content-box .map-box img{width:100%; max-width:100%; max-height:280px;}
+.transfer-icon-box{width:100%; background:url(../img/common/baggage_patterns.png) repeat center center; overflow:hidden; border-top:dashed 1px #d0cfcf; border-radius:0px 0px 4px 4px; -webkit-border-radius:0px 0px 4px 4px; padding:15px 20px;}
+.transfer-icon-box .icon-list{width:100%; margin:0px; padding:0px;}
+.transfer-icon-box .icon-list li{width:33.33%; float:left; padding:0 10px;}
+.transfer-icon-box .icon-list li .transfer-icon{width:100%; text-align:center; margin:0px 0 10px;}
+.transfer-icon-box .icon-list li .transfer-icon .first{width:57px; height:57px; background:url(../images/transfer-icon1.png) no-repeat top; margin:0px auto;}
+.transfer-icon-box .icon-list li .transfer-icon .second{width:58px; height:58px; background:url(../images/transfer-icon2.png) no-repeat top;  margin:0px auto;}
+.transfer-icon-box .icon-list li .transfer-icon .third{width:82px; height:58px; background:url(../images/transfer-icon3.png) no-repeat top;  margin:0px auto;}
+.transfer-icon-box .icon-list li .transfer-icon-text{width:100%; text-align:center; margin:0px; padding:0px;}
+.transfer-icon-box .icon-list li .transfer-icon-text .head-text{font-size:14px; color:#666; font-weight:500; padding-bottom:5px;}
+.transfer-icon-box .icon-list li .transfer-icon-text p{font-size:14px; color:#343434; text-align:center; line-height:20px;}
+.add-transfer-top{width:100%; padding:15px; border-bottom:dotted 1px #d6d6d6; margin:0px; display:inline-block; vertical-align:top;}
+.add-transfer-top .image-area{width:160px; float:left; position:relative; padding-right:25px;}
+.add-transfer-top .image-area img{width:auto; max-width:100%; overflow:hidden;}
+.add-transfer-top .detail-area{width:calc(100% - 160px); float:left; font-size:13px; color:#555; line-height:20px; padding-top:20px;}
+.add-transfer-bottom{width:100%; padding:15px; display:inline-block; vertical-align:top; position:relative;}
+.add-transfer-bottom:before{content:''; position:absolute; top:15px; bottom:15px; border-left:1px dashed #ababab; right:50%;}
+.add-transfer-bottom .head-text{font-size:15px; color:#343434; font-weight:500; padding-bottom:10px;}
+.add-transfer-bottom .outbound-section{width:50%; float:left; padding:0px 10px 0px 0px; position:relative;}
+.add-transfer-bottom .inbound-section{width:50%; float:left; padding:0px 0px 0px 10px; position:relative;}
+.add-transfer-bottom .port-container{width:100%; margin:0px; padding:0px; display:inline-block;}
+.add-transfer-bottom .port-container .port-details{font-size:14px; color:#343434; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; float:left; padding:8px 0 0 10px;}
+.add-transfer-bottom .port-container .port-icon{background:#2178b5; width:26px; height:26px; line-height:26px; border-radius:50%; -webkit-border-radius:50%; text-align:center; float:left;}
+.add-transfer-bottom .port-container .port-icon i{ font-size:18px; color:#fff; padding:5px 1px 0px 0px}
+.fa-rotate-42 {filter:progid:DXImageTransform.Microsoft.BasicImage(rotation=1); -webkit-transform:rotate(-42deg); -ms-transform:rotate(-42deg); transform:rotate(-42deg);}
+.add-transfer-bottom .seperator{width:100%; margin:0px; padding:2px 0px 2px 10px;}
+.add-transfer-bottom .seperator:before{content:'\f19b'; font-family:Material-Design-Iconic-Font; font-size:28px; color:#d1d0d0;}
+.add-transfer-bottom .location-container{width:100%; margin:0px; padding:0px; display:inline-block;}
+.add-transfer-bottom .location-container .location-details{font-size:14px; color:#343434; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; float:left; padding:8px 0 0 10px;}
+.add-transfer-bottom .location-container .location-icon{background:#ff590b; width:26px; height:26px; line-height:26px; border-radius:50%; -webkit-border-radius:50%; text-align:center; float:left;}
+.add-transfer-bottom .location-container .location-icon i{font-size:18px; color:#fff; padding:4px 0px 0px 1px}
+.add-transfer-bottom .date-time-section{width:100%; font-size:14px; color:#343434; padding-top:20px; padding-left:4px;}
+.add-transfer-bottom .date-time-section:before{content:'\f073'; font-family:'FontAwesome'; padding-right:10px; font-size:18px; color:#858585;}
+
+.passenger-container{width:100%; margin:0px; padding:15px 15px 5px; display:inline-block; vertical-align:top;}
+.passenger-container .head-content{width:100%; background:#f5f5f5; margin:0px; padding:0px; display:inline-block; vertical-align:top;}
+.passenger-container .head-content .pname{width:40%; float:left; padding:10px; font-size:14px; color:#6d6d6d;}
+.passenger-container .head-content .ptype{width:20%; float:left; padding:10px; font-size:14px; color:#6d6d6d;}
+.passenger-container .head-content .pbag{width:40%; float:left; padding:10px; font-size:14px; color:#6d6d6d;}
+.passenger-container .detail-content{width:100%; margin:0px; padding:0px;}
+.passenger-container .detail-content li{width:100%; border-top:dotted 1px #d6d6d6; display:inline-block;}
+.passenger-container .detail-content li .pname{width:40%; float:left; padding:14px 10px; font-size:13px; color:#343434;}
+.passenger-container .detail-content li .ptype{width:20%; float:left; padding:14px 10px; font-size:13px; color:#343434;}
+.passenger-container .detail-content li .pbag{width:40%; float:left; padding:14px 10px 8px;}
+.passenger-container .detail-content li .pbag p{font-size:13px; color:#343434; margin-bottom:6px;}
+.passenger-container .detail-content li .pbag p em{color:#f13232; font-style:normal;}
+
+.airline-failure-container{width:100%; padding:15px; position:relative; display:inline-block; vertical-align:top;}
+.airline-failure-container p{font-size:13px; color:#444; padding-bottom:6px; font-weight:400;}
+.airline-failure-container .content-section{width:72%; float:left; border:solid 1px #c6c6c6; border-radius:3px; -moz-border-radius:3px; -webkit-border-radius:3px; overflow:hidden; list-style:none; margin-top:8px;}
+.airline-failure-container .content-section li{width:50%; float:left; border-right:solid 1px #c6c6c6; position:relative; height:36px;}
+.airline-failure-container .content-section li:first-child{background:url(../img/common/baggage_patterns.png) repeat center center}
+.airline-failure-container .content-section li:last-child{border:none;}
+.airline-failure-container .content-section li .radios{position:relative; width:100%;}
+.airline-failure-container .content-section li .radios input{margin:0px; width:100%; opacity:0; height:35px; cursor:pointer;}
+.airline-failure-container .content-section li .radios label {color: #555; font-size:14px; font-weight:400; line-height:20px; margin:0; position:absolute; text-transform:none; left:34px; top:9px; pointer-events:none;}
+.airline-failure-container .content-section li .radios label::before {content:''; position:absolute; top:0px; width:18px; height:18px; cursor:pointer; left:-24px; box-shadow:0 0 3px rgba(0, 0, 0, 0.2) inset; -moz-box-shadow:0 0 3px rgba(0, 0, 0, 0.2) inset; -webkit-box-shadow:0 0 3px rgba(0, 0, 0, 0.2) inset; border:solid 1px #ccc; border-radius:50%;}
+.airline-failure-container .content-section li .radios :checked ~ label::after {background:#ff590b; content: ""; height:6px; width:6px; position:absolute; top:6px; left:-18px; border-radius:20px;}
+.airline-failure-container .content-section li .failure-price{color:#3e679c; font-size:14px; float:right; font-weight:500; padding-top:2px; text-align:right; position:absolute; top:9px; right:10px;}
+.airline-failure-container .failure-tprice{width:28%; float:right; text-align:right; color:#343434; padding-top: 0.5em; font-weight:400; visibility:hidden; opacity:0; transition:all 0.35s ease-out 0s; -moz-transition:all 0.35s ease-out 0s; -webkit-transition:all 0.35s ease-out 0s;}
+.airline-failure-container .failure-tprice.show{opacity:1; visibility:visible; transition:all 0.35s ease-out 0s; -moz-transition:all 0.35s ease-out 0s; -webkit-transition:all 0.35s ease-out 0s;}
+.airline-failure-container .failure-tprice .btext, .airline-failure-container .failure-tprice .btext span{font-size:18px; line-height:20px; color:#555; font-weight:400;}
+.airline-failure-container .failure-tprice span{font-size:12px; color:#666; padding:5px 0 0 0; font-weight: normal; line-height:20px;}
+.airline-failure-container .failure-tprice em{font-style:normal; color:#555; font-size:20px;}
+.address-container{width:100%; padding:0px; overflow:hidden;}
+.address-container li{list-style:none; width:50%; padding-right:15px; float:left; padding-bottom:16px;}
+.address-container li:nth-child(2n){padding-left:15px; padding-right:0;}
+.address-container li:last-child{padding-bottom:0; max-width:30%;}
+
+.payments-section{width:100%; margin:0 0 25px; padding:0px; display:inline-block; vertical-align:top; position:relative;}
+.payments-section .tab-box{width:auto; margin:0px; padding:0px;}
+.payments-section .tab-box .tab-header{width:100%; display:inline-block; vertical-align:top;}
+.payments-section .tab-box .tab-header li{float:left; margin:0px; border-radius:4px 0px 0px 0px; background:#dadada; line-height:1.42857143; font-size:16px; color:#343434; padding:12px 15px; display:block; position:relative; margin-bottom:-1px; font-weight:400; box-shadow:0 -3px 4px 0 rgba(0,0,0,.2); -webkit-box-shadow:0 -3px 4px 0 rgba(0,0,0,.2); min-height:52px; cursor:pointer;}
+.payments-section .tab-box .tab-header li.active {background:#fff; z-index:10;}
+.payments-section .tab-box .tab-header li:last-child{border-radius:0px 4px 0px 0px;}
+.payments-section .tab-box .tab-header li i{font-size:27px; color:#179fec; padding-left:5px; vertical-align:bottom;}
+.payments-section .tab-box .tab-header li img{width:auto; display:inline-block; max-width:100%; padding-left:5px; vertical-align:text-bottom;}
+.payments-section .tab-board{width:100%; background:#fff; position:relative; border-radius:0px 4px 4px 4px; -webkit-border-radius:0px 4px 4px 4px; box-shadow:0 0 4px 0 rgba(0,0,0,.2); -webkit-box-shadow:0 0 4px 0 rgba(0,0,0,.2); display:inline-block; vertical-align:top;}
+.payments-section .tab-board .tab-content{width:100%; display:inline-block; margin:0px; padding:0px;}
+.payments-section .tab-board .tab-content .card_details {width:100%; list-style:none; padding:0; position:relative;}
+.payments-section .tab-board .tab-content .card_details li {width:40%; margin-bottom:18px; overflow:hidden; position:relative;}
+.payments-section .tab-board .tab-content .card_details li label, .payments-section .tab-board .tab-content .card_details li input{font-size:14px;}
+.payments-section .tab-board .tab-content .card_details li input::placeholder{font-style:italic;}
+.payments-section .tab-board .tab-content .card_details li .card-type {width:36px; height:24px; right:10px; pointer-events:none; position: absolute; top:31px;}
+.payments-section .tab-board .tab-content .card_details li .exp_dt {max-width:210px;}
+.payments-section .tab-board .tab-content .card_details li .exp_dt .month {width:98px; float:left; margin-right:14px;}
+.payments-section .tab-board .tab-content .card_details li .exp_dt .year {width:98px; float:left;}
+.payments-section .tab-board .tab-content .card_details li .scode {width:auto; margin-bottom:0;}
+.payments-section .tab-board .tab-content .card_details li .scode input {float:left; width:100px;}
+.payments-section .tab-board .tab-content .card_details li .scode .ques{font-size:19px; color:#777; padding:11px 0 0 10px; cursor:pointer;}
+.payments-section .tab-board .tab-content .card_details li:last-child{margin-bottom:0px;}
+.payments-section .tab-board .card-img {position:absolute; top:25px; right:15px; height:32px; text-align: right;}
+.payments-section .tab-board .card-img img {max-width:100%; width:auto;}
+.card-inform-content{width:100%; padding:10px 15px; border-top: 1px solid #e4e4e4; position:relative; display:inline-block; vertical-align:top;}
+.card-inform-content .pro-text {width:100%; float:left; font-size:12px; color:#666; font-weight:400; vertical-align:middle; float:left; font-style:italic; line-height:32px; height:32px;}
+.card-inform-content .pro-text span {vertical-align:text-top; padding-right:8px;}
+.card-inform-content .pro-text span img {max-width:100%; width:auto;}
+.newsletter-container{width:100%; margin-bottom:1em; padding:0px; position:relative;}
+.newsletter-content{width:100%; display:inline-block; position:relative; padding:0px;}
+.newsletter-content .checkbox {left:0; margin:0; width:100%; min-height:20px; position:relative;}
+.newsletter-content .checkbox input{opacity:0; margin:0 !important; position:inherit !important; width:auto; height:20px; cursor:pointer;}
+.newsletter-content .checkbox label {padding-left:12px; line-height:20px; font-size:15px; color:#000; font-weight:400;}
+.newsletter-content .checkbox label::before {background-clip:padding-box; border:1px solid #bbb; border-radius:4px; -webkit-border-radius:4px; -moz-border-radius:4px; content:' '; cursor:pointer; height:21px; left:-1px; line-height:18px; position:absolute; top:4px; width:21px; font-weight:400; background:#fff;}
+.newsletter-content .checkbox :checked ~ label::before {content: "\f00c"; font-family: 'FontAwesome'; font-size:15px; text-align:center; color:#ff590b;}
+
+.pb-container{width:100%; position: relative; overflow:hidden;}
+.pb-container .left-area{width:63%; float:left; padding:15px;}
+.pb-container .left-area .detailed-section{width:100%; margin:0px; padding:5px 0px; overflow:hidden; line-height:normal;}
+.pb-container .left-area .detailed-section .items{font-size:13px; color:#555; float:left;}
+.pb-container .left-area .detailed-section .value{font-size:13px; color:#444; float:right; text-align:right;}
+.pb-container .left-area .detailed-section:first-child{padding-top:0px;}
+.pb-container .left-area .detailed-section:last-child{padding-bottom:0px;}
+.pb-container .left-area .addon-title{font-size:13px; color:#343434; font-weight:500; padding:5px 0px;}
+.pb-container .left-area .total-price-details{width:100%; margin:10px 0px 0px; padding:15px 0px 0px; display:inline-block; vertical-align:top; border-top:dashed 1px #d0cfcf;}
+.pb-container .left-area .total-price-details .price-text{font-size:14px; color:#343434; float:left;}
+.pb-container .left-area .total-price-details .price-value{font-size:16px; color:#ee5c27; float:right; font-weight:500;}
+.pb-container .right-area{width:37%; float:left; padding:15px 12px; position:relative; background:url url(../img/common/baggage_patterns.png) repeat center center; border-left:dashed 1px #e0e0e0; border-radius:0px 0px 4px 0px; -webkit-border-radius:0px 0px 4px 0px;}
+.pb-container .right-area .ypay{font-size:30px; color:#00324f; padding-bottom:6px; font-weight:500;}
+.pb-container .right-area .ypay em{font-size:18px; color:#4e4f4f; padding-bottom:5px; font-style:normal; display:block;}
+.pb-container .right-area .checkbox {left:0; margin:0; width:100%; min-height:20px; position:relative; padding:15px 0;}
+.pb-container .right-area .checkbox input{opacity:0;}
+.pb-container .right-area .checkbox label {padding-left:8px; line-height:16px; padding-top:2px; font-size:12px; color:#666; font-weight:400; position:relative;}
+.pb-container .right-area .checkbox label::before {background-clip:padding-box; border:1px solid #999; border-radius:4px; -webkit-border-radius:4px; -moz-border-radius:4px; content:' '; cursor:pointer; height:18px; left:-16px; line-height:17px; position: absolute; top:0px; width:18px; font-weight:400; background:#fff;}
+.pb-container .right-area .checkbox :checked ~ label::before {content:"\f00c"; font-family:'FontAwesome'; font-size:12px; text-align:center; color:#666;}
+.pb-container .right-area .checkbox label a{color:inherit; text-decoration:underline;}
+.pb-container .right-area .checkbox label a:hover{text-decoration:none;}
+.payments_btn-container{width:100%; max-height:48px; position:relative; margin:0px; overflow:hidden;}
+.payments_btn{background:#ee5c27; width:100%; padding:8px 0; text-align:center; color:#f7f7f7; font-size:20px; font-weight:500 !important; cursor:pointer; font-family:'Exo', sans-serif !important; appearance:none; -webkit-appearance:none; -moz-appearance:none; border:none; border-radius:2px; -webkit-border-radius:2px;}
+.payments_btn:hover{background:#fb6833; box-shadow:0px 2px 2px rgba(255, 255, 255, 0.5) inset;}
+.pb-container .right-area .safe-text{font-size:12px; color:#555; font-weight:400; line-height:20px; padding-top:8px; text-align:center;}
+.pb-container .right-area .safe-text i{font-size:18px; color:#eea127; padding-right:4px; vertical-align:middle;}
+.next-prev_btn-container{width:75%; margin:0px; padding:0px 25px 0 0; display:inline-block; vertical-align:top; text-align: right;}
+.next-prev_btn-container .next-btn{width:auto; padding:10px 40px; background:#ee5c27; color:#fff; font-size:15px; font-weight:500; border:solid 1px #ee5c27; font-family:'Exo', sans-serif; float:right; cursor:pointer; border-radius:2px; -webkit-border-radius:2px;}
+.next-prev_btn-container .next-btn:hover{background:#d34d1c;}
+.next-prev_btn-container .prev-btn{width:auto; padding:10px 40px; background:none; color:#2178b5; font-size:15px; font-weight:500; border:solid 1px #2178b5; font-family:'Exo', sans-serif; float:left; cursor:pointer; border-radius:2px; -webkit-border-radius:2px;}
+.next-prev_btn-container .prev-btn:hover{color:#62ade2; border:solid 1px #62ade2;}
+
+.baggage-title-container{width:100%; padding:12px 15px; display:inline-block; border-bottom:solid 1px #e0e0e0;}
+.baggage-title-container .heading{font-size:16px; color:#343434; font-weight:500; display:inline-block;}
+.baggage-title-container .heading span{font-size:13px; color:#555; font-weight:normal; display:block; padding-top:6px;}
+.baggage-box{width:100%; padding:15px 15px 10px; background:url url(../img/common/baggage_patterns.png) repeat center top; border-radius:0px 0px 4px 4px; -webkit-border-radius:0px 0px 4px 4px;}
+.baggage-box .detail-section{width:100%; margin:0px; padding:0px;}
+.baggage-box .detail-section .leg-area{width:100%; position:relative; margin-bottom:15px; padding-bottom:6px; display:inline-block; border-bottom:dotted 1px #cfcfcf; vertical-align:top;}
+.baggage-box .detail-section .leg-area:last-child{border-bottom:none; margin-bottom:0; padding-bottom:0px;}
+.baggage-box .detail-section .leg-area .summary-section{width:65%; float:left;}
+.baggage-box .detail-section .leg-area .summary-details{width:100%; margin:0px; padding:0px; display:inline-block;}
+.baggage-box .detail-section .leg-area .summary-details .alogo-area{width:36px; float:left; min-width:32px;}
+.baggage-box .detail-section .leg-area .summary-details .alogo-area img{width:27px; height:27px; border:1px solid #d2d2d2;}
+.baggage-box .detail-section .leg-area .summary-details .detail-area{width:calc(100% - 36px); margin:0px; float:left;}
+.baggage-box .detail-section .leg-area .summary-details .detail-area .headings{font-size:12px; color:#444; width:100%; padding-bottom:4px;}
+.baggage-box .detail-section .leg-area .summary-details .detail-area .depart-area{width:auto; float:left; font-size:14px; color:#343434;}
+.baggage-box .detail-section .leg-area .summary-details .detail-area .arrive-area{width:auto; float:left; font-size:14px; color:#343434;}
+.baggage-box .detail-section .leg-area .summary-details .detail-area .depart-area em{font-style:normal; display:block;}
+.baggage-box .detail-section .leg-area .summary-details .detail-area .arrive-area em{font-style:normal; display:block;}
+.baggage-box .detail-section .leg-area .summary-details .detail-area .depart-area strong{font-weight:500; text-transform:uppercase; display:none;}
+.baggage-box .detail-section .leg-area .summary-details .detail-area .arrive-area strong{font-weight:500; text-transform:uppercase; display:none;}
+.baggage-box .detail-section .leg-area .summary-details .detail-area .long-arrow{width:auto; font-size:16px; color:#343434; padding:0 20px; line-height:18px; float:left;}
+.baggage-box .detail-section .leg-area .button_area{width:35%; float:left; text-align:right; margin:0px; vertical-align:top; position:relative;}
+.baggage-box .detail-section .leg-area .button_area .bag-count{font-size:14px; color:#343434; font-weight:500; float:left; margin-top:5px;}
+.baggage-box .detail-section .leg-area .button_area .bag-count:before{content:'\f0f2'; font-family:'FontAwesome'; color:#5a5a5a; font-size:21px; padding-right:8px;}
+.baggage-box .detail-section .leg-area .button_area .add_baggage-btn{width:auto; padding:7px 16px; background-image:-moz-linear-gradient(#fff,#f2f2f2); background-image:-webkit-linear-gradient(#fff,#f2f2f2);background-image:linear-gradient(#fff,#f2f2f2); border:solid 1px #a4a4a4; border-radius:20px; text-align:center; font-size:14px; color:#ff590b; margin:0; font-family:'Exo', sans-serif; cursor:pointer; float:right;}
+.baggage-box .detail-section .leg-area .button_area .add_baggage-btn:hover{background:#fff;}
+.baggage-box .detail-section .leg-area .button_area .add_baggage-btn i{font-size:16px; font-weight:400; vertical-align:middle;}
+.baggage-box .detail-section .leg-area .button_area .same-section{width:auto; font-size:14px; color:#343434; line-height:36px; float:right;}
+.baggage-box .detail-section .leg-area .button_area .hand-baggage{width:auto; font-size:14px; color:#95250b; line-height:36px; float:right;}
+.fa-rotate-45 {filter:progid:DXImageTransform.Microsoft.BasicImage(rotation=.5); -webkit-transform:rotate(45deg); -ms-transform:rotate(45deg); transform:rotate(45deg);}
+:root .fa-rotate-45 {filter:none;}
+
+.fare-rules-box{width:auto;}
+.fare-rules-box .rules-heading{font-size:18px; color:#343434; font-weight:500;}
+.fare-rules-box .modal-header{background:#f9f9f9; padding:12px 15px; border-radius:6px 6px 0px 0px;}
+.fare-rules-box .close-modal{font-size:24px; color:#777;}
+.fare-rules-box .close-modal:hover{color:#444;}
+.fare-rules-box .modal-body{width:100%; display:inline-block;}
+.fare-rules-box .segment{width:50%; float:left; padding:0 15px;}
+.fare-rules-box .segment .head-text{font-size:16px; color:#2698e8; font-weight:500; margin-bottom:10px;}
+.fare-rules-box .segment .segment-box{width:100%; margin:0 0 25px; overflow:hidden; clear:both;}
+.fare-rules-box .segment .segment-box li{width:100%; display:inline-block; border-bottom:solid 2px #ececec;}
+.fare-rules-box .segment .segment-box li .list{font-size:15px; color:#343434; font-weight:500; float:left; padding:10px 6px;}
+.fare-rules-box .segment .segment-box li .value{font-size:15px; color:#343434; font-weight:400; float:right; padding:10px 6px;}
+
+.upgrade-box-container{width:100%; margin:0px; padding:0px; display:inline-block; vertical-align:top;}
+.upgrade-box-container .flight-details{width:100%; margin:20px 0; padding:0px 15px; display:inline-block; position:relative;}
+.upgrade-box-container .flight-details .legs-details{width:50%; float:left; padding-right:10%;}
+.upgrade-box-container .flight-details .legs-details:last-child{padding-left:10%; width:50%; padding-right:0;}
+.upgrade-box-container .flight-details:after{content:''; display:block; width:1px; position:absolute; top:0; bottom:0; left:50%; background:#e2e2e2;}
+.upgrade-box-container .flight-details .legs-details .heading{font-size:18px; color:#343434; font-weight:500; margin-bottom:15px;}
+.upgrade-box-container .flight-details .legs-details .heading:before{content:'\f072'; font-family:'FontAwesome'; padding:3px 5px 2px; border:solid 1px #5a5a5a; border-radius:50%; margin-right:6px; color:#616161; font-size:16px;}
+.upgrade-box-container .flight-details .legs-details .detail-area{width:100%; margin:0px; padding:0px; display:inline-block; vertical-align:top;}
+.upgrade-box-container .flight-details .legs-details .detail-area .depart-summary{width:30%; float:left; text-align:left;}
+.upgrade-box-container .flight-details .legs-details .detail-area .depart-summary .iata-code{font-size:16px; color:#343434; font-weight:400; text-transform:uppercase;}
+.upgrade-box-container .flight-details .legs-details .detail-area .depart-summary .iata-code em{font-style:normal; font-weight:500;}
+.upgrade-box-container .flight-details .legs-details .detail-area .divider-area{width:40%; float:left; padding:0 5%; text-align:center; position:relative; top:-5px;}
+.upgrade-box-container .flight-details .legs-details .detail-area .divider-area .divider{width:100%; height:1px; background:#424242; position:relative; display:inline-block;}
+.upgrade-box-container .flight-details .legs-details .detail-area .divider-area .divider:before{content:''; width:9px; height:9px; background:#424242; position:absolute; top:-4px; border-radius:50%; left:-9px;}
+.upgrade-box-container .flight-details .legs-details .detail-area .divider-area .divider:after{content:''; width:9px; height:9px; background:#424242; position:absolute; top:-4px; border-radius:50%; right:-9px;}
+.upgrade-box-container .flight-details .legs-details .detail-area .arrive-summary{width:30%; float:left; text-align:right;}
+.upgrade-box-container .flight-details .legs-details .detail-area .arrive-summary .iata-code{font-size:16px; color:#343434; font-weight:400; text-transform:uppercase;}
+.upgrade-box-container .flight-details .legs-details .detail-area .arrive-summary .iata-code em{font-style:normal; font-weight:500;}
+.upgrade-box-container .flight-details .legs-details .date-duration{font-size:13px; color:#434343; padding:8px 0px;}
+.upgrade-box-container .flight-details .legs-details .date-duration em{font-style:normal; padding:0px 4px; line-height:8px;}
+.upgrade-box-container .upgrade-details{width:100%; margin:0px; padding:10px; display:inline-block; position:relative; background:url url(../img/common/baggage_patterns.png) repeat center top; border-top:dashed 1px #d0cfcf; border-radius:0 0 4px 4px;}
+.upgrade-box-container .upgrade-details .upgrade-box{width:auto; background:#fff; box-shadow:0 0 5px 0 rgba(0,0,0,.3); -webkit-box-shadow:0 0 5px 0 rgba(0,0,0,.3); margin:5px;}
+.upgrade-box-container .upgrade-details .upgrade-box .head-bg{width:100%; background:#eeeeee; padding:10px 12px; position:relative; line-height:normal; color:#555;}
+.upgrade-box-container .upgrade-details .upgrade-box .head-bg.pe{background:#4179b7; color:#fff;}
+.upgrade-box-container .upgrade-details .upgrade-box .head-bg.se{background:#214f74; color:#fff;}
+.upgrade-box-container .upgrade-details .upgrade-box .head-bg.bu{background:#8b97a6; color:#fff;}
+.upgrade-box-container .upgrade-details .upgrade-box .head-bg.fc{background:#566372; color:#fff;}
+.upgrade-box-container .upgrade-details .upgrade-box .head-bg .leg-name{font-size:14px; font-weight:500; padding-bottom:4px;}
+.upgrade-box-container .upgrade-details .upgrade-box .head-bg .airline-name{font-size:12px;}
+.upgrade-box-container .upgrade-details .upgrade-box .head-bg .class-name{font-size:16px; font-weight:500;}
+.upgrade-box-container .upgrade-details .upgrade-box .detail-content{width:100%; padding:12px; position:relative; line-height:normal;}
+.upgrade-box-container .upgrade-details .upgrade-box .detail-content .listing{width:auto; margin:0px; padding:0px; list-style:none; min-height:175px;}
+.upgrade-box-container .upgrade-details .upgrade-box .detail-content .listing li{font-size:13px; color:#444; line-height:normal; display:flex; padding:5px 0px;}
+.upgrade-box-container .upgrade-details .upgrade-box .detail-content .listing li i{font-size:16px; min-width:25px; vertical-align:top;}
+.upgrade-box-container .upgrade-details .upgrade-box .detail-content .bottom-area{width:100%; display:table; margin:0px 0 5px; padding:0px;}
+.upgrade-box-container .upgrade-details .upgrade-box .detail-content .bottom-area .price-differ{font-size:20px; color:#343434; font-weight:500; display:table-cell; vertical-align:middle;}
+.upgrade-box-container .upgrade-details .upgrade-box .detail-content .bottom-area .price-differ small{font-size:14px; font-weight:400;}
+.upgrade-box-container .upgrade-details .upgrade-box .detail-content .bottom-area .upgrade-btn{width:auto; padding:7px 16px; background:#ff7800; border:none; border-radius:3px; text-align:center; font-size:14px; color:#fff; margin:0; font-family:'Exo', sans-serif; cursor:pointer; float:right; display:table-cell;}
+.upgrade-box-container .upgrade-details .upgrade-box .detail-content .bottom-area .upgrade-btn.selected{background:#d4d4d4; cursor:default;}
+#upsell-slider.owl-theme .owl-nav{position:absolute; margin-top:0; top:38%; width:100%;}
+#upsell-slider.owl-theme .owl-nav [class*="owl-"]{background:#666; color: #fff; display: inline-block; font-size:25px; height:40px; line-height:40px; padding: 0; text-align: center; width:30px; opacity:1; z-index:1; cursor:pointer;}
+#upsell-slider.owl-carousel .owl-nav .owl-next{color: #fff; font-size:25px; position: absolute; right:-15px; box-shadow:0 2px 3px 0 #333; -moz-box-shadow:0 2px 3px 0 #333; -webkit-box-shadow:0 2px 3px 0 #333; border-radius: 30px 0 0 30px; -moz-border-radius: 30px 0 0 30px; -webkit-border-radius: 30px 0 0 30px;}
+#upsell-slider.owl-carousel .owl-nav .owl-prev{color: #fff; font-size:25px; left: -15px; position: absolute; box-shadow:1px 3px 3px 0 #333; -moz-box-shadow:1px 3px 3px 0 #333; -webkit-box-shadow:1px 3px 3px 0 #333; border-radius: 0 30px 30px 0; -moz-border-radius: 0 30px 30px 0; -moz-border-radius: 0 30px 30px 0;}
+#upsell-slider.owl-carousel .owl-nav .owl-next.fa{padding-left:8px;}
+#upsell-slider.owl-carousel .owl-nav .owl-prev.fa{padding-right:5px;}
+
+.card-inform-content {width: 100%;padding: 10px 15px;border-top: 1px solid #e4e4e4;position: relative;display: inline-block;vertical-align: top}
+.card-inform-content .pro-text {width: 100%;font-size: 12px;color: #888;font-weight: 400;font-style: italic;line-height: 32px;height: 32px}
+.card-inform-content .pro-text span {vertical-align: top;padding-right: 8px}
+.card-inform-content .pro-text span img {max-width: 100%;width: auto}
+.card-inform-content .pro-text span.certification {display: inline-block;margin-top: 6px}
+.security-popups {display: table;opacity: 0;position: absolute;transform: scale(.7);transition: all .3s ease 0s;visibility: hidden;width: 500px;z-index: 16;top: 0}
+.security-popups.opened {opacity: 1;transform: scale(1);visibility: visible;z-index: 11;left: 142px;top: 2px}
+.security-popups .pop-content {background: #fff;border-radius: 4px;box-shadow: 0 0 30px 0 rgba(0,0,0,.3);box-sizing: border-box;color: #666;font-size: 14px;padding: 0;position: relative;text-align: left}
+.security-popups .pop-content .title {background: #f2f2f2 none repeat scroll 0 0;border-radius: 4px 4px 0 0;color: #666;display: block;font-size: 16px;font-weight: 500;line-height: normal;margin: 0;padding: 10px}
+.security-popups .pop-content i {color: #ccc;cursor: pointer;font-size: 16px;height: 12px;line-height: normal;padding: 0;position: absolute;right: 10px;top: 12px;width: 12px}
+.dtl-box {background: #fff;border-radius: 0 0 4px 4px;padding: 1.25em;overflow: hidden}
+.dtl-box .text {font-size: 14px;color: #333;font-style: italic;font-weight: 500}
+.dtl-box .card-types {margin-top: 20px;overflow: hidden}
+.dtl-box .card-types .imag-area {width: 40%;float: left}
+.dtl-box .card-types .imag-area img {width: auto;max-width: 100%}
+.dtl-box .card-types .con-area {width: 58%;float: left;margin-left: 2%;color: #666;font-weight: 400;font-style: italic;font-size: .875em;line-height: 18px}
+
+@media screen and (max-width:1350px) {
+	.detail-container .baggage-summary .baggage-details {width: 75%;}
+}
+
+@media screen and (max-width:1200px) {
+.fixed-width{width:94%;}
+}
+@media screen and (max-width:1024px) {
+.fixed-width{width:100%; padding:0px 10px;}
+.top-heading-box{border-bottom:solid 1px #dadada;}
+.top-heading-box:after{display:none;}
+.body-wrapper{padding:25px 0px; background:url(../img/common/result_page-bg.jpg) repeat center center;}
+.body-wrapper .left-section{width:100%; float:none; padding:0px;}
+.body-wrapper .right-section{width:100%; float:none;}
+.next-prev_btn-container{width:100%; padding:20px 0px 0px;}
+}
+@media screen and (max-width:767px) {
+.summary-container .alogo-area .text em{display:block; padding:2px 0 0;}
+.summary-container .alogo-area{width:30%;}
+.summary-container .alogo-area .alogo{margin-right:4px;}
+.summary-container .detail-area{width:55%;}
+.detail-container .baggage-summary{width:70%; margin-top:15px;}
+.detail-container .baggage-summary .baggage-details{margin:0px;}
+.detail-container .airline-summary{width:30%;}
+.detail-container .detail-summary{width:70%;}
+.detail-container .detail-summary .depart-info .time-section{width:30%;}
+.detail-container .detail-summary .depart-info .place-details{width:70%;}
+.detail-container .detail-summary .blank-info .time-section{width:30%;}
+.detail-container .detail-summary .arrive-info .time-section{width:30%;}
+.detail-container .detail-summary .arrive-info .place-details{width:70%;}
+.frm-control .fname-box{width:50%; padding-right:10px;}
+.frm-control .lname-box{width:50%; padding-left:0px;}
+.baggage-details{text-align: center !important;}
+.dob-container{width:50%;}
+.contact-container li{padding-right:10px;}
+.contact-container li:nth-child(2n){padding-left:10px;}
+.insurance-content .inner-area .head-content .left-area{width:100%; float:none;}
+.insurance-content .inner-area .head-content .right-area{width:100%; float:none; text-align:left; margin-top:10px; padding-left:26px;}
+.insurance-content .inner-area .head-content .right-area .pp{padding:0px;}
+.add-car_addons .detail-area .texts{width:100%; float:none;}
+.add-car_addons .detail-area .btn-area{float:none; width:auto; margin-top:12px; text-align:left;}
+.airline-failure-container .content-section li{width:100%; border-bottom:solid 1px #c6c6c6; border-right:none;}
+.airline-failure-container .content-section li:first-child{width:100%;}
+.airline-failure-container .failure-tprice{padding-top:44px;}
+.airline-failure-container.full-protection .content-section li{width:100%;}
+.airline-failure-container.full-protection .content-section li:first-child{width:100%; border-radius:3px 3px 0 0;}
+.airline-failure-container.full-protection .content-section li:last-child{width:100%; border-radius:0px 0 3px 3px; border-top:none; border-left:solid 1px #c6c6c6;}
+.address-container li{padding-right:10px;}
+.address-container li:nth-child(2n){padding-left:10px;}
+.payments-section .tab-board .card-img{display:none;}
+.payments-section .tab-board .tab-content .card_details li{width:50%;}
+.pb-container .left-area{width:100%; float:none;}
+.pb-container .right-area{width:100%; float:none; border-top:dashed 1px #e0e0e0; border-left:none; padding:15px;}
+.transfer-content-box .transfer-content li .radios{width:100%; padding-right:0;}
+.transfer-content-box .transfer-content li .transfer-list{width:100%; padding:10px 0 0 0; margin-top:10px; border-left:none; border-top:solid 1px #d6d6d6;}	
+.add-transfer-bottom .outbound-section{width:100%; float:none; padding:0px 0px 10px 0px}
+.add-transfer-bottom .inbound-section{width:100%; float:none; padding:10px 0px 0px 0px; border-top:1px dashed #ababab;}
+.add-transfer-bottom:before{display:none;}
+.page-box .view-all-section .show-details{float:right;}
+.fare-rules-box .segment{width:100%; padding:0px;}
+}
+@media screen and (max-width:650px) {
+.passenger-container .head-content{display:none;}
+.passenger-container .detail-content li:first-child{border-top:none;}
+.passenger-container .detail-content li .pname{width:80%; padding:10px 0px 10px;}
+.passenger-container .detail-content li .ptype{text-align:right; padding:10px 0px 10px;}
+.passenger-container .detail-content li .pbag{width:100%; padding:0px 0px 8px}
+}
+@media screen and (max-width:620px) {
+.add-baggage-box .body-content .detail-section .leg-area .summary-details .detail-area .depart-area em{display:none;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-details .detail-area .arrive-area em{display:none;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-details .detail-area .depart-area strong{display:block;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-details .detail-area .arrive-area strong{display:block;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-section{width:60%;}
+.add-baggage-box .body-content .detail-section .leg-area .button_area{width:40%;}
+.baggage-box .detail-section .leg-area .summary-details .detail-area .depart-area em{display:none;}
+.baggage-box .detail-section .leg-area .summary-details .detail-area .arrive-area em{display:none;}
+.baggage-box .detail-section .leg-area .summary-details .detail-area .depart-area strong{display:block;}
+.baggage-box .detail-section .leg-area .summary-details .detail-area .arrive-area strong{display:block;}
+.baggage-box .detail-section .leg-area .summary-section{width:60%;}
+.baggage-box .detail-section .leg-area .button_area{width:40%;}	
+.add-baggage-box .heading span{display:block; padding:4px 0 0;}
+.add-car_top{text-align:center;}
+.add-car_top .image-area{width:100%; float:none; padding-right:0px;}
+.add-car_top .image-area img{max-width:180px;}
+.add-car_top .detail-area{width:100%; float:none;}
+.add-car_top .detail-area .select-driver{text-align:left;}
+.add-car_top .detail-area .select-driver select{min-width:inherit;}
+.add-park_top{text-align:center;}
+.add-park_top .image-area{width:100%; float:none; padding-right:0px;}
+.add-park_top .detail-area{width:100%; float:none; margin-top:10px;}
+.add-park_top .detail-area .park-reg label{text-align:left;}
+.payments-section .tab-board .tab-content .card_details li{width:70%;}
+.transfer-search-box .search-bar .search-box{width:70%;}
+.transfer-search-box .search-bar .showme_btn{width:30%; padding:0 10px;}
+}
+@media screen and (max-width:550px) {
+.summary-container .detail-area .depart-summary .iata-code em{display:none;}
+.summary-container .detail-area .arrive-summary .iata-code em{display:none;}
+.summary-container .alogo-area{width:32%;}
+.summary-container .detail-area{width:50%;}
+.summary-container .duration{width:18%; padding-top:5px;}
+.detail-container .baggage-summary{width:75%;}
+.optional-text li{width:100%; margin:0 0 15px;}
+.optional-container .frm-control{margin-bottom:0px;}
+.frm-control .flyer{width:100%;}
+.add-car_details li .left-text{float:none; padding-bottom:4px;}
+.add-car_details li .right-text{float:none;}
+.add-park_details li .left-text{float:none; padding-bottom:4px;}
+.add-park_details li .right-text{float:none;}
+.airline-failure-container .content-section{width:100%;}
+.airline-failure-container .failure-tprice{width:100%; float:none; overflow:hidden; padding-top:0.75em; text-align:left; margin-left:1em;}
+.transfer-icon-box .icon-list li .transfer-icon{width:85px; float:left;}
+.transfer-icon-box .icon-list li .transfer-icon-text{width:calc(100% - 85px); float:left; text-align:left; padding:5px 0 0 10px;}
+.transfer-icon-box .icon-list li .transfer-icon-text p{text-align:left;}
+.transfer-icon-box .icon-list li{width:100%; margin-bottom:20px;}
+.transfer-icon-box .icon-list li .transfer-icon .third{height:42px;}
+.transfer-icon-box .icon-list li:last-child{margin-bottom:0px;}
+.add-transfer-top .detail-area{padding-top:0px;}
+.call-us_banner .call-text span {font-size: 17px;}
+.theme-btn {padding: 11px 112px;}
+.stopover-container {border: 0px;}
+.cta_content {padding-left: 14px;}	
+}
+@media screen and (max-width:480px) {
+.fixed-width{padding:0px;}
+.page-box{border-radius:0px; -webkit-border-radius:0px;}
+.top-heading-box .inner-box .breadcrumb-list{padding:12px 15px 10px;}
+.top-heading-box .inner-box .top-title{padding:12px 15px 14px;}
+.summary-container{padding:0px; background:url url(../img/common/baggage_patterns.png) repeat center top;}
+.summary-container .alogo-area{padding:12px 15px; width:100%; background:url url(../img/common/pattern-bg_new.jpg) repeat center; margin-bottom:12px;}
+.summary-container .detail-area{width:70%; margin-bottom:8px;}
+.summary-container .duration{width:30%;}
+.detail-container{padding:15px;}
+.detail-container .airline-summary{width:100%; margin-bottom:15px; text-align:left;}
+.detail-container .airline-summary .airline-code{display:inline-block;}
+.detail-container .airline-summary .airline-name{display:inline-block; padding-top:0px;}
+.detail-container .airline-summary .airline-number{padding-left:0px;}
+.detail-container .detail-summary{width:100%;}
+.detail-container .baggage-summary{width:100%;}
+.detail-container .baggage-summary .baggage-details{float:none; width: 100%;}
+.frm-control .fname-box{width:100%; padding:0px; margin-bottom:15px;}
+.frm-control .lname-box{width:100%; padding:0px;}
+.dob-container{width:100%;}
+.contact-container li{width:100%; padding:0px; margin-bottom:15px;}
+.contact-container li:nth-child(2n){width:100%; padding:0px;}
+.contact-container li:last-child{margin-bottom:0px;}
+.add-baggage-box .body-content .detail-section .leg-area .summary-section{width:100%;}
+.add-baggage-box .body-content .detail-section .leg-area .button_area{width:100%;}
+.add-baggage-box .body-content .detail-section .leg-area .button_area .bag-count{margin-top:8px;}
+.baggage-box .detail-section .leg-area .summary-section{width:100%;}
+.baggage-box .detail-section .leg-area .button_area{width:100%;}
+.baggage-box .detail-section .leg-area .button_area .bag-count{margin-top:8px;}
+.trip-summary-box{border-radius:0px; -webkit-border-radius:0px;}
+.trip-summary-box .image-box{border-radius:0px; -webkit-border-radius:0px;}
+.flexible-box{border-radius:0px; -webkit-border-radius:0px;}
+.address-container li{width:100%; padding:0px; margin-bottom:15px;}
+.address-container li:nth-child(2n){width:100%; padding:0px;}
+.address-container li:last-child{margin-bottom:0px; max-width:100%;}
+.payments-section .tab-board .tab-content .card_details li{width:100%;}
+.newsletter-container{padding-left:12px;}
+.transfer-search-box .search-bar .search-box{width:60%;}
+.transfer-search-box .search-bar .search-box input{min-width:100%;}
+.transfer-search-box .search-bar .showme_btn{width:40%; padding:0 10px;}
+}
+@media screen and (max-width:360px) {
+.top-heading-box .inner-box .breadcrumb-list li{font-size:14px;}
+.top-heading-box .inner-box .top-title{font-size:18px; padding:10px 0px 12px 15px;}
+.add-baggage-box .heading span{font-size:12px;}
+.optional-container .texts{font-size:12px;}
+.insurance-content .inner-area .head-content .radios label{font-size:14px;}
+.car-mid-content-container .inclusion{font-size:13px;}
+}
+
+/* Bootstrap Modal CSS*/
+.modal-open{overflow:hidden}.modal{position:fixed;top:0;right:0;bottom:0;left:0;z-index:1050;display:none;overflow:hidden;-webkit-overflow-scrolling:touch;outline:0}
+.modal.fade .modal-dialog{-webkit-transition:-webkit-transform .3s ease-out;-o-transition:-o-transform .3s ease-out;transition:transform .3s ease-out;-webkit-transform:translate3d(0, -25%, 0);-o-transform:translate3d(0, -25%, 0);transform:translate3d(0, -25%, 0)}
+.modal.in .modal-dialog{-webkit-transform:translate3d(0, 0, 0);-o-transform:translate3d(0, 0, 0);transform:translate3d(0, 0, 0)}
+.modal-open .modal{overflow-x:hidden;overflow-y:auto}
+.modal-dialog{position:relative;width:auto;margin:10px auto;}
+.modal-content{position:relative;background-color:#fff;-webkit-background-clip:padding-box;background-clip:padding-box;border:1px solid #999;border:1px solid rgba(0,0,0,.2);border-radius:6px;outline:0;-webkit-box-shadow:0 3px 9px rgba(0,0,0,.5);box-shadow:0 3px 9px rgba(0,0,0,.5)}
+.modal-backdrop{position:fixed;top:0;right:0;bottom:0;left:0;z-index:1040;background-color:#000}
+.modal-backdrop.fade{filter:alpha(opacity=0);opacity:0}
+.modal-backdrop.in{filter:alpha(opacity=50);opacity:.5}
+.modal-header{min-height:16.43px;padding:15px;border-bottom:1px solid #e5e5e5}
+.modal-header .close{margin-top:-2px}
+.modal-title{margin:0;line-height:1.42857143}
+.modal-body{position:relative;padding:15px}
+.modal-footer{padding:15px;text-align:right;border-top:1px solid #e5e5e5}
+.modal-footer .btn+.btn{margin-bottom:0;margin-left:5px}
+.modal-footer .btn-group .btn+.btn{margin-left:-1px}
+.modal-footer .btn-block+.btn-block{margin-left:0}
+.modal-scrollbar-measure{position:absolute;top:-9999px;width:50px;height:50px;overflow:scroll}
+@media (min-width:768px){
+.modal-dialog{width:600px;margin:180px auto}
+.modal-content{-webkit-box-shadow:0 5px 15px rgba(0,0,0,.5);box-shadow:0 5px 15px rgba(0,0,0,.5)}
+.modal-sm{width:300px}
+}
+@media (min-width:992px){
+.modal-lg{width:900px}
+}
+.close {float: right;font-size: 21px;font-weight: 700;line-height: 1;color: #fff;text-shadow: 0 1px 0 #fff;	filter: alpha(opacity=20);opacity: 1;}
+.close:hover, .close:focus {color: #fff;text-decoration: none;cursor: pointer;filter: alpha(opacity=50);opacity: 1;}
+button.close {-webkit-appearance: none;padding: 0;cursor: pointer;background: 0 0;border: 0}
+.btn { display: inline-block; margin-bottom: 0; font-weight: normal; text-align: center; vertical-align: middle; -ms-touch-action: manipulation; touch-action: manipulation; cursor: pointer;  background-image: none; border: 1px solid transparent; white-space: nowrap; padding: 6px 12px;  font-size: 14px; line-height: 1.42857143; border-radius: 4px;  -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none;  user-select: none;}
+.btn:focus,.btn:active:focus,.btn.active:focus,.btn.focus,.btn:active.focus,.btn.active.focus {outline: 5px auto -webkit-focus-ring-color;outline-offset: -2px;}
+.btn:hover,.btn:focus,.btn.focus {color: #ffe71e;text-decoration: none;}
+.btn:active,.btn.active {outline: 0;background-image: none;-webkit-box-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);box-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);}
+.btn.disabled,.btn[disabled],fieldset[disabled] 
+.btn {cursor: not-allowed;opacity: 0.65;filter: alpha(opacity=65);-webkit-box-shadow: none;box-shadow: none;}
+a.btn.disabled,fieldset[disabled] 
+a.btn {pointer-events: none;}
+.btn-default {color: #333333;background-color: #ffffff;border-color: #cccccc;}
+.btn-default:focus,.btn-default.focus {color: #333333;background-color: #e6e6e6;border-color: #8c8c8c;}
+.btn-default:hover {color: #333333;background-color: #e6e6e6;border-color: #adadad;}
+.btn-default:active,.btn-default.active,.open > .dropdown-toggle.btn-default {color: #333333;background-color: #e6e6e6;border-color: #adadad;}
+.btn-default:active:hover,.btn-default.active:hover,.open > .dropdown-toggle.btn-default:hover,.btn-default:active:focus,.btn-default.active:focus,.open > .dropdown-toggle.btn-default:focus,.btn-default:active.focus,.btn-default.active.focus,.open > .dropdown-toggle.btn-default.focus {color: #333333;background-color: #d4d4d4;border-color: #8c8c8c;}
+.btn-default:active,.btn-default.active,.open > .dropdown-toggle.btn-default {background-image: none;}.btn-default.disabled:hover,.btn-default[disabled]:hover,fieldset[disabled] .btn-default:hover,.btn-default.disabled:focus,.btn-default[disabled]:focus,fieldset[disabled] .btn-default:focus,.btn-default.disabled.focus,.btn-default[disabled].focus,fieldset[disabled] .btn-default.focus {background-color: #ffffff;border-color: #cccccc;}.btn-default .badge {color: #ffffff;background-color: #333333;}.btn-primary {color: #ffffff;background-color: #337ab7;border-color: #2e6da4;}.btn-primary:focus,.btn-primary.focus {color: #ffffff;background-color: #286090;border-color: #122b40;}
+.btn-primary:hover {color: #ffffff;background-color: #286090;border-color: #204d74;}
+.btn-primary:active,.btn-primary.active,.open > .dropdown-toggle.btn-primary {color: #ffffff;background-color: #286090;border-color: #204d74;}
+.btn-primary:active:hover,.btn-primary.active:hover,.open > .dropdown-toggle.btn-primary:hover,.btn-primary:active:focus,.btn-primary.active:focus,.open > .dropdown-toggle.btn-primary:focus,.btn-primary:active.focus,.btn-primary.active.focus,.open > .dropdown-toggle.btn-primary.focus {color: #ffffff;background-color: #204d74;border-color: #122b40;}
+.btn-primary:active,.btn-primary.active,.open > .dropdown-toggle.btn-primary {background-image: none;}.btn-primary.disabled:hover,.btn-primary[disabled]:hover,fieldset[disabled] .btn-primary:hover,.btn-primary.disabled:focus,.btn-primary[disabled]:focus,fieldset[disabled] .btn-primary:focus,.btn-primary.disabled.focus,.btn-primary[disabled].focus,fieldset[disabled] .btn-primary.focus {background-color: #337ab7;border-color: #2e6da4;}.btn-primary .badge {color: #337ab7;background-color: #ffffff;}.btn-success {color: #ffffff;background-color: #5cb85c;border-color: #4cae4c;}.btn-success:focus,.btn-success.focus {color: #ffffff;background-color: #449d44;border-color: #255625;}.btn-success:hover {color: #ffffff;background-color: #449d44;border-color: #398439;}.btn-success:active,.btn-success.active,.open > .dropdown-toggle.btn-success {color: #ffffff;background-color: #449d44;border-color: #398439;}.btn-success:active:hover,.btn-success.active:hover,.open > .dropdown-toggle.btn-success:hover,.btn-success:active:focus,.btn-success.active:focus,.open > .dropdown-toggle.btn-success:focus,.btn-success:active.focus,.btn-success.active.focus,.open > .dropdown-toggle.btn-success.focus {color: #ffffff;background-color: #398439;border-color: #255625;}.btn-success:active,.btn-success.active,.open > .dropdown-toggle.btn-success {background-image: none;}.btn-success.disabled:hover,.btn-success[disabled]:hover,fieldset[disabled] .btn-success:hover,.btn-success.disabled:focus,.btn-success[disabled]:focus,fieldset[disabled] .btn-success:focus,.btn-success.disabled.focus,.btn-success[disabled].focus,fieldset[disabled] .btn-success.focus {background-color: #5cb85c;border-color: #4cae4c;}.btn-success .badge {color: #5cb85c;background-color: #ffffff;}.btn-info {color: #ffffff;background-color: #5bc0de;border-color: #46b8da;}.btn-info:focus,.btn-info.focus {color: #ffffff;background-color: #31b0d5;border-color: #1b6d85;}.btn-info:hover {color: #ffffff;background-color: #31b0d5;border-color: #269abc;}.btn-info:active,.btn-info.active,.open > .dropdown-toggle.btn-info {color: #ffffff;background-color: #31b0d5;border-color: #269abc;}.btn-info:active:hover,.btn-info.active:hover,.open > .dropdown-toggle.btn-info:hover,.btn-info:active:focus,.btn-info.active:focus,.open > .dropdown-toggle.btn-info:focus,.btn-info:active.focus,.btn-info.active.focus,.open > .dropdown-toggle.btn-info.focus {color: #ffffff;background-color: #269abc;border-color: #1b6d85;}.btn-info:active,.btn-info.active,.open > .dropdown-toggle.btn-info {background-image: none;}.btn-info.disabled:hover,.btn-info[disabled]:hover,fieldset[disabled] .btn-info:hover,.btn-info.disabled:focus,.btn-info[disabled]:focus,fieldset[disabled] .btn-info:focus,.btn-info.disabled.focus,.btn-info[disabled].focus,fieldset[disabled] .btn-info.focus {background-color: #5bc0de;border-color: #46b8da;}.btn-info .badge {color: #5bc0de;background-color: #ffffff;}.btn-warning {color: #ffffff;background-color: #f0ad4e;border-color: #eea236;}.btn-warning:focus,.btn-warning.focus {color: #ffffff;background-color: #ec971f;border-color: #985f0d;}.btn-warning:hover {color: #ffffff;background-color: #ec971f;border-color: #d58512;}.btn-warning:active,.btn-warning.active,.open > .dropdown-toggle.btn-warning {color: #ffffff;background-color: #ec971f;border-color: #d58512;}.btn-warning:active:hover,.btn-warning.active:hover,.open > .dropdown-toggle.btn-warning:hover,.btn-warning:active:focus,.btn-warning.active:focus,.open > .dropdown-toggle.btn-warning:focus,.btn-warning:active.focus,.btn-warning.active.focus,.open > .dropdown-toggle.btn-warning.focus {color: #ffffff;background-color: #d58512;border-color: #985f0d;}.btn-warning:active,.btn-warning.active,.open > .dropdown-toggle.btn-warning {background-image: none;}.btn-warning.disabled:hover,.btn-warning[disabled]:hover,fieldset[disabled] .btn-warning:hover,.btn-warning.disabled:focus,.btn-warning[disabled]:focus,fieldset[disabled] .btn-warning:focus,.btn-warning.disabled.focus,.btn-warning[disabled].focus,fieldset[disabled] .btn-warning.focus {background-color: #f0ad4e;border-color: #eea236;}.btn-warning .badge {color: #f0ad4e;background-color: #ffffff;}.btn-danger {color: #ffffff;background-color: #d9534f;border-color: #d43f3a;}.btn-danger:focus,.btn-danger.focus {color: #ffffff;background-color: #c9302c;border-color: #761c19;}.btn-danger:hover {color: #ffffff;background-color: #c9302c;border-color: #ac2925;}.btn-danger:active,.btn-danger.active,.open > .dropdown-toggle.btn-danger {color: #ffffff;background-color: #c9302c;border-color: #ac2925;}.btn-danger:active:hover,.btn-danger.active:hover,.open > .dropdown-toggle.btn-danger:hover,.btn-danger:active:focus,.btn-danger.active:focus,.open > .dropdown-toggle.btn-danger:focus,.btn-danger:active.focus,.btn-danger.active.focus,.open > .dropdown-toggle.btn-danger.focus {color: #ffffff;background-color: #ac2925;border-color: #761c19;}.btn-danger:active,.btn-danger.active,.open > .dropdown-toggle.btn-danger {background-image: none;}.btn-danger.disabled:hover,.btn-danger[disabled]:hover,fieldset[disabled] .btn-danger:hover,.btn-danger.disabled:focus,.btn-danger[disabled]:focus,fieldset[disabled] .btn-danger:focus,.btn-danger.disabled.focus,.btn-danger[disabled].focus,fieldset[disabled] .btn-danger.focus {background-color: #d9534f;border-color: #d43f3a;}.btn-danger .badge {color: #d9534f;background-color: #ffffff;}.btn-link {color: #337ab7;font-weight: normal;border-radius: 0;}.btn-link,.btn-link:active,.btn-link.active,.btn-link[disabled],fieldset[disabled] .btn-link {background-color: transparent;-webkit-box-shadow: none;box-shadow: none;}.btn-link,.btn-link:hover,.btn-link:focus,.btn-link:active {border-color: transparent;}
+.btn-link:hover,.btn-link:focus {color: #23527c;text-decoration: underline;background-color: transparent;}
+.btn-link[disabled]:hover,fieldset[disabled] 
+.btn-link:hover,.btn-link[disabled]:focus,fieldset[disabled] .btn-link:focus {color: #777777;text-decoration: none;}
+/*end*/
+
+.form-container{width:700px; padding:15px; font-weight:400;}
+.forms-control{width:100%; margin-bottom:15px; overflow:hidden; height:auto;}
+.forms-control label{width:100%; font-size:14px; color:#333; padding-bottom:6px; font-weight:400; display: inline-block; padding-left:2px;}
+.forms-control input{width:100%; border:solid 1px #dcdcdc; border-radius:3px; -moz-border-radius:3px; -webkit-border-radius:3px; padding:0 8px; height:42px; color:#555; font-size:13px; top:0; font-family:'Exo', sans-serif; box-shadow:inset 0 0 4px rgba(0,0,0,0.15); background:#fff;}
+.forms-control select{width:100%; border:solid 1px #dcdcdc; border-radius:3px; -moz-border-radius:3px; -webkit-border-radius:3px; padding:0 8px; height:42px; color:#555; font-size:13px; box-shadow:inset 0 0 4px rgba(0,0,0,0.15); background:#fff; font-family:'Exo', sans-serif;}
+.forms-control .select-wrapper{width:100%; position:relative; display:block;}
+.forms-control .select-wrapper:after {position:absolute; width:30px; height:30px; content:'\f107'; color:#888; font-family:'FontAwesome'; font-style:normal; font-size:18px; padding:7px 8px; top:5px; right:3px; z-index:0; pointer-events:none; border-left:1px solid #E7E7E7; box-sizing:border-box;}
+.forms-control .radios{position:relative;}
+.forms-control .radios input{width:100%; opacity:0; cursor:pointer; height:auto;}
+.forms-control .radios label {color:#333; font-size:14px; font-weight:400; line-height:22px; margin:0; position:absolute; text-transform:none; left:26px; top:0px;}
+.forms-control .radios label::before {content:''; position:absolute; top:1px; width:18px; height:18px; cursor:pointer; left:-26px; box-shadow:0 0 3px rgba(0, 0, 0, 0.2) inset; -moz-box-shadow:0 0 3px rgba(0, 0, 0, 0.2) inset; -webkit-box-shadow:0 0 3px rgba(0, 0, 0, 0.2) inset; border:solid 1px #ccc; border-radius:50%;}
+.forms-control .radios :checked ~ label::after {background:#ff590b; content: ""; height:6px; width:6px; position:absolute; top:7px; left:-20px; border-radius:20px;}
+.forms-control .addit-text{font-size:11px; color:#555; padding:4px 0 0 4px; line-height:14px; display:inline-block;}
+.forms-control .name-box{width:50%; float:left; padding-right:10px;}
+.forms-control .nationality{width:50%; float:left; padding-left:10px;}
+.forms-control .gender-box{width:100%; display:inline-block; vertical-align:top; margin:6px 0 0;}
+.forms-control .gender-box li{width:auto; position:relative; float:left; margin-right:20px; min-width:50px;}
+.forms-control .gender-box li:last-child{margin-right:0;}
+.forms-control .whatsapp-box{width:100%; margin:0px; padding:0px; list-style:none;}
+.forms-control .whatsapp-box li{width:40%; float:left; padding-left:15px;}
+.forms-control .whatsapp-box li:first-child{width:20%; padding-left:0;}
+.forms-control .email-box{width:100%; margin:0px; padding:0px; list-style:none;}
+.forms-control .email-box li{width:50%; float:left; padding-right:10px;}
+.forms-control .email-box li:last-child{padding-right:0px; padding-left:10px;}
+.forms-control .course{width:100%; margin:0px; padding:0px; list-style:none;}
+.forms-control .course li{width:50%; float:left; padding-right:10px; padding-bottom:15px;}
+.forms-control .course li:nth-child(2n){padding-left:10px; padding-right:0;}
+
+
+

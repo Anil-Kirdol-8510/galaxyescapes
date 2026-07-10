@@ -1,0 +1,422 @@
+.passenderbox{
+    display: inline-block;
+    width: 100%;
+    background: #efefef;
+}
+
+.Passengerinfo{
+    display: flex;
+    flex-direction: row;
+}
+
+.passenred{
+    margin: 2rem 2rem 1rem 0;
+    width: 87%;
+}
+
+.passengerprice{
+    margin-top: 32px;
+    flex-grow: 0;
+    width: 28rem;
+}
+
+.passengernumer p{
+    font-size: 1rem;
+    font-weight: 600;
+    padding-bottom: 0.6rem ;
+}
+.passengernumer{
+    padding: 0.6rem 0 0.3rem;
+    border-bottom: 1px solid #efefef;
+    margin: 0 1rem;
+}
+.deppass{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.6rem;
+}
+
+
+
+.finalprice{
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.textpass{
+    display: block;
+    color: #999;
+    margin-top: 1rem;
+}
+
+.pss1{
+    color: #999;
+}
+
+.pss1 > span > strong{
+    color: #000!important;
+    font-weight: 500;
+}
+
+.passengerpricedetails{
+    box-shadow: 0 4px 16px 0 rgb(0 0 0 / 10%);
+    border-radius: 0.4rem;
+    background: #fff;
+}
+.passengerpricedetails h3{
+    text-align: center;
+    padding: 0.8rem;
+    border-bottom: 1px solid #efefef;
+    font-weight: 400;
+}
+
+.passengerpricedetails h3 span{
+    display: block;
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: #fb607f;
+}
+.atolprotect_area {
+    padding: 0 15px;
+}
+.paxcheck_item {
+    padding: 15px 0 10px;
+}
+.atoldone {
+    margin: 0 6px 0 0!important;
+}
+
+.atoldone {
+    height: 16px;
+}
+.atoldone_text {
+    font-size: 0.875rem;
+    position: relative;
+    top: -3px;
+}
+.atlodetails {
+    margin-top: 6px;
+}
+.atlodetails p {
+    font-size: 0.7rem;
+    color: #757575;
+    background: #f8f8f8;
+    border-left: 3px solid #fb607f;
+    padding: 2px 6px;
+    margin: 0 0 0.8rem;
+}
+
+.paxatol_som{
+    margin-top: 1rem;
+    display: block;
+}
+.finalbtnfare {
+    width: 100%;
+    max-width: 170px;
+    /* text-align: center; */
+    padding: 20px 0 12px;
+}
+.farebutn {
+    background: #c00000;
+    border-color: #c00000;
+    border-radius: 4px;
+    padding: 4px 30px;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    border: 1px solid #c00000;
+    /* width: 100%; */
+    line-height: 24px;
+    cursor: pointer;
+}
+.securepax_area {
+    font-size: 0.775rem!important;
+    margin: 4px 0 0;
+    font-weight: 400!important;
+    color: #999!important;
+}
+.securepax_area svg {
+    color: #fde405;
+    margin: 0 4px 0 0;
+    font-size: 0.9rem;
+    position: relative;
+    top: 1px;
+}
+
+.aboutcitycard{
+    font-size: 0.775rem;
+    color: #999;
+}
+
+.stopstiky {
+    display: block;
+}
+
+
+#sticky-sidebar.stick {
+    position: fixed;
+}
+
+.withmed {
+    max-width: 23.4rem;
+    width: 100%;
+}
+
+.paxdetails_box {
+    background: #ffffff;
+    /* border-top: 4px solid #1c4985; */
+    margin-bottom: 1.2rem;
+    box-shadow: 3px 3px 10px 1px #0000001a;
+    padding: 2rem;
+    border-radius: 0.4rem;
+}
+.paxdetas_head {
+    padding: 0.4rem 0;
+    /* border-bottom: 1px solid #d4d4d4; */
+}
+.passx_formarea {
+    display: flex;
+    padding: 0.6rem 0rem 0.4rem;
+}
+.passx_formarea1 {
+    padding: 0px 0rem 0rem;
+    display: inline-block;
+    width: 100%;
+}
+
+.paxlead{
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+.paxlead svg{
+    font-size: 1rem;
+    vertical-align: baseline;
+}
+.paxlead span {
+    margin: 0 0.4rem;
+}
+.leadpax_title {
+    font-size: 0.875rem;
+    color: #353535;
+}
+
+.form-control1{
+    display: block;
+    width: 100%;
+    height: 40px;
+    padding: 6px 12px;
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #555;
+    background-color: #fff;
+    background-image: none;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    -webkit-box-shadow: inset 0 1px 1px rgb(0 0 0 / 8%);
+    box-shadow: inset 0 1px 1px rgb(0 0 0 / 8%);
+    -webkit-transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
+    -o-transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
+    -webkit-transition: border-color ease-in-out .15s,-webkit-box-shadow ease-in-out .15s;
+    transition: border-color ease-in-out .15s,-webkit-box-shadow ease-in-out .15s;
+    transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
+    transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s,-webkit-box-shadow ease-in-out .15s;
+}
+.leadpax_tl {
+    flex-grow: 1;
+    padding: 0 0.8rem;
+}
+.leadpax_tl1 {
+    flex-grow: 1;
+}
+.leadpax_title1 {
+    font-size: 0.7rem;
+    color: #999;
+}
+.passxdob-container {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+    width: 100%;
+}
+.passxdob-container li {
+    list-style: none;
+    width: 10.33%;
+    /* padding-right: 2%; */
+    float: left;
+}
+
+.passendatebirth{
+    padding: 0 0.4rem;
+}
+.leadpax_title4{
+    font-size: 1rem;
+    margin-bottom: 0.9rem;
+    display: block;
+}
+
+.contectdetails_form {
+    padding: 0.6rem 0rem 0.4rem;
+}
+.contectpax_box {
+    display: flex;
+   
+}
+.contpax_item {
+    flex: 1;
+    padding: 0.6rem 0.4rem;
+}
+.passinfodeat{
+    font-size: 0.875rem;
+    color: #999;
+    background: #999;
+    color: #fff;
+    padding: 0.6rem;
+    border-radius: 0.4rem;
+}
+
+.cardpax_head {
+    display: inline-block;
+    width: 100%;
+    padding: 0 0 1rem 0;
+}
+.cardpax_selet {
+  float: left;
+}
+.cardpax_des {
+    text-align: right;
+    float: left;
+}
+.cardpax_img {
+    text-align: right;
+    
+}
+.cardseletbtn {
+    width: 18px;
+    height: 18px;
+    margin: 5px;
+}
+.cardpax_des h3 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 500;
+}
+.cardpax_des p {
+    margin: 0;
+    font-size: 0.7rem;
+}
+
+.cardpas_first{
+    display: flex;
+    flex-direction: row;
+}
+.cardpax_item{
+    padding: 0.4rem;
+}
+
+.passxdob-container li {
+    list-style: none;
+    width: 17.8%;
+    padding-right: 0.8rem;
+    float: left;
+}
+
+.form-control1 :focus-visible{
+    border: 1px solid #fb607f;
+    outline: none;
+}
+
+
+
+@media screen and (max-width: 1599px) and (min-width: 1400px) {
+    .withmed {
+        max-width: 22.8rem;
+    }
+}
+
+@media screen and (max-width: 1399px) and (min-width: 1200px) {
+    .withmed {
+        max-width: 21.8rem;
+    }
+}
+
+@media screen and (max-width: 1199px) and (min-width: 992px) {
+    
+    .withmed {
+        max-width: 19.4rem;
+        width: 100%;
+    }
+    .passxdob-container li {
+        list-style: none;
+        width: 24.33%;
+        /* padding-right: 2%; */
+        float: left;
+    }
+    .cardpax_img img {
+        width: 16rem;
+    }
+}
+@media screen and (max-width: 991px) and (min-width: 280px) {
+.Passengerinfo{
+    display: flex;
+    flex-direction: column;
+}
+.passenred{
+   
+    width: 100%;
+    margin: 1rem 0 0 0;
+}
+
+.passengerprice{
+    margin: 0rem 0 1rem 0;
+    width: 100%;
+    
+}
+.withmed {
+    max-width: 100%;
+    width: 100%;
+}
+
+.passx_formarea {
+    flex-direction: column;
+}
+.leaspax_item{
+    margin-bottom: 0.4rem;
+}
+.leadpax_tl{
+    padding: 0;
+}
+.passxdob-container li {
+   
+    width: 33.33%;
+   
+}
+.paxdetails_box {
+   
+    padding: 1rem;
+}
+.contectpax_box {
+    display: flex;
+    flex-direction: column;
+}
+.cardpax_img img {
+    width: 16rem;
+}
+.cardpax_img {
+    display: none;
+}
+.cardpas_first {
+    display: flex;
+    flex-direction: column;
+}
+.pasxxdob_card li {
+    width: 50%!important;
+    padding-right: 0%;
+}
+.passxdob-container li:first-child {
+    padding-right: 0.8rem!important;
+}
+
+}

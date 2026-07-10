@@ -1,0 +1,1050 @@
+﻿@model fof.Models.passengerSearchDetails
+
+@{
+    ViewBag.Title = "Passenger Details";
+    Layout = null;
+}
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="~/Content/phoneicon.css" rel="stylesheet" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="~/CardValidation/jquery.creditCardValidator.js"></script>
+
+
+    <link href="~/Content/bootstrap-datepicker.min.css" rel="stylesheet" />
+    <link href="~/Content/waf_style.css" rel="stylesheet" />
+    <link href="~/Content/modified_style.css" rel="stylesheet" />
+    <link href="~/Content/jquery-ui.css" rel="stylesheet" />
+    <link href="~/Content/searchresult.css" rel="stylesheet" />
+    <link href="~/Content/contact.css" rel="stylesheet" />
+    <link rel="canonical" href='@Request.Url.AbsoluteUri'>
+    <script src="~/Content/js/slider2.js"></script>
+    <script src="~/Content/js/jquery.min.js"></script>
+    <script src="~/Scripts/jquery-3.4.1.min.js"></script>
+    <script src="~/Scripts/bootstrap.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="~/Content/js/bootstrap.min.js"></script>
+
+    <link href="~/Content/MatrixSummary.css" rel="stylesheet" />
+    <link href="~/Content/updatesearchresult.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link href="~/Content/bootstrap.css" rel="stylesheet" />
+    <link href="~/Content/Site.css" rel="stylesheet" />
+    @*<link href="~/Content/Style.css" rel="stylesheet" />*@
+    <script src="~/Content/js/site.js"></script>
+    <link href="~/Content/phoneicon.css" rel="stylesheet" />
+    <link href="~/Content/modifysearch.css" rel="stylesheet" />
+    <link href="~/Content/contact.css" rel="stylesheet" />
+
+    <link href="~/feb-icon.png" rel="shortcut icon" type="image/x-icon" />
+
+    <style>
+
+        .copyright {
+            text-align: center;
+            padding: 9px 0px;
+            color: #ffffff;
+            margin-top: 26px;
+            font-size: 11px;
+        }
+
+        .navbar-right {
+            margin-right: 0px;
+            margin-left: 0px;
+        }
+
+        .navbar-nav {
+            float: right;
+            margin: 0px;
+        }
+
+        .iti {
+            position: relative;
+            display: block !important;
+        }
+
+        @@media screen and (max-width:480px) and (min-width:100px) {
+            .passengername {
+                display: block;
+                line-height: normal;
+                font-size: 10px !important;
+            }
+        }
+
+        @@media screen and (max-width:768px) and (min-width:100px) {
+            .navbar-nav {
+                float: none;
+                margin: 0px;
+                text-align: center !important;
+            }
+
+            .navbar-collapse.collapse.in ul {
+                background-color: #e4eff8;
+                text-align: center;
+                width: 100%;
+            }
+
+            .colorlib-logo-phone {
+                padding-top: 0px !important;
+                margin-left: 0px !important;
+            }
+
+            .navbar-collapse {
+                padding: 0px;
+            }
+        }
+
+        .sectionmobiledvi {
+            margin-top: 0px !important;
+        }
+
+        .pax-repeat-box {
+            display: inline-block;
+        }
+    </style>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="~/CardValidation/jquery.creditCardValidator.js"></script>
+    <script type="text/javascript">
+        function validatePaxDetails() {
+            $(".required-fields").text("");
+            $("#txtvalidator").val("true");
+            var txtEmail = $("#txtEmail").val();
+            var txtVerifyEmail = $("#txtVerifyEmail").val();
+            var txtMainContactNumber = $("#txtMainContactNumber").val();
+            var txtMobileNumber = $("#txtMobileNumber").val();
+            var ddlCountry = $("#ddlCountry").val();
+            var adtcount = $("#adtcount").val();
+            var chdcount = $("#chdcount").val();
+            var infcount = $("#infcount").val();
+
+            if (txtEmail == "" || txtEmail == null) {
+                $("#ReqtxtEmail").text("Please enter email id.");
+                $("#ReqtxtEmail").show();
+                $("#txtvalidator").val("false");
+                $("#txtEmail").focus();
+                return false;
+            }
+            if (!IsEmail(txtEmail)) {
+                $("#ReqtxtEmail").show();
+                $("#txtvalidator").val("false");
+                $("#ReqtxtEmail").text("Please enter valid email id.");
+                $("#txtEmail").focus();
+                return false;
+            }
+
+            if (txtVerifyEmail == "" || txtVerifyEmail == null) {
+                $("#ReqtxtVerifyEmail").text("Please enter verify email id.");
+                $("#ReqtxtVerifyEmail").show();
+                $("#txtvalidator").val("false");
+                $("#txtVerifyEmail").focus();
+                return false;
+            }
+            if (!IsEmail(txtVerifyEmail)) {
+                $("#ReqtxtVerifyEmail").text("Please enter valid verify email id.");
+                $("#ReqtxtVerifyEmail").show();
+                $("#txtvalidator").val("false");
+                $("#txtVerifyEmail").focus();
+                return false;
+            }
+            if (txtVerifyEmail != txtEmail) {
+                $("#ReqtxtVerifyEmail").text("Your email does not match.");
+                $("#ReqtxtVerifyEmail").show();
+                $("#txtvalidator").val("false");
+                $("#txtVerifyEmail").focus();
+                return false;
+            }
+
+            if (txtMobileNumber == "" || txtMobileNumber == null || $("#txtMobileNumber").val().length < 10) {
+                $("#ReqtxtMobileNumber").show();
+                $("#txtvalidator").val("false");
+                $("#ReqtxtMobileNumber").text("Please enter Mobile no.");
+                $("#txtMobileNumber").focus();
+                return false;
+            }
+
+            if (txtMainContactNumber == "" || txtMainContactNumber == null || $("#txtMainContactNumber").val().length < 10) {
+                $("#ReqtxtMainContactNumber").show();
+                $("#txtvalidator").val("false");
+                $("#ReqtxtMainContactNumber").text("Please enter contact no.");
+                $("#txtMainContactNumber").focus();
+                return false;
+            }
+
+            /* validation for  Infant Pax*/
+            if (parseInt(infcount) > 0) {
+                for (var i = (parseInt(adtcount) + parseInt(chdcount) + 1); i <= (parseInt(adtcount) + parseInt(chdcount) + parseInt(infcount)); i++) {
+                    if ($("#dpdnTitleInfant" + i).val() == "0" || $("#dpdnTitleInfant" + i).val() == "" || $("#dpdnTitleInfant" + i).val() == null) {
+                        $("#ReqdpdnTitleInfant" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqdpdnTitleInfant" + i).text("Please select the title.");
+                        $("#dpdnTitleInfant" + i).focus();
+                        return false;
+                    }
+                    if ($("#txtFNameInfant" + i).val() == "" || $("#txtFNameInfant" + i).val() == null) {
+                        $("#ReqtxtFNameInfant" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqtxtFNameInfant" + i).text("Please enter the first name.");
+                        $("#txtFNameInfant" + i).focus();
+                        return false;
+                    }
+                    if ($("#txtLNameInfant" + i).val() == "" || $("#txtLNameInfant" + i).val() == null) {
+                        $("#ReqtxtLNameInfant" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqtxtLNameInfant" + i).text("Please enter the last name.");
+                        $("#txtLNameInfant" + i).focus();
+                        return false;
+                    }
+                    if ($("#DdlSexInfant" + i).val() == "0" || $("#DdlSexInfant" + i).val() == "" || $("#DdlSexInfant" + i).val() == null) {
+                        $("#ReqDdlSexInfant" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqDdlSexInfant" + i).text("Please select the gender.");
+                        $("#DdlSexInfant" + i).focus();
+                        return false;
+                    }
+                    if ($("#DDlDayInfant" + i).val() == "" || $("#DDlDayInfant" + i).val() == null) {
+                        $("#ReqDDlDayInfant" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqDDlDayInfant" + i).text("Please specify the birth day.");
+                        $("#DDlDayInfant" + i).focus();
+                        return false;
+                    }
+
+                    if ($("#DDLMonthInfant" + i).val() == "" || $("#DDLMonthInfant" + i).val() == null) {
+                        $("#ReqDDLMonthInfant" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqDDLMonthInfant" + i).text("Please specify the birth month.");
+                        $("#DDLMonthInfant" + i).focus();
+                        return false;
+                    }
+
+                    if ($("#DDLYearInfant" + i).val() == "" || $("#DDLYearInfant" + i).val() == null) {
+                        $("#ReqDDLYearInfant" + i).show
+                        $("#txtvalidator").val("false");
+                        $("#ReqDDLYearInfant" + i).text("Please specify the birth year.");
+                        $("#DDLYearInfant" + i).focus();
+                        return false;
+                    }
+                }
+            }
+            /* validation for  Child Pax*/
+            if (parseInt(chdcount) > 0) {
+                for (var i = (parseInt(adtcount) + 1); i <= (parseInt(adtcount) + parseInt(chdcount)); i++) {
+                    if ($("#dpdnTitleChild" + i).val() == "0" || $("#dpdnTitleChild" + i).val() == "" || $("#dpdnTitleChild" + i).val() == null) {
+                        $("#ReqdpdnTitleChild" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqdpdnTitleChild" + i).text("Please select the title.");
+                        $("#dpdnTitleChild" + i).focus();
+                        return false;
+                    }
+                    if ($("#txtFNameChild" + i).val() == "" || $("#txtFNameChild" + i).val() == null) {
+                        $("#ReqtxtFNameChild" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqtxtFNameChild" + i).text("Please enter the first name.");
+                        $("#txtFNameChild" + i).focus();
+                        return false;
+                    }
+                    if ($("#txtLNameChild" + i).val() == "" || $("#txtLNameChild" + i).val() == null) {
+                        $("#ReqtxtLNameChild" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqtxtLNameChild" + i).text("Please enter the last name.");
+                        $("#txtLNameChild" + i).focus();
+                        return false;
+                    }
+                    if ($("#DdlSexChild" + i).val() == "0" || $("#DdlSexChild" + i).val() == "" || $("#DdlSexChild" + i).val() == null) {
+                        $("#ReqDdlSexChild" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqDdlSexChild" + i).text("Please select the gender.");
+                        $("#DdlSexChild" + i).focus();
+                        return false;
+                    }
+                    if ($("#DDlDayChild" + i).val() == "" || $("#DDlDayChild" + i).val() == null) {
+                        $("#ReqDDlDayChild" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqDDlDayChild" + i).text("Please specify the birth day.");
+                        $("#DDlDayChild" + i).focus();
+                        return false;
+                    }
+                    if ($("#DDLMonthChild" + i).val() == "" || $("#DDLMonthChild" + i).val() == null) {
+                        $("#ReqDDLMonthChild" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqDDLMonthChild" + i).text("Please specify the birth month.");
+                        $("#DDLMonthChild" + i).focus();
+                        return false;
+                    }
+                    if ($("#DDLYearChild" + i).val() == "" || $("#DDLYearChild" + i).val() == null) {
+                        $("#ReqDDLYearChild" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqDDLYearChild" + i).text("Please specify the birth year.");
+                        $("#DDLYearChild" + i).focus();
+                        return false;
+                    }
+                }
+            }
+            /* validation for  Adult Pax*/
+            if (parseInt(adtcount) > 0) {
+                for (var i = 1; i <= parseInt(adtcount); i++) {
+                    if ($("#dpdnTitleAdult" + i).val() == "0" || $("#dpdnTitleAdult" + i).val() == "" || $("#dpdnTitleAdult" + i).val() == null) {
+                        $("#ReqdpdnTitleAdult" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqdpdnTitleAdult" + i).text("Please select the title.");
+                        $("#dpdnTitleAdult" + i).focus();
+                        return false;
+                    }
+                    if ($("#txtFNameAdult" + i).val() == "" || $("#txtFNameAdult" + i).val() == null) {
+                        $("#ReqtxtFNameAdult" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqtxtFNameAdult" + i).text("Please enter the first name.");
+                        $("#txtFNameAdult" + i).focus();
+                        return false;
+                    }
+                    if ($("#txtLNameAdult" + i).val() == "" || $("#txtLNameAdult" + i).val() == null) {
+                        $("#ReqtxtLNameAdult" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqtxtLNameAdult" + i).text("Please enter the last name.");
+                        $("#txtLNameAdult" + i).focus();
+                        return false;
+                    }
+                    if ($("#DdlSexAdult" + i).val() == "0" || $("#DdlSexAdult" + i).val() == "" || $("#DdlSexAdult" + i).val() == null) {
+                        $("#ReqDdlSexAdult" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqDdlSexAdult" + i).text("Please select the gender.");
+                        $("#DdlSexAdult" + i).focus();
+                        return false;
+                    }
+                    if ($("#DDlDayAdult" + i).val() == "" || $("#DDlDayAdult" + i).val() == null) {
+                        $("#ReqDDlDayAdult" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqDDlDayAdult" + i).text("Please specify the birth day.");
+                        $("#DDlDayAdult" + i).focus();
+                        return false;
+                    }
+                    if ($("#DDLMonthAdult" + i).val() == "" || $("#DDLMonthAdult" + i).val() == null) {
+                        $("#ReqDDLMonthAdult" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqDDLMonthAdult" + i).text("Please specify the birth month.");
+                        $("#DDLMonthAdult" + i).focus();
+                        return false;
+                    }
+                    if ($("#DDLYearAdult" + i).val() == "" || $("#DDLYearAdult" + i).val() == null) {
+                        $("#ReqDDLYearAdult" + i).show();
+                        $("#txtvalidator").val("false");
+                        $("#ReqDDLYearAdult" + i).text("Please specify the birth year.");
+                        $("#DDLYearAdult" + i).focus();
+                        return false;
+                    }
+                }
+            }
+
+            if ($("#cbTermnCondition").prop('checked') == false) {
+                $("#txtvalidator").val("false");
+                $("#ReqcbTermnCondition").show();
+                $("#ReqcbTermnCondition").text("Please check this box.");
+                $("#cbTermnCondition").focus();
+                return false;
+            }
+
+            if ($("#txtvalidator").val() == "true") {
+                $(".loader_parent_div").css("display", "flex");
+                $("body", "html").scrollTop(0);
+                $("body").css("overflow", "hidden");
+                var data = $("#PaxDetailsForm").serializeArray();
+                var PaxType = "";
+                var TITTLEDETAIL = "";
+                var GENDERDETAIL = "";
+                var FIRSTNAME = "";
+                var LASTNAME = "";
+                var DDLDAY = "";
+                var DDLMONTH = "";
+                var DDLYEAR = "";
+                $(".lblPaxType").each(function () {
+                    if (PaxType == "") {
+                        PaxType = $(this).text();
+                    } else {
+                        PaxType += "," + $(this).text();
+                    }
+                });
+                $(".tittledetail").each(function () {
+                    if (TITTLEDETAIL == "") {
+                        TITTLEDETAIL = $(this).val();
+                    } else {
+                        TITTLEDETAIL += "," + $(this).val();
+                    }
+                });
+                $(".firstName").each(function () {
+
+                    if (FIRSTNAME == "") {
+                        FIRSTNAME = $(this).val();
+                    } else {
+                        FIRSTNAME += "," + $(this).val();
+                    }
+                });
+
+
+
+                $(".lastName").each(function () {
+                    if (LASTNAME == "") {
+                        LASTNAME = $(this).val();
+                    } else {
+                        LASTNAME += "," + $(this).val();
+
+                    }
+                });
+                $(".genderdetail").each(function () {
+
+                    if (GENDERDETAIL == "") {
+                        GENDERDETAIL = $(this).val();
+                    } else {
+                        GENDERDETAIL += "," + $(this).val();
+                    }
+                });
+                $(".ddlDay").each(function () {
+
+                    if (DDLDAY == "") {
+                        DDLDAY = $(this).val();
+                    } else {
+                        DDLDAY += "," + $(this).val();
+                    }
+                });
+                $(".ddlMonth").each(function () {
+                    if (DDLMONTH == "") {
+                        DDLMONTH = $(this).val();
+
+                    } else {
+
+                        DDLMONTH += "," + $(this).val();
+                    }
+
+                });
+                $(".ddlYear").each(function () {
+                    if (DDLYEAR == "") {
+                        DDLYEAR = $(this).val();
+                    } else {
+                        DDLYEAR += "," + $(this).val();
+                    }
+                });
+                $.ajax({
+                    type: "POST",
+                    url: '/passengerDetails/SavePaxDetailsIn/',
+                    data: {
+                        data: data,
+
+                        PaxType: PaxType,
+                        TITTLEDETAIL: TITTLEDETAIL,
+                        GENDERDETAIL: GENDERDETAIL,
+                        FIRSTNAME: FIRSTNAME,
+                        LASTNAME: LASTNAME,
+                        DDLDAY: DDLDAY,
+                        DDLMONTH: DDLMONTH,
+                        DDLYEAR: DDLYEAR,
+                        ContactNumber: $("#txtMainContactNumber").val(),
+                        MobileNumber: $("#txtMobileNumber").val(),
+                        Email: $("#txtEmail").val(),
+                        hdnResultId: $("#hdnResultId").val(),
+                    },
+                    async: false,
+                    success: function (result) {
+                        if (result == "Success") {
+                            $("#PaxDetailsForm").submit();
+                            return true;
+                        } else {
+                            $(".loader_parent_div").css("display", "none");
+                            $("body").css("overflow", "auto");
+                            return false;
+                        }
+                    }
+                });
+                //$.post('/passengerDetails/SavePaxDetailsIn/', data, function (result) {
+                //    if (result == "Success") {
+                //        $("#PaxDetailsForm").submit();
+                //        return true;
+                //    }
+                //    else {
+                //        $(".loader_parent_div").css("display", "none");
+                //        $("body").css("overflow", "auto");
+                //        return false;
+                //    }
+                //});
+            }
+            else {
+                $(".loader_parent_div").css("display", "none");
+                $("body").css("overflow", "auto");
+                return false;
+            }
+        }
+        function isCharKey(event) {
+            if ((event.keyCode == 33) || (event.keyCode == 34) || (event.keyCode == 36) || (event.keyCode == 37) || (event.keyCode == 38) || (event.keyCode == 42) || (event.keyCode == 47) || (event.keyCode == 48) || (event.keyCode == 49) || (event.keyCode == 50) || (event.keyCode == 50) || (event.keyCode == 51) || (event.keyCode == 52) || (event.keyCode == 53) || (event.keyCode == 54) || (event.keyCode == 55) || (event.keyCode == 56) || (event.keyCode == 57) || (event.keyCode == 60) || (event.keyCode == 62) || (event.keyCode == 63) || (event.keyCode == 64) || (event.keyCode == 92) || (event.keyCode == 94) || (event.keyCode == 96) || (event.keyCode == 124) || (event.keyCode == 126)) {
+                return false;
+            }
+            else {
+                return true;
+            }
+        }
+        function isNumberKey(evt) {
+            var charCode = (evt.which) ? evt.which : evt.keyCode;
+            if (charCode > 31 && (charCode < 48 || charCode > 57))
+                return false;
+            return true;
+        }
+        function IsEmail(email) {
+            var regex =
+                /^([a-zA-Z0-9_\.\-\+])+\@@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/;
+            if (!regex.test(email)) {
+                return false;
+            }
+            else {
+                return true;
+            }
+        }
+        function ValidateEmail(e) {
+            return /^([\w-\.]+)@@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.)|(([\w-]+\.)+))([a-zA-Z]{2,4}|[0-9]{1,3})(\]?)$/.test(e)
+        }
+
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css">
+    <script>
+        $(document).ready(function () {
+            $("#txtMainContactNumber").change(function () {
+                var number = $("#txtMainContactNumber").val();
+                number = number.replace("+", "");
+                $("#txtMainContactNumber").val("+" + number);
+                if ($("#txtMainContactNumber").val().length == 1) {
+                    $("#txtMainContactNumber").val("+1");
+                }
+            }).change(); // Trigger change event on page load
+
+            $('#txtMainContactNumber').on("cut copy paste", function (e) {
+                e.preventDefault();
+            });
+
+            function isNumberKey(evt) {
+                var charCode = (evt.which) ? evt.which : evt.keyCode;
+                var number = $("#txtMainContactNumber").val();
+                number = number.replace("+", "");
+                $("#txtMainContactNumber").val("+" + number);
+
+                if (charCode > 31 && (charCode < 48 || charCode > 57))
+                    return false;
+
+                return true;
+            }
+
+            var input = document.querySelector("#txtMainContactNumber");
+            window.intlTelInput(input, {
+                // Options for intlTelInput
+            });
+        });
+    </script>
+    <script>
+        $(document).ready(function () {
+            $("#txtMobileNumber").change(function () {
+                var number = $("#txtMobileNumber").val();
+                number = number.replace("+", "");
+                $("#txtMobileNumber").val("+" + number);
+                if ($("#txtMobileNumber").val().length == 1) {
+                    $("#txtMobileNumber").val("+1");
+                }
+            }).change(); // Trigger change event on page load
+
+            $('#txtMobileNumber').on("cut copy paste", function (e) {
+                e.preventDefault();
+            });
+
+            function isNumberKey(evt) {
+                var charCode = (evt.which) ? evt.which : evt.keyCode;
+                var number = $("#txtMobileNumber").val();
+                number = number.replace("+", "");
+                $("#txtMobileNumber").val("+" + number);
+
+                if (charCode > 31 && (charCode < 48 || charCode > 57))
+                    return false;
+
+                return true;
+            }
+
+            var input = document.querySelector("#txtMobileNumber");
+            window.intlTelInput(input, {
+                // Options for intlTelInput
+            });
+        });
+    </script>
+
+    <script src="~/CardValidation/jquery.creditCardValidator.js"></script>
+    <link href="~/Content/passengerDetail.css" rel="stylesheet" />
+    <link href="~/Content/paxWait.css" rel="stylesheet" />
+
+</head>
+<body>
+    <div class="loader_parent_div">
+        <div>
+            <div class="loader"></div>
+            <br />
+            <div id="loader_" class="waiting_loader">Please Wait...</div>
+        </div>
+    </div>
+
+    <div class="sub-header">
+        <div class="container">
+            <section class="" style="display:none;">
+                @*<a id="btnSearchFlight" href="/booking/@Model.hdnResultId">seardcjh</a>*@
+            </section>
+            <nav class="colorlib-nav" role="navigation">
+                <div class="top-menu">
+                    <div class="container">
+                        <div class="row">
+                            <nav class="navbar navbar-default navbar-fixed-top">
+                                <div class="container">
+                                    <div class="navbar-header">
+                                        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+                                            <span class="sr-only">Toggle navigation</span>
+                                            <span class="icon-bar"></span>
+                                            <span class="icon-bar"></span>
+                                            <span class="icon-bar"></span>
+                                        </button>
+                                        <a class="navbar-brand" href="/">
+                                            <img class="logo5mg" src="../images/logo.png" />
+                                        </a>
+                                    </div>
+                                    <div id="navbar" class="collapse navbar-collapse">
+                                        <ul class="nav navbar-nav navbar-right">
+                                            <li class="deislargsearch">
+                                            </li>
+                                            <li class="mobile-sec-edit" onclick="cssmodalfadeup()">
+                                                <div class="whitecolor">
+                                                    <div class="editmenutg">
+                                                        <div class="txtnews"><span runat="server" id="sitesearchdetail"></span></div>
+                                                        <div class="margin-top-fx">
+                                                            <span id="sitesearchdate" runat="server"> </span><span class="clknotfix"><i class="fa fa-user"></i><label id="sitesearchpax" runat="server" class="leftpaddeq"></label></span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="editpenperdiv"><i class="fa fa-solid fa-pen"></i></div>
+                                                </div>
+                                            </li>
+                                            <li class="sectionmobiledvi">
+                                                <div class="colorlib-logo-phone">
+                                                    <a href="tel:@DataModel.WebsiteStaticData.ContactNo1" class="header-content2__call">
+
+                                                        <img class="call_img1" src="~/ffccss/images/icon/call-icon.png" />
+                                                        <div class="header-content2__call__phone-number">
+                                                            <span>@DataModel.WebsiteStaticData.ContactNo1</span>
+                                                            <span class="monumber_text">24 hours a day / 7 days a week</span>
+                                                        </div>
+                                                    </a>
+                                                </div>
+
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <div class="clearfix"></div>
+    <section style="background: #f7f2ed;">
+        <div class="container">
+            <div class="row" style="margin-top: 100px;">
+                <div class="col-md-12 col-sm-12 col-xs-12">
+                    <div class="leftpartpasx">
+                        <div class="row flight_details">
+                            @Html.Raw(Model.fares)
+                        </div>
+                        @*<form id="PaxDetailsForm" action="booking/@Model.hdnResultId" name="PaxDetailsForm" method="post">*@
+                        <form id="PaxDetailsForm" action="payment?&fID=@Model.hdnResultId&Provider=@Model.SearchDetails.Provider&ProdID=@Model.SearchDetails.SearchProd[0].ProdID&inx=@Model.SearchDetails.IndexNo" name="PaxDetailsForm" method="post" style="background: #ffffff;">
+                            <section class="form-section">
+                                <div class="">
+                                    <input type="hidden" name="hdnResultId" id="hdnResultId" value="@Model.hdnResultId" class="hidden" />
+                                    <input type="hidden" name="txtpaxcount" value="@Model.paxcount" class="hidden" />
+                                    <input type="hidden" name="txtadultcount" id="adtcount" value="@Model.adultcount" class="hidden" />
+                                    <input type="hidden" name="txtchildcount" id="chdcount" value="@Model.chindcount" class="hidden" />
+                                    <input type="hidden" name="txtinfantcount" id="infcount" value="@Model.infantcount" class="hidden" />
+                                    <div class="sparatecol">
+                                        <div class="imp-info-box" style="padding: 0px; background: #fff;">
+                                            <div class="payment-container__sub-header" style="height: 40px !important; line-height: 38px;">
+                                                <div class="payment-container__sub-header_title">
+                                                    <p style="font-size: 18px; margin: 0;">Contact Details <span style="font-size: 12px;">(Lead Passenger) </span></p>
+                                                </div>
+                                            </div>
+                                            <div class="row" style="padding: 15px; padding-top: 5px;">
+                                                <div class="row" style="margin: 0px;">
+                                                    <div class="col-sm-6">
+                                                        <div class="form-group" style="padding-bottom: 0px; margin-bottom: 0px;">
+                                                            <label style="padding-top: 15px;" class="mobpdd"><strong class="medium">Email </strong></label>
+                                                            <input type="text" name="txtEmail" ID="txtEmail" placeholder="Enter Email Address" class="form-control2" />
+                                                            <span class="required-fields" id="ReqtxtEmail"></span>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-sm-6">
+                                                        <div class="form-group" style="padding-bottom: 0px; margin-bottom: 0px;">
+                                                            <label style="padding-top: 15px;" class="mobpdd"><strong class="medium">Verify Email Address</strong></label>
+                                                            <input type="text" name="txtVerifyEmail" ID="txtVerifyEmail" placeholder="Enter Email Address" class="form-control2" />
+                                                            <span class="required-fields" id="ReqtxtVerifyEmail"></span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="row" style="margin: 0px;">
+                                                    <div class="col-sm-6">
+                                                        <div class="form-group" style="padding-bottom: 0px; margin-bottom: 0px;">
+                                                            <span style="font-size: 9px; color: #838383;">The confirmation of your flight shall be emailed to you.</span>
+                                                            <br />
+                                                            <label style="padding-top: 15px;" class="mobpdd"><strong class="medium">Main Contact Number</strong></label>
+                                                            <input type="text" name="txtMainContactNumber" ID="txtMainContactNumber" onkeypress="return isNumberKey(event);" placeholder="Enter Contact Number" MaxLength="15" class="form-control2" />
+                                                            <span class="required-fields" id="ReqtxtMainContactNumber"></span>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-sm-6 lineh">
+                                                        <div class="form-group" style="padding-bottom: 0px; margin-bottom: 0px;">
+                                                            <br />
+                                                            <label style="padding-top: 8px;" class="mobpdd  pdbotm"><strong class="medium">Mobile Number</strong></label>
+                                                            <input type="text" ID="txtMobileNumber" name="txtMobileNumber" placeholder="Enter Mobile Number" onkeypress="return isNumberKey(event);" MaxLength="15" class="form-control2" />
+                                                            <span class="required-fields" id="ReqtxtMobileNumber"></span>
+                                                            @*<strong class="medium" style="font-weight: 400; color: #838383; letter-spacing: 0.04em;">*@
+                                                            <p style="padding-top: 3px; line-height: 1.66em !important; text-align: justify; font-size: 8.50px !important;margin-bottom:0px;">We request for a legit mobile number to correspond any changes in itinerary or pass on relevant information on your trip.</p>
+                                                            @*</strong>*@
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="sparatecol">
+                                        <div class="imp-info-box" style="margin-top: 0px; padding: 0px; background: #fff;">
+                                            <div class="payment-container__sub-header">
+                                                <div class="payment-container__sub-header_title">
+                                                    Passenger Names <span style="font-size: 12px;" class="passengername">Please enter all details as shown on the passport </span>
+                                                </div>
+                                            </div>
+
+                                            @foreach (DataModel.Passenger pax in Model.SearchDetails.Passenger)
+                                            {
+
+                                                @Html.Partial("_PaxDetails", pax)
+                                            }
+                                        </div>
+                                    </div>
+                                    <input type="hidden" id="totalAmount" name="totalAmount" value="0" />
+                                    <input type="hidden" value="true" id="txtvalidator" name="txtvalidator" />
+
+                                </div>
+                            </section>
+
+                            <div class="clearfix"></div>
+                            <div class="clearfix" style="margin-bottom: 25px;"></div>
+                        </form>
+
+                    </div>
+                    <input type="hidden" id="hidGUID" />
+                    <input type="hidden" id="hfFareChange" />
+                    <div id="sticky-anchor"></div>
+                    @Html.Raw(Model.PricingSummary)
+
+                    @Html.Raw(Model.PricingDetails)
+
+                    @*<div class="" style="margin-top: 0px; padding: 0px;">
+                            <div class="" style="border-bottom:1px solid lightgray;">
+
+                            </div>
+
+                        </div>*@
+
+                    <div class="sparatecol" style="margin-bottom: 10px;">
+                        <div class="" style="margin-top: 0px; padding: 0px;">
+                            <div class="">
+                                <div">
+                                    <div class="payment-container__decision payment-container__decision_user">
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        @*</div>*@
+    </section>
+
+    <div class="row" style="display: none;">
+        <div class="col-md-12">
+            <div align="center" id="divPirceChange" class="popup-product">
+                <div style="margin: 0px auto; width: 100%; float: left; font-family: Arial Sans-Serif Verdana;">
+                    <table width="100%" align="center" bgcolor="#ffffff">
+                        <tr>
+                            <td style="vertical-align: middle; background-color: #3B7CB2; height: 35px; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: bold;">
+                                <table width="300px" cellpadding="0" cellspacing="0">
+                                    <tr>
+                                        <td style="padding-left: 10px; width: 219px;">
+                                            Price has been changed
+                                        </td>
+                                        <td style="padding-right: 10px; width: 175px;"></td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right" style="padding: 10px 10px 10px 10px; line-height: 20px; font-family: Arial, Helvetica, sans-serif; font-size: 12px;">
+                                <table width="300px" cellpadding="0" cellspacing="0">
+                                    <tr>
+                                        <td>
+                                            <b>New Price</b>
+                                        </td>
+                                        <td>
+                                            <b>Old Price</b>
+                                        </td>
+                                        <td>
+                                            <b>Difference </b>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label ID="lblNewPrice"></label>
+                                        </td>
+                                        <td>
+                                            <label ID="lblOldPrice"></label>
+                                        </td>
+                                        <td>
+                                            <label ID="lblDeiffrence" ForeColor="#ff0000"></label>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td></td>
+                                        <td colspan="2" align="right">
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container" style="padding-bottom:30px;">
+        <div class="" style="background-color: #fff; display:flex;">
+            <div class="col-md-12">
+                <div class="checkncontinue col-md-9 col-sm-9 col-xs-12">
+                    <div class="payment-container__terms">
+                        <div class="media">
+                            <div class="media-left">
+                                <input type="checkbox" id="cbTermnCondition" CssClass="mr-10" checked />
+                            </div>
+                            <div class="media-body">
+                                <p style="font-weight: 300;margin:0px;">By checking this box you agree that you have read and accepted the <a href="/terms" class="checking_links">Terms &amp; Conditions</a> and <a href="/privacy" class="checking_links">Privacy &amp; Policy</a>. You also acknowledge that this will serve as your electronic signature.</p>
+                                <span class="required-fields" id="ReqcbTermnCondition"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div style="background-color: #fff; float: left; padding: 15px 15px 20px;" class="col-md-3 col-sm-3 col-xs-12">
+                    <div class="payment-container__decision payment-container__decision_user">
+                        <div class="payment-container__decision-button">
+                            <div class="payment-container__decision-button-text" style="">
+                                <button ID="btnSubmit_Click" Class="btn btn-success modify mb-10" onclick="return validatePaxDetails();" type="button" name="submitForm"> Continue to Book<i class="fa fa-arrow-right ml-10" aria-hidden="true"></i></button>
+                                @*<button ID="" Class="btn btn-success modify mb-10" type="button" name="submitForm"> Continue to Book <i class="fa fa-arrow-right ml-10" aria-hidden="true"></i></button>*@
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+    </div>
+
+    <style>
+        #myModal {
+            top: 40px;
+            overflow: auto;
+        }
+
+        .modal-dialog {
+            margin-top: 220px !important;
+        }
+
+        .modal-body {
+            padding-top: 8px !important;
+            padding: 8px;
+        }
+    </style>
+    <div class="modal fade" id="myModal" role="dialog" style="z-index: 9999999;">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <button type="button" id="close_model" class="close" data-dismiss="modal">&times;</button>
+                <div class="modal-body">
+                    <div class="flight-list-v2 ">
+                        <div class="modal-body modal-body-itinerary col-md-12">
+                            <div class="panel no_padding">
+                                @Html.Raw(Model.fares)
+                            </div>
+                        </div>
+                        <div class="clearfix"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <style type="text/css">
+        .popup-product {
+            position: fixed;
+            left: 40% !important;
+            background-color: #01015e;
+            z-index: 100001;
+            -webkit-box-shadow: 1px 0px 5px 0px rgba(0,0,0,0.75);
+            -moz-box-shadow: 1px 0px 5px 0px rgba(0,0,0,0.75);
+            box-shadow: 1px 0px 5px 0px rgba(0,0,0,0.75);
+        }
+
+        .Space label {
+            margin-left: 10px;
+        }
+
+
+        .searchpopinner {
+            width: 100%;
+            max-width: 100%;
+            height: 100% !important;
+            background: #87ceeb;
+            background-size: cover;
+            padding: 37% 0px 0px 0px;
+            margin: 0 auto;
+            margin-top: 0px;
+            text-align: center;
+            top: 0px !important;
+            left: 0px !important;
+        }
+
+        .payment-msg {
+            border: #CCC solid 1px;
+            padding: 15px;
+        }
+
+        .rotate-image {
+            width: 150px;
+            height: 150px;
+            margin: 0px 0 0 0px;
+            -webkit-animation: spin 4s linear infinite;
+            -moz-animation: spin 4s linear infinite;
+            animation: spin 4s linear infinite;
+        }
+
+        .btfooter {
+            background: #1c3b51 !important;
+        }
+    </style>
+
+
+    <script type="text/javascript">
+
+        function popup(divProgressBar, width, height) {
+            try {
+                var height1 = $(window).height();
+                var width1 = $(window).width();
+                $('#' + divProgressBar).height(height + "100%");
+                $('#' + divProgressBar).width(width + "100%");
+                $('#' + divProgressBar).css({ top: ((height1 - ((height1 * parseInt(height)) / 100)) / 2).toFixed(0) + "px", left: ((width1 - ((width1 * parseInt(width)) / 100)) / 2).toFixed(0) + "px" });
+
+                $('#fadebackground').height(height1 + "px");
+                $('#fadebackground').width(width1 + "px");
+                $('#fadebackground').toggle();
+                $('#' + divProgressBar).toggle();
+                return false;
+            }
+            catch (e) { return false; }
+        }
+
+
+        //function isNumberKey(evt) {
+        //    var charCode = (evt.which) ? evt.which : event.keyCode;
+        //    if (charCode > 31 && (charCode < 48 || charCode > 57)) {
+        //        alert("only numeric value 0 to 9 allowed");
+        //        return false;
+        //    }
+        //    return true;
+        //}
+
+        function calculateCC() {
+            var ffare, ifare, tfare, csur, ttfare;
+            ffare = parseFloat($('#MainContent_divAmt').text());
+            if (!isNaN(parseFloat($('#MainContent_divAmt').text()))) {
+                tfare = ffare;
+
+                if (($('#MainContent_ddlPaymentOption option:selected').val() == 'Debit')) {
+                    csur = '0.00';
+
+                }
+                else {
+
+                    csur = parseFloat(tfare) * 0.02;
+
+                    csur = Math.round(csur * Math.pow(10, 2)) / Math.pow(10, 2);
+                    if (csur > 57.00) csur = 57.00
+
+                }
+
+                ttfare = parseFloat(tfare) + parseFloat(csur);
+
+                ttfare = Math.round(ttfare * Math.pow(10, 2)) / Math.pow(10, 2);
+                $('#MainContent_divSurC').text(csur);
+                $('#MainContent_divtotal').text(ttfare);
+
+            } else {
+                alert('unable to calculate the surcharge!');
+            }
+        }
+
+
+    </script>
+    <script>
+        //$(document).ready(function () {
+        //    console.log("ready!");
+        //});
+        $(document).ready(function () {
+            $("#flights_datails").click(function () {
+                $("#myModal").slideDown(500);
+            });
+            $("#close_model").click(function () {
+                $("#myModal").fadeOut(300);
+            });
+        });
+    </script>
+
+
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/6668b2589a809f19fb3c8c5f/1i04fhaur';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->
+    <!-- Begin Inspectlet Asynchronous Code -->
+    <script type="text/javascript">
+        window._mfq = window._mfq || [];
+        (function () {
+            var mf = document.createElement("script");
+            mf.type = "text/javascript"; mf.defer = true;
+            mf.src = "//cdn.mouseflow.com/projects/03e08e8c-9970-4474-92ab-9fd7b1c8b02b.js";
+            document.getElementsByTagName("head")[0].appendChild(mf);
+        })();
+    </script>
+    <!-- End Inspectlet Asynchronous Code -->
+    <div class="btfooter">  <div class="copyright">&copy; Copyright @DateTime.Now.Year Findflightcost.com. All Rights Reserved.</div></div>
+</body>
+</html>

@@ -1,0 +1,505 @@
+﻿ 
+    <meta name="viewport" content="width=device-width" />
+    <title>enquiry_now</title>
+
+    <link href="~/Content/contact.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="~/ffccss/css/style.css" rel="stylesheet" />
+    <link href="~/Content/Site.css" rel="stylesheet" />
+    <style>
+        #fh5co-services, #fh5co-about, #fh5co-contact {
+            padding: 0px !important;
+        }
+
+        .top-header-text {
+            border-bottom: 2px solid #24d2f5;
+        }
+
+        .navbar-brand img {
+            width: 136px;
+            margin-left: 0px;
+        }
+
+        .subscribe > p {
+            font-size: 13px !important;
+        }
+
+        .dropdown-menu {
+            text-align: -webkit-center;
+            background: #fff;
+        }
+
+        .dl {
+            color: black !important;
+        }
+         
+        .fa-greater-than {
+            margin-right: 5px;
+            color: #ffffffba;
+            font-size: 12px;
+        }
+
+        #footer {
+            padding: 10px 0 0px;
+        }
+
+            #footer .fh5co-footer-link h3 {
+                margin-bottom: 22px;
+            }
+
+        .formHolder {
+            background-image: url(../images/enquiry_now.jpg);
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            padding: 70px 50px;
+            width: 100%;
+            text-align: center;
+            min-height: 745px;
+            background-attachment: scroll;
+            background-size: cover;
+            justify-content: center;
+            display: flex;
+            align-items: center;
+        }
+
+        ul {
+            margin-bottom: 0px;
+        }
+
+        .row-bottom-padded-md {
+            padding-bottom: 0px;
+        }
+
+        #form-page-enquiry {
+            margin: auto;
+            margin-top: 50px;
+        }
+
+        @@media screen and (max-width:768px) and (min-width:200px) {
+            #form-page-enquiry {
+                margin-top: 0px;
+            }
+            #form-page-enquiry {
+                margin-top: 50px !important;
+            }
+            .formHolder {
+                height: 900px!important;
+                padding: 15px 20px 20px 20px;
+            }
+        }
+
+        @@media screen and (max-width:767px) and (min-width:575px) {
+
+            #form-page-enquiry {
+                margin-top: 0px;
+            }
+
+            .classmgfltat {
+                margin: 0px 0% !important;
+            }
+
+           /* .formHolder {
+                height: 1000px;
+                padding: 15px 20px 20px 20px;
+            }*/
+            .navbar-nav {
+                margin: 15px 0px !important;
+                width: 100%;
+            }
+        }
+
+        @@media screen and (max-width:574px) and (min-width:400px) {
+            .col-lg-1, .col-lg-10, .col-lg-11, .col-lg-12, .col-lg-2, .col-lg-3, .col-lg-4, .col-lg-5, .col-lg-6, .col-lg-7, .col-lg-8, .col-lg-9, .col-md-1, .col-md-10, .col-md-11, .col-md-12, .col-md-2, .col-md-3, .col-md-4, .col-md-5, .col-md-6, .col-md-7, .col-md-8, .col-md-9, .col-sm-1, .col-sm-10, .col-sm-11, .col-sm-12, .col-sm-2, .col-sm-3, .col-sm-4, .col-sm-5, .col-sm-6, .col-sm-7, .col-sm-8, .col-sm-9, .col-xs-1, .col-xs-10, .col-xs-11, .col-xs-12, .col-xs-2, .col-xs-3, .col-xs-4, .col-xs-5, .col-xs-6, .col-xs-7, .col-xs-8, .col-xs-9 {
+                float: none;
+            } 
+            .classmgfltat {
+                margin: 0px 0% !important;
+            }
+           /* .formHolder {
+                height: 1000px;
+                padding: 15px 20px 20px 20px;
+            }*/
+            #form-page-enquiry {
+                margin-top: 0px;
+            }
+            .btnsubmitfrm {
+                margin-top: 10px;
+                width: 100%;
+            }
+            .navbar-nav {
+                margin: 15px 0px !important;
+                width: 100%;
+            }
+        }
+
+        @@media screen and (max-width:399px) and (min-width:280px) {
+            
+            .classmgfltat {
+                margin: 0px 0% !important;
+            }
+           /* .formHolder {
+                height: 940px;
+                padding: 15px 20px 20px 20px;
+            }*/
+                .formHolder .enqurfrm {
+                    padding: 20px 0px!important;
+                }
+                #form-page-enquiry {
+                    margin-top: 0px;
+                }
+            .navbar-nav {
+                margin: 15px 0px !important;
+                width: 100%;
+            }
+        }
+
+        @@media screen and (max-width:399px) and (min-width:160px) {
+
+            .formHolder {
+                padding: 0px;
+            }
+
+            .btn.btn-primary {
+                width: 100%;
+            }
+        } 
+
+        .formHolder .enqurfrm {
+            background: rgba(255, 255, 255, 0.8);
+            width: 100%;
+        }
+
+        .formHolder .enqurfrm {
+            padding: 20px 20px 20px 20px;
+            overflow: hidden;
+            margin: 0px auto 0px auto;
+            list-style: none;
+            border-radius: 20px;
+            margin-bottom: 30px;
+        }
+
+        .formHolder .enqurfrm {
+            margin-left: 0;
+        }
+
+            .formHolder .enqurfrm label {
+                font-size: 12px;
+                color: rgb(24, 24, 24);
+                text-align: left;
+                display: block;
+                margin: 0px;
+                line-height: normal;
+                margin-bottom: 2px;
+                width: 100%;
+                margin-top: 8px;
+            }
+
+            .formHolder .enqurfrm select, .formHolder .enqurfrm textarea, .formHolder .enqurfrm input[type="email"], .formHolder .enqurfrm input[type="text"] {
+                background: rgba(255, 255, 255, 0.4);
+                border: solid 1px #919191;
+                width: 100%;
+                font-size: 14px;
+                padding: 10px; 
+            }
+
+        textarea {
+            font-size: 14px !important;
+            padding: 10px !important;
+        }
+
+        .formHolder .enqurfrm .error {
+            color: azure;
+            font-size: 10px;
+            float: left;
+            padding-top: 5px;
+            position: static;
+            background-color: #fff;
+            padding: 5px 0px 0 0px;
+            color: #610101;
+            text-transform: capitalize;
+        }
+         
+        .formBox {
+            float: left;
+            width: 100%;
+        }
+
+        .formHolder #btnSubmit {
+            background: #d6461c;
+            border: 1px solid #d6461c;
+            color: #fff;
+            font-size: 17px;
+            border-radius: 30px;
+            cursor: pointer;
+            padding: 7px 30px!important;
+            margin-top:20px;
+        }
+
+        ::-webkit-input-placeholder { /* WebKit, Blink, Edge */
+            color: #707781;
+        }
+
+        textarea::placeholder {
+            color: #707781;
+        }
+         
+        .col-lg-1, .col-lg-10, .col-lg-11, .col-lg-12, .col-lg-2, .col-lg-3, .col-lg-4, .col-lg-5, .col-lg-6, .col-lg-7, .col-lg-8, .col-lg-9, .col-md-1, .col-md-10, .col-md-11, .col-md-12, .col-md-2, .col-md-3, .col-md-4, .col-md-5, .col-md-6, .col-md-7, .col-md-8, .col-md-9, .col-sm-1, .col-sm-10, .col-sm-11, .col-sm-12, .col-sm-2, .col-sm-3, .col-sm-4, .col-sm-5, .col-sm-6, .col-sm-7, .col-sm-8, .col-sm-9, .col-xs-1, .col-xs-10, .col-xs-11, .col-xs-12, .col-xs-2, .col-xs-3, .col-xs-4, .col-xs-5, .col-xs-6, .col-xs-7, .col-xs-8, .col-xs-9 {
+            position: relative;
+            float: left;
+            min-height: 1px;
+            padding-right: 15px;
+            padding-left: 15px;
+        }
+
+        @@media screen and (max-width:1500px) and (min-width:768px) {
+
+            .classmgfltat {
+                margin: auto !important;
+                float: none !important;
+            }
+        }
+
+        @@media screen and (max-width:991px) and (min-width:150px) {
+
+            .mean-container .mean-nav {
+                margin-top: 0px !important;
+            }
+        } 
+        .btn.btn-primary {
+            background: #24d2f5 !important;
+            color: #fff !important;
+            border: none !important;
+            border: 2px solid transparent !important;
+            /* height: 40px; */
+            padding: 8px !important;
+        }
+
+        .navbar-nav {
+            float: right !important;
+            margin: 0;
+        }
+
+        .navbar-nav {
+            margin: 0px 0px;
+        }
+        .navbar-brand img{
+            margin-top:0px!important;
+        }
+
+    </style>
+    <link href="~/Content/bootstrap.css" rel="stylesheet" /> 
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+ 
+    <div class="loader_parent_div">
+        <div>
+            <div class="loader"></div>
+            @*<br />
+            <div id="loader_" class="waiting_loader">Please Wait...</div>*@
+        </div>
+    </div>
+    <div id="fh5co-wrapper">
+        <div id="fh5co-page">
+            <div id="fh5co-contact" class="fh5co-section-gray">
+                <div class="formHolder">
+                    <div class="col-lg-7 col-md-7 col-sm-12 col-xs-12 classmgfltat" style="">
+                        <div class="enqurfrm" id="form-page-enquiry">
+                            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 ">
+                                <label class="txtFirstName">Full Name*</label>
+                                <input id="txtFirstName" runat="server" maxlength="50" name="FirstName" placeholder="Enter Full Name*" onkeypress="return isCharKey(event);" required="" type="text" value="">@*onkeypress="return isCharKey(event)"*@
+                                <span id="error-name" class="error"></span>
+                            </div>
+                            <div class="col-lg-6 col-md-12 col-sm-12 col-xs-12">
+                                <label>Email ID*</label>
+                                <input id="txtEmail" runat="server" maxlength="50" name="EMail" placeholder="Enter Email Address*" onkeypress="IsEmail(event);" required="" type="email" value="">
+                                <span id="error-email" class="error"></span>
+                            </div>
+                            <div class="col-lg-6 col-md-12 col-sm-12 col-xs-12">
+                                <label>Phone Number*</label>
+                                <input id="txtMobile" runat="server" maxlength="12" name="Phone" onpaste="return false" placeholder="Enter Phone Number*" onkeypress="return isNumberKey(event);" required="" type="text" value="">@*onkeypress="return event.charCode &gt;= 48 &amp;&amp; event.charCode &lt;= 57"*@
+                                <span id="error-phone" class="error"></span>
+                            </div>
+                            <div class="col-lg-6 col-md-12 col-sm-12 col-xs-12">
+                                <label>Departure City*</label>
+                                <input id="txtDepartureCity" runat="server" maxlength="100" name="DepartureCity" onkeypress="return isCharKey(event);" placeholder="Enter Departure City*" required="" type="text" value="">
+                                <span id="error-DepartureCity" class="error"></span>
+                            </div>
+                            <div class="col-lg-6 col-md-12 col-sm-12 col-xs-12">
+                                <label>Where do you want to go?*</label>
+                                <input id="txtDestination" runat="server" maxlength="100" name="Destination" onkeypress="return isCharKey(event);" placeholder="Where do you want to go?*" required="" type="text" value="">
+                                <span id="error-Destination" class="error"></span>
+                            </div>
+
+                            <div class="col-lg-6 col-md-12 col-sm-12 col-xs-12">
+                                <label class="traveldatelabel">Travel Date*</label>
+                                <input type="text" id="datepicker" autocomplete="off" placeholder="Travel Date?*" required="">
+                                <span id="error-TravelDates" class="error"></span>
+                            </div>
+                            <div class="col-lg-6 col-md-12 col-sm-12 col-xs-12">
+                                <label>Number of Travellers*</label>
+                                <input id="txtNoOfPeople" runat="server" maxlength="2" name="NoOfPeople" onpaste="return false" placeholder="Number of Travellers*" onkeypress="return isNumberKey(event);" required="" type="text" value=""> @*onkeypress="return event.charCode &gt;= 48 &amp;&amp; event.charCode &lt;= 57"*@
+                                <span id="error-NoOfPeople" class="error"></span>
+                            </div>
+
+                            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                                <label>Any special notes or requests?</label>
+                                <textarea id="txtAdditionalDetails" runat="server" class="form-control" cols="20" maxlength="250" name="AdditionalDetails" placeholder="Eg. Special occasion, must-do's or add-ons" required="" rows="2"></textarea>
+                                <span id="error-AdditionalDetails" class="error"></span>
+                                <!--<b>Special events (birthday, anniversary), Specific Interests (hiking, spa), Room preference (villa, beach side)</b>-->
+                            </div>
+                            @*<div class="col-md-8 col-xs-12">
+                                <script src='https://www.google.com/recaptcha/api.js'></script>
+                                <div class="g-recaptcha" data-type="image" data-sitekey="6Le88-QpAAAAAG8aqCsgC6ihmzN00Fpp0Z5zN6bZ" aria-required="true"></div>
+                                <div id="ReCaptchContainer" aria-required="true"></div>
+                                <div class="clearfix log-other" aria-required="true"></div>
+                                <label ID="lblerrror" CssClass="text-danger"></label>
+                            </div>*@
+                            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                                <button type="button" class="btn btn-primary btnsubmitfrm" id="btnSubmit" onclick="SendForm();">SUBMIT</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+        jQuery(function ($) {
+            $("#datepicker").datepicker();
+        });
+
+        function isCharKey(event) { 
+            if ((event.keyCode == 33) || (event.keyCode == 34) || (event.keyCode == 36) || (event.keyCode == 37) || (event.keyCode == 38) || (event.keyCode == 42) || (event.keyCode == 47) || (event.keyCode == 48) || (event.keyCode == 49) || (event.keyCode == 50) || (event.keyCode == 50) || (event.keyCode == 51) || (event.keyCode == 52) || (event.keyCode == 53) || (event.keyCode == 54) || (event.keyCode == 55) || (event.keyCode == 56) || (event.keyCode == 57) || (event.keyCode == 60) || (event.keyCode == 62) || (event.keyCode == 63) || (event.keyCode == 64) || (event.keyCode == 92) || (event.keyCode == 94) || (event.keyCode == 96) || (event.keyCode == 124) || (event.keyCode == 126)) {
+                return false;
+            }
+            else {
+                return true;
+            }
+        }
+
+        function isNumberKey(evt) { 
+            var charCode = (evt.which) ? evt.which : evt.keyCode;
+            if (charCode > 31 && (charCode < 48 || charCode > 57))
+                return false;
+            return true;
+        }
+
+        function IsEmail(email) {  
+            var email = $("#txtEmail").val();
+            var regex =
+                /^([a-zA-Z0-9_\.\-\+])+\@@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/;
+            if (!regex.test(email)) {
+                return false;
+            }
+            else {
+                return true;
+            } 
+        } 
+
+        function ValidateEmail(e) { 
+            return /^([\w-\.]+)@@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.)|(([\w-]+\.)+))([a-zA-Z]{2,4}|[0-9]{1,3})(\]?)$/.test(e)
+        } 
+
+        function SendForm() {  
+            if ($("#txtFirstName").val() == "") {
+                alert("Please Enter The Full Name!!");
+                $("#txtFirstName").focus();
+                return false;
+            }
+            if ($("#txtEmail").val() == "") {
+                alert("Please Enter The Your Email!!");
+                $("#txtEmail").focus();
+                return false;
+            }
+            if (IsEmail() == false) {
+                alert("Please Enter the valid Email!!")
+                $("#txtEmail").focus();
+                return false;
+            }
+            if ($("#txtMobile").val() == "") {
+                alert("Please Enter The Mobile Number!!");
+                $("#txtMobile").focus();
+                return false;
+            }
+            if ($("#txtDepartureCity").val() == "") {
+                alert("Please Enter Your Departure City!!");
+                $("#txtDepartureCity").focus();
+                return false;
+            }
+
+            if ($("#txtDestination").val() == "") {
+                alert("Please Enter Your Destination City!!");
+                $("#txtDestination").focus();
+                return false;
+            }
+            if ($("#datepicker").val() == "") {
+                alert("Please Select Your Travel Date!!");
+                $("#datepicker").focus();
+                return false;
+            }
+            if ($("#txtNoOfPeople").val() == "") {
+                alert("Please Enter Number of Traveler!!");
+                $("#txtNoOfPeople").focus();
+                return false;
+            }
+            if ($("#txtAdditionalDetails").val() == "") {
+                alert("Please Enter Your Request or Special Note!!");
+                $("#txtAdditionalDetails").focus();
+                return false;
+            }
+
+            $(".loader_parent_div").css("display", "flex");
+            $("body", "html").scrollTop(0);
+            $("body").css("overflow", "hidden");
+
+            var data = {};
+            data.FName = $("#txtFirstName").val();
+            data.Email = $("#txtEmail").val();
+            data.Mobile = $("#txtMobile").val();
+            data.DepartureCity = $("#txtDepartureCity").val();
+            data.DestinationCity = $("#txtDestination").val();
+            data.travelDate = $("#datepicker").val();
+            data.traveler = $("#txtNoOfPeople").val();
+            data.subject = $("#txtAdditionalDetails").val();
+
+            $.ajax({
+                url: "Home/EnquiryMail",
+                type: "POST",
+                dataType: "json",
+                data: JSON.stringify(data),
+                contentType: "application/json; charset=utf-8;",
+                success: function (data) {
+                    $(".loader_parent_div").css("display", "none");
+
+                    Swal.fire({
+                        title: "Success!",
+                        html: "  <h5 style='margin: 10px 0px;font-size:17px;'>Thank you for reaching out to us.</h5> <h5 style='margin-top: 6px;'>Our team will review your inquiry and respond as soon as possible.</h5>",
+                        icon: "success"
+                    }),
+                        $("#txtFirstName").val("");
+                    $("#txtEmail").val("");
+                    $("#txtMobile").val("");
+                    $("#txtDepartureCity").val("");
+                    $("#txtDestination").val("");
+                    $("#datepicker").val("");
+                    $("#txtNoOfPeople").val("");
+                    $("#txtAdditionalDetails").val("");
+                     $("body").css("overflow", "auto");
+                },
+                error: function (response) {
+                    $(".loader_parent_div").css("display", "none");
+                    $("body").css("overflow", "auto");
+                    Swal.fire({
+                        icon: "error",
+                        title: "Oops...",
+                        text: "Something went wrong!",
+                    });
+                }
+            });
+        }
+    </script> 
+
+

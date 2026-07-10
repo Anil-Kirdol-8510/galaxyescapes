@@ -1,0 +1,236 @@
+﻿
+
+body.modal-open {
+    padding-right: 0px !important;
+    overflow-y: auto;
+    position: static;
+}
+
+
+.title_dv {
+    width: 9%;
+    float: left;
+    height: auto;
+}
+
+@media screen and (max-width: 1201px) {
+    .title_dv {
+        width: 100%;
+        float: left;
+        height: auto;
+    }
+}
+
+.margin_left_dv {
+    margin-left: 15px;
+}
+
+
+@media screen and (max-width: 1201px) {
+
+    .margin_left_dv {
+        margin-left: 0px;
+    }
+}
+
+
+.firstname_dv {
+    width: 22%;
+    float: left;
+    height: auto;
+    margin-left: 15px;
+}
+
+
+@media screen and (max-width: 1201px) {
+
+    .firstname_dv {
+        width: 100%;
+        float: left;
+        height: auto;
+        margin-left: 0px;
+    }
+}
+
+.dob_dv {
+    width: 30%;
+    float: left;
+    height: auto;
+    margin-left: 15px;
+}
+
+@media screen and (max-width: 1201px) {
+
+    .dob_dv {
+        width: 100%;
+        float: left;
+        height: auto;
+        margin-left: 0px;
+    }
+}
+
+.main_container_dv {
+    width: 100%;
+    height: auto;
+    background-color: #fff !important;
+    float: left;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed #ccc;
+}
+
+.blank_space {
+    width: 10%;
+    height: 1px;
+    float: left;
+    color: #fff;
+}
+
+.take_off_30_dv_main {
+    width: 30%;
+    height: auto;
+    float: left;
+}
+
+.takeoff_inner01 {
+    width: 100%;
+    height: auto;
+    float: left;
+    color: #01b7f2;
+    text-transform: uppercase;
+    font-size: .6333em;
+    line-height: 1.5em;
+    font-weight: bold;
+}
+
+.takeoff_dep_txt {
+    width: 100%;
+    height: auto;
+    float: left;
+    color: #3f3f3f;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1.5em;
+}
+
+.takeoff_dep_time {
+    width: 100%;
+    height: auto;
+    float: left;
+    color: #3f3f3f;
+    text-transform: uppercase;
+    font-size: 12px;
+    line-height: 1.5em;
+}
+
+.takeoff_depdate {
+    width: 100%;
+    height: auto;
+    float: left;
+    color: #3f3f3f;
+    text-transform: uppercase;
+    font-size: 11px;
+    line-height: 1.5em;
+}
+
+.layover_dv {
+    width: 20%;
+    height: auto;
+    float: left;
+    text-align: center;
+    font-size: 10px;
+}
+
+.landing_dv_main {
+    width: 40%;
+    height: auto;
+    float: left;
+}
+
+.landing_dv01 {
+    width: 100%;
+    height: auto;
+    float: left;
+    color: #01b7f2;
+    text-transform: uppercase;
+    font-size: .6333em;
+    line-height: 1.5em;
+    font-weight: bold;
+}
+
+.landing_dest {
+    width: 100%;
+    height: auto;
+    float: left;
+    color: #3f3f3f;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1.5em;
+}
+
+.landing_time {
+    width: 100%;
+    height: auto;
+    float: left;
+    color: #3f3f3f;
+    text-transform: uppercase;
+    font-size: 12px;
+    line-height: 1.5em;
+}
+
+.landing_date {
+    width: 100%;
+    height: auto;
+    float: left;
+    color: #3f3f3f;
+    text-transform: uppercase;
+    font-size: 11px;
+    line-height: 1.5em;
+}
+
+                             
+.popup-product {
+    position: fixed;
+    left: 40% !important;
+    background-color: #7dbd69;
+    z-index: 100001;
+    -webkit-box-shadow: 1px 0px 5px 0px rgba(0,0,0,0.75);
+    -moz-box-shadow: 1px 0px 5px 0px rgba(0,0,0,0.75);
+    box-shadow: 1px 0px 5px 0px rgba(0,0,0,0.75);
+}
+
+.Space label {
+    margin-left: 10px;
+}
+
+
+.searchpopinner {
+    width: 100%;
+    max-width: 100%;
+    height: 100% !important;
+    background: #000 url(../images/5fd2101aac033.jpg);
+    background-size: cover;
+    padding: 20% 0px;
+    margin: 0 auto;
+    margin-top: 0px;
+    text-align: center;
+    top: 0px !important;
+    left: 0px !important;
+}
+
+.payment-msg {
+    border: #CCC solid 1px;
+    padding: 15px;
+}
+
+.rotate-image {
+    width: 150px;
+    height: 150px;
+    margin: 0px 0 0 0px;
+    -webkit-animation: spin 4s linear infinite;
+    -moz-animation: spin 4s linear infinite;
+    animation: spin 4s linear infinite;
+}
+                   

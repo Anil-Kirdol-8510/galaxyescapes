@@ -1,0 +1,10 @@
+.aboutbox p{
+    font-size: 0.939rem;
+    color: #333;
+    line-height: 1.8rem;
+    margin: 2rem 0;
+}
+
+.aboutbox{
+    margin-top: 2rem;
+}

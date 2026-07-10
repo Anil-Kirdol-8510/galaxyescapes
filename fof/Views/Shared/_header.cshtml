@@ -1,0 +1,122 @@
+﻿<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="">
+<meta name="keywords" content="">
+<title>Galaxy Escapes</title>
+<link rel="icon" type="image/x-icon" href="~/assets/img/logo/favicon.png">
+<link rel="stylesheet" href="~/assets/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="~/assets/css/all-fontawesome.min.css">
+<link rel="stylesheet" href="~/assets/css/magnific-popup.min.css">
+<link rel="stylesheet" href="~/assets/css/owl.carousel.min.css">
+<link rel="stylesheet" href="~/assets/css/nice-select.min.css">
+<link rel="stylesheet" href="~/assets/css/jquery-ui.min.css">
+
+<link rel="stylesheet" href="~/assets/css/style.css">
+
+<header class="header">
+    <div class="main-navigation">
+        <nav class="navbar navbar-expand-lg">
+            <div class="header-top">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-md-5">
+                            <div class="header-top-left">
+                            </div>
+                        </div>
+                        <div class="col-md-7">
+                            <div class="header-top-right">
+                                <div class="top-contact-info">
+                                    <ul>
+                                        <li><a href="mailto:info@example.com" class="emaild"><i class="fa-solid fa-envelope"></i>info@example.com</a></li>
+                                        <li><a href="tel:+21234567897"><i class="far fa-fa fa-phone-square"></i>020 8044 4464</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <a class="navbar-brand" href="/">
+                    <img src="~/assets/img/logo/Galaxy Escapes.png" class="logo-display" alt="logo">
+                    <img src="~/assets/img/logo/Galaxy Escapes.png" class="logo-scrolled" alt="logo">
+                </a>
+
+                <button type="button" class="res-button" id="res-btn" onclick="openFunction();"><i class="far fa-bars"></i></button>
+                <div class="res-menu" id="res-menu">
+                    <div class="top-menu">
+                        <div class="home"><a href="#" title="Cheap flights with Galaxy Fly"><i class="far fa-home"></i>Home</a></div>
+                        <div class="closes" onclick="closeFunction();">Close</div>
+                    </div>
+                    <ul class="res-nav">
+                        <li><a href="~/about">About us</a></li>
+                        <li class="has-dropdown">
+                            <a href="javascript:void(0);" class="flight-toggle">
+                                Flight <i class="fa fa-chevron-down"></i>
+                            </a>
+
+                            <ul class="sub-menu">
+                                <li><a href="#">Domestic Flight</a></li>
+                                <li><a href="#">International Flight</a></li>
+                                <li><a href="#">Business Class</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">Hotel</a></li>
+                        <li><a href="#">Tour</a></li>
+                        <li><a href="~/contact">Contact Us</a></li>
+                    </ul>
+                    <ul class="res-icon-section">
+                        <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+                        <li><a href="#"><i class="fa fa-phone"></i></a></li>
+                        <li><a href="#"><i class="fa fa-envelope"></i></a></li>
+                    </ul>
+                </div>
+
+                <div class="collapse navbar-collapse" id="main_nav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link" href="#" data-bs-toggle="dropdown">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Flight</a>
+                            <ul class="dropdown-menu fade-down">
+                                <li><a class="dropdown-item" href="#">Flight List</a></li>
+                                <li><a class="dropdown-item" href="#">Flight List</a></li>
+                                <li><a class="dropdown-item" href="#">Flight List</a></li>
+                        </li>
+                        <li><a class="dropdown-item" href="#">Flight List</a></li>
+                        <li><a class="dropdown-item" href="#">Flight List</a></li>
+                        <li><a class="dropdown-item" href="#">Flight List</a></li>
+                        <li><a class="dropdown-item" href="#">Flight List</a></li>
+                    </ul>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="/hotel-list" data-bs-toggle="dropdown">Hotel</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="#" data-bs-toggle="dropdown">Cruise</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="#" data-bs-toggle="dropdown">Tour</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+                    <button id="myBtn" class="modpop">Open Modal</button>
+                    <div id="myModal" class="modal">
+                        <div class="modal-content">
+                            <span class="close">&times;</span>
+                            <p><i class="far fa-phone"></i> +1 (786) 3294400</p>
+                            <p><i class="far fa-home-blank"></i> 30 N Gould St Ste R Sheridan, WY 82801</p>
+                            <p><i class="far fa-envelope"></i> Support@galaxyescapes.com</p>
+                        </div>
+                    </div>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+</header>
+

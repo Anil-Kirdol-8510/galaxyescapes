@@ -1,0 +1,956 @@
+﻿@model fof.Models.subscribe_mail
+<main class="main">
+    <div class="hero-slider-2 owl-carousel owl-theme">
+        <div class="hero-single" style="background: url(assets/img/headtop/citi-23.jpg);">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-12 mx-auto">
+                        <div class="hero-content text-center">
+                            <div class="hero-content-wrapper">
+                                <h1 class="hero-title">Explore The World Together</h1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-single" style="background: url(assets/img/headtop/bridge-new-york-usa.jpg);">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-12 mx-auto">
+                        <div class="hero-content text-center">
+                            <div class="hero-content-wrapper">
+                                <h1 class="hero-title">Explore The World Together</h1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-single" style="background: url(assets/img/headtop/new-york-cityscape.jpg);">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-12 mx-auto">
+                        <div class="hero-content text-center">
+                            <div class="hero-content-wrapper">
+                                <h1 class="hero-title">Explore The World Together</h1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-single" style="background: url(assets/img/headtop/statue-liberty-new-york-city.jpg);">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-12 mx-auto">
+                        <div class="hero-content text-center">
+                            <div class="hero-content-wrapper">
+                                <h1 class="hero-title">Explore The World Together</h1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="search-area">
+        <div class="container">
+            <div class="search-wrapper">
+                <!-- search header -->
+                <div class="search-header">
+                    <div class="search-nav">
+                        <ul class="nav nav-pills" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="pills-tab-1" data-bs-toggle="pill"
+                                        data-bs-target="#pills-1" type="button" role="tab" aria-controls="pills-1"
+                                        aria-selected="true">
+                                    <i class="fas fa-plane-departure"></i>Flights
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="pills-tab-2" data-bs-toggle="pill"
+                                        data-bs-target="#pills-2" type="button" role="tab" aria-controls="pills-2"
+                                        aria-selected="false">
+                                    <i class="far fa-hotel"></i>Hotels
+                                </button>
+                            </li>
+
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="pills-tab-4" data-bs-toggle="pill"
+                                        data-bs-target="#pills-4" type="button" role="tab" aria-controls="pills-4"
+                                        aria-selected="false">
+                                    <i class="fas fa-city"></i>Holiday
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="pills-tab-6" data-bs-toggle="pill"
+                                        data-bs-target="#pills-6" type="button" role="tab" aria-controls="pills-6"
+                                        aria-selected="false">
+                                    <i class="far fa-ship"></i>Cruises
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="pills-tab-7" data-bs-toggle="pill"
+                                        data-bs-target="#pills-7" type="button" role="tab" aria-controls="pills-7"
+                                        aria-selected="false">
+                                    <i class="far fa-earth-americas"></i>Tours
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- search header end -->
+                @Html.Partial("~/Views/Shared/galaxyescapesearchhomepage.cshtml")
+            </div>
+        </div>
+    </div>
+    <div class="banner-area pb-30 pt-20">
+        <div class="container">
+            <div class="banner-slider owl-carousel owl-theme">
+                <div class="banner-item">
+                    <div class="banner-img">
+                        <img src="assets/img/banner/trust_l.jpg" alt="">
+                    </div>
+                    <div class="banner-content">
+                        <h6>Based on <span>47 </span>reviews</h6>
+                        <p>Great</p>
+                    </div>
+                </div>
+                <div class="banner-item">
+                    <div class="banner-img">
+                        <img src="assets/img/banner/sitejabber.jpg" alt="">
+                    </div>
+                    <div class="banner-content">
+                        <h6>This rating is as of 01/22/2026</h6>
+                        <p>Based on 22,801 Reviews</p>
+                    </div>
+                </div>
+                <div class="banner-item">
+                    <div class="banner-img">
+                        <img src="assets/img/banner/reseller.jpg" alt="">
+                    </div>
+                    <div class="banner-content">
+                        <h6>This rating is as of 01/22/2026</h6>
+                        <p>Based on 1,167 Reviews</p>
+                    </div>
+                </div>
+                <div class="banner-item">
+                    <div class="banner-img">
+                        <img src="assets/img/banner/google.png" alt="">
+                    </div>
+                    <div class="banner-content">
+                        <h6>This rating is as of 01/22/2026</h6>
+                        <p>Based on 1,167 Reviews</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="feature-area2 pb-50">
+        <div class="container">
+            <div class="feature-wrapper">
+                <div class="row g-4">
+                    <div class="col-lg-6 col-xl-3">
+                        <div class="feature-item whic">
+                            <div class="feature-icon">
+                                <img src="assets/img/icon/dollar.png" alt="">
+                            </div>
+                            <div class="feature-content cowch">
+                                <h4 class="feature-title cowch">Price Match Promise</h4>
+                                <p>Find great flight deals to destinations worldwide.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-xl-3">
+                        <div class="feature-item whic">
+                            <div class="feature-icon">
+                                <img src="assets/img/icon/phone.png" alt="">
+                            </div>
+                            <div class="feature-content cowch">
+                                <h4 class="feature-title cowch">24/7 Customer Support</h4>
+                                <p>Speak to our travel experts anytime, anywhere.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-xl-3">
+                        <div class="feature-item whic">
+                            <div class="feature-icon whic">
+                                <img src="assets/img/icon/rewards.png" alt="">
+                            </div>
+                            <div class="feature-content cowch">
+                                <h4 class="feature-title cowch">ClubMiles Rewards</h4>
+                                <p>Earn points and air miles to maximize your rewards.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-xl-3">
+                        <div class="feature-item whic">
+                            <div class="feature-icon">
+                                <img src="assets/img/icon/cancel.png" alt="">
+                            </div>
+                            <div class="feature-content cowch">
+                                <h4 class="feature-title cowch">Easy Cancellations</h4>
+                                <p>Convenient options online and 24/7 Customer Support.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="destination-area bg pt-30 pb-50">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mx-auto wow fadeInDown" data-wow-duration="1s" data-wow-delay=".25s">
+                    <div class="site-heading text-center">
+                        <h2 class="site-title">Our Most Popular Destinations</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="destination-slider owl-carousel owl-theme wow fadeInUp" data-wow-duration="1s"
+                 data-wow-delay=".25s">
+                <div class="destination-item">
+                    <div class="destination-img">
+                        <img src="assets/img/destination/miami.jpg" alt="">
+                    </div>
+                    <div class="destination-info">
+                        <h4><a href="#">Miami - Havana</a></h4>
+                        <div class="destination-more-info">
+                            <div class="destination-more-info">
+                                <span>Alaska Airline</span>
+                                <span>fr $285</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="destination-item">
+                    <div class="destination-img">
+                        <img src="assets/img/destination/san-francisco.jpg" alt="">
+                    </div>
+                    <div class="destination-info">
+                        <h4><a href="#">San francisco - Las vegas</a></h4>
+                        <div class="destination-more-info">
+                            <span>Spirit Airline</span>
+                            <span>fr $57</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="destination-item">
+                    <div class="destination-img">
+                        <img src="assets/img/destination/abbotsford.jpg" alt="">
+                    </div>
+                    <div class="destination-info">
+                        <h4><a href="#">Abbotsford - Edmonton</a></h4>
+                        <div class="destination-more-info">
+                            <span>Westjet Airline</span>
+                            <span>fr $58</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="destination-item">
+                    <div class="destination-img">
+                        <img src="assets/img/destination/calgary.jpg" alt="">
+                    </div>
+                    <div class="destination-info">
+                        <h4><a href="#">Calgary Abbotsford</a></h4>
+                        <div class="destination-more-info">
+                            <span>Westjet Airline</span>
+                            <span>fr $71</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="destination-item">
+                    <div class="destination-img">
+                        <img src="assets/img/destination/las-vegas.jpg" alt="">
+                    </div>
+                    <div class="destination-info">
+                        <h4><a href="#">Las vegas - Los angeles</a></h4>
+                        <div class="destination-more-info">
+                            <span>Frontier Airline</span>
+                            <span>fr $74</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="destination-item">
+                    <div class="destination-img">
+                        <img src="assets/img/destination/los-angeles.jpg" alt="">
+                    </div>
+                    <div class="destination-info">
+                        <h4><a href="#">Los angeles - San salvador</a></h4>
+                        <div class="destination-more-info">
+                            <span>Avianca Airline</span>
+                            <span>fr $222</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="destination-item">
+                    <div class="destination-img">
+                        <img src="assets/img/destination/calgary.jpg" alt="">
+                    </div>
+                    <div class="destination-info">
+                        <h4><a href="#">Calgary Vancouver</a></h4>
+                        <div class="destination-more-info">
+                            <span>Flair Airline</span>
+                            <span>fr $74</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="destination-item">
+                    <div class="destination-img">
+                        <img src="assets/img/destination/new-york.jpg" alt="">
+                    </div>
+                    <div class="destination-info">
+                        <h4><a href="#">New york - Santiago</a></h4>
+                        <div class="destination-more-info">
+                            <span>Alaska Airline</span>
+                            <span>fr $306</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="destination-item">
+                    <div class="destination-img">
+                        <img src="assets/img/destination/los-angeles.jpg" alt="">
+                    </div>
+                    <div class="destination-info">
+                        <h4><a href="#">Los angeles - Guatemala</a></h4>
+                        <div class="destination-more-info">
+                            <span>Avianca Airline</span>
+                            <span>fr $283</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="destination-item">
+                    <div class="destination-img">
+                        <img src="assets/img/destination/philadelphia.jpg" alt="">
+                    </div>
+                    <div class="destination-info">
+                        <h4><a href="#">Philadelphia - San juan</a></h4>
+                        <div class="destination-more-info">
+                            <span>Frontier Airline</span>
+                            <span>fr $223</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="flight-area pt-30 pb-50">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mx-auto wow fadeInDown" data-wow-duration="1s" data-wow-delay=".25s">
+                    <div class="site-heading text-center">
+                        <h2 class="site-title">Our Most Popular Flights</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="flight-item wow fadeInUp" data-wow-duration="1s" data-wow-delay=".25s">
+                        <div class="flight-img">
+                            <img src="assets/img/destination/new-york_08.jpg" alt="">
+                        </div>
+                        <div class="flight-content">
+                            <div class="flight-title">
+                                <div class="flight-title-info">
+                                    <img src="assets/img/flight/airline-1.png" alt="">
+                                    <h4><a href="#">New York <i class="far fa-exchange"></i> Miami</a></h4>
+                                </div>
+                                <p class="flight-date">
+                                    <i class="far fa-calendar-days"></i> Aug 01, 2026 - Aug 30,
+                                    2026
+                                </p>
+                            </div>
+                            <div class="flight-bottom">
+                                <div class="flight-price">
+                                    From <span>$300</span>
+                                </div>
+                                <div class="flight-text-btn">
+                                    <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="flight-item wow fadeInUp" data-wow-duration="1s" data-wow-delay=".50s">
+                        <div class="flight-img">
+                            <img src="assets/img/destination/san-francisco_10.jpg" alt="">
+                        </div>
+                        <div class="flight-content">
+                            <div class="flight-title">
+                                <div class="flight-title-info">
+                                    <img src="assets/img/flight/airline-2.png" alt="">
+                                    <h4><a href="#">San Francisco <i class="far fa-exchange"></i> Las Vegas</a></h4>
+                                </div>
+                                <p class="flight-date">
+                                    <i class="far fa-calendar-days"></i> Aug 01, 2026 - Aug 30,
+                                    2026
+                                </p>
+                            </div>
+                            <div class="flight-bottom">
+                                <div class="flight-price">
+                                    From <span>$450</span>
+                                </div>
+                                <div class="flight-text-btn">
+                                    <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="flight-item wow fadeInUp" data-wow-duration="1s" data-wow-delay=".75s">
+                        <div class="flight-img">
+                            <img src="assets/img/destination/los-angeles_07.jpg" alt="">
+                        </div>
+                        <div class="flight-content">
+                            <div class="flight-title">
+                                <div class="flight-title-info">
+                                    <img src="assets/img/flight/airline-3.png" alt="">
+                                    <h4><a href="#">Los Angeles <i class="far fa-exchange"></i> Atlanta </a></h4>
+                                </div>
+                                <p class="flight-date">
+                                    <i class="far fa-calendar-days"></i> Aug 01, 2026 - Aug 30,
+                                    2026
+                                </p>
+                            </div>
+                            <div class="flight-bottom">
+                                <div class="flight-price">
+                                    From <span>$520</span>
+                                </div>
+                                <div class="flight-text-btn">
+                                    <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="flight-item wow fadeInUp" data-wow-duration="1s" data-wow-delay="1s">
+                        <div class="flight-img">
+                            <img src="assets/img/destination/las-vegas_06.jpg" alt="">
+                        </div>
+                        <div class="flight-content">
+                            <div class="flight-title">
+                                <div class="flight-title-info">
+                                    <img src="assets/img/flight/airline-4.png" alt="">
+                                    <h4><a href="#">Las Vegas <i class="far fa-exchange"></i> New York</a></h4>
+                                </div>
+                                <p class="flight-date">
+                                    <i class="far fa-calendar-days"></i> Aug 01, 2026 - Aug 30,
+                                    2026
+                                </p>
+                            </div>
+                            <div class="flight-bottom">
+                                <div class="flight-price">
+                                    From <span>$630</span>
+                                </div>
+                                <div class="flight-text-btn">
+                                    <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="flight-item wow fadeInUp" data-wow-duration="1s" data-wow-delay=".25s">
+                        <div class="flight-img">
+                            <img src="assets/img/destination/atlanta_01.jpg" alt="">
+                        </div>
+                        <div class="flight-content">
+                            <div class="flight-title">
+                                <div class="flight-title-info">
+                                    <img src="assets/img/flight/airline-5.png" alt="">
+                                    <h4><a href="#">Atlanta <i class="far fa-exchange"></i> Fort Lauderdale </a></h4>
+                                </div>
+                                <p class="flight-date">
+                                    <i class="far fa-calendar-days"></i> Aug 01, 2026 - Aug 30,
+                                    2026
+                                </p>
+                            </div>
+                            <div class="flight-bottom">
+                                <div class="flight-price">
+                                    From <span>$780</span>
+                                </div>
+                                <div class="flight-text-btn">
+                                    <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="flight-item wow fadeInUp" data-wow-duration="1s" data-wow-delay=".50s">
+                        <div class="flight-img">
+                            <img src="assets/img/destination/chicago_02.jpg" alt="">
+                        </div>
+                        <div class="flight-content">
+                            <div class="flight-title">
+                                <div class="flight-title-info">
+                                    <img src="assets/img/flight/airline-6.png" alt="">
+                                    <h4><a href="#">Chicago <i class="far fa-exchange"></i> Los Angeles</a></h4>
+                                </div>
+                                <p class="flight-date">
+                                    <i class="far fa-calendar-days"></i> Aug 01, 2026 - Aug 30,
+                                    2026
+                                </p>
+                            </div>
+                            <div class="flight-bottom">
+                                <div class="flight-price">
+                                    From <span>$680</span>
+                                </div>
+                                <div class="flight-text-btn">
+                                    <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="flight-item wow fadeInUp" data-wow-duration="1s" data-wow-delay=".75s">
+                        <div class="flight-img">
+                            <img src="assets/img/destination/ftlauderdale_04.jpg" alt="">
+                        </div>
+                        <div class="flight-content">
+                            <div class="flight-title">
+                                <div class="flight-title-info">
+                                    <img src="assets/img/flight/airline-1.png" alt="">
+                                    <h4><a href="#">Fort Lauderdale <i class="far fa-exchange"></i> New York</a></h4>
+                                </div>
+                                <p class="flight-date">
+                                    <i class="far fa-calendar-days"></i> Aug 01, 2026 - Aug 30,
+                                    2026
+                                </p>
+                            </div>
+                            <div class="flight-bottom">
+                                <div class="flight-price">
+                                    From <span>$580</span>
+                                </div>
+                                <div class="flight-text-btn">
+                                    <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3">
+                    <div class="flight-item wow fadeInUp" data-wow-duration="1s" data-wow-delay="1s">
+                        <div class="flight-img">
+                            <img src="assets/img/destination/washington_11.jpg" alt="">
+                        </div>
+                        <div class="flight-content">
+                            <div class="flight-title">
+                                <div class="flight-title-info">
+                                    <img src="assets/img/flight/airline-2.png" alt="">
+                                    <h4><a href="#">Washington <i class="far fa-exchange"></i> Fort Lauderdale</a></h4>
+                                </div>
+                                <p class="flight-date">
+                                    <i class="far fa-calendar-days"></i> Aug 01, 2026 - Aug 30,
+                                    2026
+                                </p>
+                            </div>
+                            <div class="flight-bottom">
+                                <div class="flight-price">
+                                    From <span>$490</span>
+                                </div>
+                                <div class="flight-text-btn">
+                                    <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="hotel-area bg pt-30 pb-50">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mx-auto wow fadeInDown" data-wow-duration="1s" data-wow-delay=".25s">
+                    <div class="site-heading text-center">
+                        <h2 class="site-title">Our Most Popular Destinations</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="hotel-slider owl-carousel owl-theme">
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/amsterdam_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">Amsterdam</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/calgary_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">Calgary</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/cape-town_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">Cape Town</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/dubai_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">Dubai</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/goa_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">Goa</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/hyderabad_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">Hyderabad</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/jerusalem_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">Jerusalem</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/london_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">London</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/malaga_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">Malaga</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/melbourne_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">Melbourne</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/paris_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">Paris</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/puerto_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">Puerto</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/rome_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">Rome</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/santo-domingo_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">Santo Domingo</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/singapore_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">Singapore</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/sydney_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">Sydney</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hotel-item">
+                    <div class="hotel-img">
+                        <img src="assets/img/destination/toronto_desti.jpg" alt="">
+                    </div>
+                    <div class="hotel-content">
+                        <h4 class="hotel-title"><a href="javascript:void(0)">Toronto</a></h4>
+                        <div class="hotel-bottom">
+                            <div class="hotel-price">
+                                <span class="hotel-price-amount">from $300</span>
+                            </div>
+                            <div class="hotel-text-btn">
+                                <a href="javascript:void(0)">See Details <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="deal-area deal-1 py-40">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mx-auto wow fadeInDown" data-wow-duration="1s" data-wow-delay=".25s">
+                    <div class="site-heading text-center">
+                        <h2 class="site-title">Our Most Popular Travel Deals</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row deal-slider wow fadeInUp" data-wow-duration="1s" data-wow-delay=".25s">
+                <div class="col-md-6 col-lg-3">
+                    <div class="deal-item">
+                        <div class="deal-info">
+                            <h5 class="deal-title">New York</h5>
+                            <span class="deal-price">$720.00</span>
+                        </div>
+                        <a href="#" class="theme-btn">Book Now<i class="fas fa-arrow-circle-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="deal-item">
+                        <div class="deal-info">
+                            <h5 class="deal-title">Hong Kong</h5>
+                            <span class="deal-price">$680.00</span>
+                        </div>
+                        <a href="#" class="theme-btn">Book Now<i class="fas fa-arrow-circle-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="deal-item">
+                        <div class="deal-info">
+                            <h5 class="deal-title">San Francisco</h5>
+                            <span class="deal-price">$450.00</span>
+                        </div>
+                        <a href="#" class="theme-btn">Book Now<i class="fas fa-arrow-circle-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="deal-item">
+                        <div class="deal-info">
+                            <h5 class="deal-title">Las Vegas</h5>
+                            <span class="deal-price">$620.00</span>
+                        </div>
+                        <a href="#" class="theme-btn">Book Now<i class="fas fa-arrow-circle-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="deal-item">
+                        <div class="deal-info">
+                            <h5 class="deal-title">Los Angeles</h5>
+                            <span class="deal-price">$560.00</span>
+                        </div>
+                        <a href="#" class="theme-btn">Book Now<i class="fas fa-arrow-circle-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="deal-item">
+                        <div class="deal-info">
+                            <h5 class="deal-title">Washington</h5>
+                            <span class="deal-price">$340.00</span>
+                        </div>
+                        <a href="#" class="theme-btn">Book Now<i class="fas fa-arrow-circle-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="deal-item">
+                        <div class="deal-info">
+                            <h5 class="deal-title">Chicago</h5>
+                            <span class="deal-price">$580.00</span>
+                        </div>
+                        <a href="#" class="theme-btn">Book Now<i class="fas fa-arrow-circle-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="deal-item">
+                        <div class="deal-info">
+                            <h5 class="deal-title">Boston</h5>
+                            <span class="deal-price">$950.00</span>
+                        </div>
+                        <a href="#" class="theme-btn">Book Now<i class="fas fa-arrow-circle-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="partner-area2 bg pt-40 pb-40">
+        <div class="container">
+            <div class="partner-slider owl-carousel owl-theme">
+                <img src="assets/img/Airline/aa.png" alt="thumb">
+                <img src="assets/img/Airline/ua.png" alt="thumb">
+                <img src="assets/img/Airline/nk.png" alt="thumb">
+                <img src="assets/img/Airline/f9.png" alt="thumb">
+                <img src="assets/img/Airline/av.png" alt="thumb">
+                <img src="assets/img/Airline/y4.png" alt="thumb">
+                <img src="assets/img/Airline/am.png" alt="thumb">
+                <img src="assets/img/Airline/cm.png" alt="thumb">
+            </div>
+        </div>
+    </div>
+</main>

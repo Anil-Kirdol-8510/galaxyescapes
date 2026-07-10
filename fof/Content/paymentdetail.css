@@ -1,0 +1,901 @@
+﻿
+
+body {
+    background-color: #f7f2ed;
+    position: relative;
+    z-index: 0;
+}
+.popup-product {
+    position: fixed;
+    background-color: #ffffff;
+    z-index: 100001;
+    -webkit-box-shadow: 1px 0px 5px 0px rgba(0,0,0,0.75);
+    -moz-box-shadow: 1px 0px 5px 0px rgba(0,0,0,0.75);
+    box-shadow: 1px 0px 5px 0px rgba(0,0,0,0.75);
+}
+
+.searchpopinner1 {
+    width: 100%;
+    max-width: 400px;
+    background: #fff;
+    padding: 15px;
+    margin: auto;
+    margin-top: 5%;
+    text-align: center;
+}
+
+.searchpopinner {
+    width: 100%;
+    max-width: 460px;
+    max-height: 190px;
+    background: #fff;
+    padding: 15px;
+    margin: auto;
+    margin-top: -5%;
+    text-align: center;
+}
+/*
+.monumber_text {
+    color: #8e458a !important;
+    font-size: 13px;
+    position: absolute;
+    font-weight: 400;
+    left: 50px;
+    bottom: 12px;
+    width: max-content;
+}
+*/
+/*.hdctnum {
+    display: inline-block;
+    margin-top: 0px;
+}
+*/
+.mainpd100 {
+    margin-top: 32px;
+}
+
+.modifypax {
+    color: #fff;
+    background-color: #4b1676 !important;
+    border-color: #4b1676 !important;
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+#navbar {
+    display: none;
+}
+
+.call_num img {
+    display: block;
+}
+
+.flight-detail {
+    background-color: #4b1676;
+    padding: 5px 15px;
+    font-size: 18px;
+    color: #f8f8f8;
+}
+
+.mb-10 .hidden-xs .row h5 {
+    color: #21033a;
+}
+
+.fa-arrow-right:before {
+    display: none;
+}
+
+@media screen and (max-width: 991px) and (min-width: 768px) {
+    .navbar-header {
+        display: block;
+    }
+
+    .navbar-brand {
+        display: block;
+    }
+
+    .txtdialercount {
+        margin-bottom: 60px !important;
+    }
+
+    .flight-detail {
+        margin-top: -35px !important;
+    }
+}
+
+.booking-item-passengers {
+    background: white;
+    padding: 15px 25px;
+}
+@media screen and (max-width: 991px) and (min-width: 100px) {
+    .pax-fields {
+        padding: 15px 0px !important;
+        margin-bottom: 20px;
+    }
+    .payment-container__decision-button-text {
+        float: inline-end;
+        width: 100%;
+        padding: 0px;
+    }
+    /*.modify {
+        margin-top: 20px!important;
+    }*/
+    .form-group {
+        margin-bottom: 0px;
+    }
+    .booking-item-passengers {
+        background: white;
+        padding: 15px 0px!important;
+    }
+    label {
+        margin-top: 7px!important;
+        /* margin-bottom: 0px; */
+        margin-bottom: 0px!important;
+    }
+    .pax-block-header {
+        padding-left: 14px!important;
+    }
+    .mb-15 {
+        margin-bottom: 0px !important;
+    }
+
+    .pdr_right {
+        width: 50%;
+        float: left;
+    }
+
+    .pdl_left {
+        width: 50%;
+        float: left;
+    }
+
+    .padding-left-right {
+        padding-right: 0px !important;
+        padding-left: 0px !important;
+    }
+
+    .soft-labels {
+        background: white;
+        padding: 0px 15px;
+    }
+
+        .soft-labels hr {
+            margin: 0px;
+            display: none;
+        }
+}
+
+
+    @media screen and (max-width: 767px) and (min-width: 100px) {
+        .click {
+            margin-top: 28px !important;
+        }
+
+        .container-content .col-md-12 {
+            display: block !important;
+        }
+
+        .colorlib-logo-phone {
+            float: right;
+        }
+
+        .txtdialercount {
+            margin-bottom: 60px !important;
+        }
+
+        .flight-detail {
+            margin-top: -35px !important;
+        }
+
+
+     
+    }
+
+    @media screen and (max-width: 500px) and (min-width: 100px) {
+        .call_num img {
+            display: none !important;
+        }
+
+        .pax-fields {
+            padding: 15px 0px !important;
+            margin-bottom: 20px;
+        }
+
+        .pdr_right {
+            width: 50%;
+            float: left;
+        }
+
+        .pdl_left {
+            width: 50%;
+            float: left;
+        }
+
+        .padding-left-right {
+            padding-right: 0px !important;
+            padding-left: 0px !important;
+        }
+
+        .soft-labels {
+            background: white;
+            padding: 0px 15px;
+        }
+
+            .soft-labels hr {
+                margin: 0px;
+                display: none;
+            }
+    }
+
+    .sectionmobiledvi {
+        margin-top: 0px;
+    }
+
+    .pasdet_txt {
+        color: #fff;
+        font-size: 18px;
+        font-weight: 600;
+        padding: 7px 0;
+    }
+
+    .pasdet_txt {
+        margin: 0 0 0px !important;
+    }
+
+    .pax-fields {
+        background-color: #ffffff;
+        padding: 20px 15px;
+    }
+
+.ptgf {
+    /* margin: 10px 10px; */
+    padding: 7px 10px;
+    font-size: 18px;
+    border-bottom: 1px solid #c0cad5;
+    margin: 0px;
+    box-shadow: 0px 0px 8px #0000001a;
+    color: #ffffff;
+    background-color: #914a8d !important;
+}
+    .mb-15 {
+        margin-bottom: 15px ;
+    }
+
+    .pax-block-header {
+        background: #fff;
+        padding: 8px 25px;
+        /* border-bottom: 1px solid #efefef; */
+        font-size: 18px;
+    }
+
+    .pax-fields {
+        background-color: #ffffff;
+        padding: 17px 25px;
+    }
+
+    .pdr_right {
+        padding-right: 5px;
+        padding-left: 0px;
+    }
+
+    .pdl_left {
+        padding-left: 5px;
+        padding-right: 0px;
+    }
+
+    .desktop_view_show_hide {
+        margin-left: 20px;
+    }
+
+    <style >
+    .required-fields {
+        font-size: 10px;
+        color: red;
+        display: none;
+    }
+
+    .payment-container__sub-header_title p {
+        color: #fff;
+    }
+
+    .footer-box.pages ul li {
+        position: relative;
+    }
+
+    .footer-box ul li {
+        font-size: 14px;
+    }
+
+    .pt-td-5 {
+        margin-top: 10px;
+    }
+
+    .destination {
+        text-align: right;
+    }
+
+    .maindv_sa01 {
+        float: right !important;
+        padding-bottom: 4px !important;
+        margin: 20px 0 !important;
+        width: 28%;
+        padding: 6px;
+    }
+
+    .maindv_headerpanel {
+        width: 100%;
+        height: auto;
+        background-color: #fff !important;
+        float: left;
+        padding: 12px;
+    }
+
+
+    .md_bookingtxt {
+        font-size: 17px;
+        text-transform: capitalize;
+        letter-spacing: 0.03em;
+        padding-top: 10px;
+        margin-bottom: 20px;
+    }
+
+    .fighttxt_sty {
+        width: 50%;
+        height: auto;
+        float: left;
+        font-size: 14px;
+    }
+
+    .flightdet_sa {
+        width: 50%;
+        height: auto;
+        float: left;
+        text-align: right;
+    }
+
+    .ft_txtsty {
+        font-size: 11px;
+        font-weight: 600;
+        padding: 3px;
+        border: 1px solid #8b8b8b;
+        color: #000000;
+        text-transform: uppercase;
+        cursor: pointer;
+        background: #3ac9f7;
+    }
+
+        .ft_txtsty:hover {
+            background: #fff;
+        }
+
+    .img_icon_newsa01 {
+        width: 100%;
+        height: auto;
+        background-color: #fff !important;
+        float: left;
+        margin-top: 10px;
+    }
+
+    .img_dv20perc {
+        width: 20%;
+        height: auto;
+        float: left;
+        display: inline-grid
+    }
+
+    .dv_80perc {
+        width: 80%;
+        height: auto;
+        float: left;
+        line-height: 1em;
+        padding: 7px 0;
+    }
+
+    .fromto_txtsty {
+        color: #2d3e52;
+        font-size: 14px;
+        padding-left: 10px;
+        font-weight: 600;
+        text-align: left;
+    }
+
+    .rtn_fltsa {
+        font-size: 10px;
+        color: #838383;
+        text-transform: uppercase;
+        padding-left: 10px;
+    }
+
+    .pricing_main_panel {
+        float: right !important;
+        background-color: #fff !important;
+        padding-bottom: 20px !important;
+        margin-top: 20px !important;
+        box-shadow: 0 1px 5px rgba(0, 0, 0, .08) !important;
+    }
+
+    .first_headersa {
+        width: 100%;
+        height: auto;
+        background-color: #fff !important;
+        float: left;
+        margin-top: 10px;
+    }
+
+    .fh_50per {
+        width: 50%;
+        height: auto;
+        float: left;
+        line-height: 1em;
+    }
+
+    .fh_title {
+        color: #2d3e52;
+        font-size: 17px;
+        text-transform: capitalize;
+        letter-spacing: 0.03em;
+        font-weight: 600;
+        text-align: left;
+    }
+
+    .fh_prcidet {
+        font-size: 10px;
+        color: #838383;
+        text-transform: uppercase;
+    }
+
+    .fh_50percsecond {
+        width: 50%;
+        height: auto;
+        float: left;
+        line-height: 1em;
+    }
+
+    .fh_pay_sec {
+        font-size: 10px;
+        color: #838383;
+        text-transform: uppercase;
+        text-align: right !important;
+    }
+
+    .fh_price_dvsa {
+        color: #3ac9f7;
+        font-size: 1.2667em;
+        text-transform: capitalize;
+        letter-spacing: 0.03em;
+        font-weight: 600;
+        text-align: right;
+    }
+
+    .bookingfeeinc {
+        width: 100%;
+        height: auto;
+        background-color: #fff !important;
+        float: left;
+        margin-top: 10px;
+        padding-bottom: 5px;
+        border-bottom: 1px dashed #ccc;
+    }
+
+    .bf_ptxt {
+        text-transform: uppercase;
+        font-size: 70%;
+        color: #3f3f3f;
+    }
+
+    .main_desc_dv {
+        width: 100%;
+        height: auto;
+        background-color: #fff !important;
+        float: left;
+        margin-top: 10px;
+    }
+
+    .desc_100perc_sa {
+        width: 100%;
+        float: left;
+        height: auto;
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+
+    .desc_50perssa {
+        width: 50%;
+        height: auto;
+        float: left;
+        line-height: 1em;
+        text-align: left;
+    }
+
+    .desc_class_txt {
+        font-size: 0.6533em;
+        text-transform: uppercase;
+    }
+
+    .desc_2_50per {
+        width: 50%;
+        height: auto;
+        float: left;
+        line-height: 1em;
+        text-align: right;
+    }
+
+    .desc_2_txtsty {
+        font-size: 0.7em;
+        text-transform: uppercase;
+        font-weight: 600;
+        color: #000000;
+    }
+
+    .pr_txtmaindv {
+        border-bottom: 1px dashed #ccc;
+        border-top: 1px dashed #ccc;
+        width: 100%;
+        float: left;
+        height: auto;
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+
+    .sticky-wrapper .top-header-area {
+        background-color: #ffffff;
+        border-bottom: 5px solid #3ebbc2;
+    }
+
+    .sticky-wrapper .main-menu ul li a {
+        color: #000 !important;
+    }
+
+    .adult_txtstysa {
+        width: 50%;
+        height: auto;
+        float: left;
+        line-height: 1em;
+        text-align: left;
+    }
+
+    .adult_styletext {
+        font-size: 0.6533em;
+        text-transform: uppercase;
+    }
+
+    .tbh-raw {
+        margin: 0px !important;
+        display: table !important;
+        width: 100%;
+    }
+
+    .adl_pricetxtsa {
+        width: 50%;
+        height: auto;
+        float: left;
+        line-height: 1em;
+        text-align: right;
+    }
+
+    .adl_txtstylsa {
+        font-size: 0.7533em;
+        text-transform: uppercase;
+        color: #2b2b2b;
+    }
+
+    .total_pr_dv {
+        width: 100%;
+        height: auto;
+        background-color: #fff !important;
+        float: left;
+        margin-top: 30px;
+    }
+
+    .total_pr_left50 {
+        width: 50%;
+        height: auto;
+        float: left;
+        line-height: 1em;
+    }
+
+    .total_prtextsty {
+        color: #2d3e52;
+        font-size: 17px;
+        text-transform: capitalize;
+        letter-spacing: 0.03em;
+        font-weight: 600;
+        text-align: left;
+    }
+
+    .small_txtstysa {
+        font-size: 10px;
+        color: #838383;
+    }
+
+    .total_right50 {
+        width: 50%;
+        height: auto;
+        float: left;
+        line-height: 1em;
+    }
+
+    .total_rightpricedv {
+        color: #3ac9f7;
+        font-size: 1.833em;
+        text-transform: capitalize;
+        letter-spacing: 0.03em;
+        font-weight: 600;
+        text-align: right;
+    }
+
+    body.modal-open {
+        padding-right: 0px !important;
+        overflow-y: auto;
+        position: static;
+    }
+
+    .title_dv {
+        width: 15%;
+        float: left;
+        height: auto;
+    }
+
+    .margin_left_dv {
+        margin-left: 15px;
+    }
+
+    @media screen and (max-width: 1201px) {
+        .title_dv {
+            width: 100%;
+            float: left;
+            height: auto;
+        }
+
+        .margin_left_dv {
+            margin-left: 0px;
+        }
+    }
+
+    .firstname_dv {
+        width: 30%;
+        float: left;
+        height: auto;
+        margin-left: 15px;
+    }
+
+    .dob_dv {
+        width: 50%;
+        float: left;
+        height: auto;
+        margin-left: 0px;
+    }
+
+    @media screen and (max-width: 1201px) {
+
+        .dob_dv {
+            width: 100%;
+            float: left;
+            height: auto;
+            margin-left: 0px;
+        }
+
+        .firstname_dv {
+            width: 100%;
+            float: left;
+            height: auto;
+            margin-left: 0px;
+        }
+    }
+
+    .main_container_dv {
+        width: 100%;
+        height: auto;
+        background-color: #fff !important;
+        float: left;
+        margin-top: 10px;
+    }
+
+    .blank_space {
+        width: 4%;
+        height: 1px;
+        float: left;
+        color: #fff;
+    }
+
+    .take_off_30_dv_main {
+        width: 30%;
+        height: auto;
+        float: left;
+    }
+
+    .takeoff_inner01 {
+        width: 100%;
+        height: auto;
+        float: left;
+        color: #3ac9f7;
+        text-transform: uppercase;
+        font-size: .6333em;
+        line-height: 1.5em;
+        font-weight: bold;
+    }
+
+    .takeoff_dep_txt {
+        width: 100%;
+        height: auto;
+        float: left;
+        color: #3f3f3f;
+        text-transform: uppercase;
+        font-size: 12px;
+        font-weight: bold;
+        line-height: 1.5em;
+    }
+
+    .takeoff_dep_time {
+        width: 100%;
+        height: auto;
+        float: left;
+        color: #3f3f3f;
+        text-transform: uppercase;
+        font-size: 12px;
+        line-height: 1.5em;
+    }
+
+    .takeoff_depdate {
+        width: 100%;
+        height: auto;
+        float: left;
+        color: #3f3f3f;
+        text-transform: uppercase;
+        font-size: 11px;
+        line-height: 1.5em;
+    }
+
+    .layover_dv {
+        width: 25%;
+        height: auto;
+        float: left;
+        text-align: center;
+        font-size: 10px;
+    }
+
+    .landing_dv_main {
+        width: 37%;
+        height: auto;
+        float: left;
+        text-align: right;
+    }
+
+    .landing_dv01 {
+        width: 100%;
+        height: auto;
+        float: left;
+        color: #3ac9f7;
+        text-transform: uppercase;
+        font-size: .6333em;
+        line-height: 1.5em;
+        font-weight: bold;
+    }
+
+    .landing_dest {
+        width: 100%;
+        height: auto;
+        float: left;
+        color: #3f3f3f;
+        text-transform: uppercase;
+        font-size: 12px;
+        font-weight: bold;
+        line-height: 1.5em;
+    }
+
+    .landing_time {
+        width: 100%;
+        height: auto;
+        float: left;
+        color: #3f3f3f;
+        text-transform: uppercase;
+        font-size: 12px;
+        line-height: 1.5em;
+    }
+
+    .landing_date {
+        width: 100%;
+        height: auto;
+        float: left;
+        color: #3f3f3f;
+        text-transform: uppercase;
+        font-size: 11px;
+        line-height: 1.5em;
+    }
+
+    #brb_dv {
+        display: none;
+    }
+
+    .breadcrum_dv {
+        color: #fff;
+        font-size: .8333em;
+        font-weight: 400;
+        padding-top: 10px;
+        word-spacing: 3px;
+        text-align: right;
+        text-transform: uppercase;
+    }
+
+    @media screen and (max-width: 992px) {
+
+        .breadcrum_dv {
+            color: #fff;
+            font-size: .8333em;
+            font-weight: 400;
+            padding-top: 10px;
+            word-spacing: 3px;
+            font-size: 9px;
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        .pasdet_txt {
+            color: #fff;
+            font-size: 18px;
+            font-weight: 600;
+            padding-top: 10px;
+            text-align: center;
+        }
+
+        .maindv_sa01 {
+            width: 100%;
+            float: none;
+        }
+
+        .leftpartpasx {
+            width: 100%;
+            float: none;
+        }
+    }
+
+    .mr-5, .mx-5 {
+        margin-right: 3rem !important;
+    }
+
+    .fade {
+        opacity: 1 !important;
+    }
+
+    .navbar-right {
+        margin-right: 0px;
+        margin-left: 0px;
+    }
+
+    .navbar-nav {
+        float: right;
+        margin: 0px 0px 0px 0px;
+        padding: 5px 0px;
+    }
+
+    @media screen and (max-width:768px) and (min-width:100px) {
+        .navbar-nav {
+            float: none;
+            margin: 0px;
+            text-align: center !important;
+        }
+
+        .navbar-collapse.collapse.in ul {
+            background-color: #e4eff8;
+            text-align: center;
+            width: 100%;
+        }
+
+        .colorlib-logo-phone {
+            padding-top: 0px !important;
+            margin-left: 0px !important;
+        }
+
+        .navbar-collapse {
+            padding: 0px;
+        }
+    }
+
+    .sectionmobiledvi {
+        margin-top: 0px !important;
+    }
+.input-group .form-control {
+    position: relative;
+    z-index: 0!important; 
+}

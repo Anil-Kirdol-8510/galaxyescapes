@@ -1,0 +1,424 @@
+﻿.company-logo{margin-top:-60px;}
+
+.important-section ul {
+    list-style-type: none;
+    padding: 0px;
+}
+
+    .important-section ul li a {
+        color: #fff;
+        margin-left: 0px;
+        font-size: 13px;
+    }
+
+        .important-section ul li a:hover {
+            color: #f9676b;
+        }
+
+    .important-section ul li {
+        display: inline;
+        margin: 0px 5px;
+    }
+
+.important-section {
+    color: #fff;
+    position: relative;
+}
+
+    .important-section ul {
+        margin-bottom: 0px;
+    }
+
+    .important-section .go-up a {
+        color: #BEC4C8;
+        padding: 5px 8px;
+    }
+
+@media (max-width:767px) {
+    .important-section ul li {
+        margin: 15px 5px;
+        display: inline-block;
+    }
+}
+/*ul end*/
+
+.main-footer-sub .social-media li a {
+    margin: 0px 8px 0px 0px;
+    
+    color:#fff;
+}
+
+.main-footer-sub button:hover {
+    background-color: #02629f !important;
+    color: #fff !important;
+}
+
+.main-footer-sub .social-media li a:hover {
+    
+    color: #fff !important;
+}
+/*.help-block
+{
+    color:#fff !important;
+}*/
+/*two columns*/
+/*.two-columns {
+    padding: 0px;
+    margin-top: -5px;
+} 
+    .two-columns li {
+        width: 30%;
+        float: left;
+        list-style-type: none;
+    }
+     
+    .two-columns::after {
+        content: "";
+        display: table;
+        clear: both;
+    }
+
+    .two-columns li a {
+        color: #616161;
+    }*/
+
+
+
+/*home*/
+#subErr {
+    margin-bottom: 10px;
+}
+
+.hot-deals {
+    padding: 25px 0px;
+}
+
+.home-deal {
+    background-color: #fff;
+}
+
+.chooseusrow {
+    padding: 45px 0px 20px 0px;
+}
+
+.j_type {
+    color: #ffffff;
+    border: 1px solid #ccc;
+    padding: 0px 5px;
+    margin: 0px 10px 0px 0px;
+    cursor: pointer;
+}
+
+    .j_type:hover {
+        background-color: #ff5313;
+        color: #fff;
+    }
+
+.activejtype {
+    background-color: #ff5313;
+    color: #fff;
+}
+
+.tran-search-box .tab-content {
+    color: #ffffff;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.margin-b-60 {
+    margin-bottom: 60px;
+}
+
+.bg-white {
+    background-color: #fff;
+}
+
+.font-waf-blue {
+    color: #07253F;
+}
+
+.work-row {
+    border-bottom: none;
+}
+
+.bg-gray {
+    background-color: #f2f2f2;
+}
+
+.main-footer-sub {
+    padding: 30px 0px 26px 0px;
+  background: rgb(233 242 250);
+}
+
+    .main-footer-sub .form-control {
+        background: #fff;
+        color: #0a3152;
+    }
+
+.whybookwithus {
+    background: rgba(242, 242, 242, 1);
+}
+
+.chooseitem {
+    background: #041d31;
+    min-height: 320px;
+}
+
+.title-white {
+    color: #fff;
+}
+
+.choose-icon {
+    background: #ff5313 !important;
+}
+
+.home-title h1 {
+    font-size: 45px;
+}
+
+.home-title h2 {
+    font-size: 22px;
+    text-transform: uppercase;
+}
+
+.csmodelHeader {
+    background-color: #fff;
+}
+
+.csHD, .csClose {
+    color: #041d31;
+}
+
+.csmdl {
+    padding-top: 10px;
+}
+
+.main-footer-nav {
+    color: #fff;
+}
+
+.transparent-menu {
+    background: #07253F;
+}
+/*Baggage*/
+.bgbaggage {
+    background: #f2f2f2 !important;
+    min-height: 550px;
+}
+
+.element_tab .nav-tabs > li > a {
+    color: #07253f !important;
+}
+
+.baggageBox_hd {
+    color: #07253f;
+    background: #fff;
+}
+
+.airlineBtn {
+    background: #07253f;
+}
+/*customer support*/
+.csTab a {
+    color: #0a3152;
+}
+
+.customerSupportEnqr h6 {
+    color: #0a3152;
+}
+
+.customsupport {
+    border-bottom: none !important;
+}
+
+    .customsupport li a {
+        border: none !important;
+    }
+
+        .customsupport li a:hover {
+            border: none !important;
+        }
+/*payment policy*/
+.paypolicy {
+    background: #fff;
+    color: #07253f;
+}
+/*privacy policy*/
+.whiteBGblueFont {
+    background: #fff;
+    color: #07253f;
+}
+
+.privacy-text {
+    font-size: 14px;
+}
+/*About us*/
+.aboutUs2_content {
+    color: #07253f;
+}
+/*contact us*/
+.contactmap {
+    background: #fff;
+    padding: 15px 0px;
+    color: #07253f;
+}
+
+.contactUs_main {
+    padding-top: 10px;
+}
+
+.modifySearchTitle {
+    background-color: #fff !important;
+    color: #0a3152 !important;
+    font-weight: bold !important;
+}
+/*FAQ*/
+.faq_accordian .panel-default > .panel-heading {
+    padding: 0px;
+    background: #fff;
+}
+
+.faq_accordian .panel-default > .panel-collapse > .panel-body {
+    border: none;
+}
+/*terms and conditions*/
+.terms_accordian .panel-default > .panel-heading {
+    padding: 0px;
+    background: #fff;
+}
+
+.terms_accordian .panel-default > .panel-collapse > .panel-body {
+    border: none;
+}
+
+
+.paytext {
+    padding: 60px 0px;
+    vertical-align: middle;
+    text-align: center;
+    color: #fff;
+    font-size: 16px;
+}
+
+    .paytext h2 {
+        font-size: 48px;
+        text-transform: uppercase;
+        font-weight: bold;
+        color: #fff;
+    }
+
+.cvvimg {
+    position: relative;
+    top: -36px;
+    z-index: 9;
+    float: right;
+    right: 4px;
+}
+
+.cardcvv {
+    background-image: url(/Images/card_cvv.png);
+    background-repeat: no-repeat;
+    background-position: right;
+}
+
+.paddingleft0 {
+    padding-left: 0px;
+}
+
+.font-waf-blue h5 {
+    color: #07253F;
+}
+
+@media (max-width:600px) {
+    .paxinfoBE label {
+        font-size: 9px !important;
+    }
+
+    .custom-select-button {
+        height: 40px;
+    }
+
+    .jtypeBE {
+        padding: 15px;
+    }
+}
+
+.border-color-white {
+    border-color: rgba(255, 255, 255, 0.149) !important;
+}
+.u-header--abs-top {
+    top: 0;
+    bottom: auto;
+    position:absolute;
+}
+
+.u-header {
+   
+    right: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1001;
+}
+
+.page-content {
+    width: 100%;
+    padding: 2px 0 35px 0;
+    position: relative;
+    background: #ccc;
+    background-image: url(../images/mfbg1.jpeg);
+    background-repeat: round;
+}
+/*.gradient-overlay-half-black-gradient::before {
+    background-color: #18181a;
+    opacity: 0.4;
+}
+
+[class*="gradient-overlay-half"]::before {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    right: 0;
+  
+    width: 100%;
+    height: 100%;
+    content: "";
+    transition: all 0.2s ease-in-out;
+}*/
+.nav-tabs>li>a {
+    margin-right: 2px;
+    line-height: 1.42857143;
+    border: 1px solid transparent;
+    border-radius: 4px 4px 0 0;
+    background: #f4f4f4 !important;
+    color: #000 !important;
+	font-weight:bold;
+	padding:10px 25px !important;
+}
+.page-content .tab-content{background-color: rgba(255,255,255,.85); padding:20px 50px; border-radius:100px; box-shadow: 0 5px #999;}
+.pop-image {
+	margin-top: 180px;
+	display: inline-block;
+	text-align: center;
+	width: 600px;
+}
+
+.black-div {
+	background-color: rgba(0, 0, 0, 0.69);
+	position: fixed;
+	width: 100%;
+	height: 100%;
+	text-align: center;
+	z-index: 10000;
+	top: 0;
+	padding: 2%;
+}
+.black-divforwaitbookflight {
+	background-color: rgba(0, 0, 0, 0.69);
+	position: fixed;
+	width: 100%;
+	height: 100%;
+	text-align: center;
+	z-index: 10000;
+	top: 0;
+	display: none
+}

@@ -1,0 +1,4168 @@
+﻿.search-results-header__flight-cities{
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap; font-weight:bold;
+	color:#02629f; font-size:16px;
+}
+
+#back-to-top {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    z-index: 9999;
+    width: 32px;
+    height: 32px;
+    text-align: center;
+    line-height: 30px;
+    background: rgb(74, 74, 74);
+    color: #F7F7F7;
+    cursor: pointer;
+    border: 0;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: opacity 0.2s ease-out;
+    opacity: 0;
+}
+
+    #back-to-top:hover {
+        background: #808080;
+    }
+
+    #back-to-top.show {
+        opacity: 1;
+    }
+
+.search_engine_btn {
+    margin-top: 14px;
+}
+
+.home_offer_slider {
+    text-shadow: black 0px 3px 3px;
+}
+
+.home_offer_slider_1 {
+    font-size: 22px !important;
+}
+
+.checkbox {
+    line-height: -1px;
+    margin-top: 0px;
+}
+
+/*input[type=checkbox] {
+    margin: 3px -18px 0 !important;
+}*/
+
+.offer-slider .item a:hover {
+    color: #fff;
+    background: #041d31;
+    border: 2px solid #fff;
+}
+
+.play_store {
+    margin-top: -9px;
+    margin-left: -10px;
+}
+
+.removeMultiCity_btn {
+    margin-top: 0px !important;
+    padding: 8px 15px !important;
+    border: 2px solid #fff;
+}
+
+.addMultiCity_btn {
+    margin-top: 0px !important;
+    padding: 8px 15px !important;
+    border: 2px solid #fff;
+}
+
+.multicity_tooltip {
+    color: #FFF;
+}
+
+.multiCity_div {
+    display: none;
+}
+
+.multicity_leg {
+    margin-top: 15px;
+    margin-bottom: -20px;
+}
+
+.multicity_leg_lbl {
+    color: #FFF;
+    font-weight: 700 !important;
+    font-size: 13px !important;
+}
+
+.promo_textbox {
+    border: 1px solid #ff5313 !important;
+    border-left: 6px solid #ff5313 !important;
+    border-right: 6px solid #ff5313 !important;
+}
+
+.search-section .product-search-title, .flightsearch_hd {
+    color: #ffffff !important;
+    text-shadow: #0c0c0c 1px 3px 3px;
+}
+
+.home_txt {
+    margin-bottom: -40px !important;
+}
+
+.why_choose {
+    margin-top: 0px;
+    font-size: 26px;
+}
+
+.blog_box {
+    color: #041d31;
+    background-color: #FFF;
+}
+
+.hot_deals_hd {
+    margin-bottom: -30px !important;
+}
+
+.recent_blog_hd {
+    margin-bottom: 35px;
+}
+
+.listing_area {
+    background-color: #FFF;
+}
+
+.filter_head {
+    background-color: #041d31;
+    margin-top: 20px;
+}
+
+.results_filter {
+    margin-top: 20px;
+}
+
+.feefo_title {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.feefo_percentage {
+    color: #ff5313;
+    font-weight: 800;
+    font-size: 16px;
+}
+
+.feefo_img {
+    margin-top: 22px;
+    margin-bottom: 23px;
+}
+
+.feefo_modal {
+    margin-top: 150px;
+}
+
+.feefo_commentbox {
+    margin-top: 0px !important;
+}
+
+.flight_list_header {
+    overflow: hidden;
+    background: #0a3152;
+    padding: 10px 0px;
+    color: #0A3152;
+}
+
+.star_empty_color {
+    color: #FFF;
+}
+
+.airlinerating_results {
+    padding-top: 3px;
+}
+
+.rp_rating_hd {
+    color: #FFF;
+    padding-left: 10px;
+    margin-right: 10px;
+    font-weight: 600;
+}
+
+.results_price_pp {
+    color: #FFF;
+    text-align: right;
+    padding-right: 10px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.rp_totalPrice {
+    color: #0a3152;
+    font-weight: 800;
+}
+
+.tax_info {
+    font-size: 11px !important;
+    text-align: center;
+    margin-bottom: 12px;
+    margin-top: 0px;
+}
+
+.seats {
+    color: #ff5313;
+    font-weight: 700;
+}
+
+.rp_moreInfo {
+    border-right: 1px solid #0A3152;
+}
+
+.rp_airlineDetails {
+    padding-left: 5px !important;
+}
+
+.rp_destination_name {
+    font-size: 16px !important;
+}
+
+.filterpriceTxt {
+    background: #0a3152 !important;
+}
+
+.jtype_hd {
+    color: #d94d81;
+    padding-left: 10px;
+    padding-bottom: 4px;
+    padding-top: 4px;
+    font-size: 12px;
+    background: #24d2f5;
+    margin-top: -1px;
+}
+
+.rp_flightimg {
+    margin-top: -6px;
+    width:100px;
+}
+
+.flightNo {
+    font-weight: 700 !important;
+}
+
+.operatedBy {
+    text-align: center;
+    font-size: 11px;
+    margin-top: 3px;
+    font-weight: 600;
+}
+
+.technicalStop {
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: -15px;
+    margin-bottom: 5px;
+    color: #ce2030;
+}
+
+.flightFacilities {
+    padding-top: 7px;
+    padding-bottom: 7px;
+    font-size: 11px;
+    background: #e6e4e4;
+    line-height: 22px;
+    font-weight: 600;
+}
+
+.stopover {
+    color: #FFF;
+    padding-left: 10px;
+    padding-bottom: 4px;
+    padding-top: 4px;
+    font-size: 13px;
+    background: #f2490b;
+    text-align: center;
+}
+
+.partialBE_margin {
+    margin-bottom: 15px;
+}
+
+.flightTotDuration {
+    text-align: right;
+    padding-right: 10px;
+}
+
+.flight-list-footer .fclass {
+    color: #0A3152;
+    border-left: 1px solid #0A3152;
+}
+
+.accoIcon {
+    cursor: pointer;
+}
+
+.stops {
+    font-weight: 600;
+	font-size:11px;
+}
+
+.airlineName {
+    margin-bottom: 3px;
+    margin-top: 0px !important;
+}
+
+.bodyColor {
+    background-color: #FFF !important;
+}
+
+.bookingstepsDiv {
+    margin-left: 50px;
+}
+
+.passengerDetailsMain {
+    border: 0px solid #e6e6e6 !important;
+}
+
+    .passengerDetailsMain:hover {
+        border: none !important;
+        /*box-shadow: 0px 0px 5px #e6e6e6 !important;*/
+    }
+
+.passengerDetails_hd {
+    background: #e6e6e6 none repeat scroll 0 0;
+    padding: 11px 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 0px;
+}
+
+.pasdetails_list_header {
+    overflow: hidden;
+    background: #e6e6e6;
+    padding: 7px 0px;
+    color: #0A3152;
+}
+
+.modify_flight_passenger {
+    background: url('../../Images/passenger_details_modify_bg.jpg');
+    background-attachment: fixed;
+    background-size: contain;
+}
+
+.pd_rating_hd {
+    color: #0a3152;
+    padding-left: 10px;
+    margin-right: 10px;
+    font-weight: 700;
+}
+
+.pd_price_pp {
+    color: #0a3152;
+    text-align: right;
+    padding-right: 10px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.important_notes_body {
+    padding-top: 15px;
+    padding-bottom: 10px;
+    text-align: justify;
+    padding-right: 15px;
+    font-size: 12px;
+}
+
+.important_notes_hd {
+    font-size: 15px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.imp_notes_li {
+    margin-bottom: 5px;
+}
+
+.imp_notes_a {
+    padding-left: 40px;
+    margin-top: -7px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.become_mem_hd {
+    overflow: hidden;
+    border: 1px solid #e6e6e6;
+    box-shadow: 0px 0px 5px #e6e6e6;
+    margin-top: 20px;
+    background: #e6e6e6;
+}
+
+    .become_mem_hd h3 {
+        font-size: 18px;
+        font-weight: 800;
+        text-transform: uppercase;
+        margin: 0px;
+        padding: 10px 20px;
+        line-height: 1.6;
+        text-align: center;
+        margin-bottom: -7px;
+        /*background: #e6e6e6;*/
+    }
+
+
+.become_mem_img {
+    padding-left: 10px;
+    margin-top: 3px;
+}
+
+.become_mem_main {
+    margin-top: 18px;
+}
+
+.become_mem_txt {
+    margin-top: 20px;
+    font-size: 13px;
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.btnBecomeMem {
+    background-color: #041d31;
+    color: #FFF;
+    margin-bottom: 10px;
+}
+
+    .btnBecomeMem:hover {
+        background-color: #0092cc !important;
+        color: #FFF !important;
+    }
+
+.become_mem_moreInfo {
+    text-align: center;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.passenger_details_hd {
+    margin-bottom: 0px;
+    font-size: 15px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.become_mem_hd1 {
+    text-align: right !important;
+    padding-right: 0px !important;
+}
+
+.become_mem_hd2 {
+    text-align: left !important;
+    padding-left: 0px !important;
+}
+
+.become_mem_hd_main {
+    margin-top: -3px;
+}
+
+.btnMem1 {
+    padding-right: 3px;
+}
+
+.btnMem2 {
+    padding-left: 3px;
+}
+
+.pd_main_text {
+    padding-top: 10px;
+}
+
+.pd_main_text_hd {
+    background: #0092cc;
+    color: #FFF;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: 0px;
+}
+
+.pd_seats {
+    font-size: 16px;
+    color: #ff5313;
+    font-weight: 800;
+}
+
+.pd_moredetails {
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.passengerSubmit {
+    height: 40px;
+    border: none;
+    background: #ff5313;
+    color: #fff;
+    width: 100%;
+    font-weight: bold;
+}
+
+.passengerSubmit_div {
+    margin-top: 25px;
+    margin-bottom: 0px;
+    padding-right: 0px;
+}
+
+.activeStep {
+    color: #ed4608;
+}
+
+.faresbox_txt {
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.pd_airline_rating {
+    padding-top: 3px;
+}
+
+.card_details_hd {
+    font-size: 15px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.billing_address_hd {
+    font-size: 15px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.pp_clearfix_btm {
+    margin-bottom: 25px;
+}
+
+.pp_payment_top {
+    margin-top: 0px;
+}
+
+.loggedCardSubmit {
+    text-align: right;
+    margin-top: -10px;
+    margin-bottom: -35px;
+}
+
+.paymentSubmit {
+    height: 40px;
+    border: none;
+    background: #ff5313;
+    color: #fff;
+    width: 100%;
+    font-weight: bold;
+}
+
+.paymentSubmit_div {
+    margin-top: 10px;
+    margin-bottom: -10px;
+    padding-right: 0px;
+}
+
+.uppercaseText {
+    text-transform: uppercase;
+}
+
+.flightcontent_txt {
+    margin-bottom: -50px !important;
+    margin-top: -20px;
+}
+
+.flightlastmindeal {
+    background-color: #FFF;
+}
+
+.flightTopDesti {
+    margin: 60px 0px;
+    color: #FFF;
+}
+
+.hotellastmindeal {
+    background-color: #FFF;
+}
+
+.hotelTopDesti {
+    margin-bottom: 30px;
+    color: #FFF;
+}
+
+.promo_img {
+    width: 350px;
+    margin-right: 30px;
+}
+
+.promo_location {
+    background: rgba(0, 0, 0, 0.5) none repeat scroll 0 0;
+    color: #fff;
+    padding: 8px 0;
+    position: absolute;
+    text-align: center;
+    top: 85%;
+    width: 100%;
+    text-transform: uppercase;
+}
+
+.promo_location_1 {
+    background: rgba(0, 0, 0, 0.5) none repeat scroll 0 0;
+    color: #fff;
+    padding: 8px 0;
+    position: absolute;
+    text-align: center;
+    top: 74%;
+    width: 100%;
+    text-transform: uppercase;
+}
+
+.claimBtn {
+    background: #ff5313 none repeat scroll 0 0;
+    color: #fff;
+    display: block;
+    font-weight: bold;
+    padding: 15px 0;
+    text-align: center;
+    cursor: pointer;
+}
+
+.promotion_div {
+    margin-bottom: 15px;
+}
+
+
+.baggage_hd {
+    margin-bottom: 20px;
+    color: #FFF;
+}
+
+.baggage_img {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.baggage_box {
+    background: #fff;
+    border: 1px solid #d2d2d2;
+    width: 100%;
+    color: #FFF;
+    text-align: center;
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+.baggageBox_hd {
+    border-top: none;
+    font-size: 11px;
+    background: #244e71;
+    margin-bottom: 0px;
+    padding: 10px 10px;
+    text-transform: uppercase;
+    /*border-bottom: 1px solid #C7C7C7;*/
+    font-weight: 700;
+}
+
+.baggage_airlineImg {
+    display: block;
+    margin: auto;
+}
+
+.baggage_airlineImg_div {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.baggageDetails {
+    margin-bottom: 5px;
+}
+
+.baggageDetails_hd {
+    color: #051c2f;
+}
+
+.baggageDetails_txt {
+    color: #016692;
+}
+
+.airlineBtnDiv {
+    margin-bottom: 0px;
+}
+
+.airlineBtn {
+    background: #ec4508;
+    font-size: 11px;
+    border-radius: 0px;
+    border: 1px solid #d2d2d2;
+    border-top: none;
+    color: #FFF;
+}
+
+.baggage_mainDiv {
+    min-height: 140px;
+}
+
+.bg_baggage {
+    background: rgba(10, 49, 82, 0.8) !important;
+    min-height: 550px;
+}
+
+
+.baggagetab > li.active > a, .baggagetab > li.active > a:focus, .baggagetab > li.active > a:hover {
+    background-color: transparent !important;
+}
+
+.element_tab .nav-tabs > li > a {
+    color: #FFF !important;
+}
+
+.baggagetab {
+    padding-left: 35px;
+}
+
+
+.element_tab {
+    margin-bottom: 10px;
+}
+
+.bg_aboutUs {
+    background: rgba(10, 49, 82, 0.8) !important;
+}
+
+.aboutUs_hd {
+    margin-bottom: 30px;
+    color: #FFF;
+}
+
+.whiteFont {
+    color: #FFF;
+}
+
+.aboutusTxt {
+    color: #07253F;
+}
+
+.aboutUs2_content {
+    color: #FFF;
+    text-align: justify;
+    margin-top: 40px;
+}
+
+.aboutUs_hd1 {
+    margin-top: 0px;
+    padding-top: 20px;
+}
+
+.bg_contactUs {
+    background: rgba(10, 49, 82, 0.8) !important;
+}
+
+.contactUs_hd {
+    margin-bottom: 30px;
+    color: #FFF;
+}
+
+.contactUs_hd1 {
+    margin-top: 0px;
+    padding-top: 20px;
+}
+
+.contactUs_box {
+    margin-top: -20px;
+}
+
+.contactUs_main {
+    padding-top: 40px;
+    padding-bottom: 30px;
+}
+
+.user_bookings {
+    margin-top: -40px;
+}
+
+.userBooking_loadMore {
+    text-align: right;
+    margin-top: -15px;
+    margin-bottom: -20px;
+}
+
+.user_complaint {
+    margin-top: -30px;
+}
+
+.userProfile_btn {
+    height: 40px;
+    border: none;
+    background: #ff5313;
+    color: #fff;
+    width: 100%;
+    font-weight: bold;
+}
+
+    .userProfile_btn button:hover {
+        background: #07253F !important;
+    }
+
+
+.userProfilebtn_div {
+    padding: 0px;
+    margin-top: 15px;
+}
+
+.AddPassenger {
+    margin-top: 20px;
+}
+
+.addPassenger_main {
+    background: transparent;
+    box-shadow: none;
+}
+
+.addPassenger_ol {
+    padding-left: 0px;
+}
+
+.userMain {
+}
+
+.userDiv > ul > li:last-child > a {
+    padding: 10px 0px 15px 20px !important;
+}
+
+/*.userDiv .nav>li>a:focus, .userDiv .nav>li>a:hover {
+    background-color: transparent !important;
+}*/
+
+.userDiv1 > li > a:focus, .userDiv1 > li > a:hover {
+    background-color: transparent !important;
+}
+
+.userDrop {
+    margin-top: -10px !important;
+}
+
+.layoutUserImg {
+    width: 75px !important;
+    height: 75px !important;
+    margin-left: -5px !important;
+    margin-top: -5px !important;
+}
+
+.bg_myBooking {
+    background: rgba(10, 49, 82, 0.8) !important;
+    padding: 30px;
+}
+
+.my_booking {
+    padding: 25px 5px;
+    border: 3px solid #ef480a;
+    background: #FFF;
+    color: #07253f;
+}
+
+    .my_booking .form-control {
+        height: 40px;
+        border-radius: 0px;
+        margin: 10px 0px;
+        margin-top: 5px;
+    }
+
+    .my_booking textarea {
+        height: auto !important;
+    }
+
+    .my_booking h2 {
+        font-weight: 800;
+        letter-spacing: 1px;
+    }
+
+    .my_booking h5 {
+        line-height: 2;
+    }
+
+.myBooking_btn {
+    border: medium none;
+    border-radius: 0;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+    padding: 10px 0px;
+}
+
+.myBookingInput {
+    margin-top: 10px;
+}
+
+.myBookingField {
+    text-transform: uppercase;
+    margin-bottom: 0px;
+}
+
+.bg_wafAPP {
+    background: rgba(10, 49, 82, 0.8) !important;
+}
+
+.wafApp_hd {
+    margin-bottom: -10px;
+    color: #FFF;
+}
+
+.wafApp_hd1 {
+    margin-top: 0px;
+    padding-top: 20px;
+}
+
+.wafAppIOSImgDiv {
+    margin-top: 40px;
+}
+
+.wafAppAndroidImgDiv {
+    margin-top: 31px;
+}
+
+.wafAppText {
+    line-height: 22px !important;
+}
+
+.wafApp_Box .service {
+    position: relative;
+    padding: 15px;
+}
+
+.wafApp_Box i {
+    background: #f74e0f none repeat scroll 0 0;
+    border-radius: 50%;
+    color: #fff;
+    display: block;
+    font-size: 24px;
+    height: 50px;
+    left: 45%;
+    padding: 12px 10px;
+    position: absolute;
+    top: 5%;
+    width: 50px;
+    z-index: 2;
+}
+
+.wafAPP_div1 {
+    padding: 0px;
+    margin-bottom: 15px;
+}
+
+.whyApp {
+    margin-top: 0px !important;
+    margin-bottom: 10px;
+}
+
+.whyApp_hd {
+    color: #ff5313;
+    margin-top: -5px;
+    margin-bottom: 15px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.whyApp_P {
+    margin-bottom: 0px;
+    color: #07253f;
+}
+
+.bg_paymentPolicy {
+    background: rgba(10, 49, 82, 0.7) !important;
+}
+
+.bg_privacyPolicy {
+    background: rgba(10, 49, 82, 0.8) !important;
+}
+
+.paypolicy_ul {
+    margin: 10px 0px;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.CardAuthorisationForm {
+    cursor: pointer;
+}
+
+.page_hd {
+    margin-bottom: 30px;
+    color: #FFF !important;
+}
+
+.page_hd1 {
+    margin-top: 0px;
+    padding-top: 20px;
+}
+
+.visa_hd {
+    margin-bottom: 0px;
+    color: #FFF !important;
+}
+
+.visa_hd1 {
+    color: #041d31;
+    margin-top: 0px;
+    padding-top: 20px;
+}
+
+.visa_hd2 {
+    color: #041d31;
+    text-transform: uppercase;
+}
+
+.bg_page {
+    background: rgba(10, 49, 82, 0.7) !important;
+}
+
+.priPolicy {
+    padding: 20px 0px;
+}
+
+    .priPolicy h2 {
+        font-weight: 800;
+        margin-top: 0px;
+        letter-spacing: 1px;
+    }
+
+    .priPolicy h4 {
+        font-weight: bold;
+        /*color: #ff5313;*/
+    }
+
+    .priPolicy h5 {
+        /*color: #ff5313;*/
+    }
+
+    .priPolicy p {
+        font-size: 14px;
+        line-height: 20px;
+        text-align: justify;
+    }
+
+    .priPolicy ul {
+        padding-left: 18px;
+    }
+
+.TandC {
+    padding: 20px 0px;
+    padding-bottom: 5px;
+}
+
+    .TandC h2 {
+        font-weight: 800;
+        margin-top: 0px;
+        letter-spacing: 1px;
+    }
+
+    .TandC h4 {
+        font-weight: bold;
+    }
+
+    .TandC p {
+        font-size: 14px;
+        line-height: 20px;
+        text-align: justify;
+    }
+
+    .TandC ul {
+        padding-left: 18px;
+    }
+
+.termsAccordian {
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.terms_accordian .panel-default > .panel-heading {
+    padding: 10px;
+    background: #041d31;
+}
+
+.termsAccordian p {
+    text-align: justify;
+}
+
+.terms_accordian h5 {
+    color: #ff5313;
+    font-size: 14px;
+}
+
+.terms_accordian h4 {
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #FFF;
+}
+
+.cookie {
+    text-align: justify;
+}
+
+    .cookie p {
+        font-size: 14px;
+    }
+
+    .cookie h4 {
+        font-weight: bold;
+        /*color: #ff5313;*/
+    }
+
+    .cookie h5 {
+        font-weight: bold;
+    }
+
+    .cookie ul {
+        padding-left: 18px;
+    }
+
+.page_a {
+    color: #0092cc;
+    cursor: pointer;
+}
+
+.cookie_hd {
+    margin-bottom: -15px;
+}
+
+.visaPage {
+    background: #FFF;
+}
+
+.faqContent {
+    background: #F5F5F5;
+    margin-top: 10px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.FAQ_Main {
+}
+
+    .FAQ_Main h4 {
+        margin-bottom: 15px;
+        font-size: 16px;
+        font-weight: 600;
+        color: #07253f;
+        text-transform: uppercase;
+    }
+
+    .FAQ_Main .panel-title {
+        font-size: 15px;
+    }
+
+    .FAQ_Main .panel {
+        -webkit-box-shadow: none !important;
+        box-shadow: 0 0px 0px rgba(0,0,0,.05) !important;
+        margin-bottom: 8px;
+    }
+
+.faq_icon {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.faq_hd {
+    margin-bottom: 35px;
+    /*color: #FFF !important;*/
+}
+
+.faq_hd1 {
+    /*color: #FFF;*/
+    margin-top: 0px;
+    padding-top: 20px;
+}
+
+.faq_hd2 {
+    /*color: #FFF;*/
+    text-transform: uppercase;
+}
+
+.faqAccordian {
+    margin-bottom: 5px;
+    font-size: 13px;
+}
+
+.faq_accordian .panel-default > .panel-heading {
+    padding: 10px;
+    background: #041d31;
+}
+
+.faqAccordian p {
+    text-align: justify;
+}
+
+.faq_accordian h5 {
+    color: #ff5313;
+    font-size: 14px;
+}
+
+.faq_accordian h4 {
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #FFF;
+}
+
+.faq_accordian h3 {
+    font-size: 15px;
+    /*color: #FFF;*/
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+/*.faq_subhd{
+
+}*/
+
+.FAQ {
+    padding: 20px 0px;
+    padding-bottom: 5px;
+}
+
+.checklist_hd {
+    text-align: center;
+    background: #041d31;
+    color: #FFF;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.checklist_hd1 {
+    text-align: center;
+    background: #0092cc;
+    color: #FFF;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.checklistBtn {
+    margin-bottom: 10px;
+    margin-top: -25px;
+    background: #ff5313;
+    color: #FFF;
+    border: none;
+}
+
+    .checklistBtn:hover {
+        background: #041d31;
+        color: #FFF;
+        border: none;
+    }
+
+.holidayCheckList {
+}
+
+    .holidayCheckList label {
+        font-size: 11px;
+        margin-left: -14px;
+    }
+
+    .holidayCheckList input {
+        width: 13px;
+        height: 13px;
+        padding: 0;
+        margin: 0;
+        vertical-align: bottom;
+        position: relative;
+        top: -7px;
+        left: -15px;
+    }
+
+    .holidayCheckList td {
+        border-top: none !important;
+        padding-top: 0px !important;
+    }
+
+.checkList_row {
+    margin-bottom: -10px;
+}
+
+.checklistItem {
+    padding: 0px;
+    text-align: center;
+}
+
+.Holidayiframe {
+    margin-bottom: 15px;
+}
+
+.customerSupportFAQAccordian {
+    margin-bottom: 3px;
+    font-size: 13px;
+}
+
+.customerSupportFaqbox {
+    margin-top: 35px;
+}
+
+.customerSupportHD h3 {
+    font-weight: 700;
+    margin-top: -15px;
+}
+
+.customerSupport_btn {
+    height: 35px;
+    border: none;
+    background: #041d31;
+    color: #fff;
+    width: 100%;
+    font-weight: bold;
+}
+
+.customer_margin {
+    padding-right: 0px;
+}
+
+.support {
+    padding-bottom: 20px;
+}
+
+.fontsupport {
+    font-size: 14px;
+}
+
+.fontenqry {
+    font-size: 12px;
+}
+
+.enqryfont {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 2px;
+    color: #07253F;
+    cursor: pointer;
+}
+
+.customerSupport_button {
+    height: 35px;
+    border: none;
+    background: #041d31;
+    color: #fff;
+    width: 100%;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.customerSupportMain {
+    /*margin-top: -45px;*/
+    margin-bottom: 15px;
+}
+
+.enqry {
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-bottom: 0px;
+    /*padding-top: 35px;*/
+}
+
+.enqryBox {
+    border: 1px solid #b9b9b9;
+    background: #e4e8ea;
+}
+
+enqryBox:hover {
+    background-color: #e6e6e6;
+    border: 1px solid #b9b9b9;
+}
+
+.csTab a {
+    color: #FFF;
+}
+
+    .csTab a:hover {
+        color: #082034;
+    }
+
+.service-descFAQ {
+    border: 0px solid #F2676B;
+    background: rgba(255, 255, 255, 1);
+    padding: 15px 15px 15px;
+    position: relative;
+    margin-top: 0px;
+}
+
+.service-descFAQs {
+    border: 0px solid #F2676B;
+    background: #fff;
+    padding: 20px 15px 5px;
+    position: relative;
+    margin-top: 0px;
+}
+
+.enquerypadding {
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 20px;
+}
+
+
+
+.customerSupportframe {
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+.customerSupportenqryframe {
+    /*padding-left:0px;
+    padding-right:0px;*/
+    margin-top: 0px;
+}
+
+.customerSupport1 {
+    padding-top: 15px;
+}
+
+.customerSupportMainFAQ {
+    padding-right: 0px;
+}
+
+.csenqry {
+    margin-top: 0px;
+    cursor: pointer;
+}
+
+
+@media (max-width: 600px) {
+    .customerSupportMainFAQ {
+        padding-right: 0px;
+    }
+
+    .enqry {
+        padding-left: 0px;
+        padding-right: 0px;
+        padding-bottom: 0px;
+        /*padding-top: 35px;*/
+    }
+
+    .csenqry {
+        margin-top: 45px;
+        cursor: pointer;
+    }
+}
+
+.customerSupportEnqr {
+    padding-bottom: 1px;
+    padding-top: 1px;
+}
+
+.customerSupportFAQ h3 {
+    font-size: 15px;
+    color: #041d31;
+    font-weight: 800;
+    text-transform: uppercase;
+    padding-top: 30px;
+}
+
+.customerSupportAccordian {
+    margin-bottom: 6px;
+}
+
+.cs p {
+    text-align: justify;
+    padding-top: 5px;
+}
+
+.customerSupportmargin {
+    margin-bottom: 25px;
+    margin-top: -20px;
+}
+
+.customerSupportFaqmargin {
+    margin-bottom: 0px;
+    margin-top: -60px;
+}
+
+
+
+.loginPage {
+    background: #FFF;
+}
+
+.loginPage_hd {
+    margin-bottom: 40px;
+    color: #041d31 !important;
+}
+
+.loginPage_hd1 {
+    margin-top: 0px;
+    padding-top: 30px;
+}
+
+.loginPage_title {
+    background: url('../../Images/login-page-bg.jpg');
+    padding: 60px 0px;
+    background-attachment: fixed;
+    background-size: contain;
+    color: #ffffff;
+}
+
+    .loginPage_title h3 {
+        font-weight: 800;
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    .loginPage_title h5 i {
+        color: #F19C4F;
+    }
+
+    .loginPage_title p {
+        color: #fff;
+    }
+
+        .loginPage_title p i {
+            margin-right: 5px;
+        }
+
+.holidayCheckList_page {
+    background: rgba(10, 49, 82, 0.5) !important;
+}
+
+.form-control-feedback {
+    position: absolute;
+    top: 2px;
+    right: 8px;
+    z-index: 2;
+    display: block;
+    width: 34px;
+    height: 34px;
+    line-height: 34px;
+    text-align: center;
+    pointer-events: none;
+}
+
+.btnUserLogin {
+    margin-top: 0px !important;
+}
+
+    .btnUserLogin:hover {
+        background-color: #07253F;
+        color: #FFF;
+    }
+
+    .btnUserLogin:active {
+        background-color: #07253F;
+        color: #FFF;
+    }
+
+    .btnUserLogin.disabled, .btnUserLogin.disabled.active, .btnUserLogin.disabled.focus, .btnUserLogin.disabled:active, .btnUserLogin.disabled:focus, .btnUserLogin.disabled:hover, .btnUserLogin[disabled], .btnUserLogin[disabled].active, .btnUserLogin[disabled].focus, .btnUserLogin[disabled]:active, .btnUserLogin[disabled]:focus, .btnUserLogin[disabled]:hover, fieldset[disabled] .btnUserLogin, fieldset[disabled] .btnUserLogin.active, fieldset[disabled] .btnUserLogin.focus, fieldset[disabled] .btnUserLogin:active, fieldset[disabled] .btnUserLogin:focus, fieldset[disabled] .btnUserLogin:hover {
+        background-color: #07253F;
+        color: #FFF;
+    }
+
+#subErr .help-block {
+    display: block;
+    margin-top: 0px !important;
+    margin-bottom: 10px;
+}
+
+.help-block {
+    display: block;
+    margin-top: -10px !important;
+    margin-bottom: 10px;
+}
+
+.help {
+    display: block;
+    margin-top: 0px !important;
+    margin-bottom: 10px;
+}
+
+
+#forumRepMsg_Validation .help-block {
+    color: red !important;
+}
+
+.invalidLogin {
+    color: red;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.noActiveUser {
+    display: none;
+    color: red;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: justify;
+}
+
+.LoginForgotPW {
+    margin-bottom: 5px !important;
+    font-size: 12px;
+}
+
+    .LoginForgotPW a {
+        color: #07253F;
+    }
+
+
+/*---- Modal ----*/
+
+.modal-content {
+    -webkit-border-radius: 0;
+    -webkit-background-clip: padding-box;
+    -moz-border-radius: 0;
+    -moz-background-clip: padding;
+    border-radius: 0px;
+    background-clip: padding-box;
+    -webkit-box-shadow: 0 0 10px rgba(0,0,0,.5);
+    -moz-box-shadow: 0 0 10px rgba(0,0,0,.5);
+    box-shadow: 0 0 10px rgba(0,0,0,.5);
+    color: #000;
+    background-color: #fff;
+    border: rgba(0,0,0,0);
+}
+
+.modal-message .modal-dialog {
+    width: 300px;
+}
+
+.modal-message .modal-body, .modal-message .modal-footer, .modal-message .modal-header, .modal-message .modal-title {
+    background: 0 0;
+    border: none;
+    margin: 0;
+    padding: 0 20px;
+    text-align: center !important;
+}
+
+.modal-message .modal-title {
+    font-size: 17px;
+    color: #737373;
+    margin-bottom: 3px;
+}
+
+.modal-message .modal-body {
+    color: #737373;
+}
+
+.modal-message .modal-header {
+    color: #fff;
+    margin-bottom: 10px;
+    padding: 15px 0 8px;
+}
+
+    .modal-message .modal-header .fa,
+    .modal-message .modal-header .glyphicon, .modal-message .modal-header .typcn, .modal-message .modal-header .wi {
+        font-size: 30px;
+    }
+
+.modal-message .modal-footer {
+    margin: 25px 0 20px;
+    padding-bottom: 10px;
+}
+
+.modal-backdrop.in {
+    zoom: 1;
+    filter: alpha(opacity=75);
+    -webkit-opacity: .75;
+    -moz-opacity: .75;
+    opacity: .75;
+}
+
+.modal-backdrop {
+    background-color: #fff;
+}
+
+.modal-message.modal-info .modal-header {
+    color: #ff5313;
+    border-bottom: 3px solid #ff5313;
+}
+
+.fp_modal {
+    margin-top: 20%;
+}
+
+.fb_modal_body {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+}
+
+.fp_modal_footer {
+    margin-top: 10px !important;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+}
+
+/*---- End Modal ----*/
+.fp_modal_body {
+    margin-bottom: 15px !important;
+}
+
+.resetBtn {
+    background: #ff5313;
+    color: #FFF;
+    /*margin-top: 10px;*/
+}
+
+    .resetBtn:hover {
+        background: #07253F;
+        color: #FFF;
+    }
+
+.signup_TC {
+    margin-bottom: 5px !important;
+    font-size: 12px;
+}
+
+.btnSignup {
+    margin-top: 0px !important;
+}
+
+.loginActiveForm {
+    border: 2px solid #041d31;
+    padding: 20px;
+    padding-top: 10px;
+}
+
+.layoutLoginDetails {
+    cursor: pointer;
+}
+
+    .layoutLoginDetails .popover {
+        min-width: 285px !important;
+        top: 24px !important;
+        left: -124px !important;
+        border-radius: 0px;
+        border-radius: 0px;
+        /*box-shadow: rgb(241, 73, 11) 0px 9px 12px;*/
+    }
+
+    .layoutLoginDetails .arrow {
+        display: none;
+    }
+
+.userIcon {
+    font-size: 90px;
+}
+
+.divider {
+    height: 1px;
+    margin: 9px 0;
+    overflow: hidden;
+    background-color: #e5e5e5;
+}
+
+.btnSignOut {
+    margin-left: 0px !important;
+}
+
+.userIcon_p {
+    margin-bottom: 0px;
+}
+
+.userPopup_name {
+    margin-top: 15px;
+    margin-bottom: 3px;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.userProfilePopup {
+    margin-left: 0px !important;
+}
+
+.userProfilePopup_p {
+    margin-top: -5px;
+}
+
+.userDetailsPopup {
+    padding-left: 0px;
+    padding-right: 5px;
+}
+
+.PasswordReset_title {
+    background: url('../../Images/reset-password.jpg');
+    padding: 60px 0px;
+    background-attachment: fixed;
+    background-size: contain;
+    color: #ffffff;
+}
+
+    .PasswordReset_title h3 {
+        font-weight: 800;
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    .PasswordReset_title h5 i {
+        color: #F19C4F;
+    }
+
+    .PasswordReset_title p {
+        color: #fff;
+    }
+
+        .PasswordReset_title p i {
+            margin-right: 5px;
+        }
+
+.loginActivation_title {
+    background: url('../../Images/password-activation.jpg');
+    padding: 60px 0px;
+    background-attachment: fixed;
+    background-size: contain;
+    color: #ffffff;
+}
+
+    .loginActivation_title h3 {
+        font-weight: 800;
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    .loginActivation_title h5 i {
+        color: #F19C4F;
+    }
+
+    .loginActivation_title p {
+        color: #fff;
+    }
+
+        .loginActivation_title p i {
+            margin-right: 5px;
+        }
+
+#SignupMsg {
+    color: red;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: justify;
+}
+
+#ForgotPasswordMsg {
+    color: red;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: justify;
+}
+
+.ResetPageLogin {
+    display: none;
+}
+
+.loginClickHere {
+    cursor: pointer;
+}
+
+.cb_modal_header {
+    background: #041d31;
+    color: #FFF;
+    padding-left: 30px;
+}
+
+.callbackText {
+    background: #a7a7a7;
+    padding-top: 22px;
+    font-size: 13px;
+    margin-top: 5px;
+    padding-bottom: 22px;
+}
+
+.cb_dl {
+    margin-bottom: 7px;
+    font-weight: 600;
+}
+
+#modal_callBack {
+    margin-top: 150px;
+}
+
+.callBackFields {
+    padding-right: 30px;
+    margin-top: 6px;
+}
+
+    .callBackFields .form-control {
+        font-size: 12px !important;
+    }
+
+.callBackTitle {
+    margin-bottom: 10px;
+    margin-top: -5px;
+}
+
+    .callBackTitle h5 {
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+.callBackModal_Body {
+    background: #8799a7;
+}
+
+.callBackModal_Footer {
+    background: #8799a7;
+}
+
+.callBack_close {
+    opacity: 1.5;
+    color: #FFF;
+}
+
+.cb_modal_title {
+    font-weight: 700;
+}
+
+.callBack_ValidationBtm {
+    margin-bottom: 15px;
+}
+
+#change_Password input {
+    margin-bottom: 5px !important;
+}
+
+#ChangePW_Msg {
+    color: red;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: justify;
+    margin-top: -10px;
+}
+
+#flight .form-group, #flight_multiCity .form-group {
+    margin-bottom: 0px !important;
+}
+
+#flight .help-block, #flight_multiCity .help-block, #hotel .help-block {
+    display: block;
+    margin-top: 0px !important;
+    margin-bottom: 10px;
+    color: #ff5313;
+}
+
+#flight .has-error .input-group-addon, #flight_multiCity .has-error .input-group-addon, #hotel .has-error .input-group-addon {
+    border-color: #ff5313;
+}
+
+#flight .has-error .form-control, #flight_multiCity .has-error .form-control, #hotel .has-error .form-control {
+    border-color: #ff5313;
+}
+
+#flight .has-error .form-control-feedback, #flight_multiCity .has-error .form-control-feedback {
+    color: #ff5313;
+}
+
+.bookingID_lbl {
+    min-width: 240px;
+}
+
+.bookingPagination {
+    margin-top: 15px;
+    margin-bottom: -25px;
+}
+
+#profile .form-group {
+    /*margin-bottom: 0px !important;*/
+}
+
+#profile .form_select {
+    margin-bottom: 12px !important;
+}
+
+#profile .form-control {
+    margin-bottom: 2px;
+}
+
+.flightResults_banner {
+    margin-bottom: -20px !important;
+}
+
+.passengerDetails_banner {
+    margin-bottom: 15px !important;
+}
+
+.passenger_detailsAdults_hd {
+    padding-left: 15px;
+}
+
+.whyApp_sub {
+    color: #ff5313;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.aboutUs_slogan {
+    font-size: 27px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.customerSupportMain p {
+    /*min-height: 100px !important;*/
+    font-size: 13px !important;
+    text-align: justify;
+    /*margin-bottom: -35px;*/
+    margin-top: 14px;
+}
+
+.customerSupportMain i {
+    top: 13%;
+}
+
+.BD_flightDetails {
+    padding-top: 10px;
+    padding-left: 15px;
+    padding-bottom: 15px;
+    background: #0a3152;
+    color: #FFF;
+    text-align: right;
+    padding-right: 10px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.BD_flightDetails_main {
+    margin-bottom: 15px;
+}
+
+.BD_flightDetails_1 {
+    background: #FFF !important;
+}
+
+.starFilter {
+    margin-bottom: -10px;
+    font-size: 23px;
+    color: #ff5313 !important;
+}
+
+.starFilter1 {
+    font-size: 23px;
+    color: #ff5313 !important;
+}
+
+.Up_filter {
+    color: #ff5313 !important;
+}
+
+.colorOrange {
+    color: #ff5313 !important;
+}
+
+.accordion {
+    cursor: pointer;
+}
+
+.OptionalTxt {
+    text-align: justify;
+    font-size: 12px;
+    color: #ea4406;
+}
+
+.ET_Post {
+    margin-top: 0px;
+    font-size: 13px;
+}
+
+.pay_note {
+    padding-left: 15px;
+}
+
+
+.CP_passengerDetails {
+    border: 0px solid #e6e6e6 !important;
+    margin-top: 20px !important;
+}
+
+    .CP_passengerDetails:hover {
+        border: none !important;
+        /*box-shadow: 0px 0px 5px #e6e6e6 !important;*/
+    }
+
+.CP_passengerDetails_hd {
+    background: #e6e4e4;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    font-weight: 700;
+}
+
+.CP_passengerDetails_body {
+    margin-bottom: 0px !important;
+}
+
+.cp_note1 {
+    padding: 10px;
+    text-align: justify;
+    font-size: 13px;
+}
+
+.confirmationPage_title {
+    background: url('../../Images/confirmation_page_bg.jpg');
+    padding: 60px 0px;
+    background-attachment: fixed;
+    background-size: contain;
+    color: #ffffff;
+}
+
+    .confirmationPage_title h3 {
+        font-weight: 800;
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    .confirmationPage_title h5 i {
+        color: #F19C4F;
+    }
+
+    .confirmationPage_title p {
+        color: #fff;
+    }
+
+        .confirmationPage_title p i {
+            margin-right: 5px;
+        }
+
+.flightThumb {
+    margin-top: -20px;
+}
+
+.loadingTbl {
+    background: rgba(10, 49, 82, 0.7);
+}
+
+.youthAge_lbl {
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.youth_age {
+    margin-top: 250px;
+}
+
+#contactUs .form-control-feedback {
+    top: 12px !important;
+}
+
+#contactUs .form-group {
+    margin-bottom: 0px;
+}
+
+.contactUsMsg {
+    color: #ff5313;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.callMeBackMsg {
+    color: #ff5313;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: right;
+    margin-top: -10px;
+}
+
+
+.newsletterMsg {
+    color: #ff5313;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.NewsletterModalHeader {
+    min-height: 125px;
+}
+
+.nl_btn {
+    height: 40px;
+    border: none;
+    background: #ff5313;
+    color: #fff;
+    width: 100%;
+    font-weight: bold;
+}
+
+
+#NewsletterModal {
+    margin-top: 250px;
+}
+
+.blogSummary {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    max-height: 50px;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    /*width: 200px;
+    height:100px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+        white-space: nowrap;
+    position: absolute;*/
+}
+
+.blogTitle {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2 !important;
+    -webkit-box-orient: vertical;
+}
+
+.logMargin {
+    margin-bottom: 7px;
+}
+
+.sessionOut {
+    line-height: 19px;
+    text-align: justify;
+    color: #ff5313;
+    margin-bottom: 0px;
+}
+
+.cursorPointer {
+    cursor: pointer;
+}
+
+#sessionTimeOut {
+    margin-top: 200px;
+}
+
+.sessionOutBtn {
+    background: #ff5313;
+    border: medium none;
+    border-radius: 0;
+    color: #fff;
+    display: block;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.promoBox {
+    margin-bottom: 10px;
+}
+
+#modal_payment {
+    margin-top: 250px;
+}
+
+.sessionHistory {
+    color: #041d31 !important;
+    margin: 0px !important;
+    text-align: justify;
+    font-size: 13px;
+   
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.navbar-contact .sessionHistory {
+    color: #041d31 !important;
+}
+
+div.social-wrap button {
+    margin-top: 0px;
+    padding-right: 45px;
+    height: 40px;
+    background: none;
+    border: none;
+    display: block;
+    background-size: 35px 35px;
+    background-position: right center;
+    background-repeat: no-repeat;
+    border-radius: 4px;
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+    margin-bottom: 15px;
+    width: 205px;
+    border-bottom: 2px solid transparent;
+    border-left: 1px solid transparent;
+    border-right: 1px solid transparent;
+    box-shadow: 0 4px 2px -2px grey;
+    text-shadow: rgba(0, 0, 0, .5) -1px -1px 0;
+}
+
+button#facebook_login {
+    border-color: #2d5073;
+    background-color: #3b5998;
+    background-image: url(http://icons.iconarchive.com/icons/danleech/simple/512/facebook-icon.png);
+}
+
+    button#facebook_login:hover {
+        border-color: #2d5073 !important;
+        background-color: #3b5998 !important;
+        background: none !important;
+        background-image: url(http://icons.iconarchive.com/icons/danleech/simple/512/facebook-icon.png) !important;
+    }
+
+.line_ {
+    -webkit-box-flex: 1;
+    -ms-flex-positive: 1;
+    flex-grow: 1;
+    -ms-flex-negative: 1;
+    flex-shrink: 1;
+    background-color: #c7c7c7;
+    height: 1px;
+    position: relative;
+    margin: 7px 0;
+}
+
+.sociallogin {
+    margin-top: -5px;
+    text-align: center;
+    color: #041d31;
+    font-weight: 600;
+}
+
+.socialLogin_main {
+    margin-top: 23px;
+    margin-bottom: 10px;
+    padding: 0px;
+}
+
+.g_img {
+    background-image: url("/Images/facebook-login.jpg") !important;
+    background-repeat: no-repeat !important;
+    height: 46px;
+    width: 200px;
+    background-color: transparent !important;
+    margin-top: 0px !important;
+}
+
+
+.login-form button .g_img :hover {
+    background-image: url("/Images/facebook-login.jpg") !important;
+    background-repeat: no-repeat !important;
+    height: 46px;
+    width: 200px;
+    background-color: transparent !important;
+    margin-top: 0px !important;
+}
+
+.forum_main {
+    background: #FFF;
+    padding: 30px 0px;
+}
+
+.forumMain_hd {
+    margin-bottom: 30px;
+    color: #07253f !important;
+}
+
+.forumMainSub {
+    background: #375a7b;
+    color: #FFF;
+    text-transform: uppercase;
+}
+
+.forumMainSub_hd {
+    font-weight: 800;
+}
+
+.forumWriter {
+    margin-top: 3px;
+    color: #FFF;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.forumQue {
+    background: #9a9a9a;
+    padding-top: 15px;
+    padding-bottom: 5px;
+}
+
+.forum_service_desc {
+    border: 1px solid #f2490b;
+    background: #FFF;
+    border: 1px solid #F2676B;
+    padding: 15px 15px 15px;
+    position: relative;
+    margin-top: 45px;
+    min-height: 150px;
+}
+
+    .forum_service_desc h5 {
+        font-weight: 800;
+        letter-spacing: 1px;
+    }
+
+    .forum_service_desc p {
+        /*line-height: 2;*/
+        line-height: 25px;
+    }
+
+.forumQueDate {
+    margin-bottom: 10px;
+}
+
+.forumQueDate_span {
+    color: #0092cc;
+}
+
+.forumRep {
+    background: #9a9a9a;
+    padding-top: 15px;
+    padding-bottom: 5px;
+    margin-top: 15px;
+}
+
+.forumRepBtn {
+    margin-top: 0px;
+    padding-top: 12px;
+    padding-bottom: 10px;
+    padding-right: 0px;
+    background: #9a9a9a;
+}
+
+.forumRepTitle {
+    margin-bottom: 10px;
+    background: #375a7b;
+    color: #FFF;
+    text-transform: uppercase;
+}
+
+.forumDiscussionCloseTitle {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    background: #375a7b;
+    color: #FFF;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.userProfImg {
+    height: 70px !important;
+    width: 70px !important;
+    border-radius: 50%;
+}
+
+#ForumCloseModal {
+    margin-top: 200px;
+}
+
+.ret_date_hide {
+    font-size: 14px !important;
+}
+
+.results_footer {
+    text-transform: uppercase;
+    font-size: 11px !important;
+}
+
+.pay_passengerDetails_hd {
+    background: #0A3152;
+    margin-top: 0px !important;
+    margin-bottom: 0px !important;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    color: #FFF !important;
+    text-transform: uppercase;
+}
+
+.pay_passengerDetails {
+    border: 0px solid #e6e6e6 !important;
+    margin-bottom: 15px !important;
+}
+
+.paypg_note {
+    /*padding: 0px;*/
+    font-size: 12px;
+}
+
+.pay_payOption {
+    margin-top: 50px;
+    margin-bottom: 10px;
+    padding: 0px;
+}
+
+.more_fr {
+    margin-top: 44px;
+    font-size: 13px;
+}
+
+.flightlist_rp {
+    padding: 15px;
+}
+
+.flightlistHD_rp {
+    background: #ff5313;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    color: #FFF;
+    text-transform: uppercase;
+    font-weight: 800;
+    padding-left: 0px;
+}
+
+.frEndDiv {
+    margin-bottom: 15px;
+}
+
+.fr_mainDiv {
+    padding: 0px;
+    background: #ecebeb;
+    margin-bottom: 1px;
+}
+
+.flSummary_addon {
+    margin-top: 20px;
+}
+
+.insText_addon {
+    padding: 0px;
+    font-size: 12px;
+    text-align: center;
+    margin-bottom: 30px;
+    margin-top: 5px;
+}
+
+.hr_option_addon {
+    font-size: 15px;
+    text-transform: uppercase;
+    padding: 0px;
+    font-weight: 600;
+    color: #0092cc;
+}
+
+.hrDiv_main {
+    margin-bottom: 25px;
+}
+
+.hr_logoDiv {
+    margin-top: 10px;
+}
+
+.hr_Radiobtn {
+    margin-right: -15px;
+}
+
+.hr_docs {
+    color: #041d31;
+    margin-top: -8px;
+    font-size: 12px;
+}
+
+.hr_docs_a {
+    color: #041d31;
+}
+
+.e_ticTxt {
+    font-size: 14px;
+    padding: 0px;
+}
+
+.marginbtm5 {
+    margin-bottom: 5px;
+}
+
+.hr_price_addon {
+    font-size: 15px;
+    text-transform: uppercase;
+    padding: 0px;
+    font-weight: 700;
+    color: #041d31;
+}
+
+
+.e_ticPriceTxt {
+    font-size: 14px;
+    color: #041d31;
+    font-weight: 700;
+}
+
+.hr_radioOption {
+    margin-bottom: 15px;
+    padding: 0px;
+}
+
+.hr_docs_pp {
+    color: #041d31;
+    margin-top: 5px;
+    font-size: 12px;
+}
+
+.wafOrange {
+    color: #ee4709;
+}
+
+.addonicon {
+    color: #f7941d;
+    font-size: 17px;
+}
+
+.hr_include {
+    margin-bottom: 25px;
+    margin-top: 0px;
+    color: #ec4508;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+#hr_includeUL ul {
+    list-style: none;
+}
+
+    #hr_includeUL ul li:before {
+        content: '✓';
+        color: #ef480a;
+    }
+
+.inclText {
+    font-weight: 700;
+    font-size: 11px !important;
+}
+
+.TC_PDF {
+    color: #e44003 !important;
+}
+
+.promoSec {
+}
+
+.promHead {
+    height: 100px;
+}
+
+.mainDiv_pl {
+    margin-top: 55px;
+    margin-bottom: 55px;
+    position: relative;
+    background: #fff;
+}
+
+.bannerPL {
+    max-width: 100%;
+}
+
+.pl_title {
+    text-shadow: #b2b2b2 1px 3px 3px;
+    font-size: 21px;
+    margin: 3px 0 9px 0;
+    font-weight: 800;
+    color: #ff5313;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.LandingHeader {
+    max-height: 95px;
+    background: #212733;
+}
+
+.landingPhone {
+    color: #FFF;
+    font-size: 31px;
+    text-align: right;
+    padding-top: 14px;
+}
+
+.siteLogoLanding {
+    padding-top: 9px;
+    padding-bottom: 10px;
+}
+
+#PromoLanding_form label {
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+#PromoLanding_form {
+    padding: 8px 0px 0px 0px;
+}
+
+    #PromoLanding_form input {
+        height: 40px;
+    }
+
+.pl_formtitle {
+    font-size: 15px;
+    color: #0092cc;
+    letter-spacing: 0px;
+    line-height: inherit;
+    font-weight: 600;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    padding-left: 15px;
+}
+
+.seatsLeft {
+    text-shadow: #b2b2b2 1px 3px 3px;
+    font-size: 38px;
+    margin: 8px 0 0px 0;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #FFF;
+}
+
+#PromoLanding_form .help-block {
+    display: block;
+    margin-top: 0px !important;
+    margin-bottom: -10px;
+}
+
+.btn_pr_land {
+    margin-top: 10px;
+}
+
+.btn_pr_call {
+    margin-top: 18px;
+    margin-bottom: -15px;
+    background-color: #347637;
+    font-size: 17px;
+}
+
+.select_pl {
+    height: 40px;
+}
+
+.thankyou_txt {
+    font-size: 68px;
+}
+
+.thankyou_call {
+    font-size: 65px !important;
+    color: #0092cc;
+}
+
+.search_again {
+    width: 70%;
+    display: block;
+    margin: 180px auto;
+    padding: 20px;
+    border: 1px solid #dce1e5;
+    background: #07253f;
+    border-radius: 5px;
+    color: #FFF;
+}
+
+.search_again_min {
+    min-height: 500px;
+}
+
+.search_again_p {
+    text-transform: uppercase;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.search_again_ul {
+    font-size: 14px;
+    line-height: 28px;
+    text-align: left;
+    padding-left: 20px;
+    text-transform: uppercase;
+}
+
+    .search_again_ul a:hover {
+        color: #FFF;
+    }
+
+.flightsError {
+    padding: 30px 0px;
+    padding-bottom: 5px;
+}
+
+.width100 {
+    width: 100% !important;
+}
+
+.fliErrMain {
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 23px;
+}
+
+.fliErrRow {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.FliErrorCont {
+    text-align: justify;
+}
+
+    .FliErrorCont p {
+        font-size: 14px;
+    }
+
+    .FliErrorCont h4 {
+        font-weight: bold;
+        color: #ff5313;
+        text-transform: uppercase;
+        font-size: 16px;
+    }
+
+    .FliErrorCont h5 {
+        font-weight: bold;
+    }
+
+    .FliErrorCont ul {
+        padding-left: 18px;
+    }
+
+.fliErr_title {
+    text-shadow: #b2b2b2 1px 3px 3px;
+    font-size: 21px;
+    margin: 3px 0 25px 0;
+    font-weight: 800;
+    color: #ff5313;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+
+#FlightError_form .help-block {
+    display: block;
+    margin-top: 5px !important;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.select_fe {
+    height: 35px;
+}
+
+.onPromo_rb {
+    height: 13px !important;
+}
+
+.onPromo_btns {
+    margin-bottom: 15px;
+    margin-top: 10px;
+}
+
+
+#PromoOnlineLanding_form label {
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+#PromoOnlineLanding_form {
+    padding: 25px 0px 0px 0px;
+}
+
+    #PromoOnlineLanding_form input {
+        height: 40px;
+    }
+
+.onliPromoBtn {
+    margin-top: 10px;
+}
+
+
+/* ----------cs model------- */
+
+.csmodelHeader {
+    background: #041d31;
+    padding: 10px;
+    padding-right: 20px;
+    padding-left: 20px;
+}
+
+.csHD {
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.cspop_box {
+    width: 850px;
+}
+
+.csClose {
+    color: #ffffff;
+    opacity: 1.5;
+    margin-top: 6px;
+}
+
+.csSpace {
+    padding-bottom: 10px;
+}
+
+.csplaceholder {
+    font-size: 11px;
+    /*text-transform:uppercase;*/
+}
+
+.cslbl {
+    font-size: 12px;
+    color: #041d31;
+    font-weight: 600;
+}
+
+.csmdl {
+    padding: 15px;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 21px;
+}
+
+.cs p {
+    padding-left: 15px;
+    padding-right: 15px;
+    font-size: 13px;
+    padding-bottom: 15px;
+}
+
+.csfooter {
+    border-top: 0px;
+    /*padding-top: 0px;*/
+    margin-top: -15px;
+    padding-bottom: 0px;
+}
+
+.csmdl .help-block {
+    display: block;
+    margin-top: 2px !important;
+    /*margin-bottom: -5px;*/
+}
+
+/* -------fares model---------- */
+
+.faresquantity-padding {
+    padding-left: 30px !important;
+}
+
+.test .ui-spinner-up i {
+    cursor: pointer !important;
+    color: #BEC4C8;
+    float: right;
+    margin-top: -21px !important;
+    margin-right: 10px;
+    z-index: 99999;
+}
+
+.test .ui-spinner-down i {
+    cursor: pointer !important;
+    color: #BEC4C8;
+    float: left;
+    margin-top: -21px;
+    margin-left: 10px;
+    z-index: 99999;
+}
+
+
+/* ----------------- */
+
+.addon_margin {
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+.addon_border {
+    border-top: 1px solid #808080;
+}
+
+.addon_p {
+    text-align: right;
+    font-size: 20px;
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+.addon_pera {
+    text-align: justify;
+    font-size: 14px;
+}
+
+.addon_phd {
+    text-align: right;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.addon_point {
+    margin-left: -10px;
+    /*margin-bottom: 8px;*/
+}
+
+.addon_pe {
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+.img_center {
+    text-align: center;
+}
+
+.multicity_new {
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+.multicity_pagination {
+    padding-right: 0px;
+}
+
+.flexibleContainer {
+    background: #FFF;
+    padding-top: 20px;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+.flexibleContainer_re {
+    background: #FFF;
+    padding-bottom: 20px;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+.flexibleBox {
+    width: 142px;
+    height: 70px;
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid #999;
+    color: #0B4562;
+    font-size: 14px;
+    font-weight: 500;
+    background: #fff;
+}
+
+    .flexibleBox:hover {
+        cursor: pointer;
+        background: #e6e6e6;
+    }
+
+.flexible_clr {
+    background: #041d31;
+    color: #fff;
+    width: 142px;
+    height: 70px;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid #999;
+}
+
+.flexible_area {
+    background-color: #e6e6e6;
+}
+
+.flexible_titlehr {
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+.flight-list-v2 .flexible_result {
+    margin-left: 34%;
+}
+
+.flexible_price {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.flexible_cheap {
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.australian_container {
+    padding-bottom: 25px;
+    padding-left: 0px;
+}
+
+.australian {
+    padding-left: 15px;
+    padding-right: 15px;
+    font-size: 12px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    text-align: justify;
+}
+
+.australian_text {
+    font-size: 11px;
+}
+
+.australian_fld {
+    padding-top: 5px;
+}
+
+.australian_line {
+    border: 1px solid #d6dbdf;
+    margin-bottom: 10px;
+}
+
+.australianText {
+    padding-top: 10px;
+}
+
+.aus .help-block {
+    display: block;
+    margin-top: 2px !important;
+    /*margin-bottom: 10px;*/
+}
+
+.ausbtn {
+    padding: 10px 35px;
+    text-align: center;
+}
+
+.au_rbtn {
+    margin-left: 15px;
+}
+
+.au_txt {
+    margin-left: -20px;
+}
+
+.au_txtno {
+    margin-left: -37px;
+}
+
+.au_flight {
+    padding-top: 20px;
+    padding-right: 0px;
+}
+
+.flexible_table {
+    width: 100%;
+}
+
+.australianDetail {
+    padding-top: 10px;
+    padding-left: 15px;
+    padding-bottom: 10px;
+    background: #0a3152;
+    color: #FFF;
+    text-align: left;
+    padding-right: 10px;
+    font-size: 13px;
+    text-transform: uppercase;
+    margin-top: 20px;
+}
+
+.auflightsum {
+    padding-top: 40px;
+    padding-right: 0px;
+}
+
+.auDetailstab {
+    padding-left: 0px;
+    padding-right: 0px;
+    margin-left: 1px;
+}
+
+.aust {
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+.ausfromTitle {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.ausFormData {
+    font-size: 12px;
+}
+
+.ausForm1stTd {
+    width: 0px;
+}
+
+.ausForm3rdTd {
+    width: 0px;
+}
+
+.ausText {
+    text-align: justify;
+}
+
+.visapadding {
+    padding-bottom: 10px;
+}
+
+.Australiandetails_hd {
+    margin-bottom: 0px;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    padding-right: 15px;
+}
+
+.flight-list-v2:hover {
+    border: 1px solid #e6e6e6;
+    /*box-shadow: 0px 0px 5px #e6e6e6;*/
+}
+
+.faqHD {
+    font-size: 14px;
+    color: #FFF;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.faqheading {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.responsive-tabs-container .accordion-link {
+    display: none;
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    background-color: #f5f5f5;
+    border-radius: 3px;
+    border: 1px solid #ddd;
+    /* color: #333; */
+}
+
+.justi_cs p {
+    text-align: justify;
+}
+
+.csenqry h6 {
+    font-size: 13px;
+}
+
+.weswapdiv {
+    margin: 0px;
+    padding: 10px 15px;
+    line-height: 1.6;
+    background: #fff;
+}
+
+.weswaplogo {
+    height: 30px;
+    width: 160px;
+}
+
+.weswapdiv1 {
+    padding-left: 0px;
+}
+
+.padding0 {
+    padding-left: 0px;
+}
+
+.hr_Radiobtn_weswap {
+    margin-right: -30px;
+}
+
+.padding5 {
+    padding-left: 5px;
+}
+
+.weswapdiv2 {
+    padding-right: 0px;
+    padding-top: 5px;
+}
+
+.weswaptext {
+    float: right;
+    font-weight: bold;
+}
+
+.margin-bottom-0 {
+    margin-bottom: 0px;
+}
+
+.weswapextra {
+    margin-top: 10px;
+}
+
+    .weswapextra p {
+        margin: 0 0 4px;
+    }
+
+.weswap_extra li {
+    margin-bottom: 2px;
+}
+
+.weswap_top_padding {
+    padding-top: 0px;
+}
+
+/*FlightModifySearch Changes*/
+.modifySearchTitle {
+    padding-top: 13px;
+    padding-left: 15px;
+    padding-bottom: 14px;
+    background: #0a3152;
+    color: #FFF;
+    text-align: left;
+    padding-right: 10px;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.paddingtopZero {
+    padding-top: 0px;
+}
+
+.lblColor label {
+    color: #041d31 !important;
+}
+
+.flightFormbg {
+    border: 1px solid #ecebeb;
+    padding-bottom: 15px;
+    padding-top: 0px;
+}
+
+.flightSrch .help-block {
+    display: block;
+    margin-top: 10px !important;
+    margin-bottom: 10px;
+}
+
+/*loading 3*/
+.Loading_wrapper3 {
+    /*background: url('../../Images/loading_bg.jpg');
+    background-size: cover;
+    background-attachment: fixed;*/
+    position: relative;
+}
+
+    .Loading_wrapper3 .coming_soon {
+        /*background: rgba(10, 49, 82, 0.7);*/
+        position: relative;
+        color: #07253F;
+        height: 100vh;
+        overflow: hidden;
+    }
+
+    .Loading_wrapper3 .centered_box {
+        position: absolute;
+        top: 33%;
+        left: 41%;
+        transform: translate(-50%,-50%);
+        -o-transform: translate(-50%,-50%);
+        -ms-transform: translate(-50%,-50%);
+        -webkit-transform: translate(-50%,-50%);
+        -moz-transform: translate(-50%,-50%);
+    }
+
+
+.centered {
+    text-align: center;
+}
+
+.spinner.loading {
+    display: none;
+    padding: 50px;
+    text-align: center;
+}
+
+.loading-text {
+    width: 400px;
+    position: absolute;
+    top: calc(40% - 15px);
+    left: calc(20% - 45px);
+    text-align: center;
+    padding: 50px 40px 50px 40px;
+    color: #FFF;
+}
+
+.spinner.loading:before {
+    content: "";
+    height: 430px;
+    width: 430px;
+    margin: -15px auto auto -15px;
+    position: absolute;
+    top: calc(35% - 45px);
+    left: calc(20% - 45px);
+    border-width: 8px;
+    border-style: solid;
+    border-color: #07253F #ccc #ccc;
+    border-radius: 100%;
+    animation: rotation 1.9s infinite linear;
+    background: rgba(10, 49, 82, 0.8);
+}
+
+@keyframes rotation {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.logoImage3 {
+    width: 80% !important;
+}
+
+.loadingHD1 {
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: 700;
+    padding-bottom: 0px;
+    letter-spacing: 1px;
+    padding-top: 25px;
+   
+}
+
+.underLine3 {
+    border-bottom: 1px solid #FFF;
+    width: 120px;
+    margin-left: 86px;
+    margin-top: -7px;
+}
+
+.resultText {
+    font-size: 12px;
+    padding-top: 25px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+   
+}
+
+.trustPilot {
+    margin-top: 25px;
+}
+
+.trustPilot_rf {
+    padding-top: 5px;
+    padding-bottom: 15px;
+}
+
+.tp_box {
+    margin-top: 0px !important;
+}
+
+.tp_hp {
+    min-height: 173px;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+.modify_enq {
+    margin-top: 15px;
+}
+
+/*booking summary*/
+.returnflyimg p {
+    font-weight: 700;
+    font-size: 11px;
+    text-transform: uppercase;
+    margin: 2px -1px;
+}
+
+.returnflyimg {
+    text-align: center !important;
+    border-bottom: 1px solid #e6e6e6;
+    border-top: 1px solid #e6e6e6;
+}
+
+.returnflight h5 {
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.returnflight p {
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    margin: 2px -1px;
+}
+
+.arrowflight {
+    padding-top: 25px;
+}
+
+.bookingline {
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.bookingflightbody {
+    padding-bottom: 10px !important;
+    padding-top: 10px !important;
+}
+
+.textright {
+    text-align: right;
+}
+
+.flightpaddingleft {
+    padding-left: 35px;
+}
+
+.flightleft {
+    padding-left: 10px;
+}
+
+.rpflightimg {
+    margin-top: 5px;
+}
+
+.passengerdetails {
+    overflow: hidden;
+    padding-top: 15px;
+}
+
+    .passengerdetails h3 {
+        margin: 0px;
+        padding: 10px 20px;
+        line-height: 1.6;
+        background: #e6e6e6;
+    }
+
+.carddetails {
+    border-left: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.paymentdiv .tab-content {
+    color: #07253F;
+    background-color: #fff;
+    padding: 0px 0px 0px 0px;
+}
+
+
+.paymentdiv .nav-tabs > li.active > a,
+.paymentdiv .nav-tabs > li.active > a:focus,
+.paymentdiv .nav-tabs > li.active > a:hover,
+.paymentdiv .nav-tabs > li > a:hover {
+    background-color: #07253F;
+}
+
+.paymentdiv .nav-tabs {
+    border-bottom: 4px solid #0A3152;
+}
+
+    .paymentdiv .nav-tabs > li > a {
+        background: #E6E6E6;
+        color: #07253F;
+    }
+
+    .paymentdiv .nav-tabs .active::after {
+        display: none;
+    }
+
+.paymentdiv .nav > li > a {
+    color: #0A3152;
+    padding: 10px;
+    background-color: #E6E6E6 !important;
+}
+
+.addontab {
+    background: #F0480A;
+}
+
+.paymentdiv .nav-tabs > li.active > a,
+.paymentdiv .nav-tabs > li.active > a:focus,
+.paymentdiv .nav-tabs > li.active > a:hover,
+.paymentdiv .nav-tabs > li > a:hover {
+    background-color: #0A3152 !important;
+    color: #fff;
+}
+
+.paymentdiv .nav > fnpl > a {
+    padding: 2px;
+}
+
+.FNPL-content {
+    font-size: 15px;
+    padding-bottom: 15px;
+}
+
+.fnpl-logo {
+    margin-top: -4px !important;
+}
+
+.tabview li {
+    width: 50%;
+}
+
+.fnpl a {
+    margin-right: 0px !important;
+}
+
+.top-bar {
+    margin:10px 0px 0px 0px;
+}
+
+.shareItinClose {
+    padding: 0px 8px 0px 0px !important;
+    color: #FFF;
+    margin-top: -2px !important;
+}
+
+.shareItiHd {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.shareItiBtn {
+    height: 37px;
+    border: none;
+    background: #ff5313;
+    color: #fff;
+    width: 100%;
+    font-weight: bold;
+}
+
+.itiShareModal {
+    padding: 15px 0px 0px 0px;
+}
+
+.itiBtnDiv {
+}
+
+
+#emailShareItinerary .help-block {
+    color: #ff0d0d;
+}
+
+.shareBtnsDiv {
+    text-align: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+    .shareBtnsDiv button {
+        width: 132px;
+        background: #ff5313;
+        color: #FFF;
+    }
+
+        .shareBtnsDiv button:focus {
+            outline: none;
+            outline-offset: 0px;
+        }
+
+        .shareBtnsDiv button:hover {
+            color: #FFF !important;
+        }
+
+#itiShareMsg {
+    color: #ff5313;
+    font-size: 14px;
+    font-weight: 600;
+    padding-bottom: 10px;
+}
+
+/*/////// Airline Filter/////////*/
+
+.table-scroll {
+    position: relative;
+    /*max-width:600px;*/
+    margin: auto;
+    overflow: hidden;
+    /*border: 1px solid #000;*/
+}
+
+.table-wrap {
+    width: 100%;
+    overflow: auto;
+}
+
+.table-scroll table {
+    width: 100%;
+    margin: auto;
+    /*border-collapse: separate;
+    border-spacing: 0;*/
+}
+
+.table-scroll th, .table-scroll td {
+    padding: 5px 10px;
+    /*border: 1px solid #000;*/
+    background: #fff;
+    white-space: nowrap;
+    vertical-align: top;
+}
+
+.table-scroll thead, .table-scroll tfoot {
+    background: #f9f9f9;
+}
+
+.clone {
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
+
+    .clone th, .clone td {
+        visibility: hidden;
+    }
+
+    .clone td, .clone th {
+        border-color: transparent;
+    }
+
+
+
+    .clone .fixed-side {
+        /*border: 1px solid #000;*/
+        /*background: #eee;*/
+        visibility: visible;
+    }
+
+    .clone thead, .clone tfoot {
+        background: transparent;
+    }
+
+.topAirlineFilter {
+    margin-top: 20px;
+}
+
+
+
+/*------------------------------*/
+
+
+table.timecard {
+    margin: auto;
+    width: 600px;
+    border-collapse: collapse;
+    border: 1px solid #fff; /*for older IE*/
+    border-style: hidden;
+}
+
+    table.timecard caption {
+        background-color: #f79646;
+        color: #fff;
+        font-size: x-large;
+        font-weight: bold;
+        letter-spacing: .3em;
+    }
+
+    table.timecard thead th {
+        padding:15px;
+       
+        background-color: #ffffff;
+        font-size: large;
+    }
+
+        table.timecard thead th#thDay {
+            width: 40%;
+        }
+
+        table.timecard thead th#thRegular, table.timecard thead th#thOvertime, table.timecard thead th#thTotal {
+            width: 20%;
+        }
+
+    table.timecard th, table.timecard td {
+        padding: 3px;
+        border-width: 1px;
+        border-style: solid;
+        border-color: #ccc #ccc;
+    }
+
+    table.timecard td {
+        text-align:center;
+    }
+
+    table.timecard tbody th {
+        text-align: left;
+        color: #fff;
+        font-size: 12px;
+        text-transform: uppercase;
+        font-weight: 600;
+        padding: 5px 10px 5px 10px;
+	background:#02629f;
+    }
+
+    table.timecard tfoot {
+        font-weight: bold;
+        font-size: large;
+        background-color: #687886;
+        color: #fff;
+    }
+
+    table.timecard tr.even {
+        background-color: #fde9d9;
+    }
+
+    table.timecard a {
+        cursor: pointer;
+        color: #07253F;
+    }
+
+.airFilter {
+    background: #FFF;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+.airFil_a {
+    font-weight: 600;
+}
+
+.filterReset {
+    padding-left:40px;
+    font-size: 12px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+    .filterReset a {
+        color: #fff;
+		background:#02629f; padding:3px 10px;
+    }
+
+.fareUpTxt {
+    color: #ff5313 !important;
+}
+
+.insurNote {
+    padding-bottom: 20px;
+    font-size: 12px;
+    text-align: justify;
+    padding-left: 7px;
+}
+
+.bd_banner {
+    padding-top: 3px;
+}
+
+.depositbanner_rp {
+    margin-bottom: 15px;
+}
+
+.depositbanner_bd {
+    padding-bottom: 20px;
+}
+
+.leadTraveller {
+    margin-top: 10px !important;
+}
+
+}
+
+.depositbanner_rp {
+    margin-bottom: 15px;
+}
+
+.depositbanner_bd {
+    padding-bottom: 20px;
+}
+
+.leadTraveller {
+    margin-top: 10px !important;
+}
+
+.depositbanner_rp {
+    margin-bottom: 15px;
+}
+
+.depositbanner_bd {
+    padding-bottom: 20px;
+}
+
+.leadTraveller {
+    margin-top: 10px !important;
+}
+
+.depositbanner_rp {
+    margin-bottom: 15px;
+}
+
+.depositbanner_bd {
+    padding-bottom: 20px;
+}
+
+.leadTraveller {
+    margin-top: 10px !important;
+}
+
+.insurNote {
+    padding-bottom: 20px;
+    font-size: 12px;
+    text-align: justify;
+    padding-left: 7px;
+}
+
+.bd_banner {
+    padding-top: 3px;
+    padding-bottom: 10px;
+}
+
+.marginbtm10 {
+    margin-bottom: 10px !important;
+}
+
+.esta_bd {
+    margin-bottom: 10px;
+    margin-top: 10px !important;
+}
+
+.brandedFare {
+    margin-bottom: 20px;
+    background: #FFF;
+}
+
+.brandedCheckbox {
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+    .brandedCheckbox label {
+        text-transform: uppercase;
+        padding-left: 3px;
+    }
+
+    .brandedCheckbox .custom-radio {
+        padding-bottom: 20px;
+    }
+
+/*.short-text-branded {
+    overflow: hidden;
+    height: 255px;
+}*/
+
+.brandedPrice {
+    text-align: right;
+    font-size: 18px;
+    margin-bottom: 2px;
+    color: black;
+}
+
+.brandedCheckbox ul li {
+    font-size: 13px;
+}
+
+.headerUpperCase {
+    text-transform: uppercase;
+}
+
+
+.Covid19msg {
+    color: #041d31;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: justify;
+    margin-top: 10px;
+}
+
+.Covid19msgbtn {
+    padding-bottom: 15px;
+}
+
+.covidvaliCross i {
+    right: 0px !important;
+    line-height: 30px !important;
+}
+
+.popupHedr {
+    color: #ff5313 !important;
+}
+
+#resultcaptcha {
+    padding-bottom: 5px;
+}
+
+.captchaError {
+    color: #d23900 !important;
+    font-size: 10px;
+    padding-bottom: 10px;
+    padding-top: 0px;
+}
+
+.font10 {
+    font-size: 10px !important;
+}
+/*new aboutus*/
+.aboutus-sect.flex-row.flex-align-middle {
+    -webkit-align-items: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.aboutus-sect.flex-gap-30 {
+    margin-left: -15px;
+    margin-right: -15px;
+}
+
+.aboutus-sect.flex-row {
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-flex-flow: row wrap;
+    -ms-flex-flow: row wrap;
+    flex-flow: row wrap;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.aboutus-sect.flex-gap-30 > .flex-columns, .flex-gap-30 > .flex-column {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.aboutus-sect.flex-column, .aboutus-sect.flex-columns {
+    -webkit-flex: 1 1 0;
+    -ms-flex: 1 1 0;
+    flex: 1 1 0;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.whybook-box-text {
+    margin: 15px 0;
+    line-height: 1.4;
+    height: 70px;
+}
+
+    .whybook-box-text .img-box {
+        float: left;
+        width: 100px;
+        height: 55px;
+    }
+
+        .whybook-box-text .img-box img {
+            width: 100%;
+            height: 100%;
+        }
+
+    .whybook-box-text .contents {
+        margin-left: 130px;
+    }
+
+    .whybook-box-text h3 {
+        color: #333;
+        margin: 0 0 5px;
+        font-weight: 600;
+        color: #07253f;
+        font-size: 18px;
+    }
+
+    .whybook-box-text .contents p {
+        color: #07253f;
+    }
+
+.about-margin-20 {
+    margin-bottom: 20px;
+    margin-top: 15px;
+}
+
+.whybook-box-text .contents h3 {
+    text-transform: uppercase;
+}
+
+.abt-margin-top-40 {
+    margin-top: 0px;
+    margin-bottom: 35px;
+}
+
+.txt-upper {
+    text-transform: uppercase;
+}
+
+.about-home-txt {
+    margin-bottom: 40px !important;
+    text-align: justify;
+    line-height: 25px !important;
+}
+
+.about-p-txt {
+    margin-bottom: 0px !important;
+    text-align: justify;
+}
+
+.about-heading-two {
+    text-align: left;
+    font-weight: bold;
+    position: relative;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.sub-image {
+    text-align: left;
+    padding-left: 0px;
+}
+
+.index_booking {
+    background: #4d536d url(../images/Header.jpg) no-repeat center top;
+}
+
+.copyrightFooter {
+    text-align: center;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.trustPilotLbl {
+    background: #f2f2f2;
+    min-height: 45px;
+}
+
+.trustPilotLblSub {
+    padding: 10px 0px 0px 0px;
+}
+
+.page-title-about {
+    background: rgba(0,0,0,0.2);
+    padding: 200px 0px 0px 0px;
+    background-position: center center;
+    color: #ffffff;
+    height: 275px;
+    text-align: left;
+}
+
+    .page-title-about h2 {
+        font-weight: 800;
+        letter-spacing: 2px;
+        position: absolute;
+        font-size: 35px;
+    }
+
+.callNow {
+    font-size: 18px;
+    margin-top: 3px !important;
+    font-weight: 700;
+}
+
+.covid19popUP {
+    font-weight: 600;
+}
+
+.displayFlex {
+    display: flex;
+}
+
+.about_banner {
+    background-image: url('../images/AboutUs/about_us.jpg');
+}
+
+#subErr .help-block {
+    color: #ff5314;
+}
+
+.wafVdos iframe {
+    width: 100% !important;
+    height: 300px !important;
+}
+
+.BgWhite {
+    background: #FFF;
+}
+
+.homeGreyBg {
+    background: rgba(242, 242, 242, 1);
+}
+
+.homeVdo {
+    padding-bottom: 50px;
+}

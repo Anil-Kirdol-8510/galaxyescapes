@@ -1,0 +1,1088 @@
+﻿@model fof.Models.FlightSearchResult
+@using DataModel
+@{
+    Layout = null;
+}
+
+<html>
+<head>
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="canonical" href='@Request.Url.AbsoluteUri'>
+    <link href="~/Content/waf_style.css" rel="stylesheet" />
+    <link href="~/Content/modified_style.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap-theme.min.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/Content/jquery-ui.css" rel="stylesheet" />
+    <script src="~/Content/js/jquery.min.js"></script>
+    <link href="../Content/styleresult.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap-datepicker.min.css" rel="stylesheet" />
+    <link href="~/Content/MatrixSummary.css" rel="stylesheet" />
+    <link href="~/Content/searchresult.css" rel="stylesheet" />
+    <link href="~/Content/updatesearchresult.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="~/Content/js/bootstrap.min.js"></script>
+
+    <link href="~/Content/bootstrap.css" rel="stylesheet" />
+    <link href="~/Content/Site.css" rel="stylesheet" />
+    @*<link href="~/Content/Style.css" rel="stylesheet" />*@
+    <script src="~/Content/js/site.js"></script>
+    <link href="~/Content/phoneicon.css" rel="stylesheet" />
+    <link href="~/Content/modifysearch.css" rel="stylesheet" />
+    <link href="~/Content/contact.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+    <link href="~/feb-icon.png" rel="shortcut icon" type="image/x-icon" />
+    <script type="text/javascript">
+        (function (c, l, a, r, i, t, y) {
+            c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
+            t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+            y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+        })(window, document, "clarity", "script", "qnpm1roup6");
+    </script>
+    <style>
+        .img_section {
+            background: #fff;
+            width: 450px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+            .img_section div button {
+                border-radius: 20px;
+                width: 100%;
+                padding: 6px 10px;
+                border: none;
+                background: #8e458a;
+                color: white;
+                text-align: center;
+                line-height: normal;
+                padding-bottom: 8px;
+            }
+
+            .img_section div h2 {
+                margin: 0px;
+                margin-bottom: 10px;
+                text-align: center;
+                line-height: inherit;
+                font-size: 34px;
+                font-weight: 500;
+                color: #005289;
+            }
+
+            .img_section div p {
+                font-size: 14px;
+                text-align: center;
+                line-height: normal;
+                margin-top: 10px;
+            }
+
+            .img_section div .text-center a {
+                font-size: 36px;
+                text-decoration: none;
+                font-weight: 500;
+                color: #005289;
+            }
+
+            .img_section img {
+                height: 100px;
+                width: 100px;
+                padding: 4px;
+                position: absolute;
+                left: -18px;
+                top: -28px;
+                border-width: 3px;
+                border-style: solid;
+                background: linear-gradient(white, white) padding-box, linear-gradient(to right, #f05a25, #005289) border-box;
+                border-radius: 50%;
+                border: 3px solid transparent;
+            }
+
+        .fare-popup-container2 {
+            background: rgba(0,0,0,0.70);
+            display: none;
+            position: fixed;
+            width: 100%;
+            font-family: Montserrat;
+            height: 100vh;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 9999;
+        }
+
+        .searchpopupmodelclose {
+            position: absolute !important;
+            right: 5px !important;
+        }
+
+        .colorlib-logo-phone {
+            padding: 0px 0px !important;
+        }
+
+        @@media screen and (max-width: 767px) and (min-width: 130px) {
+            .navbar-header {
+                float: left;
+                width: 100%;
+            }
+            .flight-list-footer {
+                padding: 3px 0px 0px 0px !important;
+            }
+
+            .flightresultmain {
+                padding: 12px 10px 5px 12px !important;
+            }
+        }
+
+        .searchpopupmodelclose:hover {
+            background: #8e458a !important;
+        }
+
+        .searchpopupmodelclose:hover, .searchpopupmodelclose:active, .searchpopupmodelclose:focus {
+            color: #fff;
+        }
+
+        @@media screen and (max-width:450px) and (min-width:200px) {
+            .flight-list-main {
+                display: block !important;
+                padding-top: 5px !important;
+            }
+
+            .rp_destination_name {
+                font-size: 12px !important;
+                margin-top: 3px;
+                margin-bottom: 3px;
+                color: #8e468a !important;
+                line-height: normal;
+            }
+
+            .resultprice {
+                /* margin-bottom: 0px !important; */
+                /* line-height: 15px !important; */
+                /* float: left; */
+                margin-bottom: -11px !important;
+                line-height: 15px !important;
+                float: left;
+                margin-top: 5px !important;
+            }
+
+            .dropdown-backdrop {
+                position: unset;
+            }
+        }
+
+
+        @@media screen and (max-width: 767px) and (min-width: 200px) {
+
+            .navbar-default .navbar-collapse, .navbar-default .navbar-form {
+                border-color: #e7e7e7;
+               /* margin-top: 4px;*/
+                -webkit-box-shadow: none;
+                border: none;
+                background: #fff;
+                border-bottom: none;
+            }
+
+            .no_padding {
+                padding-left: 0px;
+                padding-right: 0px;
+            }
+
+            .img_section {
+                width: 320px;
+            }
+
+                .img_section div h2 {
+                    font-size: 26px;
+                    line-height: normal;
+                }
+
+                .img_section div .text-center a {
+                    font-size: 30px;
+                    line-height: normal;
+                }
+
+                .img_section img {
+                    left: -12px;
+                    top: -30px;
+                    height: 85px;
+                    width: 85px;
+                }
+            /*
+            .navbar-collapse .nav.navbar-nav.navbar-right {
+                display: none !important;
+            }*/
+        }
+
+        .monumber_text {
+            font-size: 12px;
+            font-weight: 500;
+            color: #1c3b51;
+            line-height: normal;
+        }
+
+        .moreinfo > .col-md-12 {
+            padding-left: 0px;
+            padding-right: 0px;
+        }
+        /*  .no_padding_m {
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+            background: #8e468a;
+            color: white;
+            font-weight: 500;
+        }*/
+        .stopover {
+            box-shadow: none;
+            background: #8f468b14;
+            color: #1c3b51;
+            font-weight: 500;
+            border-bottom: 1px solid #80808040;
+            border-top: 1px solid #80808040
+        }
+
+        .flight-list-main {
+            background-color: #f0f1f5 !important;
+            padding: 10px 5px 10px 5px;
+            display: flex;
+            text-align: center;
+            /* padding-top: 10px; */
+            /* box-shadow: 0 2px 6px rgba(0,0,0,0.15), 
+            0 -2px 6px rgba(0,0,0,0.15), 
+            2px 0 6px rgba(0,0,0,0.15), 
+            -2px 0 6px rgba(0,0,0,0.15); */
+        }
+
+        .colorlib-logo-phone {
+            padding: 16px 0px !important;
+        }
+
+        .call_num img {
+            margin-top: 0px;
+        }
+
+        @@media screen and (min-width:600px) {
+            .close-button {
+                display: none;
+            }
+        }
+
+        .close-button {
+            position: absolute;
+            top: 0px;
+            /* left: 143px; */
+            text-align: right !important;
+            right: 1px;
+            background-color: transparent !important;
+            border: none;
+            font-size: 20px;
+            cursor: pointer;
+            color: #f05a25 !important;
+        }
+
+        .flight-list-footer {
+            padding: 0;
+        }
+
+        .moreff {
+            text-align: center;
+        }
+
+        @@media(min-width:768px) {
+            .resultpricetext {
+                margin-bottom: 6px !important;
+            }
+        }
+
+        @@media(max-width:500px) {
+            .tesrftet {
+                padding: 0px;
+            }
+        }
+
+        @@media(min-width:768px) {
+            .tefsfgatefsfga {
+                display: none !important;
+            }
+        }
+
+        @@media(max-width:768px) {
+            .tefsfgatefsfga {
+                display: block !important;
+                margin-top: -10px;
+            }
+            .tersta {
+                display: none !important;
+            }
+        }
+        @@media screen and (min-width: 200px) and (max-width: 600px) {
+    .call_num {
+        margin: 0px 0px!important;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="sub-header">
+        <div class="container">
+            <nav class="colorlib-nav" role="navigation">
+                <div class="top-menu">
+                    <div class="container">
+                        <div class="row">
+                            <nav class="navbar navbar-default navbar-fixed-top">
+                                <div class="container">
+                                    <div class="navbar-header">
+
+                                        <a class="navbar-brand" href="/">
+                                            <img class="logo5mg" src="../images/logo.png" />
+                                        </a>
+                                        <p class="mb_top_border colorlib-logo-phone  tefsfgatefsfga">
+                                            <a href="tel:@DataModel.WebsiteStaticData.ContactNo1" class="call_num">
+                                                <i class="fa-solid fa-phone-volume"></i>
+
+                                            </a>
+                                        </p>
+                                    </div>
+                                    <div id="navbar" class="collapse navbar-collapse">
+                                        <ul class="nav navbar-nav navbar-right">
+
+                                            <li class="sectionmobiledvi tersta">
+                                                <ul class="nav navbar-nav">
+                                                    <li class="mb_top_border colorlib-logo-phone">
+                                                        <a href="tel:@DataModel.WebsiteStaticData.ContactNo1" class="call_num">
+                                                            <i class="fa-solid fa-phone-volume"></i>
+                                                            <div class="hdctnum">
+                                                                <span>@DataModel.WebsiteStaticData.ContactNo1</span>
+                                                                <span class="monumber_text">24 hours a day / 7 days a week</span>
+                                                            </div>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <section class="mainpd100">
+        <div style="display: block; width: 100%" id="" class="hidden-xs">
+            <!-- Filter Start-->
+            <div class="filter-main" id="myHeader">
+                <div class="container" style="margin-bottom: 0px;">
+                    <div class="mobtop">
+                    </div>
+                </div>
+            </div>
+            <!-- Filter End-->
+            <div class="clearfix"></div>
+        </div>
+    </section>
+    <div class="clearfix"></div>
+    <section class="" id="">
+        <div class="page-content ">
+            <div class="container">
+            </div>
+        </div>
+    </section>
+    <div class="clearfix"></div>
+    <section class="no_padding">
+        <div class="container">
+            <div class=" flight-listing no_padding_t no_padding_m">
+                <!-- START: FLIGHT LIST VIEW -->
+                <div class="row" style="margin:0px;text-align:center;">
+
+                    <div class="col-lg-9 col-md-9 col-sm-12 col-xs-12 tesrftet" style="float:none;margin:auto;">
+
+                        <!-- START: FLIGHT LIST VIEW -->
+                        <div id="flights">
+
+                            @Html.Raw(Model.fares)
+                        </div>
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+                <!-- END: FLIGHT LIST VIEW -->
+
+            </div>
+            <!-- END: INDIVIDUAL LISTING AREA -->
+        </div>
+    </section>
+
+    <div id="notification" class="modal fade" role="dialog">
+        <div class="modal-dialog fullscreen-model-SW">
+
+            <!-- Modal content-->
+            <div class="modal-content">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <div class="modal-body p-0">
+                    <div class="popup-call">
+                        <div class="col-md-12 p-0">
+                            <div class="newsltr_Header">
+                                <div class="titleNews">Receive tailored offers, tips &amp; travel ideas from Findflightcost</div>
+                                <div class="subTitle">
+                                    Don't worry, we don't spam and<br>
+                                    you can opt out at any time.
+                                </div>
+                            </div>
+                            <div class="pop-content-message text-center">
+                                <p class="text-center">
+                                    @*<img src="content/images/agent.png" width="105" height="105">*@
+                                </p>
+                                <h3>Get in Touch With Our Travel Experts</h3>
+                                <p class="text-center">We Are Just a Call Away</p>
+                                <h1 style="font-weight: bold;" class="txt-theme-orange"><i class="fa fa-phone mr-5"></i> @DataModel.WebsiteStaticData.ContactNo1</h1>
+                            </div>
+                            <div class="clearfix"></div>
+                        </div>
+                        <div class="clearfix"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="searchbar" role="dialog">
+        <div class="modal-dialog" style="width: 100%; margin: auto;">
+            <!-- Modal content-->
+            <div class="modal-content">
+                <div class="modal-body searchpadingright">
+                    <button type="button" class="close searchpopupmodelclose" data-dismiss="modal">&times;</button>
+                    <div class="container">
+                        @*@Html.Partial("~/Views/Shared/_Updatesearch.cshtml", Model.modifysearch)*@
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @* ==========Popup Modal============== *@
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui-touch-punch/0.2.3/jquery.ui.touch-punch.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+    @Html.Raw(Model.popupFare)
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui-touch-punch/0.2.3/jquery.ui.touch-punch.min.js"></script>
+
+    <script>
+        function closePopup() {
+            var popup = document.getElementById("auto_popup");
+            popup.style.display = "none";
+        }
+    </script>
+    <script type="text/javascript">
+        function emailad() {
+            var ctnum = $('#contactnumber').val();
+            if (ctnum === '') {
+                alert("Please Enter Your Contact Number !!!");
+                $('#contactnumber').focus().css("border", "1.5px solid rred");
+                return false;
+            }
+            $.ajax({
+
+                url: "/CallBackRequest",
+                data: JSON.stringify({
+                    Contact: ctnum,
+                }),
+                dataType: "json",
+                type: "POST",
+                contentType: "application/json; charset=utf-8",
+                success: function (data) {
+                    Swal.fire({
+                        title: "Thank You!",
+                        html: "<h5 style='margin: 10px 0px;font-size:15px;line-height: normal;font-weight: 400;'>We have received your call-back request. Our executives will contact you <br/> as soon as possible.!</h5>",
+                        icon: "success"
+                    });
+                    $('#contactnumber').val('');
+                    $("#Modal_popup").fadeOut();
+
+                },
+                error: function (data) {
+
+                    $("#Modal_popup").fadeOut();
+                    Swal.fire({
+                        icon: "error",
+                        title: "Oops...",
+                        text: "Something went wrong!",
+                    });
+                }
+            });
+        }
+    </script>
+
+    <script>
+        $(document).ready(function () {
+            setTimeout(function () {
+                if ("1000" == "1035" && $(window).width() < 300) {
+                    $("#Modal_popup").fadeOut(300);
+                } else {
+                    $("#auto_popup").delay(0).fadeOut();
+                    $("#Modal_popup").delay(0).fadeIn(300);
+                    $(".close-btn").click(function (e) {
+                        HideDialog();
+                        e.preventDefault();
+                    });
+                }
+            },); // 5000 milliseconds = 5 seconds
+
+            function HideDialog() {
+                $("#Modal_popup").fadeOut(300);
+            }
+
+            $('.dropdown-toggle').on('click', function () {
+                $('.dropdown-menu').fadeToggle("slow");
+            });
+        });
+
+        $(".close-btn").click(function () {
+            $('#Modal_popup').fadeOut(300);
+
+        });
+
+        function HideFlightInfo(classInfodetail) {
+            var flightdetails = classInfodetail.replace("accordion_", "moreInfo_");
+            $("#" + flightdetails).slideToggle("slow");
+
+        }
+    </script>
+    @*<script>
+            function startCountdown(timeLeft) {
+                var interval = setInterval(countdown, 1000);
+                update();
+                function countdown() {
+                    if (--timeLeft > 0) {
+                        update();
+                    } else {
+                        clearInterval(interval);
+                        update();
+                        completed();
+                    }
+                }
+                function update() {
+                    minutes = Math.floor((timeLeft % 600) / 60);
+                    seconds = timeLeft % 60;
+
+                    document.getElementById('min-pop').innerHTML = '' + minutes + 'm' + ':' + seconds + 's';
+                }
+                function completed() {
+                    $('#Modal_popup').fadeOut(300);
+                }
+            }
+        </script>*@
+
+    @*<script type="text/javascript">
+        jQuery(function ($) {
+
+
+
+            function showFlights(minPrice, maxPrice, datafilter) {
+                $("#flights .flight-list-v2").hide().filter(function () {
+                    var price = parseInt($(this).data(datafilter));
+                    return price >= minPrice && price <= maxPrice;
+
+                }).show();
+            }
+
+                            if ("@@Model.TripTypeForFilter" == "RoundTrip")
+                            {
+                $(function () {
+                                var a = "@@Model.DepartureToMin".split(':');
+                                var a = "@@Model.DepartureToMin".split(':');
+                                var minuteMin = (+a[0]) * 60 + (+a[1]);
+
+                                var b = "@@Model.DepartureToMax".split(':');
+                                var minutesMax = (+b[0]) * 60 + (+b[1]);
+
+
+                                var options3 = {
+                        range: true,
+                        min: minuteMin,
+                        max: minutesMax,
+                        values: [minuteMin, minutesMax],
+                        slide: function (event, ui) {
+                            var min = ui.values[0],
+                                max = ui.values[1];
+
+                            var Hours = Math.floor(min / 60);
+                            var module = Math.floor(min % 60);
+
+                            var Hours2 = Math.floor(max / 60);
+                            var module2 = Math.floor(max % 60);
+
+                            if ((Hours).toString().length == 1) {
+                                Hours = "0" + Hours;
+                            }
+                            if ((module).toString().length == 1) {
+                                module = "0" + module;
+                            }
+
+                            if ((Hours2).toString().length == 1) {
+                                Hours2 = "0" + Hours2;
+                            }
+                            if ((module2).toString().length == 1) {
+                                module2 = "0" + module2;
+                            }
+                            var minHours = Hours + ":" + module;
+                            var maxHours = Hours2 + ":" + module2;
+                            $(".txtTakOfDEtinationMin").text(minHours);
+                            $(".txtTakOfDEtinationMax").text(maxHours);
+
+                            showFlights(min, max, "departureto");
+                        }
+                        }, minHours, maxHours;
+                    $("#slider-range3").slider(options3);
+
+                        min = $("#slider-range3").slider("values", 0);
+                        max = $("#slider-range3").slider("values", 1);
+
+                    $(".txtTakOfDEtinationMin").text(minHours);
+                    $(".txtTakOfDEtinationMax").text(maxHours);
+                        showFlights(min, max, "departureto");
+
+                    });
+                $(function () {
+                    var a = "@@Model.AriivalToMin".split(':');
+                    var minuteMin = (+a[0]) * 60 + (+a[1]);
+                    var b = "@@Model.AriivalToMax".split(':');
+                    var minutesMax = (+b[0]) * 60 + (+b[1]);
+
+
+                    var options5 = {
+                        range: true,
+                        min: minuteMin,
+                        max: minutesMax,
+                        values: [minuteMin, minutesMax],
+                        slide: function (event, ui) {
+                        var min = ui.values[0],
+                            max = ui.values[1];
+
+                        var Hours = Math.floor(min / 60);
+                        var module = Math.floor(min % 60);
+
+                        var Hours2 = Math.floor(max / 60);
+                        var module2 = Math.floor(max % 60);
+
+                        if ((Hours).toString().length == 1) {
+                            Hours = "0" + Hours;
+                        }
+                        if ((module).toString().length == 1) {
+                            module = "0" + module;
+                        }
+
+                        if ((Hours2).toString().length == 1) {
+                            Hours2 = "0" + Hours2;
+                        }
+                        if ((module2).toString().length == 1) {
+                            module2 = "0" + module2;
+                        }
+                        var minHours = Hours + ":" + module;
+                        var maxHours = Hours2 + ":" + module2;
+
+                            $(".txtLandingFromDestiMin").text(minHours);
+                            $(".txtLandingFromDestiMax").text(maxHours);
+                        showFlights(min, max, "arivelfrom");
+
+                    }
+                }, minHours, maxHours;
+                    $("#slider-range5").slider(options5);
+
+                min = $("#slider-range5").slider("values", 0);
+                max = $("#slider-range5").slider("values", 1);
+
+                    $(".txtLandingFromDestiMin").text(minHours);
+                    $(".txtLandingFromDestiMax").text(maxHours);
+                showFlights(min, max, "arivelfrom");
+
+                });
+            }
+
+                    $(function () {
+                        var options = {
+                            range: true,
+                            min: @Model.MinValue,
+                            max: @Model.MaxValue,
+                                values: [@Model.MinValue, @Model.MaxValue],
+                                    slide: function (event, ui) {
+                                        var min = ui.values[0],
+                                            max = ui.values[1];
+
+                                        $(".txtminprice").text(@Model.currencySymbole + min);
+                                        $(".txtmaxprice").text(@Model.currencySymbole + max);
+
+                                        showFlights(min, max, "price");
+                                    }
+                    }, min, max;
+
+                    $("#slider-range").slider(options);
+
+                    min = $("#slider-range").slider("values", 0);
+                    max = $("#slider-range").slider("values", 1);
+                    $(".txtminprice").text(@Model.currencySymbole + min);
+                    $(".txtmaxprice").text(@Model.currencySymbole + max);
+
+                    showFlights(min, max, "price");
+                });
+
+                $(function () {
+                    var a = "@Model.DepartureFromMin".split(':');
+                    var minuteMin = (+a[0]) * 60 + (+a[1]);
+
+                    var b = "@Model.DepartureFromMax".split(':');
+                    var minutesMax = (+b[0]) * 60 + (+b[1]);
+
+
+                    var options2 = {
+                        range: true,
+                        min: minuteMin,
+                        max: minutesMax,
+                        values: [minuteMin, minutesMax],
+                        slide: function (event, ui) {
+                            var min = ui.values[0],
+                                max = ui.values[1];
+
+                            var Hours = Math.floor(min / 60);
+                            var module = Math.floor(min % 60);
+
+                            var Hours2 = Math.floor(max / 60);
+                            var module2 = Math.floor(max % 60);
+
+                            if ((Hours).toString().length == 1) {
+                                Hours = "0" + Hours;
+                            }
+                            if ((module).toString().length == 1) {
+                                module = "0" + module;
+                            }
+
+                            if ((Hours2).toString().length == 1) {
+                                Hours2 = "0" + Hours2;
+                            }
+                            if ((module2).toString().length == 1) {
+                                module2 = "0" + module2;
+                            }
+                            var minHours = Hours + ":" + module;
+                            var maxHours = Hours2 + ":" + module2;
+
+                            $(".txttakeofforigmin").text(minHours);
+                            $(".txttakeofforigmax").text(maxHours);
+                            showFlights(min, max, "departurefrom");
+
+                        }
+                    }, minHours, maxHours;
+                    $("#slider-range2").slider(options2);
+
+                    min = $("#slider-range2").slider("values", 0);
+                    max = $("#slider-range2").slider("values", 1);
+
+                    $(".txttakeofforigmin").text(minHours);
+                    $(".txttakeofforigmax").text(maxHours);
+                    showFlights(min, max, "departurefrom");
+
+                });
+
+                $(function () {
+                    var a = "@Model.AriivalFromMin".split(':');
+                    var minuteMin = (+a[0]) * 60 + (+a[1]);
+
+                    var b = "@Model.AriivalFromMax".split(':');
+                    var minutesMax = (+b[0]) * 60 + (+b[1]);
+
+
+                    var options4 = {
+                        range: true,
+                        min: minuteMin,
+                        max: minutesMax,
+                        values: [minuteMin, minutesMax],
+                        slide: function (event, ui) {
+                            var min = ui.values[0],
+                                max = ui.values[1];
+                            var Hours = Math.floor(min / 60);
+                            var module = Math.floor(min % 60);
+
+                            var Hours2 = Math.floor(max / 60);
+                            var module2 = Math.floor(max % 60);
+
+                            if ((Hours).toString().length == 1) {
+                                Hours = "0" + Hours;
+                            }
+                            if ((module).toString().length == 1) {
+                                module = "0" + module;
+                            }
+
+                            if ((Hours2).toString().length == 1) {
+                                Hours2 = "0" + Hours2;
+                            }
+                            if ((module2).toString().length == 1) {
+                                module2 = "0" + module2;
+                            }
+                            var minHours = Hours + ":" + module;
+                            var maxHours = Hours2 + ":" + module2;
+
+                            $(".txtLandingFromOriginMin").text(minHours);
+                            $(".txtLandingFromOriginMax").text(maxHours);
+                            showFlights(min, max, "arivelto");
+
+                        }
+                    }, minHours, maxHours;
+                    $("#slider-range4").slider(options4);
+
+                    min = $("#slider-range4").slider("values", 0);
+                    max = $("#slider-range4").slider("values", 1);
+
+                    $(".txtLandingFromOriginMin").text(minHours);
+                    $(".txtLandingFromOriginMax").text(maxHours);
+                    showFlights(min, max, "arivelto");
+
+                });
+        });
+        </script>
+
+        <script type="text/javascript">
+            function filterStop(StopCode) {
+                if ($("#" + StopCode).is(':checked')) {
+                    $(".clas" + StopCode).show();
+
+
+                }
+                else {
+                    $(".clas" + StopCode).hide();
+
+                }
+            }
+            function filterAirlin(airCode) {
+                if ($("#" + airCode).is(':checked'))
+                    $(".cls" + airCode).show();
+                else
+                    $(".cls" + airCode).hide();
+            }
+
+        </script>
+        <script>
+            jQuery(function ($) {
+                $('#ClearAll_Airlines').on('click', function () {
+                    $("input[name='filterAirlins']:checkbox").prop('checked', false);
+                    $("#flights .flight-list-v2").hide();
+                });
+                $('#SelectAll_Airlines').on('click', function () {
+                    $("input[name='filterAirlins']:checkbox").prop('checked', true);
+                    $("#flights .flight-list-v2").show();
+                });
+                $('#ClearAll_stopOvers').on('click', function () {
+                    $("input[name='filterStops']:checkbox").prop('checked', false);
+                    $("#flights .flight-list-v2").hide();
+                });
+                $('#SelectAll_stopOvers').on('click', function () {
+                    $("input[name='filterStops']:checkbox").prop('checked', true);
+                    $("#flights .flight-list-v2").show();
+                });
+                $('#dvSecPrice').css("display", "contents");
+                $("#dvSecStops").css("display", "contents");
+                $("#dcSecAirlines").css("display", "contents");
+                $('.toggle-btn').on('click', function () {
+                    $(this).toggleClass('active')
+                });
+                $('.filters-tx').on('click', function () {
+                    if ($('.dvAllFiltershow').css('display') == 'none') {
+                        $('.dvAllFiltershow').css("display", "block");
+                        $('.dvfilterall').removeClass('rotateicon');
+                    }
+                    else {
+                        $('.dvAllFiltershow').css("display", "none");
+                        $('.dvfilterall').addClass('rotateicon');
+                    }
+
+                });
+
+                $('#dvPrice-Range').on('click', function () {
+                    if ($('#dvSecPrice').css('display') == 'none') {
+                        $('#dvSecPrice').css("display", "contents");
+                        $('.dviSecPrice').removeClass('rotateicon');
+
+                    }
+                    else {
+                        $('#dvSecPrice').css("display", "none");
+                        $('.dviSecPrice').addClass('rotateicon');
+                    }
+                });
+                $('#dvBaggege').on('click', function () {
+                    if ($('#dvSecBag').css('display') == 'none') {
+                        $('#dvSecBag').css("display", "contents");
+                        $('.dviSecBag').removeClass('rotateicon');
+
+                    }
+                    else {
+                        $('#dvSecBag').css("display", "none");
+                        $('.dviSecBag').addClass('rotateicon');
+                    }
+                });
+                $('#dvstops').on('click', function () {
+                    if ($('#dvSecStops').css('display') == 'none') {
+                        $("#dvSecStops").css("display", "contents");
+                        $('.dvistop').removeClass('rotateicon');
+
+                    }
+                    else {
+                        $("#dvSecStops").css("display", "none");
+                        $('.dvistop').addClass('rotateicon');
+                    }
+                });
+                $('#dvAirlines').on('click', function () {
+                    if ($('#dcSecAirlines').css('display') == 'none') {
+                        $("#dcSecAirlines").css("display", "contents");
+                        $('.dviAirlines').removeClass('rotateicon');
+                    }
+                    else {
+                        $("#dcSecAirlines").css("display", "none");
+                        $('.dviAirlines').addClass('rotateicon');
+
+                    }
+                });
+                $('#dvheadtimesec').on('click', function () {
+                    if ($('#dvsectimeslap').css('display') == 'none') {
+                        $("#dvsectimeslap").css("display", "contents");
+                        $('.dviSectime').removeClass('rotateicon');
+                    }
+                    else {
+                        $("#dvsectimeslap").css("display", "none");
+                        $('.dviSectime').addClass('rotateicon');
+
+                    }
+                });
+
+            });
+        </script>
+        <script>
+            function HideFlightInfo(classInfodetail) {
+                var flightdetails = classInfodetail.replace("accordion_", "moreInfo_");
+                $("#" + flightdetails).slideToggle("slow");
+
+            }
+
+            //function HideFareInfo(classInfodetail) {
+            //    var flightdetails = classInfodetail.replace("moreFareInfo_", "moreInfo_");
+            //    if ($("#" + flightdetails).hasClass('in')) {
+            //        $("#" + flightdetails).removeClass("in");
+            //    }
+            //    else {
+            //        $("#" + flightdetails).addClass("in");
+            //    }
+            //}
+            function AirlineFilterByPriceStops(airlineName) {
+                $("#flights .flight-list-v2").hide();
+                $("." + airlineName).show();
+            }
+            function AirlineFilterByPriceStopss(airlineName) {
+                $("#flights .flight-list-v2").hide();
+            }
+
+            function showFilterFlights(minPrice, datafilter) {
+                $("#flights .flight-list-v2").hide().filter(function () {
+                    var price = parseInt($(this).data(datafilter));
+                    return price == minPrice;
+
+                }).show();
+            }
+
+
+            function AirlineFilterByAirlines(airlineName) {
+                $(".airlinebgclr").css("background-color", "#ffffff");
+                $("#flights .flight-list-v2").hide();
+                $("." + airlineName).show();
+                $("#" + airlineName).parent().parent("div").css("background-color", "#f0f1f5");
+            }
+
+            function checkTripTypeExtra(Extra) {
+                if (Extra == "T") {
+                    $('.btnonegreyextra').removeClass('btnbgchange');
+                    $('.btnreturnredExtra').addClass('btnbgchange');
+                    $('.TakeoffDivePerform').show();
+                    $('.landinfAtDivePerform').hide();
+
+
+                }
+                else {
+                    $('.btnonegreyextra').addClass('btnbgchange');
+                    $('.btnreturnredExtra').removeClass('btnbgchange');
+                    $('.TakeoffDivePerform').hide();
+                    $('.landinfAtDivePerform').show();
+
+                }
+            }
+            $("#bestfilter").click(function () {
+                $('.service-box1-outer').removeClass("active");
+                $(this).addClass("active");
+                $("#bestfilter").addClass("active");
+
+            });
+            $("#lowestfilter").click(function () {
+                $('.service-box1-outer').removeClass("active");
+                $(this).addClass("active");
+                $("#highestfilter").css("border", "none");
+                $("#bestfilter").css("border", "none");
+
+
+            });
+            $("#highestfilter").click(function () {
+                $('.service-box1-outer').removeClass("active");
+                $(this).addClass("active");
+
+            });
+        </script>
+        <script>
+            function cssmodalfadeup() {
+                $("#searchbar").slideToggle("slow");
+                $("#searchbar").addClass("in");
+            }
+            $(document).ready(function () {
+                $(".searchpopupmodelclose").click(function () {
+                    $("#searchbar").slideToggle("slow");
+                });
+
+            });
+        </script>*@
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/68d852630a2eb2192787b92f/1j66g3m64';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->
+    <!-- Begin Inspectlet Asynchronous Code -->
+    <script type="text/javascript">
+        window._mfq = window._mfq || [];
+        (function () {
+            var mf = document.createElement("script");
+            mf.type = "text/javascript"; mf.defer = true;
+            mf.src = "//cdn.mouseflow.com/projects/03e08e8c-9970-4474-92ab-9fd7b1c8b02b.js";
+            document.getElementsByTagName("head")[0].appendChild(mf);
+        })();
+    </script>
+    <!-- End Inspectlet Asynchronous Code -->
+
+    <script src="~/Content/js/slider2.js"></script>
+    <script src="~/Scripts/bootstrap.js"></script>
+    <script src="~/Scripts/jquery-3.4.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui-touch-punch/0.2.3/jquery.ui.touch-punch.min.js"></script>
+</body>
+</html>

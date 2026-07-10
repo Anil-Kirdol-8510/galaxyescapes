@@ -1,0 +1,973 @@
+﻿body {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+h1, h2, h3, h4, h5, h6, p, a, span, div, strong {
+    font-family: system-ui;
+}
+
+.heading_left_right1 {
+    height: 5px !important;
+    width: 10vw !important;
+}
+
+.heading_left_right2 {
+    height: 5px !important;
+    width: 10vw !important;
+}
+
+.footer {
+    background: #022739 !important;
+}
+
+.navbar-default .navbar-header {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+}
+
+.navbar-collapse .urls {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 10px;
+    margin-bottom: 0px;
+}
+
+    .navbar-collapse .urls li a {
+        padding: 15px 10px;
+        font-size: 15px;
+        font-weight: 500;
+        color: #333333;
+    }
+
+.navbar-brand img {
+    width: auto !important;
+    margin-left: 0px;
+    margin-top: 0px;
+    height: 48px;
+}
+
+.support-bottom-strip {
+    position: fixed;
+    bottom: -1px;
+    z-index: 100;
+    width: 100%;
+    transition: all .5s ease 0s;
+    box-shadow: 0 -2px 3px #33333345;
+}
+
+    .support-bottom-strip a {
+        background: #0ac9cb;
+        color: #fff !important;
+        padding: 4px 5px;
+        text-align: center;
+        display: block;
+        height: 52px;
+        font-weight: bolder;
+        text-decoration: none;
+    }
+
+.close_call_banner {
+    height: auto !important;
+    position: absolute;
+    right: 16px;
+}
+
+.gifg {
+    margin-top: -10px;
+    width: 47px;
+    margin-left: -18px;
+}
+
+.support-bottom-strip a .call-text {
+    font-size: 13px;
+}
+
+.support-bottom-strip a .tele {
+    font-size: 22px;
+    line-height: 1em;
+    font-weight: 700;
+}
+
+.navbar-header ul li.dropdown:hover .dropdown-menu {
+    display: flex;
+}
+
+
+.dropdown-menu li a:hover {
+    background-color: #f5f5f5;
+    color: #18ccce;
+}
+
+.fa-greater-than:before {
+    margin-right: 5px;
+    color: #fff !important;
+    font-size: 8px !important;
+}
+
+.dropdown-menu {
+    border: none !important;
+    border-radius: 10px !important;
+    box-shadow: 0px 1px 5px black;
+    background-clip: unset;
+}
+
+.fh5co-nav-toggle {
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 30px;
+    left: -100px;
+    z-index: 1000;
+    float: left;
+    padding: 15px 15px !important;
+    margin: 2px 0 0;
+    font-size: 14px;
+    text-align: center !important;
+    list-style: none;
+    background-color: #fff;
+    background-clip: padding-box;
+    display: none;
+    width: max-content;
+}
+
+.dropdown .fh5co-sub-menud li h5 {
+    font-size: 15px !important;
+    text-align: left !important;
+    font-weight: 600;
+    margin-top: 5px;
+    padding: 0px 5px;
+    margin-bottom: 10px;
+    color: #8e458a !important;
+}
+#droupdownairlinee_desktop li a:hover {
+    color: #d94c80 !important;
+    background: none !important;
+}
+#droupdownairlinee_mobile li a:hover {
+    color: #d94c80 !important;
+    background: none !important;
+}
+
+.dropdown .fh5co-sub-menud li a {
+    font-size: 15px !important;
+    text-align: left !important;
+    padding: 5px 5px !important;
+    color: #767676;
+}
+
+.monumber_text {
+    font-size: 12px;
+    font-weight: 500;
+    color: #1c3b51;
+    line-height: normal;
+}
+
+.desktop_view_show_hide {
+    margin-left: 20px !important;
+    margin-top: 8px !important;
+}
+
+.icon-mail:before {
+    vertical-align: middle;
+}
+
+.my_trip {
+    border: 1.5px solid #1c3b51;
+    padding: 8px 10px !important;
+    border-radius: 8px;
+    line-height: 1;
+    width: max-content;
+}
+
+.mytrip_parent {
+    margin-top: 14px;
+}
+
+.image_width {
+    position: relative;
+}
+
+.trust_logo img {
+    height: 30px !important;
+    margin-top: 0px;
+}
+
+.nav > li > a {
+    position: relative;
+    display: block;
+}
+
+.navbar-default .navbar-nav > li > a:hover, .navbar-default .navbar-nav > li > a:focus {
+    color: #1c3b51 !important;
+    background-color: transparent;
+}
+
+#footer .fh5co-footer-link:not(:last-of-type) {
+    border-right: 1px solid gray;
+}
+
+.contact-info li i {
+    font-size: 22px;
+    background: #1c3b51;
+    color: #ffffff;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    border-radius: 50px;
+    height: 40px;
+    width: 40px;
+    box-shadow: 0px 0px 18px #ffffff inset;
+    float: left;
+    margin-right: 15px;
+}
+
+.contact-info li a {
+    line-height: 40px;
+}
+ 
+    .useful_links_ct ul li.deals_ct {
+        width: 50%;
+        float: left;
+    }
+
+.fh5co-footer-link ul:first-child {
+    display: flow-root;
+}
+
+.navbar-right {
+    margin-right: 0px;
+    margin-left: 0px;
+}
+
+.navbar-nav {
+    float: right;
+    margin: 0px 0px 0px 0px;
+}
+
+.navbar-collapse .linksul {
+    display: none;
+}
+
+    .navbar-collapse .linksul li {
+        width: 100%;
+    }
+
+.logo_social {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#footer .logo_with_content {
+    width: 50%;
+}
+
+.footer-social-icons {
+    margin-top: 0px;
+    width: 50%;
+    text-align: right;
+}
+
+.dropdown-content:hover #droupdownairlinee_desktop {
+    display: flex;
+}
+
+#footer {
+    position: relative;
+    z-index: 1;
+    background: rgb(28 59 81);
+    overflow: hidden;
+}
+
+    #footer::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url('images/footer-map2.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        z-index: -1;
+        opacity: 0.1;
+        animation: scalup 4s ease-in-out infinite alternate;
+    }
+    @keyframes scalup{
+        0% {
+            transform:scale(1); 
+        }
+        100% {
+            transform: scale(1.1);
+        }
+    }
+
+@media screen and (min-width: 1201px) {
+    #footer .fh5co-footer-link {
+        width: 33.3333%;
+        float: left;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .mobile_view_show_hide {
+        display: none !important;
+    } 
+}
+
+@media screen and (max-width: 1200px) {
+    #footer .fh5co-footer-link {
+        width: unset;
+        float: left;
+    }
+    .our_address {
+        width: 30% !important; 
+    }
+    .useful_links_ct, .airlines_ct {
+        width: 35% !important;
+    }  
+}
+
+@media screen and (max-width: 991px) {
+    .mobile_view_show_hide {
+        display: none !important;
+    }
+    #footer .fh5co-footer-link:not(:last-of-type) {
+        border-right: none!important;
+    }
+    .our_address, .useful_links_ct, .airlines_ct {
+        width: 50% !important;
+        float: left;
+        height: 280px !important; 
+    }
+}
+
+
+@media screen and (max-width:768px) and (min-width:600px) {
+    .multiinputform {
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    .main-div-search-widget {
+        width: 100%;
+    }
+
+    .image {
+        height: 630px;
+        padding: 40px 0px;
+        align-items: flex-end;
+    }
+
+    .content-top-head h1 {
+        font-size: 30px;
+    }
+
+    .content-top-head h3 {
+        font-size: 18px !important;
+    }
+
+    .tt-suggestion .secspan {
+        display: block;
+    }
+
+    .tt-suggestion {
+        border-bottom: 1px solid lightgray;
+    }
+
+    .nav-bar-content ul li {
+        font-size: 14px !important;
+    }
+
+    .trust_logo img {
+        height: 26px !important;
+    }
+
+    .top-social-icons {
+        gap: 15px !important; 
+    }
+
+        .top-social-icons a i {
+            height: 26px;
+            font-size: 16px;
+            width: 26px;
+        }
+    .fromtoinput {
+        width: 100%;
+        display: flex;
+        gap: 20px;
+    }
+
+    .input-text-box {
+        width: 50%;
+        float: left;
+    }
+
+    #form-inputs {
+        padding: 20px 12px;
+    }
+
+    .depart-date, .return-date {
+        top: 17px;
+    }
+
+    .passangers-icon {
+        position: absolute;
+        top: 17px;
+        height: 18px;
+    }
+}
+
+@media screen and (max-width:599px) and (min-width:200px) {
+    .multiinputform {
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    .top-social-icons {
+        gap: 15px !important;
+        justify-content: center;
+    }
+        .top-social-icons a i {
+            height: 32px;
+            font-size: 20px;
+            width: 32px;
+        }
+    #form-inputs {
+        padding: 20px 15px;
+    }
+
+    .image {
+        height: 630px;
+        padding: 50px 0px;
+        align-items: flex-end;
+    }
+
+    .fromtoinput {
+        width: 100%;
+        display: flex;
+        gap: 20px;
+        flex-direction: column;
+    }
+
+    .nav-bartop {
+        display: none !important;
+    }
+
+    #form-inputs {
+        padding: 20px 15px;
+    }
+
+    .input-text-box {
+        width: 100%;
+        float: left;
+    }
+
+    .p-parent {
+        padding: 2rem 1.5rem;
+    }
+
+    .main-div-search-widget {
+        width: 100%;
+    }
+
+    .content-top-head {
+        display: none;
+    }
+
+    .depart-date, .return-date {
+        top: 17px;
+    }
+
+    .passangers-icon {
+        position: absolute;
+        top: 17px;
+        height: 18px;
+    }
+
+    .depart-plan {
+        top: 13px;
+    }
+
+    .arrival-plan {
+        top: 10px;
+    }
+/*
+    .linksul li .top-social-icons a img {
+        height: 35px;
+    }
+*/
+    .navbar-collapse .linksul:last-child {
+        display: block !important;
+    }
+}
+
+@media screen and (min-width:768px) and (max-width:992px) {
+    .monumber_text {
+        font-size: 10px !important;
+        width: max-content !important;
+    }
+
+    #footer .fh5co-footer-link {
+        padding: 15px 10px 15px 10px; 
+    }
+
+    .our_address {
+        width: 36%; 
+    }
+
+    .airlines_ct {
+        width: 44%; 
+    }
+
+    .useful_links_ct {
+        width: 20%; 
+    }
+
+    .hdctnum span:first-child {
+        font-size: 18px;
+        color: #1c3b51;
+        line-height: 1;
+    }
+
+    .call_num i {
+        font-size: 18px;
+        height: 35px;
+        width: 35px;
+    }
+
+        .call_num i::after {
+            width: 35px;
+            height: 35px;
+        }
+
+    .navbar-brand img {
+        height: 40px;
+    }
+
+    .navbar-collapse .urls {
+        gap: 15px;
+        padding-left: 15px;
+    }
+
+        .navbar-collapse .urls li a {
+            padding: 15px 0px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+    .nav-bar-content ul li {
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-width:767px) and (min-width:576px) {
+    .logo_with_content {
+        width: 100%;
+    }
+    #footer .fh5co-footer-link {
+        border-right: none !important;
+        height: auto !important;
+        padding: 15px 10px 15px 10px !important;
+        height: auto !important;
+    }
+    .our_address .contact-info li {
+        display: flow-root;
+    } 
+}
+
+@media screen and (max-width:575px) and (min-width:200px) {
+    #footer .logo_with_content {
+        width: 42%;
+    }
+    .footer-social-icons { 
+        width: 58%; 
+    }
+    #footer .fh5co-footer-link {
+        border-right: none !important;
+        height: auto;
+    }
+    #fh5co-features .feature-left {
+        margin-bottom: 30px;
+        gap: 10px;
+    }
+    .our_address .contact-info li {
+        display: flow-root;
+    }
+
+    .our_address {
+        width: 100% !important;
+    }
+
+    .airlines_ct {
+        width: 66.666% !important;
+    }
+
+    .deals_ct {
+        width: 50% !important;
+        margin-bottom: 0px !important;
+    }
+
+    .useful_links_ct {
+        width: 33.3333% !important;
+    }
+
+    #footer .fh5co-footer-link {
+        padding: 15px 10px 15px 10px !important;
+        height: auto !important;
+    }
+
+    .heading_left_right1 {
+        display: none !important;
+    }
+
+    .heading_left_right2 {
+        display: none !important
+    }
+    .pad-bot-redu .container .row .col-md-6, .col-md-3 {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+}
+
+@media screen and (max-width:480px) and (min-width:200px) {
+    .footer-social-icons{
+        display:none;
+    }
+    .airlines_ct {
+        width: 100% !important;
+    }
+    .useful_links_ct {
+        width: 100% !important;
+    }
+    #footer .fh5co-footer-link {
+        padding: 6px 0px 6px 0px !important;
+        height: auto !important;
+    }
+    .useful_links_ct ul li.deals_ct { 
+        padding-left: 6px !important;
+        padding-right: 6px !important;
+    }
+    #footer .logo_with_content {
+        width: 100%;
+    }
+    .hding {
+        height: auto;
+        padding: 0px;
+    }
+    .animate-box {
+        display: flow-root; 
+    }
+    #fh5co-features .feature-left {
+        margin-bottom: 0px;
+        gap: 6px;
+    }
+    .newsletter-container, ._footer {
+        padding: 15px 0px!important;
+    }
+    h4.subscribe_heading {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width:993px) and (min-width:767px) {
+    .dropdown-menu {
+        left: -172px;
+    }
+}
+
+@media screen and (max-width:767px) and (min-width:100px) {
+
+    #footer .fh5co-footer-link {
+        width: 100% !important;
+    }
+}
+
+@media screen and (max-width:768px) and (min-width:100px) {
+    #sheet {
+        display: none;
+    }
+    .mobile_view_show_hide {
+        display: none !important;
+    }
+
+    .nav-header .navbar-collapse {
+        display: none;
+        margin: 0px -15px 0px 0px;
+        text-align: left;
+        width: 360px;
+        position: absolute;
+        z-index: 999;
+        right: -370px;
+        background: #1c3b51;
+        top: 7vh;
+        height: 100vh;
+        max-height: 93vh;
+        padding: 15px 30px;
+        box-shadow: none;
+        /*0px 0px 8px -2px gray*/
+            overflow: auto;
+        animation-name: closeslide;
+        animation-duration: 0.6s;
+        animation-iteration-count: initial;
+    }
+
+    .dropdown-menu {
+        font-size: 14px;
+        font-weight: 500;
+        list-style: none;
+        margin: 0px 0px 0px 0px;
+        width: 360px;
+        position: absolute;
+        z-index: 999;
+        right: -360px;
+        background: #1c3b51;
+        top: 0px;
+        height: 100vh;
+        max-height: 100vh;
+        border-radius: 0px !important;
+        overflow: auto;
+        display: none;
+        box-shadow: 0px 0px 8px -2px gray;
+        left: unset;
+        animation-name: closeslide;
+        animation-duration: 0.6s;
+        animation-iteration-count: initial;
+    }
+
+    .navbar-collapse.open {
+        display: block;
+        right: 0;
+        animation-name: openslide;
+        animation-duration: 0.6s;
+        animation-iteration-count: initial;
+    }
+
+    .dealsflightsmenu.open {
+        display: block!important;
+        right: 0;
+        animation-name: openslide;
+        animation-duration: 0.6s;
+        animation-iteration-count: initial;
+    }
+
+    @keyframes openslide {
+        0% {
+            right: -360px;
+        }
+
+        100% {
+            right: 0;
+        }
+    }
+
+    @keyframes closeslide {
+        0% {
+            right: 0;
+        }
+
+        100% {
+            right: -360px;
+        }
+    }
+
+    .navbar-collapse .linksul {
+        display: block;
+        padding: 0px;
+    }
+
+    .linksul li a i.fa-xmark {
+        font-size: 22px;
+        padding: 2px 8px;
+    }
+
+    .navbar-collapse .linksul li:not(:nth-child(3)) a {
+        line-height: 30px;
+        width: 100%;
+        display: block;
+    }
+
+    .navbar-collapse .linksul li {
+        font-size: 15px;
+        font-weight: 500;
+        padding: 8px 0px;
+        border-bottom: 1px solid lightgray;
+    }
+    .navbar-collapse .linksul:last-child li {
+        font-size: 15px;
+        font-weight: 500;
+        padding: 15px 0px;
+        border-bottom: none !important;
+        text-align: center;
+    }
+    .hdctnum span:first-child, .monumber_text {
+        color: #ffffff;
+    }
+    .my_trip {
+        border: none;
+        padding: 0px 0px !important;
+        border-radius: 0px;
+        line-height: 30px;
+        width: 100%;
+    }
+    .navbar-collapse .linksul li a {
+        color: #ffffff !important;
+    }
+
+    .navbar-collapse .navbar-nav .mb_top_border {
+        display: flex;
+        justify-content: center;
+    }
+
+    .monumber_text {
+        position: unset !important;
+    }
+
+    .navbar-nav {
+        float: none;
+        padding-top: 20px;
+        width: 100%;
+    }
+
+    .call_img1 {
+        display: block;
+    }
+
+    .hdctnum {
+        display: grid !important;
+    }
+
+    .colorlib-logo-phone {
+        margin: 15px 0px 5px 16px;
+    }
+
+    .colorlib-nav ul li {
+        margin-top: 0px;
+        justify-content: start;
+    }
+
+    .navbar-collapse.collapse.in ul {
+        background-color: #e4eff8;
+        text-align: center;
+        width: 100%;
+    }
+
+    .colorlib-logo-phone {
+        padding-top: 0px !important;
+        margin-left: 0px !important;
+    }
+
+    .navbar-collapse {
+        padding: 0px;
+    }
+
+    .navbar-default .navbar-header .urls {
+        display: none !important;
+    }
+
+    .nav-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .navbar-default .navbar-header {
+        display: block;
+        width: 100%;
+    }
+
+    .navbar-default .navbar-brand {
+        height: 50px !important;
+    }
+
+    .navbar-toggle {
+        margin: 9px 0px !important;
+        padding: 8px 8px !important;
+    }
+
+    .linksul .dropdown {
+        position: unset;
+    }
+}
+
+@media screen and (max-width:768px) and (min-width:550px) {
+
+    .desktop_view_show_hide {
+        display: none !important;
+    }
+
+    .mytrip_parent {
+        margin-top: 0px !important;
+    }
+}
+
+.cards_img2 {
+    display: none;
+}
+
+@media screen and (min-width:200px) and (max-width:380px) {
+    .cards_img2 {
+        height: 40px !important;
+        padding: 0px 10px;
+    }
+  /*  .nav-header .navbar-collapse {
+        width: 340px!important;
+        right: -340px!important;
+    }
+    .dropdown-menu {
+        width: 340px !important;
+        right: -340px !important;
+    }*/
+        #footer .contact-info li:nth-child(3) a {
+        word-wrap: break-word !important;
+    }
+
+    .whatsappfloat {
+        position: fixed;
+        width: 50px;
+        height: 50px;
+        bottom: 38px;
+        left: 10px;
+        z-index: 100;
+    }
+}
+
+@media screen and (max-width:549px) and (min-width:200px) {
+
+    .footer-img-class {
+        height: 110px !important;
+    }
+
+    .desktop_view_show_hide {
+        display: none !important;
+    }
+
+    .dropdown .fh5co-sub-menud li h5 {
+        margin-bottom: 3px !important;
+        margin-top: 10px !important;
+        color: #e74f7f !important;
+        font-size: 18px !important;
+        font-weight: 700;
+    }
+
+    .mytrip_parent {
+        margin-top: 0px !important;
+    }
+}
+
+@media (max-width:1440px) {
+    .image_width {
+        width: 100% !important;
+        padding-left: 0px !important;
+        padding-right: 0px !important;
+    }
+}

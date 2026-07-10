@@ -1,0 +1,627 @@
+﻿
+@{
+    ViewBag.Title = "addservice";
+}
+@model fof.Models.Payments
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <title>Add Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Exo:ital,wght@0,100..900;1,100..900&family=Jost:ital,wght@0,100..900;1,100..900 display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="icon" type="image/png" sizes="80x80" href="assets/images/favicon.png">
+    <link href="assets/css/home_srch.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/all-fontawesome.min.css">
+    <link href="assets/font-awesome-4.7.0/css/font-awesome.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="~/assets/css/booking.css" rel="stylesheet">
+    <link href="~/assets/css/fare.css" rel="stylesheet">
+    <link href="~/assets/css/flight-basket.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+</head>
+<body>
+
+    <div class="head-wrapper">
+
+    </div>
+    <main class="main">
+        <section id="explore_area" class="section_padding cmf">
+            <div class="container common-wi">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="body-wrapper">
+                            <div class="fixed-width">
+                                <div class="left-section">
+                                    <div id="rules" class="modal fade fare-rules-box" role="dialog">
+                                        <div class="modal-dialog modal-lg">
+                                            <div class="modal-content">
+                                                <div class="modal-header">
+                                                    <button type="button" class="close close-modal" data-bs-dismiss="modal"><i class="zmdi zmdi-close"></i></button>
+                                                    <h4 class="modal-title rules-heading">Fare rules</h4>
+                                                </div>
+                                                <div class="modal-body">
+                                                    <div class="segment">
+                                                        <div class="head-text">Fare Overview</div>
+                                                        <ul class="segment-box">
+                                                            <li> <span class="list">From:</span> <span class="value">London heathrow</span> </li>
+                                                            <li> <span class="list">To:</span> <span class="value">Melbourne Int</span> </li>
+                                                            <li> <span class="list">Airline:</span> <span class="value">Royal Brunei</span> </li>
+                                                            <li> <span class="list">Adult Fare:</span> <span class="value">£192.00</span> </li>
+                                                            <li> <span class="list">Estimated Tax:</span> <span class="value">£444.62</span> </li>
+                                                            <li> <span class="list">Cabin:</span> <span class="value">Basic economy</span> </li>
+                                                            <li> <span class="list">Fare Type:</span> <span class="value">Consolidated</span> </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="segment">
+                                                        <div class="head-text">Cancellation Costs</div>
+                                                        <ul class="segment-box">
+                                                            <li> <span class="list">Cancellation Charge:</span> <span class="value">100%</span> </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="segment">
+                                                        <div class="head-text">Potential Costs</div>
+                                                        <ul class="segment-box">
+                                                            <li> <span class="list">Pre Travel Return Date Change:</span> <span class="value">100%</span> </li>
+                                                            <li> <span class="list">Post Travel Return Date Changee:</span> <span class="value">100%</span> </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div id="farefamilySection" class="page-box ff-upgrade-shell">
+                                        <div class="ff-upgrade-shell__panel">
+                                            <div class="ff-upgrade-head">
+                                                <h3 class="ff-upgrade-title">Upgrade Your Fare</h3>
+                                                <p class="ff-upgrade-subtitle">Compare baggage, flexibility, and included extras before you continue.</p>
+                                            </div>
+
+                                            <div class="ff-carousel-shell is-scrollable">
+
+                                                <div id="divUpdateSlider" class="ff-card-grid ff-card-rail">
+                                                    <article class="ff-card fare-card selected" style="height: 578px;">
+                                                        <div class="selected-tick">✓</div>
+                                                        <div class="ff-card__body card-shell">
+                                                            <div class="ff-card__header card-header">
+                                                                <div class="ff-card__title-wrap">
+                                                                    <div class="card-radio-row">
+                                                                        <div class="card-radio">
+                                                                            <div class="card-radio-inner"></div>
+                                                                        </div>
+                                                                        <div class="card-name"> Economy Basic </div>
+                                                                    </div>
+                                                                    <div class="ff-card__price-wrap">
+                                                                        <div class="ff-card__price price-row">£770.09</div>
+                                                                        <div class="ff-card__price-copy">per person</div>
+                                                                    </div>
+                                                                    <div class="ff-card__airline">
+                                                                        <img class="ff-card__logo" src="assets/images/airline/etihad-logo.jpg" alt="air logo" style="border-width:0px;">
+                                                                        <span class="ff-card__airline-name">Etihad Airways</span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="card-body">
+                                                                <div class="ff-combined-section">
+                                                                    <div class="leg-fare-name">Economy Basic</div>
+                                                                    <div class="info-section">
+                                                                        <div class="info-section-title"><i class="fa-solid fa-suitcase-rolling"></i> Baggage</div>
+                                                                        <div class="baggage-item">
+                                                                            <i class="fa-solid fa-suitcase-rolling"></i>
+                                                                            <div class="bag-detail">
+                                                                                Carry-on Baggage<div class="bag-meta"><span class="bag-tag">7 kg Included</span></div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <div class="baggage-item">
+                                                                            <i class="fa-sharp-duotone fa-solid fa-suitcase"></i>
+                                                                            <div class="bag-detail">
+                                                                                Check-in Baggage<div class="bag-meta"><span class="bag-tag red">Not included</span></div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="info-section">
+                                                                        <div class="info-section-title">
+                                                                            <i class="fa-solid fa-arrows-rotate"></i> Flexibility
+                                                                        </div>
+                                                                        <div class="flex-item flex-item--negative">
+                                                                            <span class="icon-cross">✕</span>
+                                                                            <div class="flex-copy">
+                                                                                <span class="flex-label">Change policy</span><span class="flex-value">Not changeable</span>
+                                                                            </div>
+                                                                        </div>
+                                                                        <div class="flex-item flex-item--negative">
+                                                                            <span class="icon-cross">✕</span>
+                                                                            <div class="flex-copy">
+                                                                                <span class="flex-label">Refund policy</span><span class="flex-value">Non-refundable</span>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="info-section">
+                                                                        <div class="info-section-title sma-toggle">
+                                                                            <i class="fa-solid fa-sun"></i>Seats, Meals
+                                                                            &amp; More<span class="sma-chevron">▼</span>
+                                                                        </div>
+                                                                        <div class="sma-body">
+                                                                            <div class="flex-item"><span class="icon-check">✓</span><span>Meals: Provided</span></div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="ff-card__footer card-footer">
+                                                            <input name=" " type="button" class="select_btn ff-card__button select-btn active" value="✓ Selected">
+                                                        </div>
+                                                    </article>
+
+                                                    <article class="ff-card fare-card " style="height: 578px;">
+                                                        <div class="selected-tick">✓</div>
+                                                        <div class="ff-card__body card-shell">
+                                                            <div class="ff-card__header card-header">
+                                                                <div class="ff-card__title-wrap">
+                                                                    <div class="card-radio-row">
+                                                                        <div class="card-radio">
+                                                                            <div class="card-radio-inner"></div>
+                                                                        </div>
+                                                                        <div class="card-name">
+                                                                            Economy Value
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="ff-card__price-wrap">
+                                                                        <div class="ff-card__price price-row">
+                                                                            £812.99
+                                                                        </div>
+                                                                        <div class="ff-card__price-copy">per person</div>
+                                                                    </div>
+                                                                    <div class="ff-card__airline">
+                                                                        <img class="ff-card__logo" src="assets/images/airline/etihad-logo.jpg" alt="air logo" style="border-width:0px;">
+                                                                        <span class="ff-card__airline-name">
+                                                                            Etihad Airways
+                                                                        </span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="card-body">
+                                                                <div class="ff-combined-section">
+                                                                    <div class="leg-fare-name">Economy Value</div>
+                                                                    <div class="info-section">
+                                                                        <div class="info-section-title"><i class="fa-solid fa-suitcase-rolling"></i> Baggage</div>
+                                                                        <div class="baggage-item">
+                                                                            <i class="fa-solid fa-suitcase-rolling"></i>
+                                                                            <div class="bag-detail">
+                                                                                Carry-on Baggage<div class="bag-meta">
+                                                                                    <span class="bag-tag">7 kg Included</span>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <div class="baggage-item">
+                                                                            <i class="fa-sharp-duotone fa-solid fa-suitcase"></i>
+                                                                            <div class="bag-detail">
+                                                                                Check-in Baggage<div class="bag-meta">
+                                                                                    <span class="bag-tag">Up to 25 kg</span>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="info-section">
+                                                                        <div class="info-section-title">
+                                                                            <i class="fa-solid fa-arrows-rotate"></i> Flexibility
+                                                                        </div>
+                                                                        <div class="flex-item flex-item--neutral">
+                                                                            <span class="icon-warn">!</span>
+                                                                            <div class="flex-copy">
+                                                                                <span class="flex-label">Change policy</span><span class="flex-value">
+                                                                                    Changeable with fee + possible fare
+                                                                                    differences
+                                                                                </span>
+                                                                            </div>
+                                                                        </div>
+                                                                        <div class="flex-item flex-item--negative">
+                                                                            <span class="icon-cross">✕</span>
+                                                                            <div class="flex-copy">
+                                                                                <span class="flex-label">Refund policy</span><span class="flex-value">Non-refundable</span>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="info-section">
+                                                                        <div class="info-section-title sma-toggle">
+                                                                            <i class="fa-solid fa-sun"></i> Seats, Meals
+                                                                            &amp; More<span class="sma-chevron">▼</span>
+                                                                        </div>
+                                                                        <div class="sma-body">
+                                                                            <div class="flex-item"><span class="icon-check">✓</span><span>Meals: Provided</span></div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="ff-card__footer card-footer">
+                                                            <input name="" type="button" class="select_btn ff-card__button select-btn" value="Select">
+                                                        </div>
+                                                    </article>
+
+                                                    <article class="ff-card fare-card " style="height: 578px;">
+                                                        <div class="selected-tick">✓</div>
+                                                        <div class="ff-card__body card-shell">
+                                                            <div class="ff-card__header card-header">
+                                                                <div class="ff-card__title-wrap">
+                                                                    <div class="card-radio-row">
+                                                                        <div class="card-radio">
+                                                                            <div class="card-radio-inner"></div>
+                                                                        </div>
+                                                                        <div class="card-name">
+                                                                            Economy Comfort
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="ff-card__price-wrap">
+                                                                        <div class="ff-card__price price-row">
+                                                                            £858.99
+                                                                        </div>
+                                                                        <div class="ff-card__price-copy">per person</div>
+                                                                    </div>
+                                                                    <div class="ff-card__airline">
+                                                                        <img class="ff-card__logo" src="assets/images/airline/etihad-logo.jpg" alt="air logo" style="border-width:0px;">
+                                                                        <span class="ff-card__airline-name">
+                                                                            Etihad Airways
+                                                                        </span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="card-body">
+                                                                <div class="ff-combined-section">
+                                                                    <div class="leg-fare-name">Economy Comfort</div>
+                                                                    <div class="info-section">
+                                                                        <div class="info-section-title"><i class="fa-solid fa-suitcase-rolling"></i> Baggage</div>
+                                                                        <div class="baggage-item">
+                                                                            <i class="fa-solid fa-suitcase-rolling"></i>
+                                                                            <div class="bag-detail">
+                                                                                Carry-on Baggage<div class="bag-meta">
+                                                                                    <span class="bag-tag">7 kg Included</span>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <div class="baggage-item">
+                                                                            <i class="fa-sharp-duotone fa-solid fa-suitcase"></i>
+                                                                            <div class="bag-detail">
+                                                                                Check-in Baggage<div class="bag-meta">
+                                                                                    <span class="bag-tag">Up to 30 kg</span>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="info-section">
+                                                                        <div class="info-section-title">
+                                                                            <i class="fa-solid fa-arrows-rotate"></i> Flexibility
+                                                                        </div>
+                                                                        <div class="flex-item flex-item--neutral">
+                                                                            <span class="icon-warn">!</span>
+                                                                            <div class="flex-copy">
+                                                                                <span class="flex-label">Change policy</span><span class="flex-value">
+                                                                                    Changeable with fee + possible fare
+                                                                                    differences
+                                                                                </span>
+                                                                            </div>
+                                                                        </div>
+                                                                        <div class="flex-item flex-item--negative">
+                                                                            <span class="icon-cross">✕</span>
+                                                                            <div class="flex-copy">
+                                                                                <span class="flex-label">Refund policy</span><span class="flex-value">Non-refundable</span>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="info-section">
+                                                                        <div class="info-section-title sma-toggle">
+                                                                            <i class="fa-solid fa-sun"></i> Seats, Meals
+                                                                            &amp; More<span class="sma-chevron">▼</span>
+                                                                        </div>
+                                                                        <div class="sma-body">
+                                                                            <div class="flex-item">
+                                                                                <span class="icon-check">✓</span><span>
+                                                                                    Meals:
+                                                                                    Provided
+                                                                                </span>
+                                                                            </div>
+                                                                            <div class="flex-item">
+                                                                                <span class="icon-check">✓</span><span>
+                                                                                    Seat selection:
+                                                                                    Anytime (fees may apply)
+                                                                                </span>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="ff-card__footer card-footer">
+                                                            <input name="" type="button" class="select_btn ff-card__button select-btn" value="Select">
+                                                        </div>
+                                                    </article>
+                                                </div>
+                                            </div>
+                                            @*<div class="ff-rail-helper">Swipe or use the arrows to compare more fare cards.</div>*@
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="right-section">
+                                    <div class="trip-summary-box">
+                                        <div class="col-xl-3 col-lg-100">
+                                            @*@Html.Raw(Model.PricingSummary)*@
+                                            <div class="sidebar_faresummary" id="stickyboxy">
+                                                <div class="_fltreview_heading">Fare Summary</div>
+                                                <div>
+                                                    
+                                                </div>
+                                                <div class="btn-make-payment">   <button class="btn ">Payment</button></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- js -->
+    <script src="~/assets/js/jquery-3.3.1.min.js"></script>
+    <script src="~/assets/js/jquery-ui.min.js"></script>
+    @*<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>*@
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"></script>
+    <script src="~/assets/js/owl.carousel.min.js"></script>
+    <script src="~/assets/js/moment.min.js"></script>
+    <script src="~/assets/js/jquery.hammer.js"></script>
+    <script src="~/assets/js/caleran.min.js"></script>
+    <script src="~/assets/js/bootstrap-select.min.js"></script>
+    <script type="text/javascript" src="assets/js/jquery.ui.touch-punch.min.js" async></script>
+    <script src="~/assets/js/common.js"></script>
+    <script>
+        document.querySelector('.bookingCheck').onclick = () => document.getElementById('bookingTerms').click();
+        document.getElementById('bookingTerms').onclick = (e) => e.stopPropagation();
+    </script>
+    <script>
+        $("#security-btn").on("click", function () {
+            if ($("#security-details").hasClass('spopup')) {
+
+                $("#security-details").removeClass('spopup');
+                $("#security-details").addClass('opened');
+            } else {
+
+                $("#security-details").removeClass('opened');
+                $("#security-details").addClass('spopup');
+            }
+        });
+
+        $("#security-close").on("click", function () {
+
+            $("#security-details").removeClass('opened');
+            $("#security-details").addClass('spopup');
+        });
+    </script>
+    <script>
+        function openFunction() {
+            $("#divOverlay").show();
+            $("#res-menu").addClass("opened");
+        }
+        function closeFunction() {
+            $("#divOverlay").hide();
+            $("#res-menu").removeClass("opened");
+        }
+
+    </script>
+    <script>
+
+        $(document).ready(function () {
+
+            $("[id*='btn_SelectFareFamily']").on("click", function (evnt) {
+                BindPriceCurrentUpSell(evnt);
+            });
+
+            $(".sma-toggle").on("click", function (evnt) {
+                ToggleFareFamilyExtras(this, evnt);
+            });
+
+            $(document).on("click", "#farefamilySection .ff-leg-tab", function (evnt) {
+                ToggleFareFamilyLeg(this, evnt);
+            });
+
+            $(".ff-rail-nav--prev, .ff-rail-nav--next").on("click", function () {
+                ScrollFareFamilyRail(this);
+            });
+
+            $(".ff-card-rail").on("scroll", function () {
+                UpdateFareFamilyRailState();
+            });
+
+            $(window).on("resize", function () {
+                UpdateFareFamilyRailState();
+                SyncFareFamilyCardHeights();
+            });
+
+            $(document).on("click", "#farefamilySection .fare-card", function (evnt) {
+                if ($(evnt.target).closest(".select-btn, .sma-toggle, .sma-body, .ff-rail-nav, .ff-leg-tab, a, button, input").length > 0) {
+                    return;
+                }
+
+                // yahan agar kuch click logic chahiye to likh sakte ho
+            });
+
+        });
+
+
+        // ================= FUNCTIONS ================= //
+
+        $(document).on('click', '.select_btn', function () {
+            $('.fare-card').removeClass('selected');
+            $('.select_btn').removeClass('active').val('Select');
+
+            $(this).closest('.fare-card').addClass('selected');
+            $(this).addClass('active').val('✓ Selected');
+        });
+
+        function ToggleFareFamilyExtras(el, evnt) {
+            evnt.stopPropagation();
+            $(el).siblings('.sma-body').slideToggle(200);
+            $(el).find('.sma-chevron').text(function (i, t) {
+                return t === '▼' ? '▲' : '▼';
+            });
+            $(el).closest('.fare-card').css('height', 'auto');
+        }
+
+        function SyncFareFamilyCardHeights() {
+            var $section = $("#farefamilySection");
+            var $cards = $section.find(".fare-card");
+
+            if ($cards.length === 0) return;
+
+            $cards.each(function () {
+                var $card = $(this);
+                if (!$card.hasClass("fare-card--extras-open")) {
+                    $card.css("height", "auto");
+                }
+            });
+
+            var maxHeight = 0;
+
+            $cards.each(function () {
+                var $card = $(this);
+                if ($card.hasClass("fare-card--extras-open")) return;
+
+                maxHeight = Math.max(maxHeight, $card.outerHeight());
+            });
+
+            $cards.each(function () {
+                var $card = $(this);
+
+                if ($card.hasClass("fare-card--extras-open")) {
+                    $card.css("height", "auto");
+                } else if (maxHeight > 0) {
+                    $card.css("height", maxHeight + "px");
+                }
+            });
+        }
+
+
+        function GetFareFamilyRailStep($rail) {
+            var $card = $rail.find(".fare-card").first();
+
+            if ($card.length === 0) {
+                return Math.max($rail.outerWidth() * 0.85, 260);
+            }
+
+            var gapValue = parseInt($rail.css("column-gap"), 10);
+            if (isNaN(gapValue)) gapValue = parseInt($rail.css("gap"), 10);
+            if (isNaN(gapValue)) gapValue = 0;
+
+            return $card.outerWidth() + gapValue;
+        }
+
+
+        function ScrollFareFamilyRail(button) {
+            var $shell = $(button).closest(".ff-carousel-shell");
+            var $rail = $shell.find(".ff-card-rail").first();
+
+            if ($rail.length === 0) return;
+
+            var railNode = $rail.get(0);
+            var scrollAmount = GetFareFamilyRailStep($rail);
+
+            if ($(button).hasClass("ff-rail-nav--prev")) {
+                scrollAmount = scrollAmount * -1;
+            }
+
+            $rail.stop(true).animate(
+                { scrollLeft: railNode.scrollLeft + scrollAmount },
+                250,
+                UpdateFareFamilyRailState
+            );
+        }
+
+
+        function ScrollFareFamilyCardIntoView($card) {
+            var $rail = $card.closest(".ff-card-rail");
+            if ($rail.length === 0) return;
+
+            var railNode = $rail.get(0);
+            var cardNode = $card.get(0);
+            if (!railNode || !cardNode) return;
+
+            var targetLeft = cardNode.offsetLeft;
+
+            $rail.stop(true).animate(
+                { scrollLeft: targetLeft },
+                220,
+                UpdateFareFamilyRailState
+            );
+        }
+
+
+        function UpdateFareFamilyRailState() {
+            $(".ff-carousel-shell").each(function () {
+
+                var $shell = $(this);
+                var $rail = $shell.find(".ff-card-rail").first();
+                if ($rail.length === 0) return;
+
+                var railNode = $rail.get(0);
+                var maxScroll = Math.max(railNode.scrollWidth - railNode.clientWidth, 0);
+
+                var isScrollable = maxScroll > 8;
+                var atStart = railNode.scrollLeft <= 8;
+                var atEnd = railNode.scrollLeft >= maxScroll - 8;
+
+                $shell.toggleClass("is-scrollable", isScrollable);
+
+                $shell.find(".ff-rail-nav--prev").prop("disabled", !isScrollable || atStart);
+                $shell.find(".ff-rail-nav--next").prop("disabled", !isScrollable || atEnd);
+            });
+        }
+
+
+        function ValidateTravellor() {
+
+            var scrval = true;
+            var totalAdult = $("#hfTotalAdults").val();
+            var totChild = $("#hfTotalChilds").val();
+            var totInfant = $("#hfTotalInfants").val();
+
+            var totalPassenger = parseInt(totalAdult) + parseInt(totChild) + parseInt(totInfant);
+
+            var val = true;
+
+            for (var i = 1; i <= totalPassenger; i++) {
+
+                if ($("#ddlTitleNR" + i).prop('selectedIndex') == '0') {
+
+                    $("#ddlTitleNR" + i).addClass("errorback");
+
+                    if (scrval) {
+                        $('#ddlTitleNR' + i).focus();
+                        scrval = false;
+                    }
+
+                    val = false;
+
+                } else {
+                    $("#ddlTitleNR" + i).removeClass("errorback");
+                }
+            }
+
+            return val;
+        }
+
+    </script>
+
+</body>
+</html>

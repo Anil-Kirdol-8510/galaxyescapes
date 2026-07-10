@@ -1,0 +1,78 @@
+﻿body
+
+.inputtypefld {
+    width: 90px;
+    padding: 0px !important;
+}
+
+.cs-skin-border {
+    color: #848484;
+    padding: 6px 14px !important;
+}
+
+.resultprivesection {
+    margin: 0.3rem 0 0.3rem !important;
+}
+
+.perpersonsection {
+    font-size: 0.7rem !important;
+    display: initial !important;
+    font-weight: 400;
+    padding-left: 5px;
+    vertical-align: bottom;
+}
+
+.resultpricesection {
+    font-size: 1rem !important;
+}
+
+.modal-backdrop {
+    background-color: #000 !important;
+}
+
+.adu_right .input-group .input-group-btn {
+    width: auto;
+}
+
+.page-content {
+    z-index: 4;
+    padding: 75px 0 35px 0 !important;
+}
+
+.filters-tx {
+    padding: 7px 10px 7px 10px;
+    display: inline-flex;
+    width: 100%;
+    font-size: 13px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 3px;
+    background: #2288d8;
+    border-radius: 5px;
+}
+
+    .filters-tx svg:not(:host).svg-inline--fa {
+        overflow: visible;
+        box-sizing: content-box;
+        position: absolute;
+        right: 22px;
+    }
+
+
+.filter > li {
+    padding: 5px;
+    color: #0a3152 !important;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.Up_filter {
+    color: #00004f !important;
+    font-size: 12px;
+    top: -2px;
+    position: relative;
+    left: -5px;
+    font-weight: 700;
+}
+
+

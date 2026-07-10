@@ -1,0 +1,2111 @@
+﻿
+<link href="~/Content/businessSearchwidget.css" rel="stylesheet" />
+<style>
+    #divautocomplete::-webkit-scrollbar,
+    #divautocompleteR::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    #divautocomplete::-webkit-scrollbar-track,
+    #divautocompleteR::-webkit-scrollbar-track {
+        background: transparent;
+        border-radius: 10px;
+    }
+
+    #divautocomplete::-webkit-scrollbar-thumb,
+    #divautocompleteR::-webkit-scrollbar-thumb {
+        background: linear-gradient(180deg, #6b7280, #9ca3af);
+        border-radius: 10px;
+        transition: all 0.3s ease;
+    }
+
+        #divautocomplete::-webkit-scrollbar-thumb:hover,
+        #divautocompleteR::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, #4f46e5, #6366f1);
+        }
+
+    #divautocomplete, #divautocompleteR {
+        scrollbar-width: thin;
+        scrollbar-color: #ff763c transparent;
+    }
+
+    #Txtpassanger {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    #TxtFlyingFrom {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    #TxtGoingTo {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .tt-suggestion img {
+        filter: brightness(0) invert(0);
+        transition: all 0.3s ease;
+    }
+</style>
+
+
+
+<!-- tab content -->
+<div class="tab-content" id="pills-tabContent">
+    <!-- tab 1 -->
+    <div class="tab-pane fade show active" id="pills-1" role="tabpanel"
+         aria-labelledby="pills-tab-1" tabindex="0">
+        <div class="flight-search ft-group">
+            <div class="search-form">
+                <form action="~/FlightSearch/Index" method="post">
+                    <!-- flight type -->
+                    <div class="flight-type">
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input"
+                                   type="radio"
+                                   name="flight-type"
+                                   id="flight-type1"
+                                   value="O"
+                                   onclick="checkTripType('O')">
+
+                            <label class="form-check-label" for="flight-type1">
+                                One Way
+                            </label>
+                        </div>
+
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input"
+                                   type="radio"
+                                   name="flight-type"
+                                   id="flight-type2"
+                                   value="R"
+                                   checked
+                                   onclick="checkTripType('R')">
+
+                            <label class="form-check-label" for="flight-type2">
+                                Round Trip
+                            </label>
+                        </div>
+
+                        @*<div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" value="multi-city"
+                                       name="flight-type" id="flight-type3">
+                                <label class="form-check-label" for="flight-type3">
+                                    Multi City
+                                </label>
+                            </div>*@
+                    </div>
+                    <!-- flight type end -->
+                    <!-- flight search -->
+                    <div class="flight-search-wrapper">
+                        <div class="flight-search-content">
+                            <!-- flight search content -->
+                            <div class="flight-search-item">
+                                <div class="row">
+                                    <div class="col-lg-3">
+                                        <div class="form-group">
+                                            <label>From</label>
+                                            <div class="form-group-icon">
+                                                @*<input type="text" name="from-destination" class="form-control swap-from" value="New York">*@
+                                                <input id="TxtFlyingFrom" class="form-control swap-from" name="TxtFlyingFrom" placeholder="Depart From" onfocus="this.select();" type="text" value="" autocomplete="off" required="" />
+
+                                                <i class="fal fa-plane-departure"></i>
+                                                <div id="divautocomplete" class="tt-menu" style="display: none"></div>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3">
+                                        <div class="form-group">
+                                            <div class="search-form-swap">
+                                                <i class="far fa-repeat"></i>
+                                            </div>
+
+                                            <label>To</label>
+                                            <div class="form-group-icon">
+                                                @*<input type="text" name="to-destination" class="form-control swap-to" value="Los Angeles">*@
+                                                <input id="TxtGoingTo" name="TxtGoingTo" placeholder="Arrival To" class="form-control swap-to" onfocus="this.select();" type="text" value="" autocomplete="off" />
+
+                                                <i class="fal fa-plane-arrival"></i>
+                                                <div id="divautocompleteR" class="tt-menu" style="display: none"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3">
+                                        <div class="form-group">
+                                            <div class="search-form-date">
+                                                <div class="search-form-journey">
+                                                    <label>Journey Date</label>
+                                                    <div class="form-group-icon">
+                                                        <input type="text" class="form-control" placeholder="Departure Date" id="TxtDepartureDatee" autocomplete="off" readonly >
+                                                        @*<input type="text"
+                                                               class="form-control"
+                                                               placeholder="Departure Date"
+                                                               id="TxtDepartureDatee"
+                                                               autocomplete="off"
+                                                               readonly>*@
+                                                        <i class="fal fa-calendar-days"></i>
+                                                    </div>
+                                                </div>
+                                                @*<div class="search-form-return">
+                                                    <label>Return Date</label>
+                                                    <div class="form-group-icon">
+                                                        <input type="text" name="return-date"
+                                                               class="form-control date-picker return-date">
+                                                    </div>
+                                                </div>*@
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3">
+                                        <div class="form-group dropdown passenger-box">
+                                            <div class="passenger-class" role="menu"
+                                                 data-bs-toggle="dropdown" aria-expanded="false">
+                                                <label>Passenger, Class, <p class="passenger-class-name">Economy</p></label>
+                                                <div class="form-group-icon">
+                                                    <div class="passenger-total">
+                                                        <span class="passenger-total-amount" id="travellerText">1 Adult - 0 Child - 0 Infant</span>
+                                                        @*Passenger*@
+                                                    </div>
+                                                    <i class="fal fa-user-tie-hair"></i>
+                                                </div>
+
+                                            </div>
+                                            <div class="dropdown-menu dropdown-menu-end">
+                                                <div class="dropdown-item">
+                                                    <div class="passenger-item">
+                                                        <div class="passenger-info">
+                                                            <h6>Adults</h6>
+                                                            <p>12+ Years</p>
+                                                        </div>
+                                                        <div class="passenger-qty">
+                                                            <button type="button" class="quantity-left-minus"> <i class="far fa-minus"></i> </button>
+                                                            <input type="text" id="AdultPaxCount" name="AdultPaxCount" class="" value="1" readonly>
+                                                            <button type="button" class="quantity-right-plus"> <i class="far fa-plus"></i> </button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="dropdown-item">
+                                                    <div class="passenger-item">
+                                                        <div class="passenger-info">
+                                                            <h6>Children</h6>
+                                                            <p>2-12 Years</p>
+                                                        </div>
+                                                        <div class="passenger-qty">
+                                                            <button type="button"
+                                                                    class="quantity-left-minus1">
+                                                                <i class="far fa-minus"></i>
+                                                            </button>
+                                                            <input type="text" id="ChildPaxCount" name="ChildPaxCount"
+                                                                   class="qty-amount passenger-children"
+                                                                   value="0" readonly>
+                                                            <button type="button"
+                                                                    class="quantity-right-plus1">
+                                                                <i class="far fa-plus"></i>
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="dropdown-item">
+                                                    <div class="passenger-item">
+                                                        <div class="passenger-info">
+                                                            <h6>Infant</h6>
+                                                            <p>Below 2 Years</p>
+                                                        </div>
+                                                        <div class="passenger-qty">
+                                                            <button type="button"
+                                                                    class="quantity-left-minus2">
+                                                                <i class="far fa-minus"></i>
+                                                            </button>
+                                                            <input type="text" id="InfantLapPaxCount" name="InfantLapPaxCount"
+                                                                   class="qty-amount passenger-infant"
+                                                                   value="0" readonly>
+                                                            <button type="button"
+                                                                    class="quantity-right-plus2">
+                                                                <i class="far fa-plus"></i>
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="dropdown-item">
+                                                    <h6 class="mb-3 mt-2">Cabin Class</h6>
+                                                    <div class="passenger-class-info">
+                                                        <div class="form-check">
+                                                            <input class="form-check-input"
+                                                                   type="radio"
+                                                                   value="Economy"
+                                                                   name="cabin-class"
+                                                                   id="cabin-class1"
+                                                                   checked>
+                                                            <label class="form-check-label" for="cabin-class1">
+                                                                Economy
+                                                            </label>
+                                                        </div>
+
+                                                        <div class="form-check">
+                                                            <input class="form-check-input"
+                                                                   type="radio"
+                                                                   value="Business"
+                                                                   name="cabin-class"
+                                                                   id="cabin-class2">
+                                                            <label class="form-check-label" for="cabin-class2">
+                                                                Business
+                                                            </label>
+                                                        </div>
+
+                                                        <div class="form-check">
+                                                            <input class="form-check-input"
+                                                                   type="radio"
+                                                                   value="First Class"
+                                                                   name="cabin-class"
+                                                                   id="cabin-class3">
+                                                            <label class="form-check-label" for="cabin-class3">
+                                                                First Class
+                                                            </label>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- flight search content end -->
+                            <!-- flight-multicity-item -->
+                            @*<div class="flight-search-item flight-multicity-item have-to-clone">
+                                    <div class="row">
+                                        <div class="col-lg-3">
+                                            <div class="form-group">
+                                                <label>From</label>
+                                                <div class="form-group-icon">
+                                                    <input type="text" name="from-destination"
+                                                           class="form-control swap-from" value="New York">
+                                                    <i class="fal fa-plane-departure"></i>
+                                                </div>
+                                                <p>
+                                                    JFK - John F. Kennedy International Airport
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="form-group">
+                                                <div class="search-form-swap">
+                                                    <i class="far fa-repeat"></i>
+                                                </div>
+                                                <label>To</label>
+                                                <div class="form-group-icon">
+                                                    <input type="text" name="to-destination"
+                                                           class="form-control swap-to"
+                                                           value="Los Angeles">
+                                                    <i class="fal fa-plane-arrival"></i>
+                                                </div>
+                                                <p>LAX - Los Angeles International Airport</p>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="form-group">
+                                                <div class="search-form-date">
+                                                    <div class="search-form-journey">
+                                                        <label>Journey Date</label>
+                                                        <div class="form-group-icon">
+                                                            <input type="text" name="journey-date"
+                                                                   class="form-control date-picker journey-date">
+                                                            <i class="fal fa-calendar-days"></i>
+                                                        </div>
+                                                        <p class="journey-day-name"></p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="form-group">
+                                                <div class="multicity-btn">
+                                                    <i class="fal fa-plus-circle"></i> Add
+                                                    Another Flight
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>*@
+                            <!-- flight multicity end -->
+                        </div>
+                        <div class="search-btn">
+                            <button type="submit" ID="btnSearchFlight" onclick="return validate();" class="theme-btn">
+                                <span class="far fa-search"></span>Search Now
+                            </button>
+                        </div>
+                    </div>
+
+
+                    <input type="hidden" name="hdnTripType" value="R" id="hdnTripType">
+                    <input type="hidden" name="txtfromdatechange" value="O" id="journeyTypedxb" />
+                    @*<input type="hidden" id="AdultPaxCount" value="1" />
+                        <input type="hidden" id="ChildPaxCount" value="0" />
+                        <input type="hidden" id="InfantLapPaxCount" value="0" />*@
+                    <input type="hidden" id="AdultPaxCountHidden" value="1" />
+                    <input type="hidden" id="ChildPaxCountHidden" value="0" />
+                    <input type="hidden" id="InfantLapPaxCountHidden" value="0" />
+                    <input type="hidden" name="classtype" id="ddlclasstype" value="Economy" />
+                    <input type="hidden" id="TxtReturnDatee" name="TxtReturnDatee" />
+                    <input type="hidden" id="TxtDepartureHidden" name="TxtDepartureDatee" />
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../Content/js/all.js"></script>
+    <script src="~/Content/js/bootstrap.min.js"></script>
+    <script src="~/Content/js/jquery-2.1.4.min.js"></script>
+    <script src="~/Content/js/jquery-ui.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function () {
+
+            let ignoreDocClick = false;
+
+            $("[id='toggle-slow']").on("click", function (e) {
+                e.stopPropagation();
+
+                ignoreDocClick = true;
+
+                let parent = $(this).closest(".position-relative");
+                let box = parent.find(".pass-name");
+
+                if (box.is(":visible")) {
+                    box.stop(true, true).slideUp(200);
+                } else {
+                    $(".pass-name").stop(true, true).slideUp(200);
+                    box.stop(true, true).slideDown(200);
+                }
+
+                // 🔥 reset flag (next tick)
+                setTimeout(() => {
+                    ignoreDocClick = false;
+                }, 50);
+            });
+
+            $(".pass-name").on("click", function (e) {
+                e.stopPropagation();
+            });
+
+            $(".pass-name button").on("click", function (e) {
+                e.stopPropagation();
+                $(this).closest(".pass-name").slideUp(200);
+            });
+
+            // 🔥 FIXED DOCUMENT CLICK
+            $(document).on("click", function () {
+
+                if (ignoreDocClick) return;
+
+                $(".pass-name").stop(true, true).slideUp(200);
+            });
+
+        });
+        //function updateClassText() {
+
+        //    var classText = $("#classtype option:selected").text();
+        //    var paxText = $("#open").val().split(",")[0];
+
+        //    $("#open").val(paxText + ", " + classText);
+
+        //}
+
+        $('#classtype').on('change', function () {
+            updateClassText();
+        });
+
+        // page load par bhi run karo
+        $(document).ready(function () {
+            updateClassText();
+        });
+    </script>
+
+    <script>
+        $(document).ready(function () {
+
+            // open/close
+            $(".trip-selected").click(function (e) {
+                e.stopPropagation();
+                $("#tripDropdown").toggleClass("active");
+            });
+
+            // RETURN CLICK (tera logic already hai)
+            $("#txtround").click(function () {
+
+                // UI update
+                $(".trip-item").removeClass("active");
+                $(".radio").removeClass("active");
+
+                $(this).addClass("active");
+                $(this).find(".radio").addClass("active");
+
+                $("#selectedText").text("Return");
+
+                $("#tripDropdown").removeClass("active");
+            });
+
+            // ONEWAY CLICK (tera logic already hai)
+            $("#txtoneway").click(function () {
+
+                // UI update
+                $(".trip-item").removeClass("active");
+                $(".radio").removeClass("active");
+
+                $(this).addClass("active");
+                $(this).find(".radio").addClass("active");
+
+                $("#selectedText").text("One-Way");
+
+                $("#tripDropdown").removeClass("active");
+            });
+
+            // outside click
+            $(document).click(function () {
+                $("#tripDropdown").removeClass("active");
+            });
+
+        });
+    </script>
+
+    <script>
+        jQuery(function ($) {
+            $("#txtoneway").click(function () {
+
+                $("#TxtReturnDatee").prop("disabled", true)
+                $("#hdnTripType").val("O");
+                $('#journeyType').val("O");
+                $('#journeyTypedxb').val("O");
+            });
+
+            $("#txtround").click(function () {
+                $("#TxtReturnDatee").prop("disabled", false);
+                $("#hdnTripType").val("R");
+                $('#journeyType').val("R");
+                $('#journeyTypedxb').val("R");
+            });
+            $('#hdnTripType').val();
+        });
+    </script>
+    <script type="text/javascript">
+        $(function () {
+            $(".form-control").focus(function () {
+                $(this).attr("rel", $(this).attr("placeholder"));
+                $(this).removeAttr("placeholder");
+            });
+            $(".form-control").blur(function () {
+                $(this).attr("placeholder", $(this).attr("rel"));
+                $(this).removeAttr("rel");
+            });
+        });
+    </script>
+
+
+
+    <script src="../../Content/js/all.js"></script>
+    <script src="~/Content/js/bootstrap.min.js"></script>
+    <script src="~/Content/js/jquery-2.1.4.min.js"></script>
+    <script src="~/Content/js/jquery-ui.min.js"></script>
+    <script>
+        function updateTravellerText() {
+            var adult = parseInt($('#AdultPaxCount').val());
+            var child = parseInt($('#ChildPaxCount').val());
+            var infant = parseInt($('#InfantLapPaxCount').val());
+
+            var text =
+                adult + " Adult" + (adult > 1 ? "s" : "") +
+                " - " +
+                child + " Child" + (child > 1 ? "ren" : "") +
+                " - " +
+                infant + " Infant" + (infant > 1 ? "s" : "");
+
+            $("#travellerText").text(text);
+        }
+    </script>
+    <script type="text/javascript">
+        jQuery.noConflict()(function ($) {
+            $(document).ready(function () {
+                var quantitiy = 0;
+                $('.quantity-right-plus').click(function (e) {
+                    e.preventDefault();
+                    var afaa = (parseInt($('#AdultPaxCount').val()) + parseInt($('#ChildPaxCount').val()) + parseInt($('#InfantLapPaxCount').val()));
+                    if ((parseInt($('#AdultPaxCount').val()) + parseInt($('#ChildPaxCount').val()) + parseInt($('#InfantLapPaxCount').val())) <= 8) {
+                        var quantity = parseInt($('#AdultPaxCount').val());
+                        $('#AdultPaxCount').val(quantity + 1);
+                        updateTravellerText();
+                        var ddlAdult = parseInt($('#AdultPaxCount').val());
+                        var ddlChild = parseInt($('#ChildPaxCount').val());
+                        var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                        var total = ddlAdult + ddlChild + ddlInfant;
+                        if (total > 1) {
+                            $("#open").val(total + " Passengers");
+                        }
+                        else {
+                            $("#open").val(total + " Passenger");
+                        }
+                    }
+                });
+
+                $('.quantity-left-minus').click(function (e) {
+                    e.preventDefault();
+                    var quantity = parseInt($('#AdultPaxCount').val());
+                    if (quantity > 1) {
+                        $('#AdultPaxCount').val(quantity - 1);
+                        updateTravellerText();
+                        var ddlAdult = parseInt($('#AdultPaxCount').val());
+                        var ddlChild = parseInt($('#ChildPaxCount').val());
+                        var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                        var total = ddlAdult + ddlChild + ddlInfant;
+                        if (total > 1) {
+                            $("#open").val(total + " Passengers");
+                        }
+                        else {
+                            $("#open").val(total + " Passenger");
+                        }
+                    }
+                });
+            });
+
+            $(document).ready(function () {
+                var quantitiy = 0;
+                $('.quantity-right-plus1').click(function (e) {
+                    e.preventDefault();
+                    if ((parseInt($('#AdultPaxCount').val()) + parseInt($('#ChildPaxCount').val()) + parseInt($('#InfantLapPaxCount').val())) <= 8) {
+                        var quantity = parseInt($('#ChildPaxCount').val());
+                        $('#ChildPaxCount').val(quantity + 1);
+                        updateTravellerText();
+                        var ddlAdult = parseInt($('#AdultPaxCount').val());
+                        var ddlChild = parseInt($('#ChildPaxCount').val());
+                        var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                        var total = ddlAdult + ddlChild + ddlInfant;
+                        if (total > 1) {
+                            $("#open").val(total + " Passengers");
+                        }
+                        else {
+                            $("#open").val(total + " Passenger");
+                        }
+                    }
+                });
+
+                $('.quantity-left-minus1').click(function (e) {
+                    e.preventDefault();
+                    var quantity = parseInt($('#ChildPaxCount').val());
+                    if (quantity > 0) {
+                        $('#ChildPaxCount').val(quantity - 1);
+                        updateTravellerText();
+                        var ddlAdult = parseInt($('#AdultPaxCount').val());
+                        var ddlChild = parseInt($('#ChildPaxCount').val());
+                        var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                        var total = ddlAdult + ddlChild + ddlInfant;
+                        if (total > 1) {
+                            $("#open").val(total + " Passengers");
+                        }
+                        else {
+                            $("#open").val(total + " Passenger");
+                        }
+                    }
+                });
+            });
+
+            $(document).ready(function () {
+                var quantitiy = 0;
+                $('.quantity-right-plus2').click(function (e) {
+                    e.preventDefault();
+                    if ((parseInt($('#AdultPaxCount').val()) + parseInt($('#ChildPaxCount').val()) + parseInt($('#InfantLapPaxCount').val())) <= 8) {
+                        var quantity = parseInt($('#InfantLapPaxCount').val());
+                        $('#InfantLapPaxCount').val(quantity + 1);
+                        updateTravellerText();
+                        var ddlAdult = parseInt($('#AdultPaxCount').val());
+                        var ddlChild = parseInt($('#ChildPaxCount').val());
+                        var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                        var total = ddlAdult + ddlChild + ddlInfant;
+                        if (total > 1) {
+                            $("#open").val(total + " Passengers");
+                        }
+                        else {
+                            $("#open").val(total + " Passenger");
+                        }
+                    }
+                });
+
+                $('.quantity-left-minus2').click(function (e) {
+                    e.preventDefault();
+                    var quantity = parseInt($('#InfantLapPaxCount').val());
+                    if (quantity > 0) {
+                        $('#InfantLapPaxCount').val(quantity - 1);
+                        updateTravellerText();
+                        var ddlAdult = parseInt($('#AdultPaxCount').val());
+                        var ddlChild = parseInt($('#ChildPaxCount').val());
+                        var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                        var total = ddlAdult + ddlChild + ddlInfant;
+                        if (total > 1) {
+                            $("#open").val(total + " Passengers");
+                        }
+                        else {
+                            $("#open").val(total + " Passenger");
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+    <script type="text/javascript">
+        jQuery(function ($) {
+            var TxtFlyingFromm = document.getElementById("TxtFlyingFrom");
+            $('#clear_Button1').click(function () {
+                $('#TxtFlyingFrom').val("");
+                $('#clear_Button1').hide();
+            });
+
+            $('#TxtFlyingFrom').keypress(function () {
+                $('#clear_Button1').show();
+            });
+
+            $(function () {
+                $('#TxtFlyingFrom').on('input', function () {
+                    var inputText = $(this).val();
+                    if (inputText.trim() === '') {
+                        $('#clear_Button1').hide();
+                        $('#divautocomplete').hide();
+                        $('#divautocompleteR').hide();
+                    } else {
+                        $('#clear_Button1').show();
+                    }
+                });
+            });
+
+            var TxtGoingTo = document.getElementById("TxtGoingTo");
+            $('#clear_Button2').click(function () {
+                $('#TxtGoingTo').val("");
+                $('#clear_Button2').hide();
+            });
+
+            $('#TxtGoingTo').keypress(function () {
+                $('#clear_Button2').show();
+            });
+
+            $(function () {
+                $('#TxtGoingTo').on('input', function () {
+                    var inputText = $(this).val();
+                    if (inputText.trim() === '') {
+                        $('#clear_Button2').hide();
+                        $('#divautocomplete').hide();
+                        $('#divautocompleteR').hide();
+                    } else {
+                        $('#clear_Button2').show();
+                    }
+                });
+            });
+        });
+
+        $(document).ready(function () {
+
+            $("input[name='cabin-class']").change(function () {
+
+                var val = $(this).val();
+
+                $(".passenger-class-name").text(val);
+
+                if (val == "Economy") {
+                    $("#txtclass").val("Economy");
+                    $("#ddlclasstype").val("Y");
+                }
+
+                if (val == "Business") {
+                    $("#txtclass").val("Business");
+                    $("#ddlclasstype").val("C");
+                }
+
+                if (val == "First Class") {
+                    $("#txtclass").val("First Class");
+                    $("#ddlclasstype").val("F");
+                }
+
+            });
+
+            // Default Economy select
+            $("input[name='cabin-class']:checked").trigger("change");
+
+        });
+        //$("input[name='cabin_class']").change(function () {
+
+        //    var val = $(this).val();
+
+        //    if (val == "economy") {
+        //        $("#txtclass").val("Economy");
+        //        $('#ddlclasstype').val("Y");
+        //    }
+
+        //    if (val == "premium_economy") {
+        //        $("#txtclass").val("Premium Economy");
+        //        $('#ddlclasstype').val("W");
+        //    }
+
+        //    if (val == "business") {
+        //        $("#txtclass").val("Business");
+        //        $('#ddlclasstype').val("C");
+        //    }
+
+        //    if (val == "first") {
+        //        $("#txtclass").val("First Class");
+        //        $('#ddlclasstype').val("F");
+        //    }
+
+        //});
+
+        //$(document).ready(function () {
+        //    $("input[name='cabin_class']:checked").trigger("change");
+        //});
+        //$(".btnonegrey").click(function () {
+        //    $(".btnonegrey").addClass("btnround");
+        //    $(".btnreturnred").addClass("btnone");
+        //    $(".btnreturnred").removeClass("btnround");
+        //    $(".btnonegrey").removeClass("btnone");
+        //});
+        //$(".btnreturnred").click(function () {
+        //    $(".btnonegrey").removeClass("btnround");
+        //    $(".btnreturnred").removeClass("btnone");
+        //    $(".btnreturnred").addClass("btnround");
+        //    $(".btnonegrey").addClass("btnone");
+        //});
+    </script>
+    <script type="text/javascript">
+        function validate() {
+            $("#show_counter").hide();
+            var Ret = $('#TxtFlyingFrom').val();
+            var spandata = $("#undefineddata1").text();
+            var maxLenthFrom = document.getElementById("TxtFlyingFrom").value.length
+
+            if (Ret == "") {
+                alert("Please Enter Leaving From !!!");
+                $('#TxtFlyingFrom').focus();
+                return false;
+            } else if (typeof spandata === ' undefined' || spandata.includes(" undefined")) {
+                alert("Please Enter Valid Leaving From !!!");
+                $('#TxtFlyingFrom').focus();
+                return false;
+
+            } else if (maxLenthFrom < 5) {
+                alert("Please Enter Valid Leaving From !!!");
+                $('#TxtFlyingFrom').focus();
+                return false;
+            }
+
+            var Ret = $('#TxtGoingTo').val();
+            var spandata2 = $("#undefineddata2").text();
+            var maxLenthTo = document.getElementById("TxtGoingTo").value.length
+            if (Ret == "") {
+                alert("Please Enter Going To !!!");
+                $('#TxtGoingTo').focus();
+                return false;
+            } else if (typeof spandata2 === ' undefined' || spandata2.includes(" undefined")) {
+                alert("Please Enter Valid Going To !!!");
+                $('#TxtGoingTo').focus();
+                return false;
+            } else if (maxLenthTo < 5) {
+                alert("Please Enter Valid Going To !!!");
+                $('#TxtGoingTo').focus();
+                return false;
+            }
+
+            var Ret = $('#TxtDepartureDatee').val();
+            if (Ret == "") {
+                alert("Please Enter Departure Date !!!");
+                $('#TxtDepartureDatee').focus();
+                return false;
+            }
+            if ($("#hdnTripType").val() != "O") {
+                var Ret = $('#TxtReturnDatee').val();
+                if (Ret == "") {
+                    alert("Please Enter Return Date !!!");
+                    $('#TxtReturnDatee').focus();
+                    return false;
+                }
+            }
+
+            var adultPax = parseInt($("#AdultPaxCount").text());
+            $("#AdultPax").val(adultPax);
+
+            var adultPax = parseInt($("#ChildPaxCount").text());
+            $("#ChildPax").val(adultPax);
+
+            var adultPax = parseInt($("#InfantLapPaxCount").text());
+            $("#InfantLapPax").val(adultPax);
+
+        }
+    </script>
+    <script type="text/javascript">
+        jQuery(function ($) {
+            document.addEventListener("DOMContentLoaded", function () {
+                document.addEventListener('mouseup', function (e) {
+                    var container = document.getElementById('divPassengerDDL');
+                    if (container && !container.contains(e.target)) {
+                        container.style.display = 'none';
+                    }
+                });
+            });
+            document.addEventListener('mouseup', function (e) {
+                var container = document.getElementById('mySidebar');
+                if (container && !container.contains(e.target)) {
+                    container.style.display = 'none';
+                }
+            });
+
+            document.addEventListener('mouseup', function (e) {
+                var container = document.getElementById('box');
+                if (container && !container.contains(e.target)) {
+                    container.style.display = 'none';
+                }
+            });
+        });
+
+    </script>
+    <script type="text/javascript">
+    jQuery(function ($) {
+        $('#TxtFlyingFrom').keyup(function (e) {
+            if (e.which === 32) {
+                $(this).val($(this).val().replace(/\s/g, ''));
+                return false;
+            }
+            var currentValue = $(this).val().replace(/\s/g, '');
+            if (currentValue.length > 2) {
+                $.ajax({
+                    url: "@Url.Action("GetAutoCompleteData", "Home")",
+                    data: "{'prefix':'" + currentValue + "'}",
+                    dataType: "json",
+                    type: "POST",
+                    contentType: "application/json; charset=utf-8",
+                    success: function (data) {
+                        var val = '<ul id="userlist"> ';
+                        if (data.data && data.data.trim() !== "" && !data.data.toLowerCase().includes("no record")) {
+                            var itemval = data.data.split('+');
+
+                            for (var i = 1; i < itemval.length; i++) {
+                                var item = itemval[i].split(':')[0];
+                                var country = itemval[i].split(':')[1];
+                                var code = itemval[i].split(':')[2];
+                                var txtgoingto = itemval[i].split(':')[2] + " - " + itemval[i].split(':')[0];
+                                val += '<li class=tt-suggestion><text><span class="blttxt">' + item + ' ' + country + '&nbsp;' + '</span>'
+                                    + '<span><span class="txtbreakspan"  id="undefineddata1">' + ' [' + code + '] '
+                                    + '</span><img style="height: 22px;width: 22px;    margin-top: -7px;" src="../Images/flight1.png" /></span> </text>' +
+                                    '<p style = "display:none;" > ' + txtgoingto + '</p ></li > '
+                            }
+                        }
+                        val += '</ul>'
+                        $('#divautocomplete').show();
+                        $('#divautocomplete').html(val);
+                        $('#userlist li').click(function () {
+
+                            var codeText = $(this).find("#undefineddata1").text().trim();
+
+                            // ❌ INVALID CASE
+                            if (!codeText || codeText.includes("undefined") || codeText === "[]") {
+                                return false; // click ignore
+                            }
+
+                            // ✅ VALID CASE
+                            $('#TxtFlyingFrom').val($(this).text());
+                            $('#divautocomplete').hide();
+                        });
+                    },
+                    error: function (response) {
+                        alert(response.responseText);
+                    }
+                });
+            }
+        })
+        $(document).mouseup(function (e) {
+            var closediv = $("#divautocomplete");
+            if (closediv.has(e.target).length == 0) {
+                closediv.hide();
+            }
+        });
+    });
+
+    </script>
+    <script type="text/javascript">
+    jQuery(function ($) {
+        $('#TxtGoingTo').keyup(function (e) {
+            if (e.which === 32) {
+                $(this).val($(this).val().replace(/\s/g, ''));
+                return false;
+            }
+            var currentValuee = $(this).val().replace(/\s/g, '');
+            if (currentValuee.length > 2) {
+                $.ajax({
+                    url: "@Url.Action("GetAutoCompleteData", "Home")",
+                    data: "{'prefix':'" + currentValuee + "'}",
+                    dataType: "json",
+                    type: "POST",
+                    contentType: "application/json; charset=utf-8",
+                    success: function (data) {
+                        var val = '<ul id="userlist"> ';
+                        //if (data.data != "") {
+                        //    var itemval = data.data.split('+');
+                        //    for (var i = 1; i < itemval.length; i++) {
+                        //        var item = itemval[i].split(':')[0];
+                        //        var country = itemval[i].split(':')[1];
+                        //        var code = itemval[i].split(':')[2];
+                        //        /*   var txtgoingto = itemval[i].split(':')[3];*/
+                        //        var txtgoingto = itemval[i].split(':')[2] + " - " + itemval[i].split(':')[0];
+                        //        val += '<li class=tt-suggestion><text><img style="height: 22px;width: 22px;    margin-top: -7px;" src="../Images/flight1.png" /> <span class="blttxt">' + item + ' ' + country + '&nbsp;' + '</span>' + '<span> <span class="txtbreakspan"  id="undefineddata2">' + ' ' + code + ' ' + '</span></span> </text><p style="display:none;"> ' + txtgoingto + '</p></li>';
+                        //    }
+                        //}
+                        if (data.data && data.data.trim() !== "" && !data.data.toLowerCase().includes("no record")) {
+                            var itemval = data.data.split('+');
+                            for (var i = 1; i < itemval.length; i++) {
+                                var item = itemval[i].split(':')[0];
+                                var country = itemval[i].split(':')[1];
+                                var code = itemval[i].split(':')[2];
+                                var txtgoingto = itemval[i].split(':')[2] + " - " + itemval[i].split(':')[0];
+                                val += '<li class=tt-suggestion><text><span class="blttxt">' + item + ' ' + country + '&nbsp;' + '</span>' + '<span> <span class="txtbreakspan"  id="undefineddata2">' + ' [' + code + '] ' + '</span><img style="height: 22px;width: 22px;    margin-top: -7px;" src="../Images/flight1.png" /></span> </text><p style="display:none;"> ' + txtgoingto + '</p></li>';
+                            }
+                        }
+                        val += '</ul>'
+                        $('#divautocompleteR').show();
+                        $('#divautocompleteR').html(val);
+                        $('#userlist li').click(function () {
+
+                            var codeText = $(this).find("#undefineddata2").text().trim();
+
+                            // ❌ INVALID CASE
+                            if (!codeText || codeText.includes("undefined") || codeText === "[]") {
+                                return false; // ignore click
+                            }
+
+                            // ✅ VALID CASE
+                            $('#TxtGoingTo').val($(this).text());
+                            $('#divautocompleteR').hide();
+                        });
+                    },
+                });
+            }
+        })
+        $(document).mouseup(function (e) {
+            var closediv = $("#divautocompleteR");
+            if (closediv.has(e.target).length == 0) {
+                closediv.hide();
+            }
+        });
+    });
+    </script>
+
+    <script type="text/javascript">
+        jQuery.noConflict()(function ($) {
+
+            $(document).ready(function () {
+
+                $("#btnTravellers,.btnTravellersspn").click(function () {
+                    $('#divPassengerDDL').show();
+                });
+
+                $(".iconflip").click(function () {
+                    var deaprt = $("#TxtFlyingFromm").val();
+                    var returntype = $('#TxtGoingToo').val();
+                    var returntype1 = $('#txtgoto').val();
+                    var depart2 = $('#txtflyfrom').val();
+                    $('#TxtGoingToo').val(deaprt);
+                    $("#TxtFlyingFromm").val(returntype);
+                    $('#txtflyfrom').val(returntype1);
+                    $('#txtgoto').val(depart2);
+                });
+
+                $("#classtype,.ddlclasstypespn").click(function () {
+                    $('.ddl-menu-drp').show();
+                });
+            });
+        });
+    </script>
+
+    <script>
+        jQuery.noConflict()(function ($) {
+            $("#open").click(function () {
+
+                $(".psg_dls").show();
+
+            });
+
+            $(".don_clo").click(function () {
+                $(".psg_dls").hide();
+            });
+        });
+    </script>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#toggle-slow").click(function () {
+                $(this).toggleClass("active");
+            });
+
+        });
+    </script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script>
+jQuery(function ($) {
+
+    var mobileType = @ViewBag.MobileType;
+    var month = mobileType ? 1 : 2;
+
+    var today = new Date();
+
+    // ✅ default dates
+    var defaultDeparture = new Date();
+    defaultDeparture.setDate(today.getDate() + 7);
+
+    var defaultReturn = new Date();
+    defaultReturn.setDate(today.getDate() + 14);
+
+    // ✅ GLOBAL flatpickr
+    window.fp = flatpickr("#TxtDepartureDatee", {
+        mode: "range", // default round trip
+        minDate: "today",
+        maxDate: new Date().fp_incr(366),
+        dateFormat: "d M Y",
+        showMonths: month,
+        defaultDate: [defaultDeparture, defaultReturn],
+
+        // ✅ default set
+        onReady: function (selectedDates, dateStr, instance) {
+            var dep = instance.formatDate(defaultDeparture, "d M Y");
+            var ret = instance.formatDate(defaultReturn, "d M Y");
+
+            $("#TxtDepartureDatee").val(dep + " - " + ret);
+
+            // hidden
+            $("#TxtDepartureHidden").val(dep);
+            $("#TxtReturnDatee").val(ret);
+        },
+
+        // ✅ on change
+        onChange: function (selectedDates, dateStr, instance) {
+
+            // 🔥 ONE WAY
+            if ($('#hdnTripType').val() == "O") {
+
+                if (selectedDates.length >= 1) {
+                    var dep = instance.formatDate(selectedDates[0], "d M Y");
+
+                    $("#TxtDepartureDatee").val(dep);
+
+                    // 👉 hidden
+                    $("#TxtDepartureHidden").val(dep);
+                    $("#TxtReturnDatee").val("");
+
+                    instance.close();
+                }
+                return;
+            }
+
+            // 🔥 ROUND TRIP
+            if (selectedDates.length === 1) {
+                var dep = instance.formatDate(selectedDates[0], "d M Y");
+                $("#TxtDepartureDatee").val(dep);
+            }
+
+            if (selectedDates.length === 2) {
+                var dep = instance.formatDate(selectedDates[0], "d M Y");
+                var ret = instance.formatDate(selectedDates[1], "d M Y");
+
+                // 👉 UI (dono show)
+                $("#TxtDepartureDatee").val(dep + " - " + ret);
+
+                // 👉 hidden fields (separate send)
+                $("#TxtDepartureHidden").val(dep);
+                $("#TxtReturnDatee").val(ret);
+
+                $('#txtfromdatechange').val(dep);
+
+                setTimeout(function () {
+                    instance.close();
+                }, 100);
+            }
+        }
+    });
+
+    // ✅ click open
+    $("#TxtDepartureDatee").on("click", function () {
+        fp.open();
+    });
+
+});
+
+
+// ✅ TRIP TYPE SWITCH (ONEWAY / ROUNDTRIP)
+function checkTripType(triptype) {
+
+    $('#JourneyType').val("");
+
+    if (triptype == "O") {
+
+        $('#JourneyType').val("O");
+        $('#hdnTripType').val("O");
+
+        // 🔥 SINGLE MODE
+        fp.set("mode", "single");
+
+        // 🔥 FIX: range remove + only departure
+        if (fp.selectedDates.length > 1) {
+
+            let firstDate = fp.selectedDates[0];
+
+            fp.clear();
+            fp.setDate(firstDate, true);
+
+            // ✅ hidden return clear
+            $("#TxtReturnDatee").val("");
+        }
+
+    } else {
+
+        $('#JourneyType').val("R");
+        $('#hdnTripType').val("R");
+
+        // 🔥 RANGE MODE
+        fp.set("mode", "range");
+
+        // 🔥 agar sirf 1 date hai to second auto add
+        if (fp.selectedDates.length === 1) {
+
+            let d1 = fp.selectedDates[0];
+            let d2 = new Date(d1);
+            d2.setDate(d1.getDate() + 7);
+
+            fp.setDate([d1, d2], true);
+
+            // ✅ hidden return set
+            let ret = fp.formatDate(d2, "d M Y");
+            $("#TxtReturnDatee").val(ret);
+        }
+    }
+}
+
+
+
+    </script>
+    <style>
+        .flatpickr-calendar {
+            /* border-radius: 12px; */
+            padding: 4px 0px 0px 0px;
+        }
+
+        .flatpickr-day.startRange,
+        .flatpickr-day.endRange {
+            background: #ff2c55;
+            border-color: #ff2c55;
+        }
+    </style>
+
+
+    <!-- tab 2 -->
+    <div class="tab-pane fade" id="pills-2" role="tabpanel" aria-labelledby="pills-tab-2"
+         tabindex="0">
+        <div class="hotel-search">
+            <div class="search-form">
+                <form action="#">
+                    <div class="hotel-search-wrapper">
+                        <div class="row">
+                            <div class="col-lg-4">
+                                <div class="form-group">
+                                    <label>Destination</label>
+                                    <div class="form-group-icon">
+                                        <input type="text" name="destination" class="form-control"
+                                               value="Reserva Ecologica">
+                                        <i class="fal fa-earth-americas"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="form-group">
+                                    <div class="search-form-date">
+                                        <div class="search-form-journey">
+                                            <label>Check In</label>
+                                            <div class="form-group-icon">
+                                                <input type="text" name="journey-date"
+                                                       class="form-control date-picker journey-date">
+                                                <i class="fal fa-calendar-days"></i>
+                                            </div>
+                                        </div>
+                                        <div class="search-form-return">
+                                            <label>Check Out</label>
+                                            <div class="form-group-icon">
+                                                <input type="text" name="return-date"
+                                                       class="form-control date-picker return-date">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="form-group dropdown passenger-box">
+                                    <div class="passenger-class" role="menu"
+                                         data-bs-toggle="dropdown" aria-expanded="false">
+                                        <label>Rooms, Guests, <p class="passenger-class-name">Double Room</p></label>
+                                        <div class="form-group-icon">
+                                            <div class="passenger-total">
+                                                <span class="passenger-total-room">2</span> Rooms,
+                                                <span class="passenger-total-amount">2</span> Guests
+                                            </div>
+                                            <i class="fal fa-user-tie-hair"></i>
+                                        </div>
+
+                                    </div>
+                                    <div class="dropdown-menu dropdown-menu-end">
+                                        <div class="dropdown-item">
+                                            <div class="passenger-item">
+                                                <div class="passenger-info">
+                                                    <h6>Adults</h6>
+                                                    <p>12+ Years</p>
+                                                </div>
+                                                <div class="passenger-qty">
+                                                    <button type="button" class="minus-btn">
+                                                        <i class="far fa-minus"></i>
+                                                    </button>
+                                                    <input type="text" name="adult"
+                                                           class="qty-amount passenger-adult" value="2"
+                                                           readonly>
+                                                    <button type="button" class="plus-btn">
+                                                        <i class="far fa-plus"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-item">
+                                            <div class="passenger-item">
+                                                <div class="passenger-info">
+                                                    <h6>Children</h6>
+                                                    <p>2-12 Years</p>
+                                                </div>
+                                                <div class="passenger-qty">
+                                                    <button type="button" class="minus-btn">
+                                                        <i class="far fa-minus"></i>
+                                                    </button>
+                                                    <input type="text" name="children"
+                                                           class="qty-amount passenger-children"
+                                                           value="0" readonly>
+                                                    <button type="button" class="plus-btn">
+                                                        <i class="far fa-plus"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-item">
+                                            <div class="passenger-item">
+                                                <div class="passenger-info">
+                                                    <h6>Infant</h6>
+                                                    <p>Below 2 Years</p>
+                                                </div>
+                                                <div class="passenger-qty">
+                                                    <button type="button" class="minus-btn">
+                                                        <i class="far fa-minus"></i>
+                                                    </button>
+                                                    <input type="text" name="infant"
+                                                           class="qty-amount passenger-infant"
+                                                           value="0" readonly>
+                                                    <button type="button" class="plus-btn">
+                                                        <i class="far fa-plus"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-item">
+                                            <div class="passenger-item">
+                                                <div class="passenger-info">
+                                                    <h6>Rooms</h6>
+                                                </div>
+                                                <div class="passenger-qty">
+                                                    <button type="button" class="minus-btn">
+                                                        <i class="far fa-minus"></i>
+                                                    </button>
+                                                    <input type="text" name="room"
+                                                           class="qty-amount passenger-room" value="2"
+                                                           readonly>
+                                                    <button type="button" class="plus-btn">
+                                                        <i class="far fa-plus"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-item">
+                                            <h6 class="mb-3 mt-2">Room Type</h6>
+                                            <div class="passenger-class-info">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="radio"
+                                                           value="Single Room" name="room-type"
+                                                           id="room-type1">
+                                                    <label class="form-check-label"
+                                                           for="room-type1">
+                                                        Single Room
+                                                    </label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" checked
+                                                           type="radio" value="Double Room"
+                                                           name="room-type" id="room-type2">
+                                                    <label class="form-check-label"
+                                                           for="room-type2">
+                                                        Double Room
+                                                    </label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="radio"
+                                                           value="Deluxe Room" name="room-type"
+                                                           id="room-type3">
+                                                    <label class="form-check-label"
+                                                           for="room-type3">
+                                                        Deluxe Room
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="search-btn">
+                            <button type="submit" class="theme-btn">
+                                <span class="far fa-search"></span>Search Now
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- tab 3 -->
+    <div class="tab-pane fade" id="pills-3" role="tabpanel" aria-labelledby="pills-tab-3"
+         tabindex="0">
+        <div class="activity-search">
+            <div class="search-form">
+                <form action="#">
+                    <div class="activity-search-wrapper">
+                        <div class="row">
+                            <div class="col-lg-4">
+                                <div class="form-group">
+                                    <label>Location</label>
+                                    <div class="form-group-icon">
+                                        <input type="text" name="location" class="form-control"
+                                               value="New York, United States">
+                                        <i class="fal fa-earth-americas"></i>
+                                    </div>
+                                    <p>Where Are You Going?</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="form-group">
+                                    <div class="search-form-date">
+                                        <div class="search-form-journey">
+                                            <label>Check In</label>
+                                            <div class="form-group-icon">
+                                                <input type="text" name="journey-date"
+                                                       class="form-control date-picker journey-date">
+                                                <i class="fal fa-calendar-days"></i>
+                                            </div>
+                                            <p class="journey-day-name"></p>
+                                        </div>
+                                        <div class="search-form-return">
+                                            <label>Check Out</label>
+                                            <div class="form-group-icon">
+                                                <input type="text" name="return-date"
+                                                       class="form-control date-picker return-date">
+                                            </div>
+                                            <p class="return-day-name"></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="form-group dropdown passenger-box">
+                                    <div class="passenger-class" role="menu"
+                                         data-bs-toggle="dropdown" aria-expanded="false">
+                                        <label>Rooms, Guests</label>
+                                        <div class="form-group-icon">
+                                            <div class="passenger-total">
+                                                <span class="passenger-total-room">2</span> Rooms,
+                                                <span class="passenger-total-amount">2</span> Guests
+                                            </div>
+                                            <i class="fal fa-user-tie-hair"></i>
+                                        </div>
+                                        <p class="passenger-class-name">Double Room</p>
+                                    </div>
+                                    <div class="dropdown-menu dropdown-menu-end">
+                                        <div class="dropdown-item">
+                                            <div class="passenger-item">
+                                                <div class="passenger-info">
+                                                    <h6>Adults</h6>
+                                                    <p>12+ Years</p>
+                                                </div>
+                                                <div class="passenger-qty">
+                                                    <button type="button" class="minus-btn">
+                                                        <i class="far fa-minus"></i>
+                                                    </button>
+                                                    <input type="text" name="adult"
+                                                           class="qty-amount passenger-adult" value="2"
+                                                           readonly>
+                                                    <button type="button" class="plus-btn">
+                                                        <i class="far fa-plus"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-item">
+                                            <div class="passenger-item">
+                                                <div class="passenger-info">
+                                                    <h6>Children</h6>
+                                                    <p>2-12 Years</p>
+                                                </div>
+                                                <div class="passenger-qty">
+                                                    <button type="button" class="minus-btn">
+                                                        <i class="far fa-minus"></i>
+                                                    </button>
+                                                    <input type="text" name="children"
+                                                           class="qty-amount passenger-children"
+                                                           value="0" readonly>
+                                                    <button type="button" class="plus-btn">
+                                                        <i class="far fa-plus"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-item">
+                                            <div class="passenger-item">
+                                                <div class="passenger-info">
+                                                    <h6>Infant</h6>
+                                                    <p>Below 2 Years</p>
+                                                </div>
+                                                <div class="passenger-qty">
+                                                    <button type="button" class="minus-btn">
+                                                        <i class="far fa-minus"></i>
+                                                    </button>
+                                                    <input type="text" name="infant"
+                                                           class="qty-amount passenger-infant"
+                                                           value="0" readonly>
+                                                    <button type="button" class="plus-btn">
+                                                        <i class="far fa-plus"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-item">
+                                            <div class="passenger-item">
+                                                <div class="passenger-info">
+                                                    <h6>Rooms</h6>
+                                                </div>
+                                                <div class="passenger-qty">
+                                                    <button type="button" class="minus-btn">
+                                                        <i class="far fa-minus"></i>
+                                                    </button>
+                                                    <input type="text" name="room"
+                                                           class="qty-amount passenger-room" value="2"
+                                                           readonly>
+                                                    <button type="button" class="plus-btn">
+                                                        <i class="far fa-plus"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-item">
+                                            <h6 class="mb-3 mt-2">Room Type</h6>
+                                            <div class="passenger-class-info">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="radio"
+                                                           value="Single Room" name="room-type"
+                                                           id="room-type4">
+                                                    <label class="form-check-label"
+                                                           for="room-type4">
+                                                        Single Room
+                                                    </label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" checked
+                                                           type="radio" value="Double Room"
+                                                           name="room-type" id="room-type5">
+                                                    <label class="form-check-label"
+                                                           for="room-type5">
+                                                        Double Room
+                                                    </label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="radio"
+                                                           value="Deluxe Room" name="room-type"
+                                                           id="room-type6">
+                                                    <label class="form-check-label"
+                                                           for="room-type6">
+                                                        Deluxe Room
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="search-btn">
+                            <button type="submit" class="theme-btn">
+                                <span class="far fa-search"></span>Search Now
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- tab 4 -->
+    <div class="tab-pane fade" id="pills-4" role="tabpanel" aria-labelledby="pills-tab-4"
+         tabindex="0">
+        <div class="holiday-search">
+            <div class="search-form">
+                <form action="#">
+                    <!-- holiday type -->
+                    <div class="flight-type">
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" checked value="holiday1"
+                                   name="holiday-type" id="holiday-type1">
+                            <label class="form-check-label" for="holiday-type1">
+                                Flight + Hotel + Car
+                            </label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" value="holiday2"
+                                   name="holiday-type" id="holiday-type2">
+                            <label class="form-check-label" for="holiday-type2">
+                                Flight + Hotel
+                            </label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" value="holiday3"
+                                   name="holiday-type" id="holiday-type3">
+                            <label class="form-check-label" for="holiday-type3">
+                                Flight + Car
+                            </label>
+                        </div>
+                    </div>
+                    <!-- holiday type end -->
+                    <div class="holiday-search-wrapper">
+                        <div class="flight-search-item">
+                            <div class="row">
+                                <div class="col-lg-3">
+                                    <div class="form-group">
+                                        <label>From</label>
+                                        <div class="form-group-icon">
+                                            <input type="text" name="from-destination"
+                                                   class="form-control swap-from" value="New York">
+                                            <i class="fal fa-plane-departure"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="form-group">
+                                        <div class="search-form-swap">
+                                            <i class="far fa-repeat"></i>
+                                        </div>
+                                        <label>To</label>
+                                        <div class="form-group-icon">
+                                            <input type="text" name="to-destination"
+                                                   class="form-control swap-to" value="Los Angeles">
+                                            <i class="fal fa-plane-arrival"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="form-group">
+                                        <div class="search-form-date">
+                                            <div class="search-form-journey">
+                                                <label>Check In</label>
+                                                <div class="form-group-icon">
+                                                    <input type="text" name="journey-date"
+                                                           class="form-control date-picker journey-date">
+                                                    <i class="fal fa-calendar-days"></i>
+                                                </div>
+                                            </div>
+                                            <div class="search-form-return">
+                                                <label>Check Out</label>
+                                                <div class="form-group-icon">
+                                                    <input type="text" name="return-date"
+                                                           class="form-control date-picker return-date">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="form-group dropdown passenger-box">
+                                        <div class="passenger-class" role="menu"
+                                             data-bs-toggle="dropdown" aria-expanded="false">
+                                            <label>Rooms, Guests, <p class="passenger-class-name">Double Room</p></label>
+                                            <div class="form-group-icon">
+                                                <div class="passenger-total">
+                                                    <span class="passenger-total-room">2</span>
+                                                    Rooms,
+                                                    <span class="passenger-total-amount">2</span>
+                                                    Guests
+                                                </div>
+                                                <i class="fal fa-user-tie-hair"></i>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-menu dropdown-menu-end">
+                                            <div class="dropdown-item">
+                                                <div class="passenger-item">
+                                                    <div class="passenger-info">
+                                                        <h6>Adults</h6>
+                                                        <p>12+ Years</p>
+                                                    </div>
+                                                    <div class="passenger-qty">
+                                                        <button type="button" class="minus-btn">
+                                                            <i class="far fa-minus"></i>
+                                                        </button>
+                                                        <input type="text" name="adult"
+                                                               class="qty-amount passenger-adult"
+                                                               value="2" readonly>
+                                                        <button type="button" class="plus-btn">
+                                                            <i class="far fa-plus"></i>
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="dropdown-item">
+                                                <div class="passenger-item">
+                                                    <div class="passenger-info">
+                                                        <h6>Children</h6>
+                                                        <p>2-12 Years</p>
+                                                    </div>
+                                                    <div class="passenger-qty">
+                                                        <button type="button" class="minus-btn">
+                                                            <i class="far fa-minus"></i>
+                                                        </button>
+                                                        <input type="text" name="children"
+                                                               class="qty-amount passenger-children"
+                                                               value="0" readonly>
+                                                        <button type="button" class="plus-btn">
+                                                            <i class="far fa-plus"></i>
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="dropdown-item">
+                                                <div class="passenger-item">
+                                                    <div class="passenger-info">
+                                                        <h6>Infant</h6>
+                                                        <p>Below 2 Years</p>
+                                                    </div>
+                                                    <div class="passenger-qty">
+                                                        <button type="button" class="minus-btn">
+                                                            <i class="far fa-minus"></i>
+                                                        </button>
+                                                        <input type="text" name="infant"
+                                                               class="qty-amount passenger-infant"
+                                                               value="0" readonly>
+                                                        <button type="button" class="plus-btn">
+                                                            <i class="far fa-plus"></i>
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="dropdown-item">
+                                                <div class="passenger-item">
+                                                    <div class="passenger-info">
+                                                        <h6>Rooms</h6>
+                                                    </div>
+                                                    <div class="passenger-qty">
+                                                        <button type="button" class="minus-btn">
+                                                            <i class="far fa-minus"></i>
+                                                        </button>
+                                                        <input type="text" name="room"
+                                                               class="qty-amount passenger-room"
+                                                               value="2" readonly>
+                                                        <button type="button" class="plus-btn">
+                                                            <i class="far fa-plus"></i>
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="dropdown-item">
+                                                <h6 class="mb-3 mt-2">Room Type</h6>
+                                                <div class="passenger-class-info">
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="radio"
+                                                               value="Single Room" name="room-type"
+                                                               id="room-type7">
+                                                        <label class="form-check-label"
+                                                               for="room-type7">
+                                                            Single Room
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" checked
+                                                               type="radio" value="Double Room"
+                                                               name="room-type" id="room-type8">
+                                                        <label class="form-check-label"
+                                                               for="room-type8">
+                                                            Double Room
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="radio"
+                                                               value="Deluxe Room" name="room-type"
+                                                               id="room-type9">
+                                                        <label class="form-check-label"
+                                                               for="room-type9">
+                                                            Deluxe Room
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="search-btn">
+                            <button type="submit" class="theme-btn">
+                                <span class="far fa-search"></span>Search Now
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- tab 6 -->
+    <div class="tab-pane fade" id="pills-6" role="tabpanel" aria-labelledby="pills-tab-6"
+         tabindex="0">
+        <div class="cruise-search">
+            <div class="search-form">
+                <form action="#">
+                    <div class="cruise-search-wrapper">
+                        <div class="row">
+                            <div class="col-lg-4">
+                                <div class="form-group">
+                                    <label>Destination</label>
+                                    <div class="form-group-icon">
+                                        <input type="text" name="destination" class="form-control"
+                                               value="New York, United States">
+                                        <i class="fal fa-earth-americas"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="form-group">
+                                    <div class="search-form-date">
+                                        <div class="search-form-journey">
+                                            <label>Journey Date</label>
+                                            <div class="form-group-icon">
+                                                <input type="text" name="journey-date"
+                                                       class="form-control date-picker journey-date">
+                                                <i class="fal fa-calendar-days"></i>
+                                            </div>
+                                        </div>
+                                        <div class="search-form-return">
+                                            <label>Return Date</label>
+                                            <div class="form-group-icon">
+                                                <input type="text" name="return-date"
+                                                       class="form-control date-picker return-date">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="form-group dropdown passenger-box">
+                                    <div class="passenger-class" role="menu"
+                                         data-bs-toggle="dropdown" aria-expanded="false">
+                                        <label>Travelers, <p class="passenger-class-name">In Cabin</p></label>
+                                        <div class="form-group-icon">
+                                            <div class="passenger-total">
+                                                <span class="passenger-total-amount">2</span>
+                                                Travelers
+                                            </div>
+                                            <i class="fal fa-user-tie-hair"></i>
+                                        </div>
+                                    </div>
+                                    <div class="dropdown-menu dropdown-menu-end">
+                                        <div class="dropdown-item">
+                                            <div class="passenger-item">
+                                                <div class="passenger-info">
+                                                    <h6>Adults</h6>
+                                                    <p>12+ Years</p>
+                                                </div>
+                                                <div class="passenger-qty">
+                                                    <button type="button" class="minus-btn">
+                                                        <i class="far fa-minus"></i>
+                                                    </button>
+                                                    <input type="text" name="adult"
+                                                           class="qty-amount passenger-adult" value="2"
+                                                           readonly>
+                                                    <button type="button" class="plus-btn">
+                                                        <i class="far fa-plus"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-item">
+                                            <div class="passenger-item">
+                                                <div class="passenger-info">
+                                                    <h6>Children</h6>
+                                                    <p>2-12 Years</p>
+                                                </div>
+                                                <div class="passenger-qty">
+                                                    <button type="button" class="minus-btn">
+                                                        <i class="far fa-minus"></i>
+                                                    </button>
+                                                    <input type="text" name="children"
+                                                           class="qty-amount passenger-children"
+                                                           value="0" readonly>
+                                                    <button type="button" class="plus-btn">
+                                                        <i class="far fa-plus"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-item">
+                                            <div class="passenger-item">
+                                                <div class="passenger-info">
+                                                    <h6>Infant</h6>
+                                                    <p>Below 2 Years</p>
+                                                </div>
+                                                <div class="passenger-qty">
+                                                    <button type="button" class="minus-btn">
+                                                        <i class="far fa-minus"></i>
+                                                    </button>
+                                                    <input type="text" name="infant"
+                                                           class="qty-amount passenger-infant"
+                                                           value="0" readonly>
+                                                    <button type="button" class="plus-btn">
+                                                        <i class="far fa-plus"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-item">
+                                            <h6 class="mb-3 mt-2">Cruise Class</h6>
+                                            <div class="passenger-class-info">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="radio"
+                                                           value="In Cabin" name="cruise-class"
+                                                           id="cruise-class1">
+                                                    <label class="form-check-label"
+                                                           for="cruise-class1">
+                                                        In Cabin
+                                                    </label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" checked
+                                                           type="radio" value="In Chair"
+                                                           name="cruise-class" id="cruise-class2">
+                                                    <label class="form-check-label"
+                                                           for="cruise-class2">
+                                                        In Chair
+                                                    </label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="radio"
+                                                           value="In First Class" name="cruise-class"
+                                                           id="cruise-class3">
+                                                    <label class="form-check-label"
+                                                           for="cruise-class3">
+                                                        In First Class
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="search-btn">
+                            <button type="submit" class="theme-btn">
+                                <span class="far fa-search"></span>Search Now
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- tab 7 -->
+    <div class="tab-pane fade" id="pills-7" role="tabpanel" aria-labelledby="pills-tab-7"
+         tabindex="0">
+        <div class="tour-search">
+            <div class="search-form">
+                <form action="#">
+                    <div class="tour-search-wrapper">
+                        <div class="row">
+                            <div class="col-lg-4">
+                                <div class="form-group">
+                                    <label>Destination</label>
+                                    <div class="form-group-icon">
+                                        <input type="text" name="destination" class="form-control"
+                                               value="New York, United States">
+                                        <i class="fal fa-earth-americas"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="form-group">
+                                    <div class="search-form-date">
+                                        <div class="search-form-journey">
+                                            <label>Journey Date</label>
+                                            <div class="form-group-icon">
+                                                <input type="text" name="journey-date"
+                                                       class="form-control date-picker journey-date">
+                                                <i class="fal fa-calendar-days"></i>
+                                            </div>
+                                        </div>
+                                        <div class="search-form-return">
+                                            <label>Return Date</label>
+                                            <div class="form-group-icon">
+                                                <input type="text" name="return-date"
+                                                       class="form-control date-picker return-date">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="form-group dropdown passenger-box">
+                                    <div class="passenger-class" role="menu"
+                                         data-bs-toggle="dropdown" aria-expanded="false">
+                                        <label>Rooms, Guests, <p class="passenger-class-name">Double Room</p></label>
+                                        <div class="form-group-icon">
+                                            <div class="passenger-total">
+                                                <span class="passenger-total-room">2</span> Rooms,
+                                                <span class="passenger-total-amount">2</span> Guests
+                                            </div>
+                                            <i class="fal fa-user-tie-hair"></i>
+                                        </div>
+                                    </div>
+                                    <div class="dropdown-menu dropdown-menu-end">
+                                        <div class="dropdown-item">
+                                            <div class="passenger-item">
+                                                <div class="passenger-info">
+                                                    <h6>Adults</h6>
+                                                    <p>12+ Years</p>
+                                                </div>
+                                                <div class="passenger-qty">
+                                                    <button type="button" class="minus-btn">
+                                                        <i class="far fa-minus"></i>
+                                                    </button>
+                                                    <input type="text" name="adult"
+                                                           class="qty-amount passenger-adult" value="2"
+                                                           readonly>
+                                                    <button type="button" class="plus-btn">
+                                                        <i class="far fa-plus"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-item">
+                                            <div class="passenger-item">
+                                                <div class="passenger-info">
+                                                    <h6>Children</h6>
+                                                    <p>2-12 Years</p>
+                                                </div>
+                                                <div class="passenger-qty">
+                                                    <button type="button" class="minus-btn">
+                                                        <i class="far fa-minus"></i>
+                                                    </button>
+                                                    <input type="text" name="children"
+                                                           class="qty-amount passenger-children"
+                                                           value="0" readonly>
+                                                    <button type="button" class="plus-btn">
+                                                        <i class="far fa-plus"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-item">
+                                            <div class="passenger-item">
+                                                <div class="passenger-info">
+                                                    <h6>Infant</h6>
+                                                    <p>Below 2 Years</p>
+                                                </div>
+                                                <div class="passenger-qty">
+                                                    <button type="button" class="minus-btn">
+                                                        <i class="far fa-minus"></i>
+                                                    </button>
+                                                    <input type="text" name="infant"
+                                                           class="qty-amount passenger-infant"
+                                                           value="0" readonly>
+                                                    <button type="button" class="plus-btn">
+                                                        <i class="far fa-plus"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-item">
+                                            <div class="passenger-item">
+                                                <div class="passenger-info">
+                                                    <h6>Rooms</h6>
+                                                </div>
+                                                <div class="passenger-qty">
+                                                    <button type="button" class="minus-btn">
+                                                        <i class="far fa-minus"></i>
+                                                    </button>
+                                                    <input type="text" name="room"
+                                                           class="qty-amount passenger-room" value="2"
+                                                           readonly>
+                                                    <button type="button" class="plus-btn">
+                                                        <i class="far fa-plus"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-item">
+                                            <h6 class="mb-3 mt-2">Room Type</h6>
+                                            <div class="passenger-class-info">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="radio"
+                                                           value="Single Room" name="room-type"
+                                                           id="room-type10">
+                                                    <label class="form-check-label"
+                                                           for="room-type10">
+                                                        Single Room
+                                                    </label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" checked
+                                                           type="radio" value="Double Room"
+                                                           name="room-type" id="room-type11">
+                                                    <label class="form-check-label"
+                                                           for="room-type11">
+                                                        Double Room
+                                                    </label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="radio"
+                                                           value="Deluxe Room" name="room-type"
+                                                           id="room-type12">
+                                                    <label class="form-check-label"
+                                                           for="room-type12">
+                                                        Deluxe Room
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="search-btn">
+                            <button type="submit" class="theme-btn">
+                                <span class="far fa-search"></span>Search Now
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- tab content end -->
+    </form>

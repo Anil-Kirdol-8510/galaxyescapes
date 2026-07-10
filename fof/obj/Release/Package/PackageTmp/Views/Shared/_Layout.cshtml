@@ -1,0 +1,273 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title</title>
+
+    @RenderSection("MetaContent", false)
+    <link rel="canonical" href='@Request.Url.AbsoluteUri'>
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    <link href="~/feb-icon.png" rel="shortcut icon" type="image/x-icon" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link href="~/ffccss/css/style.css" rel="stylesheet" />
+    <link href="~/ffccss/css/icomoon.css" rel="stylesheet" />
+    <link href="~/Content/layoutStyle.css" rel="stylesheet" />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2XS36CRSY0"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-2XS36CRSY0');
+    </script>
+    <style>
+        .whatsappfloat {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 20px;
+            left: 20px;
+            z-index: 100;
+        }
+
+        @@media screen and (min-width:200px) and (max-width:425px) {
+            .widget-visible iframe {
+                top: auto !important;
+                right: 8px !important;
+                bottom: 38px !important;
+                left: auto !important;
+                position: fixed !important;
+                border: 0 !important;
+                min-height: 50px !important;
+                min-width: 50px !important;
+                max-height: 56px !important;
+                max-width: 56px !important;
+            }
+
+            .tawk-min-container .tawk-badge {
+                inset: auto auto 30px 30px !important;
+            }
+
+            .tawk-min-container .tawk-button-circle.tawk-button-large {
+                width: 50px !important;
+                height: 50px !important;
+            }
+
+            .copyright {
+                font-size: 13px !important;
+                line-height: inherit;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar-collapse">
+        <div class="sub-header">
+            <div class="container">
+                <nav class="colorlib-nav" role="navigation">
+                    <div class="top-menu">
+                        <div class="container">
+                            <div class="row">
+                                <nav class="navbar navbar-default navbar-fixed-top">
+                                    <div class="container">
+                                        <div class="navbar-header">
+                                            <button type="button" class="navbar-toggle collapsed" id="date_toggle">
+                                                <span class="sr-only">Toggle navigation</span>
+                                                <span class="icon-bar"></span>
+                                                <span class="icon-bar"></span>
+                                                <span class="icon-bar"></span>
+                                            </button>
+                                            <a class="navbar-brand" href="/">
+                                                <img class="logo5mg" src="~/Images/logo.png" />
+                                                <img class="logo55mg" src="../images/logo.png" style="display:none;" />
+                                            </a>
+                                        </div>
+                                        <div id="navbar" class="collapse navbar-collapse">
+                                            <ul class="nav navbar-nav">
+                                                <li class="dropdown dropdown-content">
+                                                    <a id="headerdropdownlistd" class=" mytrip_parent" href="javascript:;">Deals<span class="caret headecaret"></span></a>
+                                                    <ul id="droupdownairlinee" class="dropdown-menu fh5co-sub-menud">
+                                                        <li>
+                                                            <h5>Top Deals</h5>
+                                                            <a href="~/deals/black-friday-flights"> Black Friday</a>
+                                                            <a href="~/deals/christmas-flights">Christmas</a>
+                                                            <a href="~/deals/last-minute-flights">Last Minute</a>
+                                                            <a href="~/deals/thanksgiving-flights">Thanks giving</a>
+                                                        </li>
+                                                        <li>
+                                                            <h5>Travel by Interest</h5>
+                                                            <a href="~/deals/non-stop-flights">Non Stop Flights</a>
+                                                            <a href="~/deals/student-flights">Student Flights</a>
+                                                            <a href="~/deals/weekend-getaways">Weekend Getaway Flights</a>
+                                                            <a href="~/deals/red-eye-flights">Red Eye Flights</a>
+                                                        </li>
+                                                        <li>
+                                                            <h5>Travel by Class</h5>
+                                                            <a href="~/business-class/flights">Business class</a>
+                                                            <a href="~/first-class/alaska-airlines">First class</a>
+                                                        </li>
+                                                    </ul>
+                                                </li>
+                                                <li>
+                                                    <a class="mytrip_parent" href="~/my-trip">
+                                                        <span class="my_trip">My Trip</span>
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <a class="trust_logo" href="https://www.trustpilot.com/review/findflightcost.com"> <img src="~/ffccss/images/icon/Trustpilot_logo.png" /></a>
+                                                </li>
+                                                <li class="mb_top_border">
+                                                    <div class="colorlib-logo-phone">
+                                                        <a href="tel:@DataModel.WebsiteStaticData.ContactNo1" class="header-content2__call">
+                                                            <img class="call_img1" src="~/ffccss/images/icon/call-icon.png" />
+                                                            <div class="header-content2__call__phone-number">
+                                                                <span>@DataModel.WebsiteStaticData.ContactNo1</span>
+                                                                <span class="monumber_text">24 hours a day / 7 days a week</span>
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </nav>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </div>
+    <div class="">
+        @RenderBody()
+        <footer>
+            <div id="footer">
+                <div class="container">
+                    <div class="row row-bottom-padded-md">
+                        <div class="col-md-3 col-sm-3 col-xs-12 fh5co-footer-link logo_with_content">
+                            <span>
+                                <img class="footer-img-logo" src="../../images/ffc-logo-footer.png" />
+                            </span>
+                            <p>At FindFlightCost, our dedicated team ensures you have the best travel experience. We work closely with you to plan the perfect trip.</p>
+                            <div class="footer-social-links">
+                                <p class="fh5co-social-icons">
+                                    <a href="https://www.facebook.com/findflightcost/" target="_blank">
+                                        <img src="../../images/fb-icon.png" />
+                                    </a>
+                                    <a href="https://www.instagram.com/findflightcost/" target="_blank">
+                                        <img src="../../images/instagram-icon.png" />
+                                    </a>
+                                    <a href="https://www.pinterest.com/findflightcost/" target="_blank">
+                                        <img src="../../images/pintrest-icon.png" />
+                                    </a>
+                                    <a href="https://twitter.com/findflightcost/" target="_blank">
+                                        <img src="../images/twitter-x.png" />
+                                    </a>
+                                    <a href="https://www.linkedin.com/company/findflightcost/" target="_blank">
+                                        <img src="../images/blue-linkedin.png" />
+                                    </a>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-2 col-sm-2 col-xs-6 col-6 fh5co-footer-link airlines_ct">
+                            <h3>Airlines</h3>
+                            <ul>
+                                <li><a href="~/airlines/aeromexico-flights-am">Aeromexico Airline</a></li>
+                                <li><a href="~/airlines/copa-airlines-flights-cm">Copa Airline</a></li>
+                                <li><a href="~/airlines/volaris-airlines-flights-y4">Volaris Airline</a></li>
+                                <li><a href="~/airlines/allegiant-air-flights-g4">Allegiant Airline</a></li>
+                                <li><a href="~/airlines/jetblue-airways-flights-b6">Jetblue Airline</a></li>
+                                <li><a href="~/airlines/southwest-airlines-flights-wn">Southwest Airline</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-md-2 col-sm-2 col-xs-6 col-6 fh5co-footer-link deals_ct">
+                            <h3>Deals</h3>
+                            <ul>
+                                <li><a href="~/deals/black-friday-flights">Black Friday Flights</a></li>
+                                <li><a href="~/deals/christmas-flights">Christmas Flights</a></li>
+                                <li><a href="~/deals/red-eye-flights">Red Eye Flights</a></li>
+                                <li><a href="~/deals/student-flights">Students Flights</a></li>
+                                <li><a href="~/deals/non-stop-flights">Non Stop Flights</a></li>
+                                <li><a href="~/deals/last-minute-flights">Last Minute Flights</a></li>
+
+                            </ul>
+                        </div>
+                        <div class="col-md-2 col-sm-2 col-xs-6 col-6 fh5co-footer-link useful_links_ct">
+                            <h3>Useful links</h3>
+                            <ul>
+                                <li><a href="~/about">About</a></li>
+                                <li><a href="~/contact">Contact</a></li>
+                                <li><a href="~/disclaimer">Disclaimer</a></li>
+                                <li><a href="~/privacy">Privacy policy</a></li>
+                                <li><a href="~/terms">Terms & Conditions</a></li>
+                                <li><a href="~/sitemap">Site Map</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-md-3 col-sm-3 col-xs-12 col-6 fh5co-footer-link our_address">
+                            <h3>Our Address</h3>
+                            <ul class="contact-info">
+                                <li><i class="icon-location-pin"></i>651 N Broad St, Suite 201, Middletown,19709</li>
+                                <li><i class="icon-phone"></i><a href="tel:@DataModel.WebsiteStaticData.ContactNo1"> @DataModel.WebsiteStaticData.ContactNo1</a></li>
+                                <li><i class="icon-mail"></i><a href="mailto:@DataModel.WebsiteStaticData.EmailID1"> @DataModel.WebsiteStaticData.EmailID1</a></li>
+                            </ul>
+                            <div class="cards_image">
+                                <img src="~/ffccss/images/icon/Cards.png" style=" margin-top: 10px;height:36px;" />
+                            </div>
+                        </div>
+                        <img class="cards_img2" src="~/ffccss/images/icon/Cards.png" style=" margin-top: 10px; height: 36px;" />
+                    </div>
+                </div>
+                <div class="container image_width">
+                    <img class="footer-img-class" src="../../images/foter-img.png" />
+                    <div class="copyright">&copy; Copyright @DateTime.Now.Year findflightcost.com. <br /> All Rights Reserved.</div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <a href="https://api.whatsapp.com/send?phone=18337031068&text=" class="whatsappfloat" target="_blank">
+         
+        <img src="~/Images/whatsapp.png" />
+    </a>
+    <script src="~/Content/js/fontawesome.js"></script> 
+
+    <script type="text/javascript">
+        $("#date_toggle").click(function () {
+            $("#navbar").slideToggle("400");
+        });
+
+    </script>
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/6668b2589a809f19fb3c8c5f/1i04fhaur';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->
+    <!-- Begin Inspectlet Asynchronous Code -->
+    <script type="text/javascript">
+        window._mfq = window._mfq || [];
+        (function () {
+            var mf = document.createElement("script");
+            mf.type = "text/javascript"; mf.defer = true;
+            mf.src = "//cdn.mouseflow.com/projects/03e08e8c-9970-4474-92ab-9fd7b1c8b02b.js";
+            document.getElementsByTagName("head")[0].appendChild(mf);
+        })();
+    </script>
+    <!-- End Inspectlet Asynchronous Code -->
+</body>
+</html>

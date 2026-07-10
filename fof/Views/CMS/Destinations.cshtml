@@ -1,0 +1,457 @@
+﻿
+
+<!DOCTYPE html>
+
+<html class="no-js">
+<!--<![endif]-->
+<head>
+    @{
+        ViewBag.Title = @Html.Raw(Model.MetaTitle);
+    }
+
+    @section MetaContent{
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="@Html.Raw(Model.MetaDescription)" />
+        <meta property="og:title" content="@Html.Raw(Model.MetaTitle)" />
+        <meta property="og:description" content="@Html.Raw(Model.MetaDescription)" />
+        <meta property="og:image" content="https://www.findflightcost.com<%=imgUrl %>" />
+        <meta property="og:image:type" content="image/jpg" />
+        <meta property="og:url" content="https://www.findflightcost.com/" />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="findflightcost" />
+        <meta name="author" content="findflightcost" />
+        <meta name="robots" content="ALL" />
+        <meta name="geo.region" content="USA" />
+        <meta name="distribution" content="global" />
+        <meta name="twitter:card" content="findflightcost" />
+        <meta name="twitter:site" content=findflightcost />
+        <meta name="twitter:creator" content=findflightcost />
+        <meta name="twitter:title" content="@Html.Raw(Model.MetaTitle)" />
+        <meta name="twitter:image" content="https://www.findflightcost.com<%=imgUrl %>" />
+        <meta name="twitter:description" content="@Html.Raw(Model.MetaDescription)" />
+        <meta name="Language" content="English" />
+        <meta name="Copyright" content="findflightcost.com" />
+        <meta name="distribution" content="Global" />
+        <meta name="Robots" content="index,follow" />
+        <meta name="country" content="US" />
+    }
+    <link href="../../feb-icon.png" rel="shortcut icon" type="image/x-icon" />
+
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,700,300' rel='stylesheet' type='text/css'>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="~/ffccss/css/style.css" rel="stylesheet" />
+    <link href="~/ffccss/businessSearchwidget.css" rel="stylesheet" />
+    <link href="~/feb-icon.png" rel="shortcut icon" type="image/x-icon" />
+
+
+    <style>
+        @@media screen and (max-width:475px) and (min-width: 78px) {
+            #fh5co-header-section {
+                height: 112px !important;
+            }
+
+            .fh5co-nav-toggle {
+                top: -4px !important;
+                padding: 5px 9px 12px 9px !important;
+            }
+
+            #fh5co-logo {
+                margin-top: 8px;
+            }
+        }
+
+        #tl_popupPOSDV {
+            display: none;
+        }
+
+        #morecontent {
+            display: none;
+        }
+
+        #read-more-btn {
+            color: #8e458a;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+            #read-more-btn:hover {
+                text-decoration: underline !important;
+            }
+
+        #read-less-btn {
+            color: #8e458a;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+            #read-less-btn:hover {
+                text-decoration: underline !important;
+            }
+
+        .destinations h2 {
+            max-width: fit-content;
+            color: #8e458a;
+            letter-spacing: 1px;
+            font-size: 22px;
+            margin-top: 16px;
+        }
+
+        .destinations p {
+            font-size: 16px;
+        }
+
+        .fh5co-offcanvas #fh5co-wrapper {
+            overflow: visible !important;
+            z-index: 999999;
+        }
+
+        .liairline {
+            font-size: 15px !important;
+            padding: 2px;
+            color: #848484;
+        }
+
+            .liairline a:hover {
+                color: #1c3b51 !important;
+                text-decoration: underline !important;
+            }
+
+        @@media screen and (max-width: 390px) and (min-width: 76px) {
+            .iconn {
+                height: 26px !important;
+            }
+        }
+        @@media screen and (max-width:767px) and (min-width:200px) {
+            .fh5co-cover .CMSPages {
+                width: 100% !important;
+                display: flex;
+                align-items: center;
+                height: 100%;
+            }
+        }
+        @@media screen and (max-width:767px) and (min-width:520px) {
+
+            .displh {
+                display: none;
+            }
+
+            .mrginl {
+                display: none;
+            }
+
+            .fh5co-cover, .fh5co-hero {
+                height: 650px !important;
+            }
+        }
+
+        @@media screen and (max-width:519px) and (min-width:46px) {
+            .mrginl {
+                display: none;
+            }
+
+            .fh5co-cover, .fh5co-hero {
+                height: 660px !important;
+                z-index: -1;
+                background-size: cover;
+            }
+
+            .displh {
+                display: none;
+            }
+        }
+
+        @@media screen and (max-width: 424px) and (min-width: 280px) {
+            .top-dv-img-comntain {
+                height: 700px;
+            }
+        }
+
+        .dropdown-toggle::after {
+            display: none !important;
+        }
+
+        .fh5co-cover {
+            position: unset !important;
+        }
+
+        .fh5co-hero {
+            position: unset !important;
+        }
+
+        .fh5co-overlay {
+            position: unset !important;
+        }
+
+        .response-for {
+            width: 100%;
+            display: contents;
+        }
+
+        .mb-response {
+            width: 25%;
+            flex: 0 0 auto;
+        }
+
+        @@media screen and (max-width:424px) and (min-width:280px) {
+            #form-inputs {
+                margin-top: 96px !important;
+            }
+
+            .heading-section h3 {
+                font-size: 20px;
+            }
+
+            .mb-response {
+                width: 50%;
+                display: flex;
+            }
+
+            .liairline {
+                font-size: 14px;
+            }
+        }
+
+        @@media screen and (max-width:767px) and (min-width:25px) {
+
+            #form-inputs {
+                margin-top: 28px !important;
+            }
+
+            .heading-section h3 {
+                font-size: 28px;
+            }
+
+            .mb-response {
+                width: 50%;
+                display: flex;
+            }
+        }
+
+        @@media screen and (max-width:992px) and (min-width:768px) {
+
+            .mb-response {
+                width: 50%;
+                display: flex;
+            }
+        }
+
+        @@media screen and (max-width: 768px) and (min-width: 550px) {
+            .submit-btn {
+                width: 47% !important;
+                top: 535px !important;
+                right: 26%;
+            }
+        }
+
+        #fh5co-menu-wrap ul li ul {
+            width: max-content !important;
+        }
+
+
+        #morecontent {
+            display: none;
+        }
+
+        #read-more-btn {
+            color: var(--red);
+            font-size: 15px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+            #read-more-btn:hover {
+                text-decoration: underline !important;
+            }
+
+        #read-less-btn {
+            color: var(--red);
+            font-size: 15px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+            #read-less-btn:hover {
+                text-decoration: underline !important;
+            }
+
+        .description h2 {
+            text-transform: capitalize;
+            padding-bottom: 7px;
+            padding-top: 10px;
+            font-size: 21px;
+            color: #8e458a;
+        }
+
+        .response-for {
+            width: 100%;
+            display: flex;
+        }
+
+        h1 {
+            color: #5a5a5a;
+            font-weight: 500;
+            margin: 0px 0 10px 0 !important;
+        }
+
+        h2 {
+            color: #5a5a5a;
+            font-weight: 500;
+            margin: 0 0 0px 0 !important;
+        }
+
+        h3 {
+            color: #5a5a5a;
+            font-weight: 500 !important;
+            font-size: 1.75rem !important;
+            margin: 12px 0 6px 0;
+        }
+
+        p {
+            margin: 0 0 0px !important;
+        }
+
+        ul li {
+            list-style-type: disc;
+        }
+
+        h4 {
+            margin-top: 10px !important;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            font-size: 1.5rem;
+        }
+
+        .row {
+            margin-right: -15px;
+            margin-left: -15px;
+            margin-right: calc(var(--bs-gutter-x) * 0) !important;
+            margin-left: calc(var(--bs-gutter-x) * 0) !important;
+        }
+
+        .switches-container {
+            line-height: 29.5px !important;
+            padding: 4px 1px;
+        }
+    </style>
+</head>
+<body>
+    <div class="fh5co-hero">
+        <div class="fh5co-cover" id="backgroundImagesDeals" style="background: url('@ViewBag.BackgroundImage') no-repeat center center; background-position: top; background-size: cover; background-repeat: no-repeat;">
+            <div class="container CMSPages">
+                <div class="content-top-head">
+                    <h1 class="displh">
+                        @Html.Raw(Model.BannerHeading)
+                    </h1>
+                    <h3 class="displh">
+                        @Html.Raw(Model.BannerSubheading)
+                    </h3>
+                </div>
+                <div class="main-div-search-widget">
+                    <div class="search-widget">
+                        @Html.Partial("~/Views/Shared/_searchwidget.cshtml")
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="whychooseus">
+        <div class="container">
+            <div class="whychoosebox">
+                <div class="whychoscontent row">
+                    <div class="img-div">
+                        <img src="~/Content/images/deal.png" class="iconn" />
+                    </div>
+                    <div class="mrginl">
+                        <span class="hedr">Exclusive Deals</span><br />
+                        <span class="spnny">Access selected deals available with budget  </span>
+                    </div>
+                </div>
+                <div class="whychoscontent row">
+                    <div class="img-div">
+                        <img src="~/content/images/cancelled.png" class="iconn" />
+                    </div>
+                    <div class="mrginl">
+                        <span class="hedr">Easy Cancellation</span><br />
+                        <span class="spnny">
+                            Lock any airfare that sounds great. You don’t
+                        </span>
+                    </div>
+                </div>
+                <div class="whychoscontent row">
+                    <div class="img-div">
+                        <img src="~/content/images/24-hours-service.png" class="iconn" />
+                    </div>
+                    <div class="mrginl">
+                        <span class="hedr">24/7 Support</span><br />
+                        <span class="spnny">Call us anytime for any assistance. We </span>
+                    </div>
+                </div>
+                <div class="whychoscontent row">
+                    <div class="img-div">
+                        <img src="~/content/images/easy-booking.png" class="iconn" />
+                    </div>
+                    <div class="mrginl">
+                        <span class="hedr">Easy Booking</span><br />
+                        <span class="spnny">
+                            Your personal and financial information
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div id="fh5co-tours" class="fh5co-section-gray">
+        <div class="container">
+            <div class="description">
+                <div class="airwaysDesc">
+                    @Html.Raw(Model.MainContent)
+                    @Html.Raw(Model.Faq)
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+
+        function showReadMore() {
+            document.getElementById("dots").style.display = "none";
+            document.getElementById("morecontent").style.display = "block";
+            document.getElementById("read-more-btn").style.display = "none";
+        }
+
+        function showReadless() {
+            document.getElementById("dots").style.display = "inline";
+            document.getElementById("morecontent").style.display = "none";
+            document.getElementById("read-more-btn").style.display = "inline";
+        }
+    </script>
+
+    <script src="/content/js/jquery.min.js"></script>
+    <!-- jQuery Easing -->
+    <script src="/content/js/jquery.easing.1.3.js"></script>
+    <!-- Bootstrap -->
+    <script src="/content/js/bootstrap.min.js"></script>
+    <!-- Waypoints -->
+    <script src="/content/js/jquery.waypoints.min.js"></script>
+    <script src="/content/js/sticky.js"></script>
+
+    <!-- Stellar -->
+    <script src="/content/js/jquery.stellar.min.js"></script>
+    <!-- Superfish -->
+    <script src="/content/js/hoverIntent.js"></script>
+    <script src="/content/js/superfish.js"></script>
+    <!-- Magnific Popup -->
+    <script src="/content/js/jquery.magnific-popup.min.js"></script>
+    <script src="/content/js/magnific-popup-options.js"></script>
+    <!-- Date Picker -->
+    <script src="/content/js/bootstrap-datepicker.min.js"></script>
+    <!-- CS Select -->
+    <script src="/content/js/classie.js"></script>
+    <script src="/content/js/selectFx.js"></script>
+
+    <!-- Main JS -->
+    <script src="/content/js/main.js"></script>
+</body>
+</html>

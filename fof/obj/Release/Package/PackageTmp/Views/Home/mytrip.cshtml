@@ -1,0 +1,217 @@
+﻿@model fof.Models.MyPaxDetails
+
+
+<style>
+    #fh5co-services, #fh5co-about, #fh5co-contact {
+        padding: 3em 0;
+    }
+
+    #droupdownairlinee li a {
+        color: #767676;
+        padding: 5px 20px !important;
+    }
+
+        #droupdownairlinee li a:hover {
+            color: #21ced0;
+            background: none;
+        }
+
+    .hedrr {
+        /*margin-top: 65px !important;*/
+        margin-bottom: 10px;
+    }
+
+    #fh5co-contact .contact-info li i {
+        top: 0em !important;
+        left: 0;
+    }
+
+    #fh5co-contact .contact-info li {
+        padding-left: 0px;
+    }
+
+    .labels {
+        text-transform: uppercase;
+        color: white;
+        padding-left: 10px
+    }
+
+    #fh5co-contact input[type="text"] {
+        height: 40px;
+        border-radius: 12px;
+    }
+
+    .parent_btn {
+        margin-top: 23px;
+    }
+
+    .btn-large {
+        padding: 8px 20px;
+        background-color: #8e458a;
+        border: none;
+        color: white;
+        font-size: 18px;
+        border-radius: 12px;
+    }
+
+    .heading-section h3 {
+        margin-bottom: 25px;
+    }
+
+    @@media screen and (max-width:992px) and (min-width:580px) {
+        .parent_btn {
+            margin-top: 23px;
+            float: right;
+            /*margin-bottom: 40px;*/
+        }
+
+        .table_response {
+            margin-bottom: 10px;
+        }
+    }
+
+    @@media screen and (max-width:579px) and (min-width:200px) {
+        .flex_space_btwn {
+            display: block !important;
+            width: auto !important;
+        }
+
+        .text_input_ {
+            width: 100% !important;
+        }
+
+        .sub_btn_ {
+            width: 100% !important;
+        }
+
+        .parent_btn {
+            margin-top: 23px;
+            margin-bottom: 23px;
+        }
+
+        .btn-large {
+            width: 100%;
+        }
+    }
+
+    #fh5co-contact .form-group {
+        margin-bottom: 15px;
+    }
+
+    .input_form_ {
+        padding: 15px;
+        background-color: #1c3b51;
+        margin-bottom: 30px;
+        border-radius: 20px;
+    }
+
+    .sub_btn_ {
+        width: auto;
+    }
+
+    .text_input_ {
+        width: 40%;
+    }
+
+    .flex_space_btwn {
+        display: flex;
+        justify-content: space-between;
+        width: auto;
+    }
+
+    .airline_logo img {
+        height: 40px;
+    }
+
+    .form_input_top {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+</style>
+
+<div class="container-fluid">
+    <div id="fh5co-contact" class="mr-top fh5co-section-gray">
+        @*<form id="PaxDetailsForm" action="Home/@Model.Bindtrip" name="GetTripdata" method="post">*@
+        <div class="container form_input_top">
+            <div class="row">
+                <div class="col-md-12 text-center heading-section animate-box">
+                    <h3 class="hedrr">
+                        <img class="heading_left_right1" src="~/ffccss/images/icon/line2.png" />
+                        My Trip
+                        <img class="heading_left_right1" src="~/ffccss/images/icon/line1.png" />
+                    </h3>
+                    @*<div class="heding_border"></div>*@
+                </div>
+            </div>
+            <div class="input_form_">
+                <div class="row flex_space_btwn">
+                    <div class=" col-sm-6 col-xs-12 text_input_">
+                        <div class="form-group">
+                            <label class="labels">Last Name</label>
+                            <input type="text" class="form-control" id="txtlastname" value='@ViewBag.lastname' runat="server" placeholder="Enter Last Name" required="">
+                        </div>
+                    </div>
+                    <div class=" col-sm-6 col-xs-12 text_input_">
+                        <div class="form-group">
+                            <label class="labels">Reference / PNR</label>
+                            <input id="txtBooking" runat="server" class="form-control" value='@ViewBag.id' placeholder="Booking Ref / PNR" required="" type="text">
+                        </div>
+                    </div>
+                    <div class=" col-sm-12 col-xs-12 sub_btn_">
+                        <div class=" parent_btn">
+                            <button type="button" class="btn-large" onclick="Getmytrip()" id="btnSubmit">Submit</button>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div id="divFare"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="" id="divScotlandTemplateList">
+    </div>
+</div>
+<script src="~/Content/js/jquery.min.js"></script>
+<script src="~/Scripts/jquery-3.4.1.min.js"></script>
+<script type="text/javascript">
+
+    function Getmytrip() { 
+        var txtname = $("#txtlastname").val();
+        var txtBooking = $("#txtBooking").val();
+        if (txtname == "") {
+            alert("Please Enter Last Name !!!");
+            $('#txtlastname').focus();
+            result = false;
+        }
+        else if (txtBooking == "") {
+            alert("Please Enter BOOKING REF !!!");
+            $('#txtBooking').focus();
+            result = false;
+        }
+
+        $.ajax({
+            url: "../Home/Bindtrip",
+            type: "POST",
+            cache: false,
+            contentType: "application/json; charset=utf-8",
+            data: JSON.stringify(
+                {
+                    BookingID: $("#txtBooking").val().trim(),
+                    LastName: $("#txtlastname").val().trim(),
+                }),
+            dataType: "html",
+            success: function (result) {
+                $("#divScotlandTemplateList").html("");
+                $("#divScotlandTemplateList").html(result);
+            },
+            error: function (err) {
+                ShowMessage(err, "FAIL");
+            }
+        });
+    }
+
+</script>
+
+

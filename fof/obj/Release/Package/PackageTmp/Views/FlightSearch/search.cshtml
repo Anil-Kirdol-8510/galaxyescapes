@@ -1,0 +1,657 @@
+﻿@model  fof.Models.searchengine
+@using DataModel;
+@{
+    ViewBag.Title = "Wait";
+    Layout = null;
+}
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link href="~/Content/popup.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link href="~/feb-icon.png" rel="shortcut icon" type="image/x-icon" />
+
+    <link href="~/Content/waiting.css" rel="stylesheet" />
+    <script src="~/js/jquery.min.js"></script>
+    <script src="~/js/bootstrap.min.js"></script>
+    <script src="~/fonts/fontawesomeall.min.js"></script>
+    <script src="~/Content/js/all.js"></script>
+    <script src="~/Content/js/bootstrap.min.js"></script>
+    <script src="~/Content/js/jquery-ui.min.js"></script>
+    <script src="~/Content/js/jquery-2.1.4.min.js"></script>
+    <style>
+        .txticonedparture {
+            background: #8e458a;
+            font-size: 18px;
+            padding: 6px 10px 9px 10px;
+            margin: 5px;
+            color: white;
+            float: left;
+        }
+
+        .txticonedpartur {
+            background: #8e458a;
+            font-size: 18px;
+            padding: 6px 10px 9px 10px;
+            margin: 5px;
+            color: white;
+            float: left;
+        }
+
+        .detred {
+            background: #edb016;
+            font-size: 16px;
+            padding: 11px 13px 11px 13px;
+            margin: 5px;
+            color: white;
+            float: left;
+        }
+
+        .detret {
+            background: #edb016;
+            font-size: 16px;
+            padding: 11px 13px 11px 13px;
+            margin: 5px;
+            color: white;
+            float: left;
+        }
+
+        .arvidta {
+            background: #ffb600;
+            font-size: 14px;
+            padding: 6px 6px 6px 6px;
+            margin: -4px 4px 0px -15px;
+        }
+
+        .wrapper {
+            width: 100%;
+            height: 100vh;
+            background: #b2c5ff;
+        }
+
+            .wrapper .wrapper__video {
+                object-fit: cover;
+                width: 100%;
+                height: 100%;
+            }
+
+
+        .bodyy {
+            position: relative;
+            width: auto;
+            height: 100%;
+            margin: auto;
+            background-image: url('../Images/istockn.jpg');
+            background-size: contain;
+            background-position: top;
+            background-repeat: no-repeat;
+        }
+
+        .container {
+            display: flex;
+            padding-top: 0px;
+            align-items: center;
+        }
+
+        .container {
+            display: flex;
+            padding-top: 0px;
+            align-items: center;
+        }
+
+        .pole1 {
+            width: 8px;
+            height: 60px;
+            margin: 0px 38px;
+            background-color: #244573;
+        }
+
+        .pole2 {
+            width: 8px;
+            height: 60px;
+            background-color: #244573;
+            margin: 0px 37px;
+        }
+
+        .box {
+            width: 250px;
+            padding: 0px 0px;
+            height: auto;
+            background-color: #030303;
+            border-top: 7px solid #244573;
+            /* text-align: center;*/
+            border-left: 7px solid #244573;
+            border-right: 7px solid #244573;
+            /* border-bottom: 7px solid #244573; */
+            display: inline-block;
+            align-items: center;
+        }
+
+        .box-text {
+            font-weight: bold;
+            color: white;
+            font-family: 'Poppins', sans-serif !important;
+            /* text-align: center; */
+            padding: 12.5px 0px 0px 61px;
+        }
+
+        .centered {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0 20px; /* Adjust margin as needed */
+        }
+
+
+
+        .dfls {
+            display: flex;
+            justify-content: space-around;
+        }
+
+
+        .centered ul {
+            list-style: none;
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .box2 {
+            border-bottom: 7px solid #244573;
+        }
+
+        .box3 {
+            border-bottom: 7px solid #244573;
+        }
+
+        .imgtes {
+            position: absolute;
+            width: 100%;
+        }
+
+        body {
+            margin: 0px;
+        }
+    </style>
+    <style>
+        #fountainG {
+            position: fixed;
+            width: 234px;
+            height: 28px;
+            margin: auto;
+            top: 86vh;
+        }
+
+        .centerdetails {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .fountainG {
+            position: absolute;
+            top: 0;
+            background-color: rgb(31 107 166);
+            width: 28px;
+            height: 28px;
+            animation-name: bounce_fountainG;
+            -o-animation-name: bounce_fountainG;
+            -ms-animation-name: bounce_fountainG;
+            -webkit-animation-name: bounce_fountainG;
+            -moz-animation-name: bounce_fountainG;
+            animation-duration: 1.5s;
+            -o-animation-duration: 1.5s;
+            -ms-animation-duration: 1.5s;
+            -webkit-animation-duration: 1.5s;
+            -moz-animation-duration: 1.5s;
+            animation-iteration-count: infinite;
+            -o-animation-iteration-count: infinite;
+            -ms-animation-iteration-count: infinite;
+            -webkit-animation-iteration-count: infinite;
+            -moz-animation-iteration-count: infinite;
+            animation-direction: normal;
+            -o-animation-direction: normal;
+            -ms-animation-direction: normal;
+            -webkit-animation-direction: normal;
+            -moz-animation-direction: normal;
+            transform: scale(.3);
+            -o-transform: scale(.3);
+            -ms-transform: scale(.3);
+            -webkit-transform: scale(.3);
+            -moz-transform: scale(.3);
+            border-radius: 19px;
+            -o-border-radius: 19px;
+            -ms-border-radius: 19px;
+            -webkit-border-radius: 19px;
+            -moz-border-radius: 19px;
+        }
+
+        #fountainG_1 {
+            left: 0;
+            animation-delay: 0.6s;
+            -o-animation-delay: 0.6s;
+            -ms-animation-delay: 0.6s;
+            -webkit-animation-delay: 0.6s;
+            -moz-animation-delay: 0.6s;
+        }
+
+        #fountainG_2 {
+            left: 29px;
+            animation-delay: 0.75s;
+            -o-animation-delay: 0.75s;
+            -ms-animation-delay: 0.75s;
+            -webkit-animation-delay: 0.75s;
+            -moz-animation-delay: 0.75s;
+        }
+
+        #fountainG_3 {
+            left: 58px;
+            animation-delay: 0.9s;
+            -o-animation-delay: 0.9s;
+            -ms-animation-delay: 0.9s;
+            -webkit-animation-delay: 0.9s;
+            -moz-animation-delay: 0.9s;
+        }
+
+        #fountainG_4 {
+            left: 88px;
+            animation-delay: 1.05s;
+            -o-animation-delay: 1.05s;
+            -ms-animation-delay: 1.05s;
+            -webkit-animation-delay: 1.05s;
+            -moz-animation-delay: 1.05s;
+        }
+
+        #fountainG_5 {
+            left: 117px;
+            animation-delay: 1.2s;
+            -o-animation-delay: 1.2s;
+            -ms-animation-delay: 1.2s;
+            -webkit-animation-delay: 1.2s;
+            -moz-animation-delay: 1.2s;
+        }
+
+        #fountainG_6 {
+            left: 146px;
+            animation-delay: 1.35s;
+            -o-animation-delay: 1.35s;
+            -ms-animation-delay: 1.35s;
+            -webkit-animation-delay: 1.35s;
+            -moz-animation-delay: 1.35s;
+        }
+
+        #fountainG_7 {
+            left: 175px;
+            animation-delay: 1.5s;
+            -o-animation-delay: 1.5s;
+            -ms-animation-delay: 1.5s;
+            -webkit-animation-delay: 1.5s;
+            -moz-animation-delay: 1.5s;
+        }
+
+        #fountainG_8 {
+            left: 205px;
+            animation-delay: 1.64s;
+            -o-animation-delay: 1.64s;
+            -ms-animation-delay: 1.64s;
+            -webkit-animation-delay: 1.64s;
+            -moz-animation-delay: 1.64s;
+        }
+
+        @@keyframes bounce_fountainG {
+            0% {
+                transform: scale(1);
+                background-color: #8e458a;
+            }
+
+            100% {
+                transform: scale(.2);
+                background-color: #8e458a;
+            }
+        }
+
+        @@-o-keyframes bounce_fountainG {
+            0% {
+                -o-transform: scale(1);
+                background-color: #8e458a;
+            }
+
+            100% {
+                -o-transform: scale(.2);
+                background-color: #8e458a;
+            }
+        }
+
+        @@-ms-keyframes bounce_fountainG {
+            0% {
+                -ms-transform: scale(1);
+                background-color: #8e458a;
+            }
+
+            100% {
+                -ms-transform: scale(.2);
+                background-color: #8e458a;
+            }
+        }
+
+        @@-webkit-keyframes bounce_fountainG {
+            0% {
+                -webkit-transform: scale(1);
+                background-color: #8e458a;
+            }
+
+            100% {
+                -webkit-transform: scale(.2);
+                background-color: #8e458a;
+            }
+        }
+
+        @@-moz-keyframes bounce_fountainG {
+            0% {
+                -moz-transform: scale(1);
+                background-color: #8e458a;
+            }
+
+            100% {
+                -moz-transform: scale(.2);
+                background-color: #8e458a;
+            }
+        }
+
+
+        @@media screen and (min-width:100px) and (max-width:768px) {
+            .pdtop {
+                width: 50% !important;
+            }
+
+            .dfls {
+                display: flex;
+                justify-content: space-between;
+                width: 100%;
+                gap: 20px;
+            }
+
+            .centered {
+                display: flex;
+                margin: 0 0px;
+                width: 100%;
+            }
+
+                .centered ul {
+                    margin: 0px;
+                    padding: 0px;
+                    width: 94%;
+                }
+
+                    .centered ul li .box {
+                        width: 97% !important;
+                        padding: 5px 5px !important;
+                        margin-left: 0px;
+                    }
+
+            .txticonedpartur {
+                background: #8e458a;
+                font-size: 18px;
+                padding: 8px 12px !important;
+                margin: 0px;
+                color: white;
+                float: left;
+            }
+
+            .txticonedparture {
+                background: #8e458a;
+                font-size: 18px;
+                padding: 8px 12px !important;
+                margin: 0px;
+                color: white;
+                float: left;
+            }
+
+            .centered ul li {
+                width: 92% !important;
+            }
+
+            .detred {
+                background: #edb016;
+                font-size: 16px;
+                padding: 9px 13px !important;
+                margin: 0px;
+                color: white;
+                float: left;
+            }
+
+            .detret {
+                background: #edb016;
+                font-size: 16px;
+                padding: 9px 13px !important;
+                margin: 0px;
+                color: white;
+                float: left;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+    <form id="form1" runat="server">
+        <asp:HiddenField ID="hidNextPage" runat="server" />
+        <div class="wrapper">
+            <div id="video_overlays"></div>
+            <div class="bodyy">
+                <div class="row">
+                    <div class="col-md-12 dfls">
+                        <div class="col-md-6 col-sm-6 col-xs-6 pdtop">
+                            <div class="container">
+                                <div class="centered">
+                                    <table cellpadding="0" cellspacing="0" border="0">
+                                        <tr>
+                                            <td><div class="pole1"></div></td>
+                                            <td><div class="pole2"></div></td>
+                                        </tr>
+                                    </table>
+                                    <ul>
+                                        <li>
+                                            <div class="box">
+                                                @*<i class="fa fa-solid fa-plane-departure txticonedpartur" aria-hidden="true"></i>*@
+                                                <i class="fa-solid fa-plane-departure txticonedpartur"></i>
+                                                <div class="box-text">@Model.TxtFlyingFrom</div>
+                                            </div>
+                                        </li>
+
+                                        <li>
+                                            <div class="box box3">
+                                                <i class="fa fa-solid fa-plane-arrival txticonedparture" aria-hidden="true"></i>
+                                                <div class="box-text">@Model.TxtGoingTo</div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-sm-6 col-xs-6 pdtop">
+                            <div class="container">
+                                <div class="centered">
+                                    <table cellpadding="0" cellspacing="0" border="0">
+                                        <tr>
+                                            <td><div class="pole1"></div></td>
+                                            <td><div class="pole2"></div></td>
+                                        </tr>
+                                    </table>
+                                    <ul>
+
+                                        <li>
+                                            <div class="box">
+                                                <i class="fa fa-calendar detred" aria-hidden="true"></i>
+                                                <div class="box-text">@Model.TxtDepartureDatee</div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="box box2">
+                                                <i class="fa fa-calendar detret" aria-hidden="true"></i>
+                                                <div class="box-text">@Model.TxtReturnDatee</div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class='centerdetails lodericon'>
+                    <div id="fountainG">
+                        <div id="fountainG_1" class="fountainG"></div>
+                        <div id="fountainG_2" class="fountainG"></div>
+                        <div id="fountainG_3" class="fountainG"></div>
+                        <div id="fountainG_4" class="fountainG"></div>
+                        <div id="fountainG_5" class="fountainG"></div>
+                        <div id="fountainG_6" class="fountainG"></div>
+                        <div id="fountainG_7" class="fountainG"></div>
+                        <div id="fountainG_8" class="fountainG"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+
+    <form id="PaxDetailsForm" action="flightresult/@Model.searchID" name="PaxDetailsForm" method="post">
+    </form>
+
+
+    <div id="bkgOverlay" class="backgroundOverlay">
+        <div id="delayedPopup" class="delayedPopupWindow">
+            <div class="popup_top">
+                <div class="popup_left">
+                    <img src="../Images/logo.png" alt="logo" width="185">
+                </div>
+                <div class="popup_middle">
+                    <h2>Unlock exclusive savings! </h2>
+                    <p>Call our Toll-Free Number to access special fares.</p>
+                </div>
+                <div class="popup_right">
+                    <a id="btnClose" title="Click here to close this deal box.">X</a>
+                </div>
+            </div>
+            <div class="popup_main_con container">
+
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pop_divconone ">
+                    <p>
+                        Limited Time Offer! Ends in <body onload="startCountdown(600);">
+                            <span id="time-left"></span>
+                        </body>
+                    </p>
+
+                    <div class="callus_div">
+                        <div class="call_divc">
+                            <p>CALL (TOLL FREE)</p>
+                            <a href="tel:@WebsiteStaticData.ContactNo1">
+
+                                @WebsiteStaticData.ContactNo1
+                            </a>
+                            <br />
+                            <a href="tel:@WebsiteStaticData.ContactNo1" id="calnow">
+                                <img src="../Images/call-ani.png"> Call Now
+                            </a>
+                        </div>
+
+                    </div>
+                    <p> Disclaimer - *The fares displayed on the website are up to 50 % cheaper as compared to the highest fare in the same cabin.</p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+
+<script language="javascript" type="text/javascript">
+window.onunload = function () { null }
+    $(function () {
+            IsResultAvailable();
+    });
+      function explode() {
+          window.location.href = "/flightresult/@Model.searchID";
+  }
+  setTimeout(explode, 15000);
+
+    function IsResultAvailable() {
+        $.ajax({
+            url: "/flightsearch/IsResultAvailable",
+            type: "GET",
+            cache: false,
+            dataType: "json",
+
+            contentType: 'application/json; charset=utf-8',
+                success: function (data) {
+          if (data == "1") {
+              @*var iframe = document.getElementById("myIframe");
+
+              if (iframe) {
+                  // Construct the URL you want to redirect to
+                  var redirectUrl = "/FlightResult/" + "@Model.searchID";
+
+                  // Set the src attribute of the iframe to the new URL
+                  iframe.src = redirectUrl;
+              } else {
+                  $("#PaxDetailsForm").submit();
+                  return true;
+              }*@
+              window.location.href = "/flightresult/@Model.searchID";
+
+          }
+          else {
+              IsResultAvailable();
+          }
+
+      },
+
+        });
+
+    }
+</script>
+<script>
+    function startCountdown(timeLeft) {
+        var interval = setInterval(countdown, 1000);
+        update();
+
+        function countdown() {
+            if (--timeLeft > 0) {
+                update();
+            } else {
+                clearInterval(interval);
+                update();
+                completed();
+            }
+        }
+
+        function update() {
+            hours = Math.floor(timeLeft / 3600);
+            minutes = Math.floor((timeLeft % 3600) / 60);
+            seconds = timeLeft % 60;
+
+            document.getElementById('time-left').innerHTML = '' + minutes + 'm' + ':' + seconds + 's';
+        }
+
+        function completed() {
+            // Do whatever you need to do when the timer runs out...
+        }
+    }
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.min.js" integrity="sha512-ykZ1QQr0Jy/4ZkvKuqWn4iF3lqPZyij9iRv6sGqLRdTPkY69YX6+7wvVGmsdBbiIfN/8OdsI7HABjvEok6ZopQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>

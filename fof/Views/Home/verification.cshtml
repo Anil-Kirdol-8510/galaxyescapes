@@ -1,0 +1,267 @@
+﻿
+@{
+    Layout = null;
+    ViewBag.Title = "verification";
+}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Thank You</title>
+    <style>
+        :root {
+            --bg: #0b1020;
+            --card: #111735;
+            --text: #eaf0ff;
+            --muted: #aab4d4;
+            --accent: #6aa3ff;
+            --accent-2: #7cf3d5;
+            --shadow: 0 10px 30px rgba(0,0,0,.35);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+            color: var(--text);
+            background: radial-gradient(60vmax 60vmax at 10% 10%, rgba(122, 162, 247, .08), transparent 60%), radial-gradient(60vmax 60vmax at 90% 20%, rgba(124, 243, 213, .08), transparent 60%), linear-gradient(180deg, #0b1020 0%, #0c1228 100%);
+            display: grid;
+            place-items: center;
+            padding: 24px;
+        }
+
+        .card {
+            width: min(720px, 100%);
+            background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+            border: 1px solid rgba(255,255,255,.08);
+            border-radius: 24px;
+            padding: clamp(20px, 4vw, 40px);
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .sparkle {
+            position: absolute;
+            inset: -2px;
+            background: radial-gradient(120px 120px at var(--mx, 50%) var(--my, 20%), rgba(255,255,255,.15), transparent 60%);
+            pointer-events: none;
+            transition: 80ms ease-out;
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            font-size: clamp(32px, 4vw, 48px);
+            line-height: 1.05;
+            letter-spacing: -0.02em;
+        }
+
+        .sub {
+            margin: 0 0 24px;
+            color: var(--muted);
+            font-size: clamp(16px, 2.2vw, 18px);
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 14px;
+            background: rgba(106, 163, 255, .12);
+            border: 1px solid rgba(106, 163, 255, .35);
+            border-radius: 999px;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+            .badge .dot {
+                width: 8px;
+                height: 8px;
+                border-radius: 50%;
+                background: var(--accent);
+                box-shadow: 0 0 0 6px rgba(106,163,255,.15), 0 0 18px rgba(106,163,255,.6);
+            }
+
+        .details {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+            margin: 24px 0 28px;
+        }
+
+        @@media (min-width: 560px) {
+            .details {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .kv {
+            background: rgba(255,255,255,.03);
+            border: 1px solid rgba(255,255,255,.07);
+            border-radius: 14px;
+            padding: 14px;
+        }
+
+            .kv .k {
+                color: var(--muted);
+                font-size: 12px;
+                text-transform: uppercase;
+                letter-spacing: .12em;
+            }
+
+            .kv .v {
+                margin-top: 6px;
+                font-weight: 600;
+                font-size: 16px;
+            }
+
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .btn {
+            appearance: none;
+            border: 0;
+            cursor: pointer;
+            text-decoration: none;
+            color: #0b1020;
+            background: linear-gradient(180deg, var(--accent), #4a86ff);
+            font-weight: 700;
+            padding: 12px 18px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            transition: transform .15s ease, box-shadow .15s ease, filter .2s ease;
+        }
+
+            .btn:hover {
+                transform: translateY(-1px);
+                filter: brightness(1.05);
+            }
+
+            .btn:active {
+                transform: translateY(0);
+                filter: brightness(.98);
+            }
+
+        .btn-ghost {
+            color: var(--text);
+            background: transparent;
+            border: 1px solid rgba(255,255,255,.18);
+        }
+
+        .note {
+            margin-top: 22px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* Print-friendly */
+        @@media print {
+            body {
+                background: #fff;
+                color: #000;
+            }
+
+            .card {
+                box-shadow: none;
+                border-color: #ccc;
+                background: #fff;
+            }
+
+            .btn, .btn-ghost {
+                display: none;
+            }
+        }
+    </style>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+<body>
+    <input type="hidden" id="hdnBookingId" value="@ViewBag.ID" />
+    <input type="hidden" id="hdnIsApproved" value="@ViewBag.IsApproved" />
+    <input type="hidden" id="hdnSrNo" value="@ViewBag.SrNo" />
+    <main class="card" role="main" aria-labelledby="title">
+        <div class="sparkle" aria-hidden="true"></div>
+
+        <div class="badge"><span class="dot" aria-hidden="true"></span> Acknowledgement Received</div>
+        @{
+            if (ViewBag.IsApproved == "true")
+            {
+                <h1 id="title">Thank you! 🎉</h1>
+            }
+            else
+            {
+                <h1 id="title">Oops! ❌</h1>
+            }
+        }
+
+
+        <p class="sub">Your submission was received successfully. We've sent a confirmation to your email and will get back to you soon.</p>
+        <p class="note">Our agent get in touch with you.</p>
+    </main>
+
+    <script>
+        // Optional: tiny sparkle parallax glow
+        const sparkle = document.querySelector('.sparkle');
+        document.addEventListener('pointermove', (e) => {
+            const x = e.clientX / window.innerWidth * 100;
+            const y = e.clientY / window.innerHeight * 100;
+            sparkle.style.setProperty('--mx', x + '%');
+            sparkle.style.setProperty('--my', y + '%');
+        });
+
+        // Example: If you pass ?ref=... in the URL, show it on the page
+        const params = new URLSearchParams(location.search);
+        const ref = params.get('ref');
+        if (ref) document.getElementById('ref').textContent = ref;
+
+        var getUrl = window.location;
+        if (getUrl.host.indexOf("sspinteriors") >= 0) {
+            var baseUrl = getUrl.protocol + "//" + getUrl.host + "/";;
+        }
+        else {
+            var baseUrl = getUrl.protocol + "//" + getUrl.host + "/";
+        }
+        //var baseUrl = getUrl.protocol + "//" + getUrl.host + "/";
+        var CommonURL = baseUrl;
+
+        $(document).ready(function () {
+            $.getJSON('https://api.db-ip.com/v2/free/self', function (data) {
+
+                // Add ID and IsApproved from your page (hidden fields, ViewBag, etc.)
+                var payload = {
+                    dataAddress: data,                // IP API object
+                    ID: $("#hdnBookingId").val(),     // hidden input for ID
+                    SrNo: $("#hdnSrNo").val(),     // hidden input for SrNo
+                    IsApproved: $("#hdnIsApproved").val()  // hidden input for IsApproved
+                };
+
+                $.ajax({
+                    url: CommonURL + "Home/SaveUserData",
+                    data: JSON.stringify(payload),
+                    dataType: "json",
+                    type: "POST",
+                    contentType: "application/json; charset=utf-8",
+                    success: function (res) {
+                        console.log("Saved:", res);
+                    },
+                    error: function (response) {
+                        console.error("Error:", response.responseText);
+                    }
+                });
+            });
+
+        })
+    </script>
+</body>
+</html>

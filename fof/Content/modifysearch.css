@@ -1,0 +1,628 @@
+﻿body {
+}
+
+.tab-search-default .tab-content-bg {
+    /*background-color: #fff;*/
+    position: relative;
+    box-shadow: 0px 35px 50px 0px rgb(32 32 32 / 20%);
+}
+
+.tab-search-default .find-widget {
+    padding: 20px 0;
+}
+
+.find-widget .title-widgets {
+    padding: 0px 10px;
+    /* font-size: 1.43rem; */
+    /* text-transform: uppercase; */
+    color: #3c3c3c;
+    font-weight: bold;
+    margin: 0 0 5px;
+    /* background-color: transparent; */
+    /* border-bottom: none; */
+}
+.cfte {
+    color: #8f468b;
+}
+.panel {
+    margin-bottom: 0px !important;
+    padding-bottom: 0px !important;
+    background-color: #f7f2ed00 !important;
+    border: 0px !important;
+    border-radius: 0px !important;
+    -webkit-box-shadow: 0 1px 1px rgba(0,0,0,.05);
+    box-shadow: 0 1px 1px rgba(0,0,0,.05);
+    margin: 0px 8px;
+}
+.fatevad {
+        color: black;
+        border: 1px solid #c4c4c4!important;
+        padding: 0px 11px 2px 11px;
+        border-radius: 19px;
+        /* margin-bottom: -2px; */
+        /* margin: 8px 0px; */
+        font-weight: 400;
+        background: #ffffff;
+        position: relative;
+        top: -11px!important;
+    }
+
+.tab-content-bg {
+}
+
+.mg-lt-2 {
+    margin-left: 2px;
+}
+
+.mg-lt-6 {
+    margin-left: 4px;
+}
+
+.mg-lt-7 {
+    margin-left: 7px;
+}
+
+#flyto {
+    margin-left: 2px;
+}
+
+.p-0 {
+    padding: 0px 4.2px;
+}
+
+.text-left {
+    text-align: left;
+}
+.btn-search-flight {
+    color: #fff;
+    /* background: #8e468a; */
+    background: linear-gradient(180deg, #8e468a 0%, #8e468a 100%);
+    border-color: #1c3b51;
+    padding: 13px 12px !important;
+    padding: 13px 12px;
+    font-size: 18px !important;
+    border-radius: 6px;
+}
+
+.btnbgchange {
+    background: #8e468a !important;
+    border: 1px solid #8e468a !important;
+    color: #fff !important;
+    outline: none !important;
+}
+
+.caret-btn-ClassType, .caret-btn-Travellers {
+    cursor: pointer;
+}
+
+.btnbgchange:hover {
+    background: #1c3b51 !important;
+    border: 1px solid #1c3b51 !important;
+    color: #fff !important;
+    outline: none !important;
+}
+.ui-slider-horizontal {
+    height: .5em!important;
+}
+.btn-search-flight:hover {
+    color: #fff;
+    background: #1c3b51;
+    border-color: #1c3b51;
+}
+.ui-corner-all, .ui-corner-top, .ui-corner-right, .ui-corner-tr {
+    border-radius: 42px !important;
+}
+.btn-search-flight:focus {
+    color: #fff;
+    background: linear-gradient(180deg, #90488c 0%, #8e468a 100%);
+    border-color: #8e468a;
+}
+
+.radius-12 {
+    border-radius: 3rem !important;
+}
+
+.find-widget .text-input {
+    position: relative;
+}
+
+.tb-label {
+    color: #ffff;
+    font-weight: 391 !important;
+}
+
+.pad-mobile {
+    padding: 0px 6px 0px 6px !important;
+}
+
+.find-widget .form-control {
+    position: relative;
+    background-color: #fff;
+    height: 55px;
+    margin-bottom: 8.5px;
+    padding-left: 32px;
+}
+
+.clear_btn:hover {
+    color: #fff;
+    background: #1c3b51;
+}
+.clear_btn {
+    position: absolute;
+    right: 0px;
+    top: -8px;
+    color: #ffffff;
+    rotate: 45deg;
+    font-size: 22px;
+    cursor: pointer;
+    background: #1c3b51;
+    display: none;
+    height: 20px;
+    width: 20px;
+    line-height: 2px;
+    border-radius: 20px;
+    padding: 6px 4px 1px 2px;
+    border: 1px solid #1c3b51;
+}
+
+.search-box {
+    padding-top: 250px;
+    background-color: #15152752;
+    height: 700px;
+}
+
+.blttxt {
+    font-weight: 600;
+}
+
+.btnonegrey {
+    background: #ffffff00;
+    border: 1px solid;
+    color: #374b5c;
+    outline: none;
+    border-left: none;
+}
+
+    .btnonegrey:hover {
+        background: #00000000;
+        border: 1px solid;
+        border-left: none;
+        color: #374b5c;
+        outline: none;
+    }
+
+    .btnonegrey:focus {
+        background: #1b165d;
+        border: 1px solid #1b165d;
+        color: #ffffff;
+        outline: none;
+    }
+
+.btnreturnred {
+    background: #00000000;
+    border: 1px solid;
+    border-right: none;
+    color: #374b5c;
+    outline: none;
+}
+
+    .btnreturnred:hover {
+        background: #00000000;
+        border: 1px solid;
+        border-right: none;
+        color: #374b5c;
+        outline: none;
+    }
+
+    .btnreturnred:focus {
+        background: #1b165d;
+        border: 1px solid #1b165d;
+        color: #ffffff;
+        outline: none;
+    }
+
+.find-widget .form-control::placeholder {
+    color: #000;
+    opacity: 1; /* Firefox */
+}
+
+.find-widget .form-control:-ms-input-placeholder { /* Internet Explorer 10-11 */
+    color: #000;
+}
+
+.find-widget .form-control::-ms-input-placeholder { /* Microsoft Edge */
+    color: #000;
+}
+
+.svgseachboxtravell {
+    block-size: 1.6rem;
+    margin-left: 10px;
+    inline-size: 2.125rem;
+}
+
+.btnTravellers {
+    font-size: 12px;
+    padding: 5px 5px;
+    background: transparent;
+    width: auto;
+    border: none;
+}
+
+    .btnTravellers:hover {
+        /*text-decoration: underline;*/
+    }
+
+.fright {
+    float: right; 
+    color: #374b5c; 
+    position:relative;
+}
+ 
+
+.fright button i {
+    margin-left: 5px;
+}
+
+.ddl-menu-drp {
+    left: -80px !important;
+}
+
+.ddl-class-drp {
+    float: right;
+}
+
+.roundtrip {
+    width: 100% !important;
+}
+
+.ui-widget.ui-widget-content {
+    z-index: 0 !important;
+}
+.pasenger-popup {
+    position: absolute;
+    width: 280px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 3px 3px 6px 0px #a7a7a7;
+    z-index: 2;
+    right: 70px;
+    padding: 13px;
+    color: #000;
+    line-height: 25px;
+    /* padding-bottom: 60px; */
+    border: 1px solid lightgray;
+}
+
+.txticonedparture {
+    position: absolute;
+    left: 14px;
+    top: 21px;
+    color: #8e468a;
+    font-size: 14px;
+}
+.iconflip {
+    position: absolute;
+    right: -12px;
+    z-index: 1;
+    top: 16px;
+    font-size: 12px;
+    color: #ffffff;
+    padding: 7px;
+    border-radius: 16px;
+    background: #8e468a;
+}
+    .iconflip:hover {
+        cursor: pointer;
+    }
+
+.fa-exchange-alt:before, .fa-right-left:before {
+    content: "\f362";
+}
+
+.divpaxcomplete .btsy .g-orange {
+    background: #374B5C;
+    display: inline-block;
+    color: #ebebeb;
+    /* width: 30%;*/
+    height: 44px;
+    line-height: 40px;
+    font-size: 16px;
+    text-align: center;
+    cursor: pointer;
+    padding: 2px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    border: 1px solid;
+    margin-top: 10px;
+    float: right;
+}
+
+div#divPassengerDDL h2 {
+    background: #ffffff;
+    display: none;
+    color: #c80002;
+    padding: 5px 16px;
+    font-size: 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    border: 1px solid;
+    margin-top: 10px;
+}
+
+.divPassenger {
+    float: left;
+    width: 100%;
+    /*border-bottom: 1px solid #ccc;*/
+    padding: 5px 5px;
+}
+
+.divPassengerType {
+    float: left;
+    width: 55%;
+    line-height: 13px;
+    /*display: flex;*/
+    color: #000;
+    font-size: 12px;
+}
+
+    .divPassengerType p {
+        font-size: 14px;
+        margin-bottom: 0px;
+        line-height: normal;
+    }
+
+    .divPassengerType span {
+        font-size: 10px;
+        /*padding-left: 10px;*/
+    }
+
+.divPassengerCount {
+    float: right;
+    width: 45%;
+    border-radius: 10px;
+    /*border: 1px solid #ccc;*/
+}
+
+.Add_Less_Passenger {
+    display: flex;
+}
+
+.MinusPassenger {
+    width: 33.333%;
+}
+
+    .MinusPassenger input {
+        background-color: #8f468b;
+        color: #ebebeb;
+        height: 31px;
+        border: 1px solid #90488c;
+    }
+
+.PlusPassenger input {
+    background-color: #8f468b;
+    color: #ebebeb;
+    height: 31px;
+    border: 1px solid #8f468b;
+}
+
+.PassengerCount {
+    width: 33.333%;
+}
+
+.PlusPassenger {
+    width: 33.333%;
+}
+
+.divPassenger input {
+    width: 100%;
+    text-align: center;
+    cursor: pointer;
+}
+
+.PassengerCount input {
+    height: 31px;
+    background: #ffffff;
+    border: none;
+}
+
+    .PassengerCount input:focus-visible {
+        border: none;
+    }
+
+    .PassengerCount input:focus {
+        border: none;
+    }
+
+.form-control {
+    color: #000;
+}
+
+.tt-menu {
+    width: max-content;
+    margin: 0px 0px;
+    height: auto; 
+    background-color: #fff; 
+    -webkit-box-shadow: 0 5px 10px rgba(0,0,0,.2); 
+    box-shadow: 0 5px 10px rgba(0,0,0,.2);
+    position: absolute;
+    top: 55px;
+    z-index: 99999999 !important;
+    overflow: auto;
+    max-height: 300px;
+}
+
+    .tt-menu ul {
+        list-style: none;
+        margin: 0px;
+        padding: 0px;
+        width: 100%;
+    }
+#divautocomplete::-webkit-scrollbar, #divautocompleteR::-webkit-scrollbar {
+    width: 3px;
+}
+#divautocomplete::-webkit-scrollbar-thumb, #divautocompleteR::-webkit-scrollbar-thumb {
+    background: #068fff;
+}
+#divautocomplete::-webkit-scrollbar-track, #divautocompleteR::-webkit-scrollbar-track {
+    background: #b1b1b1;
+}
+.tt-suggestion text {
+    display: flex;
+}
+.tt-suggestion {
+    padding: 5px 10px;
+    font-size: 13px;
+    display: flex;
+    color: #000;
+    font-family: 'Poppins', sans-serif !important;
+    border-bottom: 1px solid #e6e6e6;
+    background: #fff;
+}
+
+.txtbreakspan {
+    display: table;
+    padding-left: 23px;
+}
+
+.auto-txt-blue {
+    font-size: 12px;
+}
+
+.tt-suggestion:hover {
+    cursor: pointer;
+    background-color: #068fff;
+    color: #fff;
+    /* font-family: 'Open Sans', sans-serif; */
+}
+
+.pull-right {
+    float: none !important;
+}
+
+.tt-suggestion i {
+    margin: 0px 4px 0px 0px;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.returnflight i {
+    margin: 0px 7px 0px 0px;
+    font-size: 14px;
+    -ms-transform: rotate(20deg);
+    transform: rotate(90deg);
+}
+.dropdown-menu {
+    padding: 0px 0!important;
+
+}
+@media screen and (max-width: 991px) and (min-width: 100px) {
+    .iconflip {
+        rotate: 90deg;
+    }
+    .find-widget .title-widgets {
+
+        margin: 0 0 10px!important;
+     
+    }
+    .iconflip {
+        position: absolute;
+        right: 10px;
+        z-index: 1;
+        top: 45px;
+        color: #ffffff;
+        padding: 7px;
+        border-radius: 16px;
+    
+    }
+
+    .clear_btn {
+        right: 14px;
+        top: 17px;
+    }
+
+    .modal-body {
+        position: relative;
+        padding: 0px !important;
+    }
+
+    .find-widget .form-control {
+        padding-right: 36px !important;
+    }
+    .padding-left-ctr {
+        margin-bottom: 10px;
+    }
+}
+@media screen and (max-width: 375px) and (min-width: 30px) {
+    .pasenger-popup {
+        position: absolute;
+        width: 234px!important;
+        background: #ffffff;
+        border-radius: 10px;
+        box-shadow: 3px 3px 6px 0px #a7a7a7;
+        z-index: 2;
+        right: 70px;
+        padding: 5px!important;
+        color: #000;
+        line-height: 25px;
+        /* padding-bottom: 60px; */
+        border: 1px solid lightgray;
+    }
+}
+@media screen and (max-width: 599px) and (min-width: 320px) {
+    .divPassengerType {
+        float: left;
+        width: 50%;
+        display: flex;
+        color: #000;
+        margin-top: 7px;
+        font-size: 12px;
+    }
+    .caret-btn-Travellers {
+        margin: 0px 5px 0px 0px!important;
+    }
+    .pasenger-popup {
+    }
+    .divPassengerType span {
+        font-size: 10px;
+        padding-left: 4px;
+        padding-top: 2px;
+    }
+        .divPassengerType p {
+            font-size: 12px;
+        } 
+}
+
+@media screen and (max-width: 320px) and (min-width: 200px) {
+
+    .fright {
+        float: left;
+        margin-top: 5px;
+    }
+
+    .divPassengerType p {
+        font-size: 11px;
+    }
+
+    .divPassengerCount {
+        float: right;
+        width: 30%;
+        border-radius: 10px;
+    }
+
+    .divPassengerType {
+        float: left;
+        width: 70%;
+        display: flex;
+        color: #000;
+        font-size: 12px;
+    }
+
+        .divPassengerType span {
+            font-size: 10px;
+            padding-left: 6px;
+        }
+          
+    div#divPassengerDDL h2 {
+        font-size: 13px;
+    }
+}

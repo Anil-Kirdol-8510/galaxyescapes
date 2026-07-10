@@ -1,0 +1,907 @@
+﻿
+<!DOCTYPE html>
+<html class="no-js">
+<!--<![endif]-->
+<head>
+    @{
+        ViewBag.Title = Model.PageTitle;
+    }
+
+    @section MetaContent
+    {
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="looking for FINDFLIGHTCOST flights? find lowest price on FINDFLIGHTCOST airline tickets, make your reservations today to grab these attractive deals." />
+        <meta property="og:title" content="FINDFLIGHTCOST airline tickets - find FINDFLIGHTCOST flight deals & save big" />
+        <meta property="og:description" content="looking for FINDFLIGHTCOST flights? find lowest price on FINDFLIGHTCOST airline tickets, make your reservations today to grab these attractive deals." />
+        <meta property="og:image" content="https://www.findflightcost.com/content/images/cover_bg_15.jpg" />
+        <meta property="og:image:type" content="image/jpg" />
+        <meta property="og:url" content="https://www.findflightcost.com/" />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="findflightcost" />
+        <meta name="author" content="findflightcost" />
+        <meta name="robots" content="ALL" />
+        <meta name="geo.region" content="USA" />
+        <meta name="distribution" content="global" />
+        <meta name="twitter:card" content="findflightcost" />
+        @Html.Raw("<meta name=\"twitter:site\" content=\"@Findflightcost\" />")
+        @Html.Raw("<meta name=\"twitter:creator\" content=\"@Findflightcost\" />")
+        <meta name="twitter:title" content="FINDFLIGHTCOST Airline Tickets - Find FINDFLIGHTCOST Flight Deals & Save Big" />
+        <meta name="twitter:image" content="https://www.findflightcost.com/content/images/cover_bg_15.jpg" />
+        <meta name="twitter:description" content="Looking for FINDFLIGHTCOST flights? Find Lowest price on FINDFLIGHTCOST Airline Tickets, Make your reservations today to grab these attractive deals." />
+        <meta name="Language" content="English" />
+        <meta name="Copyright" content="findflightcost.com" />
+        <meta name="distribution" content="Global" />
+        <meta name="Robots" content="index,follow" />
+        <meta name="country" content="US" />
+        <meta @Model.MetaUrl />
+    }
+
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,700,300' rel='stylesheet' type='text/css'>
+    <link href="~/ffccss/css/style.css" rel="stylesheet" />
+    <link href="~/feb-icon.png" rel="shortcut icon" type="image/x-icon" />
+
+    <style>
+        h2, h3, h5, h6 {
+            font-size: 16px;
+            color: #8e458a;
+            font-family: 'Poppins', sans-serif !important;
+            font-weight: 400;
+            margin: 0 0 7px 0 !important;
+        }
+
+        h4 {
+            font-size: 1.5rem;
+            color: #424f58;
+            font-family: 'Poppins', sans-serif !important;
+            font-weight: 600;
+            margin: 0 0 7px 0 !important;
+        }
+
+        h1 {
+            color: #5a5a5a;
+            font-family: 'Poppins', sans-serif !important;
+            font-weight: 400;
+            margin: 0 0 8px 0;
+        }
+
+        .response-for {
+            width: 100%;
+            display: flex !important;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .liairline {
+            font-size: 15px;
+            padding: 2px;
+            color: #848484 !important;
+        }
+
+            .liairline a:hover {
+                color: #1c3b51 !important;
+                text-decoration: underline !important;
+            }
+
+        @@media screen and (max-width: 475px) and (min-width: 78px) {
+            .fh5co-nav-toggle {
+                top: -2px !important;
+                padding: 5px 9px 12px 9px !important;
+            }
+        } 
+        #fh5co-menu-wrap ul li ul {
+            width: max-content !important;
+        }
+
+        .fh5co-offcanvas #fh5co-wrapper {
+            overflow: visible !important;
+            z-index: 999999;
+        }
+
+        .liairline {
+            font-size: 16px;
+            padding: 2px;
+            color: #848484 !important;
+        }
+
+        .dropdown-toggle::after {
+            display: none !important;
+        }
+
+        .fh5co-cover {
+            position: unset !important;
+        }
+
+        .fh5co-hero {
+            position: unset !important;
+        }
+
+        .fh5co-overlay {
+            position: unset !important;
+        }
+
+        .response-for {
+            width: 100%;
+            display: contents;
+        }
+
+        .mb-response {
+            width: 25%;
+            flex: 0 0 auto;
+        }
+
+        @@media screen and (max-width:424px) and (min-width:280px) {
+            #form-inputs {
+                margin-top: 40px !important;
+            }
+
+            .heading-section h3 {
+                font-size: 20px;
+            }
+
+            .fh5co-cover, .fh5co-hero {
+                height: 650px !important;
+            }
+
+            .mb-response {
+                width: 50%;
+                display: flex;
+            }
+
+            .liairline {
+                font-size: 13px;
+            }
+        }
+
+        @@media screen and (max-width:767px) and (min-width:425px) {
+
+            #form-inputs {
+                margin-top: 25px !important;
+            }
+
+            .heading-section h3 {
+                font-size: 28px;
+            }
+
+            .fh5co-cover, .fh5co-hero {
+                height: 650px !important;
+            }
+
+            .mb-response {
+                width: 50%;
+                display: flex;
+            }
+
+            .mrginl {
+                display: none;
+            }
+        }
+
+        @@media screen and (max-width:992px) and (min-width:768px) {
+
+            .mb-response {
+                width: 50%;
+                display: flex;
+            }
+        }
+
+        .top-dv-img-comntain {
+            background-image: url(/images/Businessclass.jpg) !important;
+            height: 580px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            padding-top: 32px;
+        }
+
+        #tl_popupPOSDV {
+            display: none;
+        }
+
+        #morecontent {
+            display: none;
+        }
+
+        #read-more-btn {
+            color: #8e458a;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+            #read-more-btn:hover {
+                text-decoration: underline !important;
+            }
+
+        #read-less-btn {
+            color: #8e458a;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+            #read-less-btn:hover {
+                text-decoration: underline !important;
+            }
+
+        .destinations h2 {
+            max-width: fit-content;
+            color: #8e458a;
+            letter-spacing: 1px;
+            font-size: 22px;
+            margin-top: 16px;
+        }
+
+        .destinations p {
+            font-size: 16px;
+        }
+
+        #backgroundImageschange {
+            background-size: cover;
+            position: relative;
+            background-image: url(/images/airlinesbanner.jpg);
+            background-attachment: fixed;
+            height: 600px;
+        }
+        .searchdiv {
+            padding-left: 0px !important;
+            padding-right: 0px !important;
+        }
+         
+        @@media screen and (max-width:767px) and (min-width:200px) {
+            .fh5co-cover .CMSPages {
+                width: 100% !important;
+                display: flex;
+                align-items: center;
+                height: 100%;
+            }
+        }
+        @@media screen and (max-width:767px) and (min-width:520px) {
+
+            .top-dv-img-comntain {
+                height: 670px !important;
+            }
+
+            .mobileheader {
+                margin: 100px 0 auto !important;
+                text-align: center;
+                color: white;
+                font-size: 24px;
+                font-weight: 600;
+                text-transform: capitalize;
+                line-height: 32px;
+            }
+
+            .displh {
+                display: none;
+            }
+
+            .fh5co-cover, .fh5co-hero {
+                height: 650px !important;
+            }
+
+            .mrginl {
+                display: none;
+            }
+           
+        }
+
+        @@media screen and (max-width:519px) and (min-width:46px) {
+            #form-inputs {
+                margin-top: 31px !important;
+            }
+            .fh5co-overlay .fh5co-cover .container {
+                width: 100% !important;
+            }
+            .mrginl {
+                display: none;
+            }
+
+            .top-dv-img-comntain {
+                height: 670px !important;
+            }
+
+            .mobileheader {
+                margin: 100px 0 auto !important;
+                text-align: center;
+                color: white;
+                font-size: 24px;
+                font-weight: 600;
+                text-transform: capitalize;
+                line-height: 32px;
+            }
+        }
+
+        @@media screen and (max-width:5419px) and (min-width:768px) {
+            .mobileheader {
+                display: none;
+            }
+        }
+
+        @@media screen and (min-width:200px) and (max-width:340px) {
+            .travelby-airline .travelbox .box {
+                padding: 6px !important;
+            }
+
+            .deals-Ul li img {
+                height: 8px;
+            }
+
+            .travelby-airline .travelbox ul span {
+                font-size: 11px !important;
+            }
+
+            .travelby-airline .travelbox ul p {
+                font-size: 13px !important;
+            }
+
+            .travelby-airline .travelbox ul li:last-child h3 {
+                margin-bottom: 0px !important;
+                line-height: normal;
+                font-size: 12px !important;
+            }
+
+            #redio-buttons {
+                margin-top: 15px;
+                padding: 0px 30px;
+            }
+        }
+
+        @@media screen and (max-width: 390px) and (min-width: 76px) {
+            .iconn {
+                height: 26px !important;
+            }
+        }
+
+        .row {
+            margin-right: calc(var(--bs-gutter-x) * 0) !important;
+            margin-left: calc(var(--bs-gutter-x) * 0) !important;
+        }
+        
+    </style>
+
+</head>
+
+<body>
+    <div class="fh5co-hero">
+        <div class="fh5co-overlay"></div>
+        <div class="fh5co-cover" id="backgroundImageschange" data-stellar-background-ratio="0.5" style="background-position: 0px 42.5px">
+            <div class="container CMSPages">
+                <div class="content-top-head">
+                    <h1> @Html.Raw(Model.BannerHeding)</h1>
+                    <h3> @Html.Raw(Model.bannerSubheading)</h3>
+                </div>
+                <div class="main-div-search-widget">
+                    <div class="search-widget">
+                        @Html.Partial("~/Views/Shared/_searchwidget.cshtml")
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="whychooseus">
+        <div class="container">
+            <div class="whychoosebox">
+                <div class="whychoscontent row">
+                    <div class="img-div">
+                        <img src="~/Content/images/deal.png" class="iconn" />
+                    </div>
+                    <div class="mrginl">
+                        <span class="hedr">Exclusive Deals</span><br />
+                        <span class="spnny">Access selected deals available with budget  </span>
+                    </div>
+                </div>
+                <div class="whychoscontent row">
+                    <div class="img-div">
+                        <img src="~/content/images/cancelled.png" class="iconn" />
+                    </div>
+                    <div class="mrginl">
+                        <span class="hedr">Easy Cancellation</span><br />
+                        <span class="spnny">
+                            Lock any airfare that sounds great. You don’t
+                        </span>
+                    </div>
+                </div>
+                <div class="whychoscontent row">
+                    <div class="img-div">
+                        <img src="~/content/images/24-hours-service.png" class="iconn" />
+                    </div>
+                    <div class="mrginl">
+                        <span class="hedr">24/7 Support</span><br />
+                        <span class="spnny">Call us anytime for any assistance. We </span>
+                    </div>
+                </div>
+                <div class="whychoscontent row">
+                    <div class="img-div">
+                        <img src="~/content/images/easy-booking.png" class="iconn" />
+                    </div>
+                    <div class="mrginl">
+                        <span class="hedr">Easy Booking</span><br />
+                        <span class="spnny">
+                            Your personal and financial information
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="fh5co-tours" class="fh5co-section-gray">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center heading-section animate-box">
+                    <h3>
+                        <span class="top-header-text">
+                            <img class="heading_left_right1" src="~/ffccss/images/icon/line2.png" />
+                            @Html.Raw(Model.DealsHeading)
+                            <img class="heading_left_right1" src="~/ffccss/images/icon/line1.png" />
+                        </span>
+                    </h3>
+                    <p>@*<%=DealsContent %>*@ @Html.Raw(Model.DealsContent)</p>
+                </div>
+            </div>
+            <div class="animate-box">
+                <div class="travelby-airline">
+                    <div class="travelbox">
+                        <div class="box">
+                            <a href="../MetaSearch?org=DAL&dest=CUN&departDate=@DateTime.Now.AddDays(82).ToString("MMM dd, yyyy")&returnDate=@DateTime.Now.AddDays(85).ToString("MMM dd, yyyy")&adt=1&chd=0&inf=0&classType=Y&airline=&isReturn=true&DFlights=false&isFlx=false&campaign=&company=">
+                                <div class="roundTripsDeal">
+                                    <ul class="deals-Ul">
+                                        <li>
+                                            <img src="~/ffccss/images/icon/AM.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(82).ToString("MMM dd, yyyy")</span>
+                                            <p>Dallas</p>
+                                        </li>
+                                        <li>
+                                            <img src="~/ffccss/images/icon/Tripiconld.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(85).ToString("MMM dd, yyyy")</span>
+                                            <p>Cancun</p>
+                                        </li>
+                                        <li>
+                                            <h3><crrcy>@DataModel.WebsiteStaticData.SiteCurrency</crrcy>321.07</h3>
+                                            <span>Round Trip</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="travelby-airline">
+                    <div class="travelbox">
+                        <div class="box">
+                            <a href="../MetaSearch?org=HOU&dest=CUN&departDate=@DateTime.Now.AddDays(15).ToString("MMM dd, yyyy")&returnDate=@DateTime.Now.AddDays(22).ToString("MMM dd, yyyy")&adt=1&chd=0&inf=0&classType=Y&airline=&isReturn=true&DFlights=false&isFlx=false&campaign=&company=">
+                                <div class="roundTripsDeal">
+                                    <ul class="deals-Ul">
+                                        <li>
+                                            <img src="~/ffccss/images/icon/AM.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(15).ToString("MMM dd, yyyy")</span>
+                                            <p>Houston</p>
+
+                                        </li>
+                                        <li>
+
+                                            <img src="~/ffccss/images/icon/Tripiconld.png">
+                                        </li>
+                                        <li>
+
+                                            <span>@DateTime.Now.AddDays(22).ToString("MMM dd, yyyy") </span>
+                                            <p>Cancun</p>
+
+                                        </li>
+                                        <li>
+                                            <h3><crrcy>@DataModel.WebsiteStaticData.SiteCurrency</crrcy>341.97</h3>
+                                            <span>Round Trip</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="travelby-airline">
+                    <div class="travelbox">
+                        <div class="box">
+                            @* <a class="btn btn-primary btn-outline" href="../MetaSearch?org=NYC&dest=MAD&departDate=@DateTime.Now.AddDays(56).ToString("dd/MM/yyyy")&returnDate=@DateTime.Now.AddDays(60).ToString("dd/MM/yyyy")&adt=1&chd=0&inf=0&classType=Y&airline=&isReturn=true&DFlights=false&isFlx=false&campaign=&company=">Book Now </a>*@
+                            <a href="../MetaSearch?org=HOU&dest=PVR&departDate=@DateTime.Now.AddDays(108).ToString("MMM dd, yyyy")&returnDate=@DateTime.Now.AddDays(159).ToString("MMM dd, yyyy")&adt=1&chd=0&inf=0&classType=Y&airline=&isReturn=true&DFlights=false&isFlx=false&campaign=&company=">
+                                <div class="roundTripsDeal">
+                                    <ul class="deals-Ul">
+                                        <li>
+                                            <img src="~/ffccss/images/icon/AM.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(108).ToString("MMM dd, yyyy") </span>
+                                            <p>Houston</p>
+                                        </li>
+                                        <li>
+                                            <img src="~/ffccss/images/icon/Tripiconld.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(159).ToString("MMM dd, yyyy")</span>
+                                            <p>Puerto Vallarta</p>
+                                        </li>
+                                        <li>
+                                            <h3><crrcy>@DataModel.WebsiteStaticData.SiteCurrency</crrcy>368,77</h3>
+                                            <span>Round Trip</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="travelby-airline">
+                    <div class="travelbox">
+                        <div class="box">
+                            <a href="../MetaSearch?org=LAX&dest=MEX&departDate=@DateTime.Now.AddDays(5).ToString("MMM dd, yyyy")&returnDate=@DateTime.Now.AddDays(13).ToString("MMM dd, yyyy")&adt=1&chd=0&inf=0&classType=Y&airline=&isReturn=true&DFlights=false&isFlx=false&campaign=&company=">
+                                <div class="roundTripsDeal">
+                                    <ul class="deals-Ul">
+                                        <li>
+                                            <img src="~/ffccss/images/icon/AM.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(5).ToString("MMM dd, yyyy")</span>
+                                            <p>Los Angeles</p>
+                                        </li>
+                                        <li>
+                                            <img src="~/ffccss/images/icon/Tripiconld.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(13).ToString("MMM dd, yyyy")</span>
+                                            <p>Mexico City</p>
+                                        </li>
+                                        <li>
+                                            <h3><crrcy>@DataModel.WebsiteStaticData.SiteCurrency</crrcy>398.77</h3>
+                                            <span>Round Trip</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="travelby-airline">
+                    <div class="travelbox">
+                        <div class="box">
+                            <a href="../MetaSearch?org=MIA&dest=HAV&departDate=@DateTime.Now.AddDays(7).ToString("MMM dd, yyyy")&returnDate=@DateTime.Now.AddDays(10).ToString("MMM dd, yyyy")&adt=1&chd=0&inf=0&classType=Y&airline=&isReturn=true&DFlights=false&isFlx=false&campaign=&company=">
+                                <div class="roundTripsDeal">
+                                    <ul class="deals-Ul">
+                                        <li>
+                                            <img src="~/ffccss/images/icon/AM.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(7).ToString("MMM dd, yyyy")</span>
+                                            <p>Miami</p>
+                                        </li>
+                                        <li>
+                                            <img src="~/ffccss/images/icon/Tripiconld.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(10).ToString("MMM dd, yyyy")</span>
+                                            <p>Havana</p>
+                                        </li>
+                                        <li>
+                                            <h3><crrcy>@DataModel.WebsiteStaticData.SiteCurrency</crrcy>420.25</h3>
+                                            <span>Round Trip</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="travelby-airline">
+                    <div class="travelbox">
+                        <div class="box">
+                            <a href="../MetaSearch?org=YTO&dest=PVR&departDate=@DateTime.Now.AddDays(53).ToString("MMM dd, yyyy")&returnDate=@DateTime.Now.AddDays(59).ToString("MMM dd, yyyy")&adt=1&chd=0&inf=0&classType=Y&airline=&isReturn=true&DFlights=false&isFlx=false&campaign=&company=">
+                                <div class="roundTripsDeal">
+                                    <ul class="deals-Ul">
+                                        <li>
+                                            <img src="~/ffccss/images/icon/AM.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(53).ToString("MMM dd, yyyy")</span>
+                                            <p>Toronto</p>
+                                        </li>
+                                        <li>
+                                            <img src="~/ffccss/images/icon/Tripiconld.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(59).ToString("MMM dd, yyyy") </span>
+                                            <p>Puerto Vallarta</p>
+                                        </li>
+                                        <li>
+                                            <h3><crrcy>@DataModel.WebsiteStaticData.SiteCurrency</crrcy>448.33</h3>
+                                            <span>Round Trip</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="travelby-airline">
+                    <div class="travelbox">
+                        <div class="box">
+                            <a href="../MetaSearch?org=CHI&dest=MEX&departDate=@DateTime.Now.AddDays(5).ToString("MMM dd, yyyy")&returnDate=@DateTime.Now.AddDays(18).ToString("MMM dd, yyyy")&adt=1&chd=0&inf=0&classType=Y&airline=&isReturn=true&DFlights=false&isFlx=false&campaign=&company=">
+                                <div class="roundTripsDeal">
+                                    <ul class="deals-Ul">
+                                        <li>
+                                            <img src="~/ffccss/images/icon/AM.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(5).ToString("MMM dd, yyyy")</span>
+                                            <p>Chicago</p>
+
+                                        </li>
+                                        <li>
+                                            <img src="~/ffccss/images/icon/Tripiconld.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(18).ToString("MMM dd, yyyy")</span>
+                                            <p>Mexico City</p>
+                                        </li>
+                                        <li>
+                                            <h3><crrcy>@DataModel.WebsiteStaticData.SiteCurrency</crrcy>458.77</h3>
+                                            <span>Round Trip</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="travelby-airline">
+                    <div class="travelbox">
+                        <div class="box">
+                            <a href="../MetaSearch?org=MIA&dest=AZP&departDate=@DateTime.Now.AddDays(26).ToString("MMM dd, yyyy")&returnDate=@DateTime.Now.AddDays(36).ToString("MMM dd, yyyy")&adt=1&chd=0&inf=0&classType=Y&airline=&isReturn=true&DFlights=false&isFlx=false&campaign=&company=">
+                                <div class="roundTripsDeal">
+                                    <ul class="deals-Ul">
+                                        <li>
+                                            <img src="~/ffccss/images/icon/AM.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(26).ToString("MMM dd, yyyy")</span>
+                                            <p>Miami</p>
+
+                                        </li>
+                                        <li>
+                                            <img src="~/ffccss/images/icon/Tripiconld.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(36).ToString("MMM dd, yyyy")</span>
+                                            <p>Mexico City</p>
+                                        </li>
+                                        <li>
+                                            <h3><crrcy>@DataModel.WebsiteStaticData.SiteCurrency</crrcy>465.83</h3>
+                                            <span>Round Trip</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="travelby-airline">
+                    <div class="travelbox">
+                        <div class="box">
+                            <a href="../MetaSearch?org=DAL&dest=AZP&departDate=@DateTime.Now.AddDays(199).ToString("MMM dd, yyyy")&returnDate=@DateTime.Now.AddDays(213).ToString("MMM dd, yyyy")&adt=1&chd=0&inf=0&classType=Y&airline=&isReturn=true&DFlights=false&isFlx=false&campaign=&company=">
+                                <div class="roundTripsDeal">
+                                    <ul class="deals-Ul">
+                                        <li>
+                                            <img src="~/ffccss/images/icon/AM.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(199).ToString("MMM dd, yyyy")</span>
+                                            <p>Dallas</p>
+                                        </li>
+                                        <li>
+                                            <img src="~/ffccss/images/icon/Tripiconld.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(213).ToString("MMM dd, yyyy")</span>
+                                            <p>Mexico City</p>
+                                        </li>
+                                        <li>
+                                            <h3><crrcy>@DataModel.WebsiteStaticData.SiteCurrency</crrcy>471.83</h3>
+                                            <span>Round Trip</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="travelby-airline">
+                    <div class="travelbox">
+                        <div class="box">
+                            <a href="../MetaSearch?org=LAX&dest=GUA&departDate=@DateTime.Now.AddDays(5).ToString("MMM dd, yyyy")&returnDate=@DateTime.Now.AddDays(10).ToString("MMM dd, yyyy")&adt=1&chd=0&inf=0&classType=Y&airline=&isReturn=true&DFlights=false&isFlx=false&campaign=&company=">
+                                <div class="roundTripsDeal">
+                                    <ul class="deals-Ul">
+                                        <li>
+                                            <img src="~/ffccss/images/icon/AM.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(5).ToString("MMM dd, yyyy")</span>
+                                            <p>Los Angeles</p>
+                                        </li>
+                                        <li>
+                                            <img src="~/ffccss/images/icon/Tripiconld.png">
+                                        </li>
+                                        <li>
+                                            <span>@DateTime.Now.AddDays(10).ToString("MMM dd, yyyy")</span>
+                                            <p>Guatemala City</p>
+                                        </li>
+                                        <li>
+                                            <h3><crrcy>@DataModel.WebsiteStaticData.SiteCurrency</crrcy>473.85</h3>
+                                            <span>Round Trip</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="description">
+                <div class="airwaysDesc">
+                    @Html.Raw(Model.content)
+                    @Html.Raw(Model.Faq)
+
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/aeromexico-flights-am">Aeromexico Airlines</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/air-canada-flights-ac">Air Canada</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/alaska-airlines-flights-as">Alaska Airlines</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/american-airlines-flights-aa">American Airlines</a></li>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/cathay-pacific-flights-cx">Cathay Pacific Airways</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/copa-airlines-flights-cm">Copa Airlines</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/delta-airlines-flights-dl">Delta Airlines</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/emirates-airlines-flights-ek">Emirates Airlines</a></li>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/frontier-airlines-flights-f9">Frontier Airlines</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/jetblue-airways-flights-B6">JetBlue Airlines</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/klm-airlines-flights-kl">KLM Airlines</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/lufthansa-flights-lh">Lufthansa</a></li>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/qatar-airways-flights-qr">Qatar Airways</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/southwest-airlines-flights-wn">Southwest Airlines</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/spirit-airlines-flights-nk">Spirit Airlines</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/turkish-airlines-flights-tk">Turkish Airlines</a></li>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/united-airlines-flights-ua">United Airlines</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/virgin-atlantic-airways-flights-vs">Virgin Atlantic Airways</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/volaris-airlines-flights-y4">Volaris Airlines</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/westjet-airlines-flights-ws">Westjet Airlines</a></li>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/allegiant-air-flights-g4">Allegiant Airlines</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/easyjet-airlines-flights-u2">Easyjet Airlines</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/air-france-flights-af">France Airlines</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/china-eastern-airlines-flights-mu">China Eastern Airlines</a></li>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/copa-airlines-colombia-flights-p5">Copa Airlines Colombia</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/etihad-airways-flights-ey">Etihad Airways</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/eva-air-flights-br">Eva-Air</a></li>
+                    </div>
+                    <div class="col-md-3 col-sm-6 col-xs-6">
+                        <li class="liairline"><a href="../../airlines/hawaiian-airlines-flights-ha">Hawaiian Airlines</a></li>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../content/js/jquery.min.js"></script>
+    <!-- jQuery Easing -->
+    <script src="../../content/js/jquery.easing.1.3.js"></script>
+    <!-- Bootstrap -->
+    <script src="../../content/js/bootstrap.min.js"></script>
+    <!-- Waypoints -->
+    <script src="../../content/js/jquery.waypoints.min.js"></script>
+    <script src="../../content/js/sticky.js"></script>
+
+    <!-- Stellar -->
+    <script src="../../content/js/jquery.stellar.min.js"></script>
+    <!-- Superfish -->
+    <script src="../../content/js/hoverIntent.js"></script>
+    <script src="../../content/js/superfish.js"></script>
+    <!-- Magnific Popup -->
+    <script src="../../content/js/jquery.magnific-popup.min.js"></script>
+    <script src="../../content/js/magnific-popup-options.js"></script>
+    <!-- Date Picker -->
+    <script src="../../content/js/bootstrap-datepicker.min.js"></script>
+    <!-- CS Select -->
+    <script src="../../content/js/classie.js"></script>
+    <script src="../../content/js/selectFx.js"></script>
+    <!-- Main JS -->
+    <script src="../../content/js/main.js"></script>
+</body>
+</html>
+
+
+
+

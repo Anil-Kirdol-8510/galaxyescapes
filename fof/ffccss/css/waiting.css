@@ -1,0 +1,135 @@
+.watingform{
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+}
+
+.waitginfo {
+    display: inline-block;
+    width: 100%;
+    max-width: 700px;
+    /* margin: auto; */
+   /* border: 10px solid #5665b6;*/
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 4px;
+    overflow: hidden;
+}
+.findeingdetails {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 50px 50px;
+    background: #fff;
+    margin-top: -1px;
+    border-bottom: none;
+    border-radius: 0px 0px 34px 34px;
+}
+
+.centerdetails svg {
+    font-size: 20px;
+}
+
+.waitngtextarea {
+    padding: 14px 0;
+    background: #5665b6;
+}
+
+.waitngtextarea h3{
+    font-size: 24px;
+    text-transform: uppercase;
+    color: #fff;
+}
+.waitngtextarea p{
+    color: #fff;
+}
+
+@media screen and (max-width: 495px) and (min-width: 100px) {
+    .findeingdetails {
+        padding: 0px 0px 55px;
+    }
+    }
+
+.lodericon {
+    padding: 37px 20px 0;
+    background: #fff;
+    border-radius: 34px 34px 0px 0px;
+}
+    .lodericon img {
+        max-width: 553px;
+        width: 100%;
+    }
+
+.atolprotectarea ul{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: disclosure-closed;
+    background: #efefef;
+    padding: 6px 30px;
+}
+.contactareacom {
+    padding: 20px 0 15px;
+    color: #fff;
+    background: #5665b6;
+    border: none;
+}
+    .contactareacom p {
+        margin: 0px 0 0 0;
+        padding-bottom: 4px;
+        /*border-bottom: 1px solid #24d4f5;*/
+    }
+    .contactareacom a {
+        color: #fff;
+        font-size: 35px;
+        font-weight: 700;
+    }
+    .contactareacom a:hover {
+        text-decoration:none;
+    }
+    .contactareacom a:focus {
+        text-decoration: none;
+    }
+        .contactareacom a svg{
+    font-size: 25px;
+}
+.watinglogo {
+    
+}
+
+.watinglogo img {
+    width: 200px;
+    padding: 20px 0;
+}
+.findingfareare h3 {
+    color: #24d4f5;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.findingfareare svg {
+    color: #24d4f5;
+}
+
+@media screen and (max-width: 600px) and (min-width: 280px) {
+    .atolprotectarea ul {
+       
+        flex-direction: column;
+        text-align: left;
+    }
+    .waitngtextarea h3 {
+        font-size: 20px;
+    }
+   /* .lodericon img {
+        max-width: 200px;
+    }*/
+    .contactareacom a{
+        font-size: 30px;
+    }
+    .contactareacom a svg{
+        font-size: 30px;;
+    }
+    .atolprotectarea ul li{
+        padding: 2px 0;
+    }
+}

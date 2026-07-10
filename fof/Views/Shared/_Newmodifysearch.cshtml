@@ -1,0 +1,1218 @@
+﻿
+@model fof.Models.modifysearchclass
+
+@using DataModel
+@{
+    Layout = null;
+}
+
+@{
+    var filteryourresult = fof.Models.UTM.FCcontentEN.filteryourresult;
+    var modifysearch = fof.Models.UTM.FCcontentEN.modifysearch;
+    var hoursaday = fof.Models.UTM.FCcontentEN.hoursaday;
+    var daysaweek = fof.Models.UTM.FCcontentEN.daysaweek;
+    var direct = fof.Models.UTM.FCcontentEN.direct;
+    var person = fof.Models.UTM.FCcontentEN.person;
+    var select = fof.Models.UTM.FCcontentEN.select;
+    var flightdetails = fof.Models.UTM.FCcontentEN.flightdetails;
+    var moreflights = fof.Models.UTM.FCcontentEN.moreflights;
+    var stop = fof.Models.UTM.FCcontentEN.stop;
+    var traveller = fof.Models.UTM.FCcontentEN.traveller;
+    var economy = fof.Models.UTM.FCcontentEN.economy;
+    var premiumeconomy = fof.Models.UTM.FCcontentEN.premiumeconomy;
+    var roundtrip = fof.Models.UTM.FCcontentEN.roundtrip;
+    var oneway = fof.Models.UTM.FCcontentEN.oneway;
+    var business = fof.Models.UTM.FCcontentEN.business;
+    var firstclass = fof.Models.UTM.FCcontentEN.firstclass;
+    var children = fof.Models.UTM.FCcontentEN.children;
+    var infant = fof.Models.UTM.FCcontentEN.infant;
+    var below = fof.Models.UTM.FCcontentEN.below;
+    var years = fof.Models.UTM.FCcontentEN.years;
+    var clearall = fof.Models.UTM.FCcontentEN.clearall;
+    var stops = fof.Models.UTM.FCcontentEN.stops;
+    var airlines = fof.Models.UTM.FCcontentEN.airlines;
+    var times = fof.Models.UTM.FCcontentEN.times;
+    var takeoff = fof.Models.UTM.FCcontentEN.takeoff;
+    var landing = fof.Models.UTM.FCcontentEN.landing;
+    var landingat = fof.Models.UTM.FCcontentSPN.landingat;
+    var price = fof.Models.UTM.FCcontentEN.price;
+    var selectall = fof.Models.UTM.FCcontentEN.selectall;
+    var Return = fof.Models.UTM.FCcontentEN.Return;
+    var adult = fof.Models.UTM.FCcontentEN.Adult;
+    var infantdesc = fof.Models.UTM.FCcontentEN.infantdesc;
+    var childdesc = fof.Models.UTM.FCcontentEN.childdesc;
+    var adtdesc = fof.Models.UTM.FCcontentEN.adtdesc;
+    var Leavfrom = fof.Models.UTM.FCcontentEN.Leavfrom;
+    var Leavto = fof.Models.UTM.FCcontentEN.Leavto;
+    var departdate = fof.Models.UTM.FCcontentEN.departdate;
+    var returndate = fof.Models.UTM.FCcontentEN.returndate;
+    var Travellers = fof.Models.UTM.FCcontentEN.Travellers;
+    var Leavefrom = fof.Models.UTM.FCcontentEN.Leavefrom;
+    var Leaveto = fof.Models.UTM.FCcontentEN.Leaveto;
+    var edpartdate = fof.Models.UTM.FCcontentEN.edpartdate;
+    var ereturndate = fof.Models.UTM.FCcontentEN.ereturndate;
+    var txtpremiumeconomy = fof.Models.UTM.FCcontentEN.premiumeconomy;
+    var SearchFlights = fof.Models.UTM.FCcontentEN.SearchFlights;
+
+    //var camp = "ffc_vj";
+    if (Model.HAP.ToLower().Contains("ffc_vj"))
+    {
+        filteryourresult = fof.Models.UTM.FCcontentSPN.filteryourresult;
+        modifysearch = fof.Models.UTM.FCcontentSPN.modifysearch;
+        hoursaday = fof.Models.UTM.FCcontentSPN.hoursaday;
+        daysaweek = fof.Models.UTM.FCcontentSPN.daysaweek;
+        direct = fof.Models.UTM.FCcontentSPN.direct;
+        person = fof.Models.UTM.FCcontentSPN.person;
+        select = fof.Models.UTM.FCcontentSPN.select;
+        flightdetails = fof.Models.UTM.FCcontentSPN.flightdetails;
+        moreflights = fof.Models.UTM.FCcontentSPN.moreflights;
+        stop = fof.Models.UTM.FCcontentSPN.stop;
+        traveller = fof.Models.UTM.FCcontentSPN.traveller;
+        economy = fof.Models.UTM.FCcontentSPN.economy;
+        premiumeconomy = fof.Models.UTM.FCcontentSPN.premiumeconomy;
+        roundtrip = fof.Models.UTM.FCcontentSPN.roundtrip;
+        oneway = fof.Models.UTM.FCcontentSPN.oneway;
+        business = fof.Models.UTM.FCcontentSPN.business;
+        firstclass = fof.Models.UTM.FCcontentSPN.firstclass;
+        children = fof.Models.UTM.FCcontentSPN.children;
+        infant = fof.Models.UTM.FCcontentSPN.infant;
+        below = fof.Models.UTM.FCcontentSPN.below;
+        years = fof.Models.UTM.FCcontentSPN.years;
+        clearall = fof.Models.UTM.FCcontentSPN.clearall;
+        stops = fof.Models.UTM.FCcontentSPN.stops;
+        airlines = fof.Models.UTM.FCcontentSPN.airlines;
+        times = fof.Models.UTM.FCcontentSPN.times;
+        takeoff = fof.Models.UTM.FCcontentSPN.takeoff;
+        landing = fof.Models.UTM.FCcontentSPN.landing;
+        landingat = fof.Models.UTM.FCcontentSPN.landingat;
+        price = fof.Models.UTM.FCcontentSPN.price;
+        selectall = fof.Models.UTM.FCcontentSPN.selectall;
+        Return = fof.Models.UTM.FCcontentSPN.Return;
+        adult = fof.Models.UTM.FCcontentSPN.Adult;
+        infantdesc = fof.Models.UTM.FCcontentSPN.infantdesc;
+        childdesc = fof.Models.UTM.FCcontentSPN.childdesc;
+        adtdesc = fof.Models.UTM.FCcontentSPN.adtdesc;
+        Leavfrom = fof.Models.UTM.FCcontentSPN.Leavfrom;
+        Leavto = fof.Models.UTM.FCcontentSPN.Leavto;
+        departdate = fof.Models.UTM.FCcontentSPN.departdate;
+        returndate = fof.Models.UTM.FCcontentSPN.returndate;
+        Travellers = fof.Models.UTM.FCcontentSPN.Travellers;
+        Leavefrom = fof.Models.UTM.FCcontentSPN.Leavefrom;
+        Leaveto = fof.Models.UTM.FCcontentSPN.Leaveto;
+        edpartdate = fof.Models.UTM.FCcontentSPN.edpartdate;
+        ereturndate = fof.Models.UTM.FCcontentSPN.ereturndate;
+        SearchFlights = fof.Models.UTM.FCcontentSPN.SearchFlights;
+        txtpremiumeconomy = "Premium económica";
+    }
+}
+
+<style>
+    select {
+        appearance: auto;
+        -webkit-appearance: auto;
+        -moz-appearance: auto;
+    }
+
+    .drop-rest li {
+        border-bottom: 1px solid #DDD;
+        display: flex;
+        padding: 5px 0 3px 5px;
+        background: #fff;
+    }
+</style>
+<form action="~/flightsearch" method="post">
+    <section class="flightmodify nofixed">
+        <div class="container">
+            <div class="row mt-0">
+                <div class="col-12 col-lg-12 text-center position-relative">
+                    <!-- product main tab content -->
+                    <div class="tab-content" id="myTabContent">
+                        <!-- flight search tab -->
+                        <div class="tab-pane fade show active" id="flight-tab-pane">
+                            <!-- flight multiple search tab -->
+                            <ul class="nav nav-pills cust-pills no-back" id="pills-tab">
+
+                                <!-- ROUND TRIP -->
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link @(Model.hdnTripType == "R" ? "active" : "")"
+                                            id="pills-round-tab"
+                                            type="button"
+                                            aria-selected="@(Model.hdnTripType == "R" ? "true" : "false")"
+                                            onclick="checkTripType('R')">
+
+                                        <span class="d-inline-block p-2 rounded-circle bg-white align-middle me-2"></span>
+                                        @roundtrip
+                                    </button>
+                                </li>
+                                <!-- ONE WAY -->
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link @(Model.hdnTripType != "R" ? "active" : "")"
+                                            id="pills-oneway-tab"
+                                            type="button"
+                                            aria-selected="@(Model.hdnTripType != "R" ? "true" : "false")"
+                                            onclick="checkTripType('O')">
+
+                                        <span class="d-inline-block p-2 rounded-circle bg-white align-middle me-2"></span>
+                                        @oneway
+                                    </button>
+                                </li>
+
+
+
+                            </ul>
+                            <div class="tab-content" id="pills-tabContent">
+                                <div class="tab-pane fade show active" id="pills-oneway">
+                                    <!-- one way search -->
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <div class="search-pan row mx-0 theme-border-radius">
+                                                <div class="col-12 col-lg-4 col-xl-2 ps-0 mb-2 mb-xl-0 pe-0 pe-lg-2">
+                                                    <div class="form-group comicon">
+                                                        <i class="fa fa-map-marker"></i>
+                                                        <input type="text" class="form-control" name="TxtFlyingFrom" value="@Model.TxtFlyingFromm" id="TxtFlyingFrom" placeholder="Depart From" autocomplete="off">
+                                                        <div id="divautocomplete" class="tt-menu" style="display: none"></div>
+                                                    </div>
+
+                                                </div>
+                                                <div class="col-12 col-lg-4 col-xl-2 ps-0 mb-2 mb-xl-0 pe-0 pe-lg-2">
+                                                    <div class="form-group comicon">
+                                                        <i class="fa fa-map-marker"></i>
+                                                        <input class="form-control" list="datalistOptions2" name="TxtGoingTo" id="TxtGoingTo" value="@Model.TxtGoingToo" autocomplete="off" placeholder="Arrival To">
+                                                        <div id="divautocompleteR" class="tt-menu" style="display: none"></div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-12 col-lg-4 col-xl-3 ps-0 mb-2 mb-xl-0 pe-0 pe-lg-2 pe-xl-2">
+                                                    <div class="form-group comicon">
+                                                        <i class="fa fa-calendar"></i>
+
+                                                        <!-- 🔥 YAHAN SE "value" attribute HATA DIYA -->
+                                                        <input type="text" id="TxtDepartureDatee" readonly class="form-control" placeholder="@departdate" autocomplete="off" />
+
+                                                        <input type="hidden" id="TxtDepartureHidden" name="TxtDepartureDatee"
+                                                               value="@Model.TxtDepartureDatee" />
+
+                                                        <input type="hidden" id="TxtReturnDatee" name="TxtReturnDatee"
+                                                               value="@(Model.hdnTripType == "R" ? Model.TxtReturnDatee : "")" />
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-12 col-lg-6 col-xl-3 ps-0 mb-2 mb-lg-0 mb-xl-0 pe-0 pe-lg-2">
+                                                    <div class="form-group border-0">
+                                                        <!--<label class="form-label">Traveller's </label>-->
+                                                        <div class="dropdown" id="myDD1">
+                                                            <button class="dropdown-toggle form-control" type="button" id="travellerInfoOneway11"
+                                                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                                                <span class="text-truncate" id="travellerText">1 Adult - 0 Children - 0 Infants</span>
+                                                            </button>
+
+                                                            <!-- Dropdown Menu -->
+                                                            <ul class="dropdown-menu drop-rest">
+                                                                <li>
+                                                                    <div class="d-flex small">Adults</div>
+                                                                    <div class="ms-auto input-group plus-minus-input">
+                                                                        <div class="input-group-button">
+                                                                            <button type="button" class="circle" onclick="UpdatePassengerCount(0, 'ADT', 1)">
+                                                                                <i class="bi bi-dash"></i>
+                                                                            </button>
+                                                                        </div>
+                                                                        <input class="input-group-field CountPassengerBox" type="number" id="AdultPassenger" name="AdultPaxCount" value="@Model.AdultPassengerCount" readonly autocomplete="off">
+                                                                        @*<input type="text" value="@Model.AdultPassengerCount" name="AdultPaxCount" ReadOnly class="CountPassengerBox" id="AdultPassenger" autocomplete="off" />*@
+                                                                        <div class="input-group-button">
+                                                                            <button type="button" class="circle" onclick="UpdatePassengerCount(1, 'ADT', 1)">
+                                                                                <i class="bi bi-plus"></i>
+                                                                            </button>
+                                                                        </div>
+                                                                    </div>
+                                                                </li>
+
+                                                                <li>
+                                                                    <div class="d-flex small">Children</div>
+                                                                    <div class="ms-auto input-group plus-minus-input">
+                                                                        <div class="input-group-button">
+                                                                            <button type="button" class="circle" onclick="UpdatePassengerCount(0, 'CHD', 1)">
+                                                                                <i class="bi bi-dash"></i>
+                                                                            </button>
+                                                                        </div>
+                                                                        <input class="input-group-field " type="number" id="ChildPassenger" name="ChildPaxCount" value="@Model.ChildPassengerCount" readonly autocomplete="off">
+
+                                                                        @*<input type="text" value="@Model.ChildPassengerCount" name="ChildPaxCount" ReadOnly class="CountPassengerBox" id="ChildPassenger" autocomplete="off" />*@
+                                                                        <div class="input-group-button">
+                                                                            <button type="button" class="circle" onclick="UpdatePassengerCount(1, 'CHD', 1)">
+                                                                                <i class="bi bi-plus"></i>
+                                                                            </button>
+                                                                        </div>
+                                                                    </div>
+                                                                </li>
+
+                                                                <li>
+                                                                    <div class="d-flex small">Infants</div>
+                                                                    <div class="ms-auto input-group plus-minus-input">
+                                                                        <div class="input-group-button">
+                                                                            <button type="button" class="circle" onclick="UpdatePassengerCount(0, 'INFL', 1)">
+                                                                                <i class="bi bi-dash"></i>
+                                                                            </button>
+                                                                        </div>
+                                                                        <input class="input-group-field" type="number" id="InfantPassenger" name="InfantLapPaxCount" value="@Model.InfantPassengerCount" readonly autocomplete="off">
+                                                                        @*<input type="text" value="@Model.InfantPassengerCount" name="InfantLapPaxCount" ReadOnly class="CountPassengerBox" id="InfantPassenger" autocomplete="off" />*@
+                                                                        <div class="input-group-button">
+                                                                            <button type="button" class="circle" onclick="UpdatePassengerCount(1, 'INFL', 1)">
+                                                                                <i class="bi bi-plus"></i>
+                                                                            </button>
+                                                                        </div>
+                                                                    </div>
+                                                                </li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-12 col-lg-6 col-xl-2 px-0 btne mcw">
+                                                    <button ID="btnSearchFlight" type="submit" onclick="return validate();" class="btn btn-search">
+                                                        <span><i class="bi bi-search me-2"></i>Search</span>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- flight class section -->
+                                        <div class="col-12 mt-2">
+                                            <div class="d-flex flex-sm-row flex-column">
+                                                <div class="me-2 mb-2 mb-lg-0">
+                                                    <div class="switch mode-switch ml">
+                                                        <input type="checkbox" name="stop_mode" id="stop_mode" value="1">
+                                                        <label for="stop_mode" data-on="NonStop" data-off="Stop" class="mode-switch-inner"></label>
+                                                    </div>
+                                                </div>
+                                                <div class="me-2 mb-2 mb-lg-0">
+                                                    <div class="switch mode-switch clt">
+                                                        <input type="radio" class="btn-check" name="cabin_class" id="economy" value="Y" checked>
+                                                        <label class="btn btn-outline-primary flight-btn" for="economy">@economy</label>
+
+                                                        @* <input type="radio" class="btn-check" name="cabin_class" id="premium_economy" value="W">
+                                                            <label class="btn btn-outline-primary flight-btn" for="premium_economy">@premiumeconomy</label>*@
+
+                                                        <input type="radio" class="btn-check" name="cabin_class" id="business" value="C">
+                                                        <label class="btn btn-outline-primary flight-btn" for="business">@business</label>
+
+                                                        <input type="radio" class="btn-check" name="cabin_class" id="first" value="F">
+                                                        <label class="btn btn-outline-primary flight-btn" for="first">@firstclass</label>
+                                                    </div>
+
+                                                    <!-- Hidden field to store class type -->
+
+                                                </div>
+
+                                                <div class="more-options">
+                                                    <div class="more-btn" id="moreBtn">
+                                                        <span>More options </span>
+                                                        <i class="bi bi-chevron-down fs-4 theme-text-primary"></i>
+                                                    </div>
+                                                    <div class="options-box" id="optionsBox">
+                                                        <div class="field">
+                                                            <select>
+                                                                <option value="all">All Airlines</option>
+                                                                <option value="EI">Aer Lingus</option>
+                                                                <option value="AR">Aerolineas Argentinas</option>
+                                                                <option value="AB">Air Berlin</option>
+                                                                <option value="AC">Air Canada</option>
+                                                                <option value="CA">Air China</option>
+                                                                <option value="UX">Air Europa Lineas Aereas</option>
+                                                                <option value="AF">Air France</option>
+                                                                <option value="AI">Air India</option>
+                                                                <option value="JM">Air Jamaica</option>
+                                                                <option value="KM">Air Malta</option>
+                                                                <option value="MK">Air Mauritius</option>
+                                                                <option value="SW">Air Namibia</option>
+                                                                <option value="NZ">Air New Zealand</option>
+                                                                <option value="HM">Air Seychelles</option>
+                                                                <option value="AZ">Alitalia</option>
+                                                                <option value="AA">American Airlines</option>
+                                                                <option value="NH">ANA</option>
+                                                                <option value="OZ">Asiana Airlines</option>
+                                                                <option value="OS">Austrian Airlines</option>
+                                                                <option value="BA">British Airways</option>
+                                                                <option value="SN">Brussels Airlines</option>
+                                                                <option value="BW">Caribbean Airlines</option>
+                                                                <option value="CX">Cathay Pacific Airways</option>
+                                                                <option value="CI">China Airlines</option>
+                                                                <option value="MU">China Eastern Airlines</option>
+                                                                <option value="CZ">China Southern</option>
+                                                                <option value="CO">Continental Airlines</option>
+                                                                <option value="CY">Cyprus Airways</option>
+                                                                <option value="OK">Czech Airlines</option>
+                                                                <option value="DL">Delta Airlines</option>
+                                                                <option value="MS">Egypt Air</option>
+                                                                <option value="EK">Emirates Airways</option>
+                                                                <option value="OV">Estonian Air</option>
+                                                                <option value="ET">Ethiopian Airlines</option>
+                                                                <option value="EY">Etihad Airways</option>
+                                                                <option value="BR">EVA Air</option>
+                                                                <option value="AY">Finnair</option>
+                                                                <option value="BE">FlyBe</option>
+                                                                <option value="GA">Garuda Indonesia</option>
+                                                                <option value="GF">Gulf Air</option>
+                                                                <option value="IB">Iberia Airlines </option>
+                                                                <option value="FI">IcelandAir</option>
+                                                                <option value="JL">Japan Airlines</option>
+                                                                <option value="9W">Jet Airways</option>
+                                                                <option value="KL">KLM Royal Dutch Airlines</option>
+                                                                <option value="KE">Korean Air</option>
+                                                                <option value="KU">Kuwait Airways</option>
+                                                                <option value="LA">LAN Airlines</option>
+                                                                <option value="LO">LOT Polish Airlines</option>
+                                                                <option value="LH">Lufthansa</option>
+                                                                <option value="MH">Malaysia Airlines</option>
+                                                                <option value="ZB">Monarch Airlines</option>
+                                                                <option value="NW">Northwest Airlines</option>
+                                                                <option value="OA">Olympic Airlines</option>
+                                                                <option value="WY">Oman Air</option>
+                                                                <option value="QF">Qantas Airways</option>
+                                                                <option value="QR">Qatar Airways</option>
+                                                                <option value="AT">Royal Air Maroc</option>
+                                                                <option value="BI">Royal Brunei Airlines</option>
+                                                                <option value="RJ">Royal Jordanian</option>
+                                                                <option value="SK">SAS - Scandinavian Airlines</option>
+                                                                <option value="SQ">Singapore Airlines</option>
+                                                                <option value="SA">South African Airways</option>
+                                                                <option value="UL">SriLankan Airlines</option>
+                                                                <option value="LX">Swiss Airlines</option>
+                                                                <option value="JJ">TAM Airlines</option>
+                                                                <option value="TP">TAP Portugal</option>
+                                                                <option value="TG">Thai Airways</option>
+                                                                <option value="TK">Turkish Airlines</option>
+                                                                <option value="PS">Ukraine Intl.</option>
+                                                                <option value="UA">United Airlines</option>
+                                                                <option value="US">US Airways</option>
+                                                                <option value="HY">Uzbekistan Airways</option>
+                                                                <option value="RG">Varig Brazilian</option>
+                                                                <option value="VN">Vietnam Airlines</option>
+                                                                <option value="VS">Virgin Atlantic</option>
+                                                                <option value="VG">VLM Airlines</option>
+                                                            </select>
+                                                        </div>
+                                                        <div class="field">
+                                                            <select>
+                                                                <option>My dates are fixed</option>
+                                                                <option>My dates are flexible +/- 3 days</option>
+                                                            </select>
+                                                        </div>
+                                                        <div class="done-area">
+                                                            <button class="done-btn">Done</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- /oneway search -->
+                                </div>
+
+
+                            </div>
+
+                        </div>
+                        <!-- /flight tab end -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <input type="hidden" value="@Model.txtflyfrom" ID="txtflyfrom" />
+    <input type="hidden" value="@Model.txtgoto" ID="txtgoto" />
+    <div style="display:none;">
+        <input type="text" id="hdnTripType" name="hdnTripType" value="@Model.hdnTripType" class="" />
+        <input type="text" id="hdnClassType" name="ClassType" value="@Model.hdnClassType" class="hidden" hidden />
+        <input type="checkbox" ID="FNonStop" class="shidebtn hidden" />
+        <span class="checkmark"></span>
+        <input type="hidden" ID="txtfromdatechange" value="@Model.txtfromdatechange" />
+        <input type="hidden" ID="txttodatechange" value="@Model.txttodatechange" />
+        <input type="hidden" Value="@Model.AdultPassengerCount" ID="AdultPassengerCount" />
+        <input type="hidden" Value="@Model.ChildPassengerCount" ID="ChildPassengerCount" />
+        <input type="hidden" Value="@Model.InfantPassengerCount" ID="InfantPassengerCount" />
+    </div>
+</form>
+
+<script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+<script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+@*<link href="~/Content/jquery-ui.css" rel="stylesheet" />*@
+<script src="~/Content/js/all.js"></script>
+<script src="~/Content/js/bootstrap.min.js"></script>
+<script src="~/Content/js/jquery-2.1.4.min.js"></script>
+<script src="~/Content/js/jquery-ui.min.js"></script>
+
+<script type="text/javascript">
+    jQuery(function ($) {
+        var TxtFlyingFromm = document.getElementById("TxtFlyingFrom");
+        var TxtGoingTo = document.getElementById("TxtGoingTo");
+
+        if (TxtFlyingFromm != null) {
+            $('#clear_Button1').show();
+        }
+        if (TxtGoingTo != null) {
+            $('#clear_Button2').show();
+        }
+
+        $('#clear_Button1').click(function () {
+            $('#TxtFlyingFrom').val("");
+            $('#clear_Button1').hide();
+            $('#TxtFlyingFrom').focus();
+        });
+
+        $('#TxtFlyingFrom').keypress(function () {
+            $('#clear_Button1').show();
+        });
+
+        $(function () {
+            $('#TxtFlyingFrom').on('input', function () {
+                var inputText = $(this).val();
+                if (inputText.trim() === '') {
+                    $('#clear_Button1').hide();
+                    $('#divautocomplete').hide();
+                    $('#divautocompleteR').hide();
+                } else {
+                    $('#clear_Button1').show();
+                }
+            });
+        });
+
+
+        $('#clear_Button2').click(function () {
+            $('#TxtGoingTo').val("");
+            $('#clear_Button2').hide();
+            $('#TxtGoingTo').focus();
+        });
+
+        $('#TxtGoingTo').keypress(function () {
+            $('#clear_Button2').show();
+        });
+
+        $(function () {
+            $('#TxtGoingTo').on('input', function () {
+                var inputText = $(this).val();
+                if (inputText.trim() === '') {
+                    $('#clear_Button2').hide();
+                    $('#divautocomplete').hide();
+                    $('#divautocompleteR').hide();
+                } else {
+                    $('#clear_Button2').show();
+                }
+            });
+        });
+    });
+</script>
+
+<script type="text/javascript">
+    jQuery(function ($) {
+        $('#TxtFlyingFrom').keyup(function (e) {
+            if (e.which === 32) {
+                $(this).val($(this).val().replace(/\s/g, ''));
+                return false;
+            }
+            var currentValue = $(this).val().replace(/\s/g, '');
+            if (currentValue.length > 2) {
+                $.ajax({
+                    url: "@Url.Action("GetAutoCompleteData", "Home")",
+                    data: "{'prefix':'" + currentValue + "'}",
+                    dataType: "json",
+                    type: "POST",
+                    contentType: "application/json; charset=utf-8",
+                    success: function (data) {
+                        var val = '<ul id="userlist"> ';
+                        if (data.data != "") {
+                            var itemval = data.data.split('+');
+                           // for (var i = 1; i < itemval.length; i++) {
+                           //     var itemlist = itemval[i].split(',');
+                           //     val += '<li class=tt-suggestion> <i class="fa fa-plane"></i>' + itemlist[0] + '<span class="pull-right small auto-txt-blue">' + itemlist[1]  + '</span></li>'
+                            //}
+                            for (var i = 1; i < itemval.length; i++) {
+                                var item = itemval[i].split(':')[0];
+                                var country = itemval[i].split(':')[1];
+                                var code = itemval[i].split(':')[2];
+                                var txtgoingto = itemval[i].split(':')[3];
+                                val += '<li class=tt-suggestion><text><span class="blttxt">' + item + '</span>' + ' ' + country + '<span class="txtbreakspan"  id="undefineddata"> ' + code + '</span> </text><p style="display:none;"> ' + txtgoingto + '</p></li>'
+                            }
+                        }
+
+                        val += '</ul>'
+                        $('#divautocomplete').show();
+                        $('#divautocomplete').html(val);
+                        $('#userlist li').click(function () {
+                            if ($(this).find('#undefineddata').text() === " undefined") {
+                                $('#TxtFlyingFrom').val('');
+                                $('#divautocomplete').hide();
+                                $('#clear_Button1').hide();
+                                $('#TxtFlyingFrom').focus();
+                            } else {
+                                $('#TxtFlyingFrom').val($(this).text());
+                                $('#divautocomplete').hide();
+                                $('#clear_Button1').show();
+                            }
+                        })
+                    },
+                    error: function (response) {
+                        alert(response.responseText);
+                    }
+                });
+            }
+        })
+        $(document).mouseup(function (e) {
+            var closediv = $("#divautocomplete");
+            if (closediv.has(e.target).length == 0) {
+                closediv.hide();
+            }
+        });
+    });
+
+
+    // Click karne par full text select ho jayega
+    $('#TxtFlyingFrom').click(function () {
+        this.select();
+    });
+    $('#TxtGoingTo  ').click(function () {
+        this.select();
+    });
+</script>
+<script type="text/javascript">
+
+    jQuery(function ($) {
+        $('#TxtGoingTo').keyup(function (e) {
+            if (e.which === 32) {
+                $(this).val($(this).val().replace(/\s/g, ''));
+                return false;
+            }
+            var currentValuee = $(this).val().replace(/\s/g, '');
+            if (currentValuee.length > 2) {
+                $.ajax({
+                    url: "@Url.Action("GetAutoCompleteData", "Home")",
+                    data: "{'prefix':'" + currentValuee + "'}",
+                    dataType: "json",
+                    type: "POST",
+                    contentType: "application/json; charset=utf-8",
+                    success: function (resp) {
+                        var val = '<ul id="userlist"> ';
+                        if (resp.data!="") {
+                            var itemval = resp.data.split('+');
+                            //for (var i = 1; i < itemval.length; i++) {
+                            //    var itemlist = itemval[i].split(',');
+                            //    val += '<li class=tt-suggestion> <i class="fa fa-plane"></i>' + itemlist[0] + '<span class="pull-right small auto-txt-blue">' + itemlist[1] + '</span></li>'
+                            //}
+
+                            for (var i = 1; i < itemval.length; i++) {
+                                var item = itemval[i].split(':')[0];
+                                var country = itemval[i].split(':')[1];
+                                var code = itemval[i].split(':')[2];
+                                var txtgoingto = itemval[i].split(':')[3];
+                                val += '<li class=tt-suggestion></i><text><span class="blttxt">' + item + '</span>' + ' ' + country + '<span class="txtbreakspan"  id="undefineddata1"> ' + code + '</span> </text><p style="display:none;"> ' + txtgoingto + '</p></li>'
+
+                            }
+                        }
+                        val += '</ul>'
+                        $('#divautocompleteR').show();
+                        $('#divautocompleteR').html(val);
+                        $('#userlist li').click(function () {
+                            if ($(this).find('#undefineddata1').text() === " undefined") {
+                                $('#TxtGoingTo').val('');
+                                $('#divautocompleteR').hide();
+                                $('#clear_Button2').hide();
+                                $('#TxtGoingTo').focus();
+                            } else {
+                                $('#TxtGoingTo').val($(this).text());
+                                $('#divautocompleteR').hide();
+                                $('#clear_Button2').show();
+                            }
+                        })
+                    },
+
+                });
+            }
+        })
+        $(document).mouseup(function (e) {
+            var closediv = $("#divautocompleteR");
+            if (closediv.has(e.target).length == 0) {
+                closediv.hide();
+            }
+        });
+    });
+
+</script>
+
+
+<style>
+    .flatpickr-calendar {
+        border-radius: 12px;
+        padding: 10px;
+    }
+
+    .flatpickr-day.startRange,
+    .flatpickr-day.endRange {
+        background: #ff2c55;
+        border-color: #ff2c55;
+    }
+</style>
+
+<script>
+
+
+    $(document).ready(function () {
+        //window.addEventListener('mouseup', function (event) {
+        //    var pol = document.getElementsByClassName("ddl-menu-drp")[0];
+        //    if (event.target != pol && event.target.parentNode != pol) {
+        //        pol.style.display = 'none';
+        //    }
+        //});
+        var selectedText = $("#ddlclasstype").text().trim();
+
+        $(".dropdown-item").each(function () {
+            if ($(this).text().trim() === selectedText) {
+                $(this).addClass("active");
+            }
+        });
+        $(".dropdown-item").click(function () {
+
+            // sabka active hatao
+            $(".dropdown-item").removeClass("active");
+
+            // jo click hua usko active karo
+            $(this).addClass("active");
+
+        });
+        //document.addEventListener('mouseup', function (e) {
+        //    var container = document.getElementById('divPassengerDDL');
+        //    if (!container.contains(e.target)) {
+        //        container.style.display = 'none';
+        //    }
+        //});
+
+
+        //$("#btnTravellers, .caret-btn-Travellers").click(function () {
+        //    $('#divPassengerDDL').show();
+        //});
+
+        $(".fright").on("click", "#btnTravellers, .caret-btn-Travellers", function (e) {
+            e.stopPropagation();
+
+            $('#divPassengerDDL').stop(true, true).toggle();
+        });
+
+        // dropdown ke andar click pe band na ho
+        $("#divPassengerDDL").on("click", function (e) {
+            e.stopPropagation();
+        });
+
+        // bahar click pe band
+        $(document).on("click", function () {
+            $('#divPassengerDDL').hide();
+        });
+        $(".iconflip").click(function () {
+            var deaprt = $("#TxtFlyingFrom").val();
+            var returntype = $('#TxtGoingTo').val();
+            /*  var returntype1 = $('#txtgoto').val();*/
+            /*   var depart2 = $('#txtflyfrom').val();*/
+            $('#TxtGoingTo').val(deaprt);
+            $("#TxtFlyingFrom").val(returntype);
+            /*$('#txtflyfrom').val(returntype1);*/
+            /*$('#txtgoto').val(depart2);*/
+        });
+
+
+
+        $("#ddlclasstype, .caret-btn-ClassType").click(function () {
+            //$('.ddl-menu-drp').toggle();
+            if ($("#ShowClass").val() == "0") {
+                $("#ShowClass").val("1")
+                $('.ddl-menu-drp').show();
+            }
+            else {
+                $("#ShowClass").val("0")
+                $('.ddl-menu-drp').hide();
+            }
+        });
+        // If you want to reuse existing functions
+function updateClassType(classValue, className) {
+    $('#hdnClassType').val(classValue);
+
+    // Update any display if needed
+    if ($('#ddlclasstype').length) {
+        $('#ddlclasstype').html(className);
+    }
+
+    console.log('Class updated to:', className);
+}
+
+$(document).ready(function() {
+    // Economy
+    $("#economy").click(function() {
+        if($(this).is(':checked')) {
+            updateClassType('Y', '@economy');
+        }
+    });
+
+    // Premium Economy
+    $("#premium_economy").click(function() {
+        if($(this).is(':checked')) {
+            updateClassType('W', '@premiumeconomy');
+        }
+    });
+
+    // Business
+    $("#business").click(function() {
+        if($(this).is(':checked')) {
+            updateClassType('C', '@business');
+        }
+    });
+
+    // First Class
+    $("#first").click(function() {
+        if($(this).is(':checked')) {
+            updateClassType('F', '@firstclass');
+        }
+    });
+
+    // Set initial selected value from Model
+    var initialClassType = '@Model.hdnClassType';
+    if(initialClassType === 'Y') {
+        $("#economy").prop('checked', true);
+    } else if(initialClassType === 'W') {
+        $("#premium_economy").prop('checked', true);
+    } else if(initialClassType === 'C') {
+        $("#business").prop('checked', true);
+    } else if(initialClassType === 'F') {
+        $("#first").prop('checked', true);
+    }
+
+    $('#hdnClassType').val(initialClassType);
+});
+
+        @*$(".ddlEconomy").click(function () {
+            $('.ddl-menu-drp').hide();
+            $('#ddlclasstype').html('@economy');
+            $('#hdnClassType').val('Y');
+        });
+        $(".ddlPrimiumEconomy").click(function () {
+            $('.ddl-menu-drp').hide();
+            $('#ddlclasstype').html('@txtpremiumeconomy');
+            $('#hdnClassType').val('W');
+
+        });
+        $(".ddlBusiness").click(function () {
+            $('.ddl-menu-drp').hide();
+            $('#ddlclasstype').html('@business');
+            $('#hdnClassType').val('C');
+        });
+        $(".ddlFirstClass").click(function () {
+            $('.ddl-menu-drp').hide();
+            $('#ddlclasstype').html('@firstclass');
+            $('#hdnClassType').val('F');
+        });*@
+    });
+
+
+   function UpdatePassengerCount(event, pax, cont) {
+    var adt1 = parseInt($("#AdultPassenger").val()) || 0;
+    var chd1 = parseInt($("#ChildPassenger").val()) || 0;
+    var infl1 = parseInt($("#InfantPassenger").val()) || 0;
+
+    var totalpax1 = adt1 + chd1 + infl1;
+
+    if (pax == "ADT") {
+        var adtcount = parseInt($("#AdultPassenger").val()) || 0;
+        if (event == 1) { // Plus
+            if (adtcount < 9) {
+                if (totalpax1 < 9) {
+                    var newValue = adtcount + parseInt(cont);
+                    $("#AdultPassenger").val(newValue);
+                    $("#AdultPassengerCount").val(newValue);
+                }
+            }
+        } else { // Minus
+            if (adtcount > 1) {
+                var newValue = adtcount - parseInt(cont);
+                $("#AdultPassenger").val(newValue);
+                $("#AdultPassengerCount").val(newValue);
+            }
+        }
+    }
+
+    if (pax == "CHD") {
+        var chdcount = parseInt($("#ChildPassenger").val()) || 0;
+        if (event == 1) { // Plus
+            if (chdcount < 9) {
+                if (totalpax1 < 9) {
+                    var newValue = chdcount + parseInt(cont);
+                    $("#ChildPassenger").val(newValue);
+                    $("#ChildPassengerCount").val(newValue);
+                }
+            }
+        } else { // Minus
+            if (chdcount > 0) {
+                var newValue = chdcount - parseInt(cont);
+                $("#ChildPassenger").val(newValue);
+                $("#ChildPassengerCount").val(newValue);
+            }
+        }
+    }
+
+    if (pax == "INFL") {
+        var inflcount = parseInt($("#InfantPassenger").val()) || 0;
+        if (event == 1) { // Plus
+            if (inflcount < 9) {
+                if (totalpax1 < 9) {
+                    var newValue = inflcount + parseInt(cont);
+                    $("#InfantPassenger").val(newValue);
+                    $("#InfantPassengerCount").val(newValue);
+                }
+            }
+        } else { // Minus
+            if (inflcount > 0) {
+                var newValue = inflcount - parseInt(cont);
+                $("#InfantPassenger").val(newValue);
+                $("#InfantPassengerCount").val(newValue);
+            }
+        }
+    }
+
+    // Update the button text with proper grammar
+    var adt = parseInt($("#AdultPassenger").val()) || 0;
+    var chd = parseInt($("#ChildPassenger").val()) || 0;
+    var infl = parseInt($("#InfantPassenger").val()) || 0;
+
+    // Format the text: "1 Adult - 0 Children - 0 Infants"
+    var adultText = adt + (adt == 1 ? " Adult" : " Adults");
+    var childText = chd + (chd == 1 ? " Child" : " Children");
+    var infantText = infl + (infl == 1 ? " Infant" : " Infants");
+
+    var travellerText = adultText + " - " + childText + " - " + infantText;
+    $("#travellerText").text(travellerText);
+
+    // Optional: Update total count in button if needed
+    var totalpax = adt + chd + infl;
+    var totalText = totalpax + (totalpax == 1 ? " Traveller" : " Travellers");
+
+    // You can show total in button tooltip or somewhere else
+    $("#travellerInfoOneway11").attr("title", totalText);
+}
+
+    $(document).ready(function () {
+        // ✅ Model se aayi values ko hidden fields me set karo
+        var adultVal = $("#AdultPassenger").val();
+        var childVal = $("#ChildPassenger").val();
+        var infantVal = $("#InfantPassenger").val();
+
+        // ✅ Hidden fields me values daalo
+        $("#AdultPassengerCount").val(adultVal);
+        $("#ChildPassengerCount").val(childVal);
+        $("#InfantPassengerCount").val(infantVal);
+
+        // ✅ Traveller text update karo
+        var adt = parseInt(adultVal) || 0;
+        var chd = parseInt(childVal) || 0;
+        var infl = parseInt(infantVal) || 0;
+
+        var adultText = adt + (adt == 1 ? " Adult" : " Adults");
+        var childText = chd + (chd == 1 ? " Child" : " Children");
+        var infantText = infl + (infl == 1 ? " Infant" : " Infants");
+
+        $("#travellerText").text(adultText + " - " + childText + " - " + infantText);
+
+        // ✅ Console me check karo (debugging ke liye)
+        console.log("Adult:", $("#AdultPassengerCount").val());
+        console.log("Child:", $("#ChildPassengerCount").val());
+        console.log("Infant:", $("#InfantPassengerCount").val());
+    });
+    //function checkTripType(triptype) {
+    //    $('#hdnTripType').val(triptype);
+    //    if (triptype == "O") {
+    //        $('.btnonegrey').addClass('btnbgchange');
+    //        $('#DepartureDate').addClass('roundtrip');
+    //        $('.btnreturnred').removeClass('btnbgchange');
+    //        $('#returndate').addClass('displaynone');
+
+    //    }
+    //    else {
+    //        $('.btnonegrey').removeClass('btnbgchange');
+    //        $('#DepartureDate').removeClass('roundtrip');
+    //        $('.btnreturnred').addClass('btnbgchange');
+    //        $('#returndate').removeClass('displaynone');
+    //        /* <% --$('#<%=returndate.ClientID %>').show(); --%>*/
+
+    //    }
+    //}
+
+</script>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+    jQuery(function ($) {
+        // ✅ Always single month - condition removed
+        var month = 1;
+        var today = new Date();
+
+        // ✅ Get existing values from hidden fields
+        var existingDeparture = $('#TxtDepartureHidden').val();
+        var existingReturn = $('#TxtReturnDatee').val();
+        var tripType = $('#hdnTripType').val();
+
+        // ✅ Check if we have existing values (edit scenario)
+        var hasExistingValues = existingDeparture && existingDeparture !== "";
+
+        // ✅ default dates (only if no existing values)
+        var defaultDeparture = new Date();
+        defaultDeparture.setDate(today.getDate() + 7);
+        var defaultReturn = new Date();
+        defaultReturn.setDate(today.getDate() + 14);
+
+        // ✅ Determine mode and initial date
+        var initialMode = (tripType === "O") ? "single" : "range";
+        var initialDate = null;
+
+        if (hasExistingValues) {
+            if (tripType === "O") {
+                // Parse existing departure date
+                initialDate = parseDateString(existingDeparture);
+            } else {
+                // Parse both dates for round trip
+                var depDate = parseDateString(existingDeparture);
+                var retDate = parseDateString(existingReturn);
+                if (depDate && retDate) {
+                    initialDate = [depDate, retDate];
+                } else {
+                    initialDate = [defaultDeparture, defaultReturn];
+                }
+            }
+        } else {
+            initialDate = (tripType === "O") ? defaultDeparture : [defaultDeparture, defaultReturn];
+        }
+
+        // Helper function to parse "d M Y" format (e.g., "15 Jan 2025")
+        function parseDateString(dateStr) {
+            if (!dateStr) return null;
+            var parts = dateStr.split(' ');
+            if (parts.length === 3) {
+                var months = {
+                    'Jan': 0, 'Feb': 1, 'Mar': 2, 'Apr': 3, 'May': 4, 'Jun': 5,
+                    'Jul': 6, 'Aug': 7, 'Sep': 8, 'Oct': 9, 'Nov': 10, 'Dec': 11
+                };
+                var day = parseInt(parts[0]);
+                var month = months[parts[1]];
+                var year = parseInt(parts[2]);
+                if (!isNaN(day) && month !== undefined && !isNaN(year)) {
+                    return new Date(year, month, day);
+                }
+            }
+            return null;
+        }
+
+        // ✅ GLOBAL flatpickr
+        window.fp = flatpickr("#TxtDepartureDatee", {
+            mode: initialMode,
+            minDate: "today",
+            maxDate: new Date().fp_incr(366),
+            dateFormat: "d M Y",
+            showMonths: month,
+            defaultDate: initialDate,
+
+            // ✅ onReady - set display values properly
+            onReady: function (selectedDates, dateStr, instance) {
+                if (hasExistingValues) {
+                    // Edit scenario - directly set the display value
+                    if (tripType === "O") {
+                        $("#TxtDepartureDatee").val(existingDeparture);
+                    } else {
+                        $("#TxtDepartureDatee").val(existingDeparture + " - " + existingReturn);
+                    }
+                } else {
+                    // New scenario - use defaults
+                    if (tripType === "O") {
+                        var dep = instance.formatDate(defaultDeparture, "d M Y");
+                        $("#TxtDepartureDatee").val(dep);
+                        $("#TxtDepartureHidden").val(dep);
+                    } else {
+                        var dep = instance.formatDate(defaultDeparture, "d M Y");
+                        var ret = instance.formatDate(defaultReturn, "d M Y");
+                        $("#TxtDepartureDatee").val(dep + " - " + ret);
+                        $("#TxtDepartureHidden").val(dep);
+                        $("#TxtReturnDatee").val(ret);
+                    }
+                }
+            },
+
+            // ✅ onChange - same as working version
+            onChange: function (selectedDates, dateStr, instance) {
+                // 🔥 ONE WAY
+                if ($('#hdnTripType').val() == "O") {
+                    if (selectedDates.length >= 1) {
+                        var dep = instance.formatDate(selectedDates[0], "d M Y");
+                        $("#TxtDepartureDatee").val(dep);
+                        $("#TxtDepartureHidden").val(dep);
+                        $("#TxtReturnDatee").val("");
+                        instance.close();
+                    }
+                    return;
+                }
+
+                // 🔥 ROUND TRIP
+                if (selectedDates.length === 1) {
+                    var dep = instance.formatDate(selectedDates[0], "d M Y");
+                    $("#TxtDepartureDatee").val(dep);
+                    $("#TxtDepartureHidden").val(dep);
+                    $("#TxtReturnDatee").val("");
+                }
+
+                if (selectedDates.length === 2) {
+                    var dep = instance.formatDate(selectedDates[0], "d M Y");
+                    var ret = instance.formatDate(selectedDates[1], "d M Y");
+                    $("#TxtDepartureDatee").val(dep + " - " + ret);
+                    $("#TxtDepartureHidden").val(dep);
+                    $("#TxtReturnDatee").val(ret);
+                    $('#txtfromdatechange').val(dep);
+                    setTimeout(function () {
+                        instance.close();
+                    }, 100);
+                }
+            }
+        });
+
+        // ✅ click open
+        $("#TxtDepartureDatee").on("click", function () {
+            if (window.fp) {
+                window.fp.open();
+            }
+        });
+    });
+
+    // ✅ TRIP TYPE SWITCH (ONEWAY / ROUNDTRIP)
+    function checkTripType(triptype) {
+        $('#JourneyType').val("");
+
+        if (!window.fp) {
+            console.error('Flatpickr not initialized');
+            return;
+        }
+
+        if (triptype == "O") {
+            $('#JourneyType').val("O");
+            $('#hdnTripType').val("O");
+
+            // Update tab UI
+            $('.nav-link').removeClass('active');
+            $('#pills-oneway-tab').addClass('active');
+
+            // Show/hide appropriate content
+            $('#pills-oneway').addClass('show active');
+            $('#pills-round').removeClass('show active');
+
+            // 🔥 SINGLE MODE
+            window.fp.set("mode", "single");
+
+            // 🔥 FIX: range remove + only departure
+            if (window.fp.selectedDates.length > 1) {
+                let firstDate = window.fp.selectedDates[0];
+                window.fp.clear();
+                window.fp.setDate(firstDate, true);
+                $("#TxtReturnDatee").val("");
+            } else if (window.fp.selectedDates.length === 1) {
+                let dep = window.fp.formatDate(window.fp.selectedDates[0], "d M Y");
+                $("#TxtDepartureDatee").val(dep);
+                $("#TxtDepartureHidden").val(dep);
+                $("#TxtReturnDatee").val("");
+            } else {
+                // No date selected - clear return
+                $("#TxtReturnDatee").val("");
+            }
+        } else {
+            $('#JourneyType').val("R");
+            $('#hdnTripType').val("R");
+
+            // Update tab UI
+            $('.nav-link').removeClass('active');
+            $('#pills-round-tab').addClass('active');
+
+            // Show/hide appropriate content
+            $('#pills-oneway').addClass('show active');
+
+            // 🔥 RANGE MODE
+            window.fp.set("mode", "range");
+
+            // 🔥 agar sirf 1 date hai to second auto add
+            if (window.fp.selectedDates.length === 1) {
+                let d1 = window.fp.selectedDates[0];
+                let d2 = new Date(d1);
+                d2.setDate(d1.getDate() + 7);
+                window.fp.setDate([d1, d2], true);
+
+                let ret = window.fp.formatDate(d2, "d M Y");
+                let dep = window.fp.formatDate(d1, "d M Y");
+                $("#TxtDepartureDatee").val(dep + " - " + ret);
+                $("#TxtDepartureHidden").val(dep);
+                $("#TxtReturnDatee").val(ret);
+            } else if (window.fp.selectedDates.length === 2) {
+                let dep = window.fp.formatDate(window.fp.selectedDates[0], "d M Y");
+                let ret = window.fp.formatDate(window.fp.selectedDates[1], "d M Y");
+                $("#TxtDepartureDatee").val(dep + " - " + ret);
+                $("#TxtDepartureHidden").val(dep);
+                $("#TxtReturnDatee").val(ret);
+            }
+        }
+    }
+
+    jQuery(function ($) {
+        // Debug - check values
+        console.log("=== DEBUG START ===");
+        var existingDeparture = $('#TxtDepartureHidden').val();
+        var existingReturn = $('#TxtReturnDatee').val();
+        var tripType = $('#hdnTripType').val();
+
+        console.log("existingDeparture:", existingDeparture);
+        console.log("existingReturn:", existingReturn);
+        console.log("tripType:", tripType);
+        console.log("Model values from hidden fields - Departure:", $('#TxtDepartureHidden').val());
+        console.log("Model values from hidden fields - Return:", $('#TxtReturnDatee').val());
+
+        // Check if hidden fields have correct values from Model
+        var hiddenDeparture = $('#TxtDepartureHidden').val();
+        var hiddenReturn = $('#TxtReturnDatee').val();
+
+        // ✅ SIMPLE FIX - Directly set the input value without flatpickr first
+        if (tripType === "R" && hiddenDeparture && hiddenReturn) {
+            $("#TxtDepartureDatee").val(hiddenDeparture + " - " + hiddenReturn);
+            console.log("Set round trip value:", hiddenDeparture + " - " + hiddenReturn);
+        } else if (tripType === "O" && hiddenDeparture) {
+            $("#TxtDepartureDatee").val(hiddenDeparture);
+            console.log("Set one way value:", hiddenDeparture);
+        }
+
+        // Rest of your code...
+    });
+</script>
+
+<script type="text/javascript">
+    function validate() {
+        var Ret = $('#TxtFlyingFrom').val();
+        if (Ret == "") {
+            alert("@Leavefrom");
+            $('#TxtFlyingFrom').focus();
+            return false;
+        }
+        var Ret = $('#TxtGoingTo').val();
+        if (Ret == "") {
+            alert("@Leaveto");
+            $('#TxtGoingTo').focus();
+            return false;
+        }
+        var Ret = $('#TxtDepartureDatee').val();
+        if (Ret == "") {
+            alert("@edpartdate");
+            $('#TxtDepartureDatee').focus();
+            return false;
+        }
+        if ($("#hdnTripType").val() != "O") {
+            var Ret = $('#TxtReturnDatee').val();
+            if (Ret == "") {
+                alert("@ereturndate");
+                $('#TxtReturnDatee').focus();
+                return false;
+            }
+        }
+    }
+</script>

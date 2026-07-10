@@ -1,0 +1,1091 @@
+﻿
+@model fof.Models.Payments
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex" />
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="~/Content/phoneicon.css" rel="stylesheet" />
+
+    <link href="~/Content/layoutStyle.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap-datepicker.min.css" rel="stylesheet" />
+    <link href="~/feb-icon.png" rel="shortcut icon" type="image/x-icon" />
+    <link href="~/Content/jquery-ui.css" rel="stylesheet" />
+
+    <link rel="canonical" href='@Request.Url.AbsoluteUri'>
+    <script src="~/Content/js/slider2.js"></script>
+    <script src="~/Content/js/jquery.min.js"></script>
+    <script src="~/Scripts/jquery-3.4.1.min.js"></script>
+    <script src="~/Scripts/bootstrap.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="~/Content/js/bootstrap.min.js"></script>
+    <link href="~/Content/MatrixSummary.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="~/Content/updatesearchresult.css" rel="stylesheet" />
+    <link href="~/Content/waf_style.css" rel="stylesheet" />
+    <link href="~/Content/modified_style.css" rel="stylesheet" />
+    <link href="~/Content/searchresult.css" rel="stylesheet" />
+    <link href="~/Content/contact.css" rel="stylesheet" />
+    <link href="~/Content/modifysearch.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap.css" rel="stylesheet" />
+    <link href="~/Content/Site.css" rel="stylesheet" />
+    <script src="~/Content/js/site.js"></script>
+    <link href="~/Content/phoneicon.css" rel="stylesheet" />
+    @*<link href="~/Content/passengerDetail.css" rel="stylesheet" />*@
+    <link href="~/Content/paymentdetail.css" rel="stylesheet" />
+    <link href="~/Content/paymentdetails.css" rel="stylesheet" />
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="../CardValidation/jquery.creditCardValidator.js"></script>
+
+
+    @{
+        var filteryourresult = fof.Models.UTM.FCcontentEN.filteryourresult;
+        var modifysearch = fof.Models.UTM.FCcontentEN.modifysearch;
+        var hoursaday = fof.Models.UTM.FCcontentEN.hoursaday;
+        var daysaweek = fof.Models.UTM.FCcontentEN.daysaweek;
+        var direct = fof.Models.UTM.FCcontentEN.direct;
+        var person = fof.Models.UTM.FCcontentEN.person;
+        var select = fof.Models.UTM.FCcontentEN.select;
+        var flightdetails = fof.Models.UTM.FCcontentEN.flightdetails;
+        var moreflights = fof.Models.UTM.FCcontentEN.moreflights;
+        var stop = fof.Models.UTM.FCcontentEN.stop;
+        var traveller = fof.Models.UTM.FCcontentEN.traveller;
+        var economy = fof.Models.UTM.FCcontentEN.economy;
+        var premiumeconomy = fof.Models.UTM.FCcontentEN.premiumeconomy;
+        var roundtrip = fof.Models.UTM.FCcontentEN.roundtrip;
+        var oneway = fof.Models.UTM.FCcontentEN.oneway;
+        var business = fof.Models.UTM.FCcontentEN.business;
+        var firstclass = fof.Models.UTM.FCcontentEN.firstclass;
+        var children = fof.Models.UTM.FCcontentEN.children;
+        var infant = fof.Models.UTM.FCcontentEN.infant;
+        var below = fof.Models.UTM.FCcontentEN.below;
+        var years = fof.Models.UTM.FCcontentEN.years;
+        var clearall = fof.Models.UTM.FCcontentEN.clearall;
+        var stops = fof.Models.UTM.FCcontentEN.stops;
+        var airlines = fof.Models.UTM.FCcontentEN.airlines;
+        var times = fof.Models.UTM.FCcontentEN.times;
+        var takeoff = fof.Models.UTM.FCcontentEN.takeoff;
+        var landing = fof.Models.UTM.FCcontentEN.landing;
+        var landingat = fof.Models.UTM.FCcontentSPN.landingat;
+        var price = fof.Models.UTM.FCcontentEN.price;
+        var selectall = fof.Models.UTM.FCcontentEN.selectall;
+        var Return = fof.Models.UTM.FCcontentEN.Return;
+        var ContactDetails = fof.Models.UTM.FCcontentEN.ContactDetails;
+        var LeadPassenger = fof.Models.UTM.FCcontentEN.LeadPassenger;
+        var Email = fof.Models.UTM.FCcontentEN.Email;
+        var VerifyEmailAddress = fof.Models.UTM.FCcontentEN.VerifyEmailAddress;
+        var MainContactNumber = fof.Models.UTM.FCcontentEN.MainContactNumber;
+        var Emailconfirmationmsg = fof.Models.UTM.FCcontentEN.Emailconfirmationmsg;
+        var MobileNumber = fof.Models.UTM.FCcontentEN.MobileNumber;
+        var MobileNobmsg = fof.Models.UTM.FCcontentEN.MobileNobmsg;
+        var paxnamemsg = fof.Models.UTM.FCcontentEN.paxnamemsg;
+        var checkboxhalfmsg = fof.Models.UTM.FCcontentEN.checkboxhalfmsg;
+        var Term = fof.Models.UTM.FCcontentEN.Term;
+        var Condition = fof.Models.UTM.FCcontentEN.Condition;
+        var Checkboxfullmesg = fof.Models.UTM.FCcontentEN.Checkboxfullmesg;
+        var Policy = fof.Models.UTM.FCcontentEN.Policy;
+        var Privacy = fof.Models.UTM.FCcontentEN.Privacy;
+        var ContinuetoBook = fof.Models.UTM.FCcontentEN.ContinuetoBook;
+        var PleaseWait = fof.Models.UTM.FCcontentEN.PleaseWait;
+        var PaymentDetails = fof.Models.UTM.FCcontentEN.PaymentDetails;
+        var Expirationdate = fof.Models.UTM.FCcontentEN.Expirationdate;
+        var cardnumber = fof.Models.UTM.FCcontentEN.Cardnumber;
+        var Month = fof.Models.UTM.FCcontentEN.Month;
+        var Cardvalidateionplace = fof.Models.UTM.FCcontentEN.Cardvalidateionplace;
+        var Securitycode = fof.Models.UTM.FCcontentEN.Securitycode;
+        var CVVnumberplace = fof.Models.UTM.FCcontentEN.CVVnumberplace;
+        var Nameoncard = fof.Models.UTM.FCcontentEN.Nameoncard;
+        var FullName = fof.Models.UTM.FCcontentEN.FullName;
+        var BillingDetails = fof.Models.UTM.FCcontentEN.BillingDetails;
+        var BillingAddress = fof.Models.UTM.FCcontentEN.BillingAddress;
+        var City = fof.Models.UTM.FCcontentEN.City;
+        var FlightInformation = fof.Models.UTM.FCcontentEN.FlightInformation;
+        var PostalCode = fof.Models.UTM.FCcontentEN.PostalCode;
+        var Country = fof.Models.UTM.FCcontentEN.Country;
+        var EnterPostalCode = fof.Models.UTM.FCcontentEN.EnterPostalCode;
+        var Entercityname = fof.Models.UTM.FCcontentEN.Entercityname;
+        var CardnumEnter = fof.Models.UTM.FCcontentEN.CardnumEnter;
+
+        var Cardnumverify2 = (fof.Models.UTM.FCcontentEN.Cardnumverify);
+        var CardnumEnter2 = (fof.Models.UTM.FCcontentEN.CardnumEnter);
+        var Selectmonth2 = (fof.Models.UTM.FCcontentEN.Selectmonth);
+        var Selectyear2 = (fof.Models.UTM.FCcontentEN.Selectyear);
+        var Entersecuritycode2 = (fof.Models.UTM.FCcontentEN.Entersecuritycode);
+        var Nameoncardvalidate2 = (fof.Models.UTM.FCcontentEN.Nameoncardvalidate);
+        var CardnumEntervalidate2 = (fof.Models.UTM.FCcontentEN.CardnumEntervalidate);
+        var Entercityvalidate2 = (fof.Models.UTM.FCcontentEN.Entercityvalidate);
+        var Enterpostalrvalidate2 = (fof.Models.UTM.FCcontentEN.Enterpostalrvalidate);
+        var Entercountyrvalidate2 = (fof.Models.UTM.FCcontentEN.Entercountyrvalidate);
+        var Address12 = (fof.Models.UTM.FCcontentEN.Address1);
+        var Expriyvalidation2 = (fof.Models.UTM.FCcontentEN.Expriyvalidation);
+        var selectUS = "selected";
+        var selectAR = "";
+        var selectMX = "";
+
+        if (Model.Hap.ToLower().Contains("ffc_vj"))
+        {
+            selectUS = "";
+            filteryourresult = fof.Models.UTM.FCcontentSPN.filteryourresult;
+            modifysearch = fof.Models.UTM.FCcontentSPN.modifysearch;
+            hoursaday = fof.Models.UTM.FCcontentSPN.hoursaday;
+            daysaweek = fof.Models.UTM.FCcontentSPN.daysaweek;
+            direct = fof.Models.UTM.FCcontentSPN.direct;
+            person = fof.Models.UTM.FCcontentSPN.person;
+            select = fof.Models.UTM.FCcontentSPN.select;
+            flightdetails = fof.Models.UTM.FCcontentSPN.flightdetails;
+            moreflights = fof.Models.UTM.FCcontentSPN.moreflights;
+            stop = fof.Models.UTM.FCcontentSPN.stop;
+            traveller = fof.Models.UTM.FCcontentSPN.traveller;
+            economy = fof.Models.UTM.FCcontentSPN.economy;
+            premiumeconomy = fof.Models.UTM.FCcontentSPN.premiumeconomy;
+            roundtrip = fof.Models.UTM.FCcontentSPN.roundtrip;
+            oneway = fof.Models.UTM.FCcontentSPN.oneway;
+            business = fof.Models.UTM.FCcontentSPN.business;
+            firstclass = fof.Models.UTM.FCcontentSPN.firstclass;
+            children = fof.Models.UTM.FCcontentSPN.children;
+            infant = fof.Models.UTM.FCcontentSPN.infant;
+            below = fof.Models.UTM.FCcontentSPN.below;
+            years = fof.Models.UTM.FCcontentSPN.years;
+            clearall = fof.Models.UTM.FCcontentSPN.clearall;
+            stops = fof.Models.UTM.FCcontentSPN.stops;
+            airlines = fof.Models.UTM.FCcontentSPN.airlines;
+            times = fof.Models.UTM.FCcontentSPN.times;
+            takeoff = fof.Models.UTM.FCcontentSPN.takeoff;
+            landing = fof.Models.UTM.FCcontentSPN.landing;
+            landingat = fof.Models.UTM.FCcontentSPN.landingat;
+            price = fof.Models.UTM.FCcontentSPN.price;
+            selectall = fof.Models.UTM.FCcontentSPN.selectall;
+            Return = fof.Models.UTM.FCcontentSPN.Return;
+            ContactDetails = fof.Models.UTM.FCcontentSPN.ContactDetails;
+            Email = fof.Models.UTM.FCcontentSPN.Email;
+            VerifyEmailAddress = fof.Models.UTM.FCcontentSPN.VerifyEmailAddress;
+            MainContactNumber = fof.Models.UTM.FCcontentSPN.MainContactNumber;
+            Emailconfirmationmsg = fof.Models.UTM.FCcontentSPN.Emailconfirmationmsg;
+            MobileNumber = fof.Models.UTM.FCcontentSPN.MobileNumber;
+            MobileNobmsg = fof.Models.UTM.FCcontentSPN.MobileNobmsg;
+            paxnamemsg = fof.Models.UTM.FCcontentSPN.paxnamemsg;
+            checkboxhalfmsg = fof.Models.UTM.FCcontentSPN.checkboxhalfmsg;
+            Term = fof.Models.UTM.FCcontentSPN.Term;
+            Condition = fof.Models.UTM.FCcontentSPN.Condition;
+            Checkboxfullmesg = fof.Models.UTM.FCcontentSPN.Checkboxfullmesg;
+            Policy = fof.Models.UTM.FCcontentSPN.Policy;
+            ContinuetoBook = fof.Models.UTM.FCcontentSPN.ContinuetoBook;
+            PleaseWait = fof.Models.UTM.FCcontentSPN.PleaseWait;
+            PaymentDetails = fof.Models.UTM.FCcontentSPN.PaymentDetails;
+            cardnumber = fof.Models.UTM.FCcontentSPN.Cardnumber;
+            Expirationdate = fof.Models.UTM.FCcontentSPN.Expirationdate;
+            Month = fof.Models.UTM.FCcontentSPN.Month;
+            Cardvalidateionplace = fof.Models.UTM.FCcontentSPN.Cardvalidateionplace;
+            Securitycode = fof.Models.UTM.FCcontentSPN.Securitycode;
+            CVVnumberplace = fof.Models.UTM.FCcontentSPN.CVVnumberplace;
+            Nameoncard = fof.Models.UTM.FCcontentSPN.Nameoncard;
+            FullName = fof.Models.UTM.FCcontentSPN.FullName;
+            BillingDetails = fof.Models.UTM.FCcontentSPN.BillingDetails;
+            BillingAddress = fof.Models.UTM.FCcontentSPN.BillingAddress;
+            City = fof.Models.UTM.FCcontentSPN.City;
+            FlightInformation = fof.Models.UTM.FCcontentSPN.FlightInformation;
+            PostalCode = fof.Models.UTM.FCcontentSPN.PostalCode;
+            Country = fof.Models.UTM.FCcontentSPN.Country;
+            EnterPostalCode = fof.Models.UTM.FCcontentSPN.EnterPostalCode;
+            Entercityname = fof.Models.UTM.FCcontentSPN.Entercityname;
+            CardnumEnter = fof.Models.UTM.FCcontentSPN.CardnumEnter;
+            Cardnumverify2 = (fof.Models.UTM.FCcontentSPN.Cardnumverify);
+            CardnumEnter2 = (fof.Models.UTM.FCcontentSPN.CardnumEnter);
+            Selectmonth2 = (fof.Models.UTM.FCcontentSPN.Selectmonth);
+            Selectyear2 = (fof.Models.UTM.FCcontentSPN.Selectyear);
+            Entersecuritycode2 = (fof.Models.UTM.FCcontentSPN.Entersecuritycode);
+            Nameoncardvalidate2 = (fof.Models.UTM.FCcontentSPN.Nameoncardvalidate);
+            CardnumEntervalidate2 = (fof.Models.UTM.FCcontentSPN.CardnumEntervalidate);
+            Entercityvalidate2 = (fof.Models.UTM.FCcontentSPN.Entercityvalidate);
+            Enterpostalrvalidate2 = (fof.Models.UTM.FCcontentSPN.Enterpostalrvalidate);
+            Entercountyrvalidate2 = (fof.Models.UTM.FCcontentSPN.Entercountyrvalidate);
+            Address12 = (fof.Models.UTM.FCcontentSPN.Address1);
+            Expriyvalidation2 = (fof.Models.UTM.FCcontentSPN.Expriyvalidation);
+            if (Model.Hap.ToLower().Contains("ffc_vj_mx"))
+            {
+                selectAR = ""; selectMX = "selected";
+            }
+
+            if (Model.Hap.ToLower().Contains("ffc_vj_ar"))
+            {
+                selectAR = "selected"; selectMX = "";
+            }
+        }
+    }
+    <script>
+        function isAlphaKey(evt) {
+            var charCode = evt.which ? evt.which : evt.keyCode;
+
+            if (
+                (charCode >= 65 && charCode <= 90) ||  // A-Z
+                (charCode >= 97 && charCode <= 122) || // a-z
+                charCode == 32                         // space
+            ) {
+                return true;
+            }
+            return false;
+        }
+        function isNumberKey(evt) {
+            var charCode = evt.which ? evt.which : evt.keyCode;
+
+            if (charCode >= 48 && charCode <= 57) { // 0-9
+                return true;
+            }
+            return false;
+        }
+    </script>
+    <script type="text/javascript">
+        function loaderOn() {
+            var btn = document.getElementById("btnSubmit_Click");
+            btn.disabled = false;
+            btn.innerHTML = 'Continue to Book<i class="fa fa-arrow-right ml-10" aria-hidden="true"></i>';
+            RemoveLoader();
+        }
+        $(document).ready(function () {
+            $("#btnSubmit_Click").click(function () {
+                var isValid = true;
+
+                var btn = document.getElementById("btnSubmit_Click");
+                if (btn) {
+                    btn.disabled = true;
+                    btn.innerHTML = 'Please wait<span class="loading-dots"></span>';
+                }
+                setTimeout(function () {
+                    validatePaxDetails();
+                }, 50);
+            })
+        })
+
+
+        function validatePaxDetails() {
+            var Cardnumverify = '@Cardnumverify2';
+            var CardnumEnter = '@CardnumEnter2';
+            var Selectmonth = '@Selectmonth2';
+            var Selectyear = '@Selectyear2';
+            var Entersecuritycode = '@Entersecuritycode2';
+            var Nameoncardvalidate = '@Nameoncardvalidate2';
+            var CardnumEntervalidate = '@CardnumEntervalidate2';
+            var Entercityvalidate = '@Entercityvalidate2';
+            var Enterpostalrvalidate = '@Enterpostalrvalidate2';
+            var Entercountyrvalidate = '@Entercountyrvalidate2';
+            var Address1 = '@Address12';
+            $(".required-fields").text("");
+            $("#txtvalidator").val("true");
+
+            //if ($("#txtvalidator").val() == "true") {
+            //    $("html ,body").scrollTop(0);
+            //    $(".loader_parent_div").css("display", "flex");
+            //    $("body").css("overflow", "hidden");
+            //}
+
+            if ($("#txtCardNo").val() == "" || $("#txtCardNo").val() == null) {
+                $("#ReqtxtCardNo").show();
+                $("#txtvalidator").val("false");
+                $("#ReqtxtCardNo").html(CardnumEnter);
+                $("#txtCardNo").focus();
+                loaderOn()
+                return false;
+            }
+
+            var jv = jQuery.noConflict();
+            var cardName = "";
+            $('#txtCardNo').validateCreditCard(function (result) {
+                if (result.valid == false) {
+                    cardName = Nameoncardvalidate;
+                }
+            });
+
+            if (cardName.toString() != "" && cardName != null) {
+                $("#ReqtxtCardNovalid").html(Cardnumverify);
+                $("#txtCardNo").focus();
+                loaderOn()
+                return false;
+            }
+
+            if ($("#ddlMonth").val() == "" || $("#ddlMonth").val() == null || $("#ddlMonth").val() == "0") {
+                $("#ReqddlMonth").show();
+                $("#txtvalidator").val("false");
+                $("#ReqddlMonth").html(Selectmonth);
+                $("#ddlMonth").focus();
+                loaderOn()
+                return false;
+            }
+
+            if ($("#ddlYear").val() == "" || $("#ddlYear").val() == null || $("#ddlYear").val() == "0") {
+                $("#ReqddlYear").show();
+                $("#txtvalidator").val("false");
+                $("#ReqddlYear").html(Selectyear);
+                $("#ddlYear").focus();
+                loaderOn()
+                return false;
+            }
+
+            if ($("#txtcvc").val() == "" || $("#txtcvc").val() == null || $("#txtcvc").val().length < 3) {
+                $("#Reqtxtcvc").show();
+                $("#txtvalidator").val("false");
+                $("#Reqtxtcvc").html(Entersecuritycode);
+                $("#txtcvc").focus();
+                loaderOn()
+                return false;
+            }
+
+            if ($("#txtCardholder").val() == "" || $("#txtCardholder").val() == null) {
+                $("#ReqtxtCardholderName").show();
+                $("#txtvalidator").val("false");
+                $("#ReqtxtCardholderName").html(Nameoncardvalidate);
+                $("#txtCardholder").focus();
+                loaderOn()
+                return false;
+            }
+
+            if ($("#txtAdd1").val() == "" || $("#txtAdd1").val() == null) {
+                $("#ReqtxtAdd1").show();
+                $("#txtvalidator").val("false");
+                $("#ReqtxtAdd1").html(Address1);
+                $("#txtAdd1").focus();
+                loaderOn()
+                return false;
+            }
+
+            if ($("#txtCity").val() == "" || $("#txtCity").val() == null) {
+                $("#ReqtxtCity").show();
+                $("#txtvalidator").val("false");
+                $("#ReqtxtCity").html(Entercityvalidate);
+                $("#txtCity").focus();
+                loaderOn()
+                return false;
+            }
+
+            if ($("#txtPostal").val() == "" || $("#txtPostal").val() == null) {
+                $("#ReqtxtPostal").show();
+                $("#txtvalidator").val("false");
+                $("#ReqtxtPostal").html(Enterpostalrvalidate);
+                $("#txtPostal").focus();
+                loaderOn()
+                return false;
+            }
+            if ($("#txtstate").val() == "" || $("#txtstate").val() == null) {
+                $("#Reqtxtstate").show();
+                $("#txtvalidator").val("false");
+                $("#Reqtxtstate").html(Enterpostalrvalidate);
+                $("#txtstate").focus();
+                loaderOn()
+                return false;
+            }
+            if ($("#ddlCountry").val() == "0" || $("#ddlCountry").val() == "" || $("#ddlCountry").val() == null) {
+                $("#txtvalidator").val("false");
+                $("#ReqddlCountry").show();
+                $("#ReqddlCountry").html(Entercountyrvalidate);
+                $("#ddlCountry").focus();
+                loaderOn()
+                return false;
+            }
+
+            if ($("#txtvalidator").val() == "true") {
+                var data = $("#PaxDetailsForm").serializeArray();
+                $.ajax({
+                    type: "POST",
+                    url: '/Payment/SavePaymentDetailsInAsync/',
+                    data: {
+                        __RequestVerificationToken: $('input[name="__RequestVerificationToken"]').val(),
+                        Add1: $("#txtAdd1").val(),
+                        Add2: $("#txtAdd2").val(),
+                        City: $("#txtCity").val(),
+                        Country: $("#ddlCountry").val(),
+                        Postal: $("#txtPostal").val(),
+                        State: $("#txtstate").val(),
+                        CardholderName: $("#txtCardholder").val(),
+                        CardNo: $("#txtCardNo").val(),
+                        cvc: $("#txtcvc").val(),
+                        ExpMonth: $("#ddlMonth").val(),
+                        expYear: $("#ddlYear").val(),
+                        RefBooking: $("#RefBooking").val(),
+                        hdnResultId: $("#hdnResultId").val()
+                    },
+                    async: false,
+                    success: function (result) {
+                        if (result == "Success") {
+                            $("#PaxDetailsForm").submit();
+                            return true;
+                        } else {
+                            $(".loader_parent_div").css("display", "none");
+                            $("body").css("overflow", "auto");
+                            return false;
+                        }
+                    }
+                });
+
+            }
+            else {
+                $(".loader_parent_div").css("display", "none");
+                $("body").css("overflow", "auto");
+                return false;
+            }
+        }
+
+
+        function isCharKey(event) {
+            if ((event.keyCode == 33) || (event.keyCode == 34) || (event.keyCode == 36) || (event.keyCode == 37) || (event.keyCode == 38) || (event.keyCode == 42) || (event.keyCode == 47) || (event.keyCode == 48) || (event.keyCode == 49) || (event.keyCode == 50) || (event.keyCode == 50) || (event.keyCode == 51) || (event.keyCode == 52) || (event.keyCode == 53) || (event.keyCode == 54) || (event.keyCode == 55) || (event.keyCode == 56) || (event.keyCode == 57) || (event.keyCode == 60) || (event.keyCode == 62) || (event.keyCode == 63) || (event.keyCode == 64) || (event.keyCode == 92) || (event.keyCode == 94) || (event.keyCode == 96) || (event.keyCode == 124) || (event.keyCode == 126)) {
+                return false;
+            }
+            else {
+                return true;
+            }
+        }
+
+        function isNumberKey(evt) {
+            var charCode = (evt.which) ? evt.which : evt.keyCode;
+            if (charCode > 31 && (charCode < 48 || charCode > 57))
+                return false;
+            return true;
+        }
+
+        function IsEmail(email) {
+            var regex =
+                /^([a-zA-Z0-9_\.\-\+])+\@@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/;
+            if (!regex.test(email)) {
+                return false;
+            }
+            else {
+                return true;
+            }
+        }
+
+        function ValidateEmail(e) {
+            return /^([\w-\.]+)@@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.)|(([\w-]+\.)+))([a-zA-Z]{2,4}|[0-9]{1,3})(\]?)$/.test(e)
+        }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="~/CardValidation/jquery.creditCardValidator.js"></script>
+    <link href="~/Content/paxWait.css" rel="stylesheet" />
+    <link href="~/ffccss/header.css" rel="stylesheet" />
+
+</head>
+
+<body>
+    <div class="loader_parent_div">
+        <div>
+            <div class="loader"></div>
+            <br />
+            <div id="loader_" class="waiting_loader">@PleaseWait</div>
+        </div>
+    </div>
+    <div class="sub-header">
+        <div class="container">
+            <nav class="colorlib-nav" role="navigation">
+                <div class="top-menu">
+                    <div class="container">
+                        <div class="row">
+                            <nav class="navbar navbar-default navbar-fixed-top">
+                                <div class="container">
+                                    <div class="navbar-header">
+
+                                        <a class="navbar-brand" href="/">
+                                            <img class="logo5mg" src="../images/logo.png" />
+                                        </a>
+                                        <p class="mb_top_border colorlib-logo-phone  tefsfgatefsfga">
+                                            <a href="tel:@DataModel.WebsiteStaticData.ContactNo1" class="call_num">
+                                                <i class="fa-solid fa-phone-volume"></i>
+
+                                            </a>
+                                        </p>
+                                    </div>
+                                    <div id="navbar" class="collapse navbar-collapse">
+                                        <ul class="nav navbar-nav navbar-right">
+                                            <li class="deislargsearch">
+                                            </li>
+                                            <li class="mobile-sec-edit" onclick="cssmodalfadeup()">
+                                                <div class="whitecolor">
+                                                    <div class="editmenutg">
+                                                        <div class="txtnews"><span runat="server" id="sitesearchdetail"></span></div>
+                                                        <div class="margin-top-fx">
+                                                            <span id="sitesearchdate" runat="server"> </span><span class="clknotfix"><i class="fa fa-user"></i><label id="sitesearchpax" runat="server" class="leftpaddeq"></label></span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="editpenperdiv"><i class="fa fa-solid fa-pen"></i></div>
+                                                </div>
+                                            </li>
+                                            <li class="sectionmobiledvi">
+                                                <ul class="nav navbar-nav">
+                                                    <li class="mb_top_border colorlib-logo-phone">
+                                                        <a href="tel:@DataModel.WebsiteStaticData.ContactNo1" class="call_num">
+                                                            <i class="fa-solid fa-phone-volume"></i>
+                                                            <div class="hdctnum">
+                                                                <span>@DataModel.WebsiteStaticData.ContactNo1</span>
+                                                                <span class="monumber_text">24 hours a day / 7 days a week</span>
+                                                            </div>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <div class="container" style=" margin-top: 45px;margin-bottom:50px;">
+        <div class="row">
+            <form id="PaxDetailsForm" action="booking/@Model.hdnResultId" name="PaxDetailsForm" method="post">
+                @Html.AntiForgeryToken()
+                <input name="hdnResultId" type="text" id="hdnResultId" value="@Model.hdnResultId" class="form-control hidden hide" style="display:none;">
+                <input name="RefBooking" type="text" id="RefBooking" value="@Model.RefBooking" class="form-control hidden hide" style="display:none;">
+                <div class="col-md-12 padding-left-right" style="margin-top: 55px; margin-bottom: 20px;">
+                    <div class="col-md-8">
+                        <p class="ptgf"><i class="fa fa-credit-card-alt" aria-hidden="true"></i>&nbsp;@PaymentDetails</p>
+                        <div class="pax-fields soft-labels">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="col-md-8">
+                                        <div class="row mb-15">
+                                            <div class="col-md-5 ">
+                                                <label><strong class="medium">@cardnumber</strong></label>
+                                            </div>
+                                            <div class="col-md-7">
+                                                <input name="txtCardNo" type="text" id="txtCardNo" class="form-control" maxlength="16" onkeypress="return isNumberKey(event);" placeholder="@Cardvalidateionplace">
+                                                <span class="required-fields" id="ReqtxtCardNo"></span>
+                                                <span class="required-fields" id="ReqtxtCardNovalid"></span>
+                                            </div>
+                                        </div>
+                                        <div class="row mb-15">
+                                            <div class="col-md-5">
+                                                <label><strong class="medium">@Expirationdate </strong></label>
+                                            </div>
+                                            <div class="col-md-7">
+                                                <div class="col-md-6 pdr_right">
+                                                    <select name="ddlExpMonth" id="ddlMonth" class="form-control">
+                                                        <option selected="selected" value="0">@Month</option>
+                                                        @for (int m = 1; m <= 12; m++)
+                                                        {
+                                                            <option value="@m">@m</option>
+                                                        }
+                                                    </select>
+                                                    <span class="required-fields" id="ReqddlMonth"></span>
+                                                </div>
+                                                <div class="col-md-6 pdl_left">
+                                                    <select name="ddlexpYear" id="ddlYear" class="form-control">
+                                                        <option selected="selected" value="0">@years</option>
+                                                        @for (int i = DateTime.Now.Year; i < DateTime.Now.Year + 16; i++)
+                                                        {
+                                                            <option value="@i">@i</option>
+                                                        }
+                                                    </select>
+                                                    <span class="required-fields" id="ReqddlYear"></span>
+                                                    <p style="color: red; font-size: x-small; padding-top: 4px; margin: 0px;" id="month_msg"></p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row mb-15">
+                                            <div class="col-md-5">
+                                                <label><strong class="medium">@Securitycode </strong></label>
+                                            </div>
+                                            <div class="col-md-7 cardcvvcls">
+                                                <input name="txtcvc" type="text" id="txtcvc" class="form-control" onkeypress="return isNumberKey(event);" maxlength="4" placeholder="@CVVnumberplace">
+                                                <span class="required-fields" id="Reqtxtcvc"></span>
+                                            </div>
+                                        </div>
+                                        <div class="row mb-15">
+                                            <div class="col-md-5 ">
+                                                <label><strong class="medium">@Nameoncard</strong></label>
+                                            </div>
+                                            <div class="col-md-7">
+                                                <input name="txtCardholderName" type="text" id="txtCardholder" class="form-control" placeholder="@FullName">
+                                                <span class="required-fields" id="ReqtxtCardholderName"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <img src="/content/images/paycard.png" class="img-responsive">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="ptgf"><i class="fa fa-address-card" aria-hidden="true"></i>&nbsp;@BillingDetails</p>
+                        <ul class="list booking-item-passengers" id="PassengersList">
+                            <li id="PassengerBlock1" data-id="1" data-type="Adult">
+
+
+                                <div class="soft-labels">
+
+                                    <div class="p-0">
+                                        <div class="row">
+                                            <div class="col-md-6" style="width:100%">
+                                                <div class="form-group">
+                                                    <label><strong class="medium">@BillingAddress</strong></label>
+                                                    <div class="col-sm-12 col-md-12 col-xs-12 input-group">
+                                                        <input name="txtAdd1" type="text" id="txtAdd1" class="form-control" placeholder="@BillingAddress">
+                                                        <span class="required-fields" id="ReqtxtAdd1"></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6" style="display:none">
+                                                <div class="form-group">
+                                                    <label><strong class="medium">Address 2 </strong></label>
+                                                    <div class="col-sm-12 col-md-12 col-xs-12 input-group">
+                                                        <input name="txtAdd2" type="text" id="txtAdd2" class="form-control" placeholder="Address 2">
+                                                        <span class="required-fields" id="ReqtxtAdd2"></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-3">
+                                                <div class="form-group">
+                                                    <label><strong class="medium">@City</strong></label>
+                                                    <div class="col-sm-12 col-md-12 col-xs-12 input-group">
+                                                        <input name="txtCity" type="text" id="txtCity" onkeypress="return isAlphaKey(event)" class="form-control" placeholder="@Entercityname">
+                                                        <span class="required-fields" id="ReqtxtCity"></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-3">
+                                                <div class="form-group">
+                                                    <label><strong class="medium">@PostalCode</strong></label>
+                                                    <div class="col-sm-12 col-md-12 col-xs-12 input-group">
+                                                        <input name="txtPostal" type="text" id="txtPostal" onkeypress="return isNumberKey(event)" class="form-control" placeholder="@EnterPostalCode">
+                                                        <span class="required-fields" id="ReqtxtPostal"></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-3">
+                                                <div class="form-group">
+                                                    <label><strong class="medium">State</strong></label>
+                                                    <div class="col-sm-12 col-md-12 col-xs-12 input-group">
+                                                        <input name="txtstate" type="text" onkeypress="return isAlphaKey(event)" id="txtstate" class="form-control" placeholder="State">
+                                                        <span class="required-fields" id="Reqtxtstate"></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-3">
+                                                <div class="form-group">
+                                                    <label><strong class="medium">@Country </strong></label>
+                                                    <div class="col-sm-12 col-md-12 col-xs-12 input-group">
+                                                        <select name="ddlCountry" id="ddlCountry" class="form-control">
+                                                            <option value="">Select</option>
+                                                            <option value="AF">Afghanistan</option>
+                                                            <option value="AX">Aland Islands</option>
+                                                            <option value="AL">Albania</option>
+                                                            <option value="DZ">Algeria</option>
+                                                            <option value="AS">American Samoa</option>
+                                                            <option value="AD">Andorra</option>
+                                                            <option value="AO">Angola</option>
+                                                            <option value="AI">Anguilla</option>
+                                                            <option value="AQ">Antarctica</option>
+                                                            <option value="AG">Antigua and Barbuda</option>
+                                                            <option value="AR" @selectAR>Argentina</option>
+                                                            <option value="AM">Armenia</option>
+                                                            <option value="AW">Aruba</option>
+                                                            <option value="AU">Australia</option>
+                                                            <option value="AT">Austria</option>
+                                                            <option value="AZ">Azerbaijan</option>
+                                                            <option value="BS">Bahamas</option>
+                                                            <option value="BH">Bahrain</option>
+                                                            <option value="BD">Bangladesh</option>
+                                                            <option value="BB">Barbados</option>
+                                                            <option value="BY">Belarus</option>
+                                                            <option value="BE">Belgium</option>
+                                                            <option value="BZ">Belize</option>
+                                                            <option value="BJ">Benin</option>
+                                                            <option value="BM">Bermuda</option>
+                                                            <option value="BT">Bhutan</option>
+                                                            <option value="BO">Bolivia</option>
+                                                            <option value="BA">Bosnia and Herzegovina</option>
+                                                            <option value="BW">Botswana</option>
+                                                            <option value="BV">Bouvet Island</option>
+                                                            <option value="BR">Brazil</option>
+                                                            <option value="BN">Brunei Darussalam</option>
+                                                            <option value="BG">Bulgaria</option>
+                                                            <option value="BF">Burkina Faso</option>
+                                                            <option value="BI">Burundi</option>
+                                                            <option value="KH">Cambodia</option>
+                                                            <option value="CM">Cameroon</option>
+                                                            <option value="CA">Canada</option>
+                                                            <option value="CV">Cape Verde</option>
+                                                            <option value="KY">Cayman Islands</option>
+                                                            <option value="CF">Central African Republic</option>
+                                                            <option value="TD">Chad</option>
+                                                            <option value="CL">Chile</option>
+                                                            <option value="CN">China</option>
+                                                            <option value="CX">Christmas Island</option>
+                                                            <option value="CC">Cocos (Keeling) Islands</option>
+                                                            <option value="CO">Colombia</option>
+                                                            <option value="KM">Comoros</option>
+                                                            <option value="CG">Congo</option>
+                                                            <option value="CK">Cook Islands</option>
+                                                            <option value="CR">Costa Rica</option>
+                                                            <option value="CI">C&#244;te d'Ivoire</option>
+                                                            <option value="HR">Croatia</option>
+                                                            <option value="CU">Cuba</option>
+                                                            <option value="CY">Cyprus</option>
+                                                            <option value="CZ">Czech Republic</option>
+                                                            <option value="DK">Denmark</option>
+                                                            <option value="DJ">Djibouti</option>
+                                                            <option value="DM">Dominica</option>
+                                                            <option value="DO">Dominican Republic</option>
+                                                            <option value="EC">Ecuador</option>
+                                                            <option value="EG">Egypt</option>
+                                                            <option value="SV">El Salvador</option>
+                                                            <option value="GQ">Equatorial Guinea</option>
+                                                            <option value="ER">Eritrea</option>
+                                                            <option value="EE">Estonia</option>
+                                                            <option value="ET">Ethiopia</option>
+                                                            <option value="FO">Faroe Islands</option>
+                                                            <option value="FJ">Fiji</option>
+                                                            <option value="FI">Finland</option>
+                                                            <option value="FR">France</option>
+                                                            <option value="GF">French Guiana</option>
+                                                            <option value="PF">French Polynesia</option>
+                                                            <option value="GA">Gabon</option>
+                                                            <option value="GM">Gambia</option>
+                                                            <option value="GE">Georgia</option>
+                                                            <option value="DE">Germany</option>
+                                                            <option value="GH">Ghana</option>
+                                                            <option value="GI">Gibraltar</option>
+                                                            <option value="GR">Greece</option>
+                                                            <option value="GL">Greenland</option>
+                                                            <option value="GD">Grenada</option>
+                                                            <option value="GP">Guadeloupe</option>
+                                                            <option value="GU">Guam</option>
+                                                            <option value="GT">Guatemala</option>
+                                                            <option value="GG">Guernsey</option>
+                                                            <option value="GN">Guinea</option>
+                                                            <option value="GW">Guinea-Bissau</option>
+                                                            <option value="GY">Guyana</option>
+                                                            <option value="HT">Haiti</option>
+                                                            <option value="HN">Honduras</option>
+                                                            <option value="HK">Hong Kong</option>
+                                                            <option value="HU">Hungary</option>
+                                                            <option value="IS">Iceland</option>
+                                                            <option value="IN">India</option>
+                                                            <option value="ID">Indonesia</option>
+                                                            <option value="IR">Iran Islamic Republic of</option>
+                                                            <option value="IQ">Iraq</option>
+                                                            <option value="IE">Ireland</option>
+                                                            <option value="IM">Isle of Man</option>
+                                                            <option value="IL">Israel</option>
+                                                            <option value="IT">Italy</option>
+                                                            <option value="JM">Jamaica</option>
+                                                            <option value="JP">Japan</option>
+                                                            <option value="JE">Jersey</option>
+                                                            <option value="JO">Jordan</option>
+                                                            <option value="KZ">Kazakhstan</option>
+                                                            <option value="KE">Kenya</option>
+                                                            <option value="KI">Kiribati</option>
+                                                            <option value="KR">Korea Republic of</option>
+                                                            <option value="KW">Kuwait</option>
+                                                            <option value="KG">Kyrgyzstan</option>
+                                                            <option value="LV">Latvia</option>
+                                                            <option value="LB">Lebanon</option>
+                                                            <option value="LS">Lesotho</option>
+                                                            <option value="LR">Liberia</option>
+                                                            <option value="LY">Libyan Arab Jamahiriya</option>
+                                                            <option value="LI">Liechtenstein</option>
+                                                            <option value="LT">Lithuania</option>
+                                                            <option value="LU">Luxembourg</option>
+                                                            <option value="MO">Macao</option>
+                                                            <option value="MG">Madagascar</option>
+                                                            <option value="MW">Malawi</option>
+                                                            <option value="MY">Malaysia</option>
+                                                            <option value="MV">Maldives</option>
+                                                            <option value="ML">Mali</option>
+                                                            <option value="MT">Malta</option>
+                                                            <option value="MH">Marshall Islands</option>
+                                                            <option value="MQ">Martinique</option>
+                                                            <option value="MR">Mauritania</option>
+                                                            <option value="MU">Mauritius</option>
+                                                            <option value="YT">Mayotte</option>
+                                                            <option value="MX" @selectMX>Mexico</option>
+                                                            <option value="MD">Moldova</option>
+                                                            <option value="MC">Monaco</option>
+                                                            <option value="MN">Mongolia</option>
+                                                            <option value="ME">Montenegro</option>
+                                                            <option value="MS">Montserrat</option>
+                                                            <option value="MA">Morocco</option>
+                                                            <option value="MZ">Mozambique</option>
+                                                            <option value="MM">Myanmar</option>
+                                                            <option value="NA">Namibia</option>
+                                                            <option value="NR">Nauru</option>
+                                                            <option value="NP">Nepal</option>
+                                                            <option value="NL">Netherlands</option>
+                                                            <option value="AN">Netherlands Antilles</option>
+                                                            <option value="NC">New Caledonia</option>
+                                                            <option value="NZ">New Zealand</option>
+                                                            <option value="NI">Nicaragua</option>
+                                                            <option value="NE">Niger</option>
+                                                            <option value="NG">Nigeria</option>
+                                                            <option value="NU">Niue</option>
+                                                            <option value="NF">Norfolk Island</option>
+                                                            <option value="MP">Northern Mariana Islands</option>
+                                                            <option value="NO">Norway</option>
+                                                            <option value="OM">Oman</option>
+                                                            <option value="PK">Pakistan</option>
+                                                            <option value="PW">Palau</option>
+                                                            <option value="PA">Panama</option>
+                                                            <option value="PG">Papua New Guinea</option>
+                                                            <option value="PY">Paraguay</option>
+                                                            <option value="PE">Peru</option>
+                                                            <option value="PH">Philippines</option>
+                                                            <option value="PN">Pitcairn</option>
+                                                            <option value="PL">Poland</option>
+                                                            <option value="PT">Portugal</option>
+                                                            <option value="PR">Puerto Rico</option>
+                                                            <option value="QA">Qatar</option>
+                                                            <option value="RE">R&#233;union</option>
+                                                            <option value="RO">Romania</option>
+                                                            <option value="RU">Russian Federation</option>
+                                                            <option value="RW">Rwanda</option>
+                                                            <option value="BL">Saint Barth&#233;lemy</option>
+                                                            <option value="SH">Saint Helena</option>
+                                                            <option value="KN">Saint Kitts and Nevis</option>
+                                                            <option value="LC">Saint Lucia</option>
+                                                            <option value="MF">Saint Martin</option>
+                                                            <option value="PM">Saint Pierre and Miquelon</option>
+                                                            <option value="WS">Samoa</option>
+                                                            <option value="SM">San Marino</option>
+                                                            <option value="ST">Sao Tome and Principe</option>
+                                                            <option value="SA">Saudi Arabia</option>
+                                                            <option value="SN">Senegal</option>
+                                                            <option value="RS">Serbia</option>
+                                                            <option value="SC">Seychelles</option>
+                                                            <option value="SL">Sierra Leone</option>
+                                                            <option value="SG">Singapore</option>
+                                                            <option value="SK">Slovakia</option>
+                                                            <option value="SI">Slovenia</option>
+                                                            <option value="SB">Solomon Islands</option>
+                                                            <option value="SO">Somalia</option>
+                                                            <option value="ZA">South Africa</option>
+                                                            <option value="ES">Spain</option>
+                                                            <option value="LK">Sri Lanka</option>
+                                                            <option value="SD">Sudan</option>
+                                                            <option value="SR">Suriname</option>
+                                                            <option value="SJ">Svalbard and Jan Mayen</option>
+                                                            <option value="SZ">Swaziland</option>
+                                                            <option value="SE">Sweden</option>
+                                                            <option value="CH">Switzerland</option>
+                                                            <option value="SY">Syrian Arab Republic</option>
+                                                            <option value="TW">Taiwan Province of China</option>
+                                                            <option value="TJ">Tajikistan</option>
+                                                            <option value="TZ">Tanzania United Republic of</option>
+                                                            <option value="TH">Thailand</option>
+                                                            <option value="TL">Timor-Leste</option>
+                                                            <option value="TG">Togo</option>
+                                                            <option value="TK">Tokelau</option>
+                                                            <option value="TO">Tonga</option>
+                                                            <option value="TT">Trinidad and Tobago</option>
+                                                            <option value="TN">Tunisia</option>
+                                                            <option value="TR">Turkey</option>
+                                                            <option value="TM">Turkmenistan</option>
+                                                            <option value="TC">Turks and Caicos Islands</option>
+                                                            <option value="TV">Tuvalu</option>
+                                                            <option value="UG">Uganda</option>
+                                                            <option value="UA">Ukraine</option>
+                                                            <option value="AE">United Arab Emirates</option>
+                                                            <option value="GB">United Kingdom</option>
+                                                            <option value="US" @selectUS>United States</option>
+                                                            <option value="UY">Uruguay</option>
+                                                            <option value="UZ">Uzbekistan</option>
+                                                            <option value="VU">Vanuatu</option>
+                                                            <option value="VE">Venezuela</option>
+                                                            <option value="VN">Viet Nam</option>
+                                                            <option value="VG">Virgin Islands British</option>
+                                                            <option value="VI">Virgin Islands U.S.</option>
+                                                            <option value="WF">Wallis and Futuna</option>
+                                                            <option value="EH">Western Sahara</option>
+                                                            <option value="YE">Yemen</option>
+                                                            <option value="ZM">Zambia</option>
+                                                            <option value="ZW">Zimbabwe</option>
+                                                        </select>
+                                                        <span class="required-fields" id="ReqddlCountry"></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                        @*<div class="payment-container__decision payment-container__decision_user">
+                            <div class="payment-container__decision-button">*@
+
+                        @*</div>
+                            </div>*@
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="booking-item-payment">
+                            <div class="clearfix">
+                                <!--<h5 class="fs20 text-500 mb0">Flight Information--> @*<a class="btn btn-action btn-sm pull-right booking-flight-details-button" data-toggle="modal" data-target="#myModal">View Details</a>*@<!--</h5>-->
+                                <p class="ptgf">@FlightInformation</p>
+                            </div>
+                            @*<div class="img-responsive">
+                                    <img src="~/ffccss/images/flight-info-banner.jpg" class="img-responsive" alt="Flight info" />
+                                </div>*@
+
+                            @Html.Raw(Model.PricingSummary)
+                            <p class="text-center gfrt pt-10"><small></small></p>
+                            @*<p class="text-center gfrt pt-10"><small>All prices (including taxes & fees) are quoted in American Dollars.</small></p>*@
+                        </div>
+                    </div>
+
+
+                    <div class="hidden">
+                        <input type="hidden" value="true" id="txtvalidator" name="txtvalidator" />
+                    </div>
+                </div>
+                <div class="col-md-12">
+                    <div class="payment-container__decision-button-text col-md-12" style="">
+                        <button ID="btnSubmit_Click" Class="btn btn-success modify mb-10" type="button" name="submitForm"> @ContinuetoBook <i class="fa fa-arrow-right ml-10" aria-hidden="true"></i></button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <a href="https://api.whatsapp.com/send?phone=18337031068&text=" class="whatsappfloat" target="_blank">
+        <img src="~/Images/whatsapp.png" />
+    </a>
+
+
+    <style>
+        .loading-dots::after {
+            content: " .";
+            animation: dots 1.5s steps(5, end) infinite;
+        }
+
+        @@keyframes dots {
+            0%, 20% {
+                content: " .";
+            }
+
+            40% {
+                content: " ..";
+            }
+
+            60% {
+                content: " ...";
+            }
+
+            80%, 100% {
+                content: " .";
+            }
+        }
+
+        .btfooter {
+            background: #1c3b51 !important;
+        }
+
+        .copyright {
+            text-align: center;
+            padding: 9px 0px;
+            color: #ffffff;
+            margin-top: 26px;
+            font-size: 11px;
+        }
+    </style>
+    @{ if (!string.IsNullOrEmpty(Model.Hap))
+        {
+            if (Model.Hap.ToLower().Contains("ffc_vj"))
+            {
+                <div class="btfooter">  <div class="copyright">&copy; Derechos de autor @DateTime.Now.Year Findflightcost.com.Todos los derechos reservados.</div></div>
+            }
+            else
+            {
+                <div class="btfooter">  <div class="copyright">&copy; Copyright @DateTime.Now.Year Findflightcost.com. All Rights Reserved.</div></div>
+            }
+        }
+        else
+        {
+            <div class="btfooter">  <div class="copyright">&copy; Copyright @DateTime.Now.Year Findflightcost.com. All Rights Reserved.</div></div>
+        }
+    }
+
+
+    <script type="text/javascript">
+  var currentYear =  @DateTime.Now.Year;
+var currentMonth = @DateTime.Now.Month;
+        var Expriyvalidation = '@Expriyvalidation2';
+        $("#ddlYear").change(function () {
+          var yearlist2 = $("#ddlYear").val();
+          var monthlist2 = $("#ddlMonth").val();
+
+          if (monthlist2 == null || monthlist2 == "") {
+              $("#month_msg").html("Please Select Your Expiry Month.");
+              return false;
+          }
+          else {
+              if (yearlist2 >= currentYear) {
+                  $("#month_msg").text("");
+                  if (yearlist2 <= currentYear && monthlist2 <= currentMonth) {
+                      $("#month_msg").html(Expriyvalidation);
+                      return false;
+                  }
+
+              } else {
+                  $("#month_msg").text(Expriyvalidation);
+                  return false;
+              }
+          }
+      });
+
+        $("#ddlMonth").change(function () {
+          var yearlist = $("#ddlYear").val();
+          var monthlist = $("#ddlMonth").val();
+
+          if (yearlist == null || yearlist == "") {
+              $("#month_msg").text("");
+          } else {
+              if (yearlist <= currentYear) {
+                  if (monthlist < currentMonth) {
+                      $("#month_msg").html(Expriyvalidation);
+                      return false;
+                  } else {
+                      $("#month_msg").text("");
+                  }
+              }
+          }
+      });
+    </script>
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/68d852630a2eb2192787b92f/1j66g3m64';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->
+    <!-- Begin Inspectlet Asynchronous Code -->
+    <script type="text/javascript">
+        window._mfq = window._mfq || [];
+        (function () {
+            var mf = document.createElement("script");
+            mf.type = "text/javascript"; mf.defer = true;
+            mf.src = "//cdn.mouseflow.com/projects/03e08e8c-9970-4474-92ab-9fd7b1c8b02b.js";
+            document.getElementsByTagName("head")[0].appendChild(mf);
+        })();
+    </script>
+
+    <!-- End Inspectlet Asynchronous Code -->
+</body>
+</html>

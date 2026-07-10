@@ -1,0 +1,513 @@
+﻿@model fof.Models.subscribe_mail
+
+@{
+    ViewBag.Title = "Find Cheap Flight Deals and Airline Tickets | Findflightcost";
+
+
+}
+@section MetaContent
+    {
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book Cheap Plane tickets and travel around the world for less, Findflightcost offers budget-friendly USA Flights from 300+ Airlines with best airfare deals." />
+
+    <meta property="og:title" content="Find Cheap Flight Deals and Airline Tickets | Findflightcost" />
+    <meta property="og:description" content="Book Cheap Plane tickets and travel around the world for less, Findflightcost offers budget-friendly USA Flights from 300+ Airlines with best airfare deals." />
+    <meta property="og:image" content="https://www.findflightcost.com/content/images/cover_bg_15.jpg" />
+    <meta property="og:image:type" content="image/jpg" />
+    <meta property="og:url" content="https://www.findflightcost.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Findflightcost" />
+    <meta name="author" content="Findflightcost" />
+    <meta name="robots" content="ALL" />
+    <meta name="geo.region" content="USA" />
+    <meta name="distribution" content="global" />
+    <meta name="twitter:card" content="Findflightcost" />
+    @Html.Raw("<meta name=\"twitter:site\" content=\"@Findflightcost\" />")
+    @Html.Raw("<meta name=\"twitter:creator\" content=\"@Findflightcost\" />")
+    <meta name="twitter:title" content="Find Cheap Flight Deals and Airline Tickets | Findflightcost" />
+    <meta name="twitter:image" content="https://www.findflightcost.com/content/images/cover_bg_15.jpg" />
+    <meta name="twitter:description" content="Book Cheap Plane tickets and travel around the world for less, Findflightcost offers budget-friendly USA Flights from 300+ Airlines with best airfare deals." />
+    <meta name="Language" content="English" />
+    <meta name="Copyright" content="findflightcost.com" />
+    <meta name="distribution" content="Global" />
+    <meta name="Robots" content="index,follow" />
+    <meta name="country" content="US" />
+
+    <script>
+        const one = 'Loading'
+        const two = 'Wait...'
+            .scene(style = `--hue: ${260}; --saturation: ${Math.floor(Math.random() * 50 + 1) + 50}; --lightness: ${Math.floor(Math.random() * 25) + 50}`)
+            .word
+        for (const [index, letter] of one.split('').entries())
+            letter__wrap(style = `--index: ${index}`)
+                .letter(data - letter=letter)
+        span.letter__panel(aria - hidden='true') = letter
+        span.letter__panel(aria - hidden='true') = two[index]
+        span.letter__panel(aria - hidden='true') = letter
+        span.letter__panel(aria - hidden='true') = two[index]
+        span.letter__panel
+    </script>
+
+ 
+
+}
+<link href="~/ffccss/css/icomoon.css" rel="stylesheet" />
+
+<link href="~/ffccss/css/DefaultSheet.css" rel="stylesheet" />
+<link href="~/Content/style.min.css" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+    @@media (max-width:1440px) {
+        .tour-fluid {
+            width: 100% !important;
+            padding-left: 0px !important;
+            padding-right: 0px !important;
+        }
+
+        .image_width {
+            width: 100% !important;
+            padding-left: 0px !important;
+            padding-right: 0px !important;
+        }
+    }
+
+    .content-top-head h1 {
+        font-size: 38px;
+        color: #ffffff;
+        font-weight: 600;
+        margin-bottom: 5px;
+    }
+
+    .content-top-head h3 {
+        font-size: 20px !important;
+        font-weight: 600;
+    }
+
+    .left-right-line::after {
+        background-image: url('../../ffccss/images/icon/line2.png');
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .left-right-line::before {
+        background-image: url('../../ffccss/images/icon/line1.png');
+    }
+</style>
+
+
+<div class="image">
+    <div class="container">
+        <div class="main-div-search-widget">
+            <div class="search-widget">
+                @Html.Partial("~/Views/Shared/_searchwidget.cshtml")
+            </div>
+            <div class="content-top-head">
+                <h1>Exclusive Flight Offers Just for You</h1>
+                <h3>Be the First to Snatch Up <span style="color: #c4c4c4"> Great Deals!</span></h3>
+            </div>
+        </div>
+    </div>
+</div>
+<section class="whychooseus">
+    <div class="container">
+        <div class="whychoosebox">
+            <div class="whychoscontent row">
+                <div class="col-md-5">
+                    <img src="~/Content/images/deal.png" class="iconn" />
+                </div>
+                <div class="col-md-7 mrginl">
+                    <span class="hedr">Exclusive Deals</span><br />
+                    <span class="spnny">Access selected deals available with budget  </span>
+                </div>
+            </div>
+            @*<div class="whychoscontent row">
+                <div class="col-md-5">
+                    <img src="~/content/images/cancelled.png" class="iconn" />
+                </div>
+                <div class="col-md-7 mrginl">
+                    <span class="hedr">Free Cancellation</span><br />
+                    <span class="spnny">
+                        Lock any airfare that sounds great. You don’t
+                    </span>
+                </div>
+            </div>*@
+            <div class="whychoscontent row">
+                <div class="col-md-5">
+                    <img src="~/content/images/24-hours-service.png" class="iconn" />
+                </div>
+                <div class="col-md-7 mrginl">
+                    <span class="hedr">24/7 Support</span><br />
+                    <span class="spnny">Call us anytime for any assistance. We </span>
+                </div>
+            </div>
+            <div class="whychoscontent row">
+                <div class="col-md-5">
+                    <img src="~/content/images/easy-booking.png" class="iconn" />
+                </div>
+
+                <div class="col-md-7 mrginl">
+                    <span class="hedr">Easy Booking</span><br />
+                    <span class="spnny">
+                        Your personal and financial information
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="whybook">
+    <img src="~/images/Why-Book.png" />
+</div>
+<div class="container whybookus">
+    <img src="~/images/Why-Book-2.png" />
+</div>
+<div id="fh5co-tours" class="fh5co-section-gray">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 col-md-offset-2 text-center heading-section animate-box" style="margin: 0px;">
+                <h3 class="left-right-line">
+                    <img class="heading_left_right1" src="~/ffccss/images/icon/line2.png" />
+                    Popular Cities
+                    <img class="heading_left_right1" src="~/ffccss/images/icon/line1.png" />
+                </h3>
+                <p>Explore Trending Picks among Fellow Travelers</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-4 col-sm-6 fh5co-tours animate-box" data-animate-effect="fadeIn">
+
+                <div>
+                    <img src="~/ffccss/images/london-new.jpg" alt="Findflightcost" class="img-responsive descimg1d" />
+                    <img src="~/ffccss/images/london-newm.jpg" alt="Findflightcost" class="img-responsive descimg1m" />
+                    <div class="desc">
+                        <h3>London</h3>
+                        <span>From New York </span>
+                        <span class="price"><span style=" display: inline-block;">@DataModel.WebsiteStaticData.SiteCurrency</span>277.00*</span>
+                        <a class="btn btn-primary btn-outline" href="../MetaSearch?org=NYC&dest=LON&departDate=@DateTime.Now.AddDays(27).ToString("MMM dd, yyyy")&returnDate=@DateTime.Now.AddDays(38).ToString("MMM dd, yyyy")&adt=1&chd=0&inf=0&classType=Y&airline=&isReturn=true&DFlights=false&isFlx=false&campaign=&company=">Book Now </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6 fh5co-tours animate-box" data-animate-effect="fadeIn">
+                <div>
+                    <img src="~/ffccss/images/paris-new.jpg" alt="Findflightcost" class="img-responsive descimg1d" />
+                    <img src="~/ffccss/images/paris-newm.jpg" alt="Findflightcost" class="img-responsive descimg1m" />
+                    <div class="desc descimg2">
+                        <h3>Paris</h3>
+                        <span>From Orlando</span>
+                        <span class="price"><span style=" display: inline-block;">@DataModel.WebsiteStaticData.SiteCurrency</span>207.00*</span>
+                        <a class="btn btn-primary btn-outline" href="../MetaSearch?org=ORL&dest=PAR&departDate=@DateTime.Now.AddDays(27).ToString("MMM dd, yyyy")&returnDate=@DateTime.Now.AddDays(38).ToString("MMM dd, yyyy")&adt=1&chd=0&inf=0&classType=Y&airline=&isReturn=true&DFlights=false&isFlx=false&campaign=&company=">Book Now </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6 fh5co-tours animate-box" data-animate-effect="fadeIn">
+                <div>
+                    <img src="~/ffccss/images/rome-new.jpg" alt="Findflightcost" class="img-responsive descimg1d" />
+                    <img src="~/ffccss/images/rome-newm.jpg" alt="Findflightcost" class="img-responsive descimg1m" />
+                    <div class="desc descimg3">
+                        <h3>Rome</h3>
+                        <span>From Miami</span>
+                        <span class="price"><span style=" display: inline-block;">@DataModel.WebsiteStaticData.SiteCurrency</span>210.00*</span>
+                        <a class="btn btn-primary btn-outline" href="../MetaSearch?org=MIA&dest=CIA&departDate=@DateTime.Now.AddDays(27).ToString("MMM dd, yyyy")&returnDate=@DateTime.Now.AddDays(38).ToString("MMM dd, yyyy")&adt=1&chd=0&inf=0&classType=Y&airline=&isReturn=true&DFlights=false&isFlx=false&campaign=&company=">Book Now </a>
+                    </div>
+                </div>
+            </div>
+            <p style="padding-left: 20px;color: #1c3b51;text-transform:capitalize;">*Flight prices may vary based on demand and availability</p>
+        </div>
+    </div>
+</div>
+<div id="fh5co-features">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 text-center animate-box heading-section">
+                <h3>
+                    <img class="heading_left_right1" src="~/ffccss/images/icon/line2.png" />
+                    Latest Deals
+                    <img class="heading_left_right1" src="~/ffccss/images/icon/line1.png" />
+                </h3>
+            </div>
+            <div class="col-md-4 animate-box">
+                <div class="feature-left">
+                    <span class="icon">
+                        <i class="icon-hotairballoon"></i>
+                    </span>
+                    <div class="feature-copy">
+                        <h3>Christmas Flights</h3>
+                        <p>Festive Skies: Christmas Flights for Seasonal Joy</p>
+                        <p><a href="/../deals/christmas-flights">Book Now</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 animate-box">
+                <div class="feature-left">
+                    <span class="icon">
+                        <i class="icon-search"></i>
+                    </span>
+                    <div class="feature-copy">
+                        <h3>Student Flights</h3>
+                        <p>Smart Savings: Student Flights with Exclusive Discounts</p>
+                        <p><a href="/../deals/student-flights">Book Now</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 animate-box">
+                <div class="feature-left">
+                    <span class="icon">
+                        <i class="icon-wallet"></i>
+                    </span>
+                    <div class="feature-copy">
+                        <h3>Non Stop Flights</h3>
+                        <p>Seamless Journeys: Non-Stop Flights for Effortless Travel</p>
+                        <p><a href="/../deals/non-stop-flights">Book Now</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-12">
+            <hr />
+        </div>
+        <div class="row">
+            <div class="col-md-4 animate-box">
+                <div class="feature-left">
+                    <span class="icon">
+                        <i class="icon-wine"></i>
+                    </span>
+                    <div class="feature-copy">
+                        <h3>Business Flights</h3>
+                        <p>Executive Class: Elevate Your Experience with Business Flights</p>
+                        <p><a href="/../business-class/flights">Book Now</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 animate-box">
+                <div class="feature-left">
+                    <span class="icon">
+                        <i class="icon-genius"></i>
+                    </span>
+                    <div class="feature-copy">
+                        <h3>Last minute Flights</h3>
+                        <p>Spontaneous Adventures: Last-Minute Flights for the Bold</p>
+                        <p><a href="/../deals/last-minute-flights">Book Now</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 animate-box">
+                <div class="feature-left">
+                    <span class="icon">
+                        <i class="icon-chat"></i>
+                    </span>
+                    <div class="feature-copy">
+                        <h3>Red Eye Flights</h3>
+                        <p>Night Owl Escapes: Red Eye Flights for the Adventurous</p>
+                        <p><a href="/../deals/red-eye-flights">Book Now</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="fh5co-destination">
+    <div class="container tour-fluid">
+        <div class="row">
+            <div class="col-md-12 pd-lr-0">
+                <ul id="fh5co-destination-list" class="animate-box">
+                    <li class="one-half text-center mostPopularm">
+                        <div class="title-bg">
+                            <div class="case-studies-summary">
+                                <h2>Most Popular Destinations</h2>
+                                <span><a href="~/enquiry-now">Book Now</a></span>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="one-forth text-center ppr_img1">
+                        <a class="popular-destinations" href="~/flights/cheap-flights-to-los-angeles">
+                            <div class="case-studies-summary">
+                                <h2>Los Angeles</h2>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="one-forth text-center ppr_img2">
+                        <a class="popular-destinations" href="~/flights/cheap-flights-to-japan">
+                            <div class="case-studies-summary">
+                                <h2>Japan</h2>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="one-forth text-center ppr_img3">
+                        <a class="popular-destinations" href="~/flights/cheap-flights-to-hong-kong">
+                            <div class="case-studies-summary">
+                                <h2>Hongkong</h2>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="one-forth text-center ppr_img4">
+                        <a class="popular-destinations" href="~/flights/cheap-flights-to-italy">
+                            <div class="case-studies-summary">
+                                <h2>Italy</h2>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="one-forth text-center ppr_img5">
+                        <a class="popular-destinations" href="~/flights/cheap-flights-to-philippines">
+                            <div class="case-studies-summary">
+                                <h2>Philippines</h2>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="one-half text-center mostPopulard">
+                        <div class="title-bg">
+                            <div class="case-studies-summary">
+                                <h2>Most Popular Destinations</h2>
+                                <span><a href="~/enquiry-now">Book Now</a></span>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="one-forth text-center ppr_img6">
+                        <a class="popular-destinations" href="~/flights/cheap-flights-to-paris">
+                            <div class="case-studies-summary">
+                                <h2>Paris</h2>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="one-forth text-center ppr_img7">
+                        <a class="popular-destinations" href="~/flights/cheap-flights-to-singapore">
+                            <div class="case-studies-summary">
+                                <h2>Singapore</h2>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="one-forth text-center ppr_img8">
+                        <a class="popular-destinations" href="~/flights/cheap-flights-to-madagascar">
+                            <div class="case-studies-summary">
+                                <h2>Madagascar</h2>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="one-forth text-center ppr_img9">
+                        <a class="popular-destinations" href="~/flights/cheap-flights-to-egypt">
+                            <div class="case-studies-summary">
+                                <h2>Egypt</h2>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="one-forth text-center ppr_img10">
+                        <a class="popular-destinations" href="~/flights/cheap-flights-to-indonesia">
+                            <div class="case-studies-summary">
+                                <h2>Indonesia</h2>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<section class="subscribe_sec">
+    <div class="container">
+        <div class="subscribe_bg">
+            <h4 class="subscribe_heading">Subscribe To Our Newsletter <span>Our latest travel deals - delivered straight to your inbox!</span></h4>
+            <div id="frm_Newsletter" method="post" class="form mt-10">
+                <form>
+                    <div class="sub_inputcontainer">
+                        <input class="form-control" id="emailadd" type="text" placeholder="Enter Your Email" autocomplete="off" maxlength="55" name="emailadd">
+                        <button type="button" id="btnnewsletter" onclick="return emailad()"><img class="mr10" src="/images/subs.png">Subscribe</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+<style>
+    div:where(.swal2-container) div:where(.swal2-popup) {
+        width: 42em !important;
+    }
+</style>
+<script src="../Content/js/all.js"></script>
+<script src="~/Content/js/bootstrap.min.js"></script>
+@*<script src="~/Content/js/jquery-2.1.4.min.js"></script>*@
+<script src="~/Content/js/jquery-ui.min.js"></script>
+<script src="~/Scripts/jquery-3.4.1.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<script type="text/javascript">
+    function validateEmail($email) {
+        var emailReg = /^([a-zA-Z0-9_\.\-\+])+\@@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/;
+        return emailReg.test($email);
+    }
+
+    function emailad() {
+        if ($('#emailadd').val() == '') {
+            alert("Please Enter Your Email !!!");
+            $('#emailadd').focus();
+            return false;
+        }
+        if (!validateEmail($('#emailadd').val())) {
+            alert("Please Enter Valid Email !!!");
+            $('#emailadd').focus();
+            return false;
+        }
+
+        $.ajax({
+            url: "/Home/SubscribeAsync",
+            data: JSON.stringify({
+                email: $('#emailadd').val(),
+            }),
+            dataType: "json",
+            type: "POST",
+            contentType: "application/json; charset=utf-8",
+            success: function (data) {
+                //$("#zoomOutIn").addClass("in");
+                //$("#zoomOutIn").css("display", "block");
+                Swal.fire({
+                    title: "Success!",
+                    html: "  <h5 style='margin: 10px 0px;font-size:17px;'>Thank you for subscribing to Findflightcost's newsletter!</h5> <h5 style='margin-top: 6px;'>You will now receive our latest updates and exclusive flight deals directly to your inbox!</h5>",
+                    icon: "success"
+                });
+                $('#emailadd').val('');
+            },
+            error: function (response) {
+                Swal.fire({
+                    icon: "error",
+                    title: "Oops...",
+                    text: "Something went wrong!",
+                });
+            }
+        });
+    }
+    //jQuery(function ($) {
+
+    //    $('#btnnewsletter').click(function () {
+    //        $.ajax({
+    //            url: "/Home/SubscribeAsync",
+    //            data: JSON.stringify({
+    //                email: $('#emailadd').val(),
+    //            }),
+    //            dataType: "json",
+    //            type: "POST",
+    //            contentType: "application/json; charset=utf-8",
+    //            success: function (data) {
+    //                //$("#zoomOutIn").addClass("in");
+    //                //$("#zoomOutIn").css("display", "block");
+    //                Swal.fire({
+    //                    title: "Success!",
+    //                    html: "  <h5 style='margin: 10px 0px;font-size:17px;'>Thank you for subscribing to Travelomile's newsletter!</h5> <h5 style='margin-top: 6px;'>You will now receive our latest updates and exclusive content directly to your inbox!</h5>",
+    //                    icon: "success"
+    //                });
+    //                $('#emailadd').val('');
+    //            },
+    //            error: function (response) {
+    //                Swal.fire({
+    //                    icon: "error",
+    //                    title: "Oops...",
+    //                    text: "Something went wrong!",
+    //                });
+    //            }
+    //        });
+    //    });
+    //});
+</script>
+
+
+
+

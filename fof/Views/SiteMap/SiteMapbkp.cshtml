@@ -1,0 +1,368 @@
+﻿ 
+@model fof.Models.BusinessFirstModel
+@*@model List<fof.Models.dataList>
+    @model List<fof.Models.BusinessFirstModel>*@
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Sitemap - findflightcost</title>
+    <meta name="description" content="Find all the usefull links and pages on findflightcost Sitemap" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta property="og:title" content="" />
+    <meta property="og:image" content="" />
+    <meta property="og:url" content="" />
+    <meta property="og:site_name" content="" />
+    <meta property="og:description" content="" />
+    <meta name="twitter:title" content="" />
+    <meta name="twitter:image" content="" />
+    <meta name="twitter:url" content="" />
+    <meta name="twitter:card" content="" />
+
+    <link href="../feb-icon.png" rel="shortcut icon" type="image/x-icon" />
+
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,700,300' rel='stylesheet' type='text/css' />
+    <link href="../feb-icon.png" rel="shortcut icon" type="image/x-icon" />
+
+
+
+    <script src="/content/js/modernizr-2.6.2.min.js"></script>
+    <link href="../content/header.css" rel="stylesheet" />
+
+    <link href="feb-icon.png" rel="shortcut icon" type="image/x-icon" />
+    <link href="../content/businessSearchwidget.css" rel="stylesheet" />
+
+    <link href="../css/bootstrap-maxcdn.min.css" rel="stylesheet" />
+
+    <link href="../css/bootstrap-cdn.min.css" rel="stylesheet" />
+    <!-- Modernizr JS -->
+    <script src="/content/js/modernizr-2.6.2.min.js"></script>
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="/content/css/animate.css" />
+    <!-- Icomoon Icon Fonts-->
+    <link rel="stylesheet" href="/content/css/icomoon.css" />
+    <!-- Bootstrap  -->
+    <link rel="stylesheet" href="/content/css/bootstrap.css" />
+    <!-- Superfish -->
+    <link rel="stylesheet" href="/content/css/superfish.css" />
+    <!-- Magnific Popup -->
+    <link rel="stylesheet" href="/content/css/magnific-popup.css" />
+    <!-- Date Picker -->
+    <link rel="stylesheet" href="/content/css/bootstrap-datepicker.min.css" />
+    <!-- CS Select -->
+    <link rel="stylesheet" href="/content/css/cs-select.css" />
+    <link rel="stylesheet" href="/content/css/cs-skin-border.css" />
+
+    <link rel="stylesheet" href="/content/css/style.css" />
+
+    <script src="/content/js/modernizr-2.6.2.min.js"></script>
+    <link href="~/ffccss/sitemap.css" rel="stylesheet" />
+
+    <link href="content/sitemap.css" rel="stylesheet" />
+    <style>
+        .readLess {
+            background: none;
+            border: none;
+            color: #24d2f5;
+            font-size: 18px;
+            padding: 2px 0 2px 19px;
+        }
+
+        .readMore {
+            background: none;
+            border: none;
+            color: #24d2f5;
+            font-size: 18px;
+            padding: 2px 0 2px 19px;
+        }
+         
+        @@media screen and (max-width: 768px) {
+            .fh5co-nav-toggle {
+                display: block;
+                top: -9px !important;
+                margin-top: 2em;
+                /* color: white; */
+                right: 15px !important;
+                background: #21c9f2 !important;
+                padding: 6px 9px 12px 9px !important;
+            }
+        }
+
+        #read-more-btn {
+            color: #18ccce;
+            font-size: 15px;
+            font-weight: bolder;
+            cursor: pointer;
+            padding-left: 60px;
+        }
+
+        #read-less-btn {
+            color: #18ccce;
+            font-size: 15px;
+            font-weight: bolder;
+            cursor: pointer;
+            padding-left: 60px;
+        }
+
+            #read-less-btn:hover {
+                text-decoration: underline;
+            }
+
+        #read-more-btn:hover {
+            text-decoration: underline;
+        }
+
+        #fh5co-wrapper {
+            /* overflow-x: hidden; */
+            position: relative;
+            margin-top: 115px;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1">
+        <div id="fh5co-wrapper">
+            <div id="fh5co-page">
+                <div> 
+                    <div class="container">
+                        <div class="sitemaptopdiv">
+                            <h3><strong>SITE MAP</strong></h3>
+
+                        </div>
+
+                        <div class="sitemapContent">
+                            <h3 class="airline-heading">Airlines</h3>
+
+
+                            @{
+                                int count = 0;
+                                <ul>
+                                    @foreach (var airline in Model.Airlist)
+                                    {
+                                        count++;
+
+
+                                        if (airline.pagetype == "Airline")
+                                        {
+                                            var airURl = "/airlines/" + airline.PageUrl;
+
+                                            if (count < 24)
+                                            {
+
+                                                <li>
+
+                                                    <a href="@airURl">
+                                                        <img src="~/content/images/plane.png" />
+                                                        @airline.PageName
+                                                    </a>
+                                                </li>
+
+                                            }
+
+
+                                            if (count == 24)
+                                            {
+
+                                                <li id="readMore">
+                                                    <button class="readMore" type="button" onclick="showMore()">Read More</button>
+                                                </li>
+                                                <li class='morecontent' style='display: none'>
+                                                    <a href="@airURl">
+                                                        <img src="~/content/images/plane.png" />
+                                                        @airline.PageName
+                                                    </a>
+                                                </li>
+
+
+                                            }
+                                            if (count > 24)
+                                            {
+
+                                                <li class='morecontent' style='display: none'>
+                                                    <a href="@airURl">
+                                                        <img src="~/content/images/plane.png" />
+                                                        @airline.PageName
+                                                    </a>
+                                                </li>
+
+
+                                            }
+                                        }
+                                    }
+                                    @if (count > 23)
+                                    {
+
+                                        <li id="readLess" style="display: none;">
+                                            <button class="readLess" type="button" onclick="showLess()">Read Less</button>
+                                        </li>
+                                    }
+                                </ul>
+                            }
+
+
+
+                            <script>
+                                function showMore() {
+                                    $(".morecontent").show();
+                                    $("#readLess").show();
+                                    $("#readMore").hide();
+
+                                }
+
+                                function showLess() {
+                                    $(".morecontent").hide();
+                                    $("#readLess").hide();
+                                    $("#readMore").show();
+
+                                }
+                            </script> 
+                            @*<ul>
+                                    @foreach (var airline in Model.Airlist)
+                                    {
+                                        if (airline.pagetype== "Airline") {
+                                            var airURl = "/airlines/" + airline.PageUrl;
+                                        <li>
+                                            <a href="@airURl">
+                                                <img src="~/content/images/plane.png" />
+                                                @airline.PageName
+                                            </a>
+                                        </li>
+                                        }
+                                    }
+                                </ul>*@
+
+                        </div> 
+                        <div class="sitemapContent">
+                            <h3 class="airline-heading">Deals</h3>
+                            <ul>
+                                @foreach (var airline in Model.Airlist)
+                                {
+                                    if (airline.pagetype == "Deals")
+                                    {
+                                        var airURl = "/Deals/" + airline.PageUrl;
+                                        <li>
+                                            <a href="@airURl">
+                                                <img src="~/content/images/plane.png" />
+                                                @airline.PageName
+                                            </a>
+                                        </li>
+                                    }
+                                }
+
+                            </ul>
+                        </div>
+                        @*<script>
+                                function showReadMore() {
+                                    document.getElementById("dots").style.display = "none";
+                                    document.getElementById("morecontent").style.display = "block";
+                                    document.getElementById("read-more-btn").style.display = "none";
+                                }
+
+                                function showReadless() {
+                                    document.getElementById("dots").style.display = "inline";
+                                    document.getElementById("morecontent").style.display = "none";
+                                    document.getElementById("read-more-btn").style.display = "inline";
+                                }
+                            </script>*@
+                        <div class="sitemapContent sitemapContentBusiness">
+                            <h3 class="airline-heading">Business class</h3>
+                            <ul>
+                                @foreach (var airline in Model.Airlist)
+                                {
+                                    if (airline.pagetype == "businessclass")
+                                    {
+                                        var airURl = "/business-class/" + airline.PageUrl;
+                                        <li>
+                                            <a href="@airURl">
+                                                <img src="~/content/images/plane.png" />
+                                                @airline.PageName
+                                            </a>
+                                        </li>
+                                    }
+                                }
+                            </ul>
+
+                        </div>
+
+                        <div class="sitemapContent">
+                            <h3 class="airline-heading">First class</h3>
+                            <ul>
+                                @foreach (var airline in Model.Airlist)
+                                {
+                                    if (airline.pagetype == "firstclass")
+                                    {
+                                        var airURl = "/first-class/" + airline.PageUrl;
+                                        <li>
+                                            <a href="@airURl">
+                                                <img src="~/content/images/plane.png" />
+                                                @airline.PageName
+                                            </a>
+                                        </li>
+                                    }
+                                }
+                            </ul>
+
+                        </div>
+                        <div class="sitemapContent">
+                            <h3 class="airline-heading">Useful links</h3>
+                            <ul>
+                                <li><a href="../about"><img src="~/content/images/plane.png" />About Us</a></li>
+                                <li><a href="../contact"><img src="~/content/images/plane.png" />Contact Us</a></li>
+                                <li><a href="../disclaimer"><img src="~/content/images/plane.png" />Disclaimer</a></li>
+                                <li><a href="../privacy"><img src="~/content/images/plane.png" />Privacy Policy</a></li>
+                                <li><a href="../term"><img src="~/content/images/plane.png" />Terms & Conditions</a></li>
+                                @*<li><a href="../fly-now-pay-later"><img src="content/images/plane.png" />Fly Now Pay Later</a></li>*@
+                            </ul>
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+    </form>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+
+    <script>
+    </script>
+
+
+    <script src="/content/js/jquery.min.js"></script>
+    <script src="/content/js/jquery.stellar.min.js"></script>
+    <script src="/content/js/superfish.js"></script>
+    <script src="/content/js/bootstrap-datepicker.min.js"></script>
+    <script src="/content/js/main.js"></script>
+    <script src="/content/js/jquery.min.js"></script>
+    <!-- jQuery Easing -->
+    <script src="/content/js/jquery.easing.1.3.js"></script>
+    <!-- Bootstrap -->
+    <script src="/content/js/bootstrap.min.js"></script>
+    <!-- Waypoints -->
+    <script src="/content/js/jquery.waypoints.min.js"></script>
+    <script src="/content/js/sticky.js"></script>
+
+    <!-- Stellar -->
+    <script src="/content/js/jquery.stellar.min.js"></script>
+    <!-- Superfish -->
+    <script src="/content/js/hoverIntent.js"></script>
+    <script src="/content/js/superfish.js"></script>
+    <!-- Magnific Popup -->
+    <script src="/content/js/jquery.magnific-popup.min.js"></script>
+    <script src="/content/js/magnific-popup-options.js"></script>
+    <!-- Date Picker -->
+    <script src="/content/js/bootstrap-datepicker.min.js"></script>
+    <!-- CS Select -->
+    <script src="/content/js/classie.js"></script>
+    <script src="/content/js/selectFx.js"></script>
+
+    <!-- Main JS -->
+    <script src="/content/js/main.js"></script>
+</body>
+</html>

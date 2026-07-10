@@ -1,0 +1,255 @@
+﻿@model fof.Models.contactus
+
+
+@{
+    ViewBag.Title = "Contact us - findflightcost";
+}
+
+@section MetaContent{
+    <meta name="description" content="At findflightcost, we have an experienced team of professionals who are dedicated to making sure you get the best out of your travel experience. Call now to get best deals" />
+}
+<html>
+<head runat="server">
+
+    <link href="~/Content/Site.css" rel="stylesheet" />
+    <link href="~/Content/contact.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="~/ffccss/css/style.css" rel="stylesheet" />
+    <link href="~/ffccss/css/icomoon.css" rel="stylesheet" />
+    <style>
+        #fh5co-services, #fh5co-about, #fh5co-contact {
+            padding: 3em 0;
+        }
+
+        #droupdownairlinee li a {
+            color: #767676;
+            padding: 5px 20px !important;
+        }
+
+            #droupdownairlinee li a:hover {
+                color: #21ced0;
+                background: none;
+            }
+
+        .hedrr {
+            /*margin-top: 65px !important;*/
+            margin-bottom: 10px;
+        }
+
+        #fh5co-contact .contact-info li i {
+            top: 0em !important;
+            left: 0;
+        }
+
+        #fh5co-contact .contact-info li {
+            padding-left: 0px;
+        }
+
+            #fh5co-contact .contact-info li a:hover {
+                color: rgb(104 90 90);
+            }
+         
+            .js .animate-box {
+                opacity: 1;
+                padding-top: 34px;
+            }
+
+        .heading-section h3 {
+            /* margin-bottom: 30px;*/
+            margin-top: 0px;
+        }
+
+        .heading-section {
+            padding-bottom: 2em;
+        }
+        .js .animate-box { 
+            margin-bottom: 22px;
+        }
+        .btn_left{
+            float:left;
+        }
+    </style>
+</head>
+<body>
+    <div class="loader_parent_div">
+        <div>
+            <div class="loader"></div>
+            @*<br />
+                <div id="loader_" class="waiting_loader">Please Wait...</div>*@
+        </div>
+    </div>
+    <div id="fh5co-wrapper">
+        <div id="fh5co-page">
+            <div id="fh5co-contact" class="fh5co-section-gray">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12 text-center heading-section animate-box">
+                            <h3 class="hedrr">
+                                <img class="heading_left_right1" src="~/ffccss/images/icon/line2.png" />
+                                Contact Information
+                                <img class="heading_left_right1" src="~/ffccss/images/icon/line1.png" />
+                            </h3>
+                            <p>Our team will work closely with you to help plan the perfect trip.</p>
+                        </div>
+                    </div>
+                    <form>
+                        <div class="row animate-box">
+                            <div class="col-md-6">
+                                <h3 class="section-title">Our Address</h3>
+                                <ul class="contact-info">
+                                    <li><i class="icon-location-pin"></i>651 N Broad St, Suite 201,Middletown,19709</li>
+                                    <li><i class="icon-phone2" style="rotate:95deg;"></i><a href="tel:@DataModel.WebsiteStaticData.ContactNo1">@DataModel.WebsiteStaticData.ContactNo1</a></li>
+                                    <li><i class="icon-mail"></i><a href="mailto:@DataModel.WebsiteStaticData.EmailID1">@DataModel.WebsiteStaticData.EmailID1</a></li>
+                                    <li><i class="icon-globe2"></i><a href="/">www.findflightcost.com</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <input type="text" class="form-control" id="txtname" runat="server" placeholder="Enter Name" required="">
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <input id="txtemail" runat="server" class="form-control" placeholder="Enter Email Address" required="" type="text">
+                                        </div>
+                                    </div>
+                                    <div class="col-md-12">
+                                        <div class="form-group">
+                                            <textarea name="" class="form-control" id="txtmessage" runat="server" cols="30" rows="7" placeholder="Message" required=""></textarea>
+                                        </div>
+                                    </div>
+
+                                    @*<script src="https://www.google.com/recaptcha/api.js"></script>
+                                    <div class="col-md-8 col-xs-12">
+                                        <div class="g-recaptcha" data-sitekey="6Lc2d-UpAAAAAF3n6lp7gWNGPhb-GCXbe54XGAhE" data-type="image" aria-required="true"></div>
+                                        <div id="ReCaptchContainer" aria-required="true"></div> 
+                                        <div class="clearfix log-other" aria-required="true"></div>
+                                        <label ID="lblerrror" CssClass="text-danger"></label>
+                                    </div>*@
+                                    <div class="col-md-12 col-xs-12">
+                                        <div class="form-group btn_left">
+                                            @*<asp:Button ID="btnSubmit" OnClientClick="return validate();" runat="server" Text=" Send Message" CssClass="btn btn-primary" OnClick="btnSubmit_Click" />*@
+                                            <button type="button" ID="btnSubmit" class="btn btn-primary" onclick="return validate();">Send Message</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="../Scripts/jquery-3.4.1.js"></script>
+    <script src="../Content/js/jquery.js"></script>
+    <script src="../Scripts/bootstrap.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script type="text/javascript">
+        function validate() {
+            var result = true;
+            var Con = $('#txtname').val();
+            var txtemail = $('#txtemail').val();
+            //var txtsubject = $('#txtsubject').val();
+            var txtmessage = $('#txtmessage').val();
+
+            if (Con == "") {
+                alert("Please Enter Name !!!");
+                $('#txtname').focus();
+                result = false;
+            }
+
+            else if (txtemail == "") {
+                alert("Please Enter Email !!!");
+                $('#txtemail').focus();
+                result = false;
+            }
+
+            else if (!validatEmail(txtemail)) {
+                alert("Enter Valid Email !!!");
+                $('#txtemail').focus();
+                result = false;
+            }
+
+            else if (txtmessage == "") {
+                alert("Please Enter Message !!!");
+                $('#txtmessage').focus();
+                result = false;
+            }
+
+            if (result == true) {
+                $(".loader_parent_div").css("display", "flex");
+                $("body", "html").scrollTop(0);
+                $("body").css("overflow", "hidden");
+
+                $.ajax({
+                    url: "/Home/contactusMailAsync",
+                    data: JSON.stringify({
+                        Name: $('#txtname').val(),
+                        Email: $('#txtemail').val(),
+                        Subject: $('#txtsubject').val(),
+                        Message: $('#txtmessage').val()
+                    }),
+                    dataType: "json",
+                    type: "POST",
+                    contentType: "application/json; charset=utf-8",
+                    success: function (data) {
+                        $(".loader_parent_div").css("display", "none");
+                        Swal.fire({
+                            title: "Success!",
+                            html: " <h5 style='margin-bottom: 15px; font- size: 16px;'>Thank you for reaching out to us.</h5> <h5> Our team will review your inquiry and respond as soon as possible.</h5>",
+                            icon: "success"
+                        });
+                        $('#txtname').val('');
+                        $('#txtemail').val('');
+                        $('#txtmessage').val('');
+                        $("body").css("overflow", "auto");
+                    },
+                    error: function (response) {
+                        $(".loader_parent_div").css("display", "none");
+                        $("body").css("overflow", "auto");
+                        Swal.fire({
+                            icon: "error",
+                            title: "Oops...",
+                            text: "Something went wrong!",
+                        });
+                    }
+                });
+            }
+            return result;
+        }
+        function validatEmail($email) {
+            var emailReg = /^([\w-\.]+@@([\w-]+\.)+[\w-]{2,4})?$/;
+            return emailReg.test($email);
+        }
+    </script>
+    <script>
+        jQuery(function ($) {
+
+            $('#btnok').click(function () {
+                $("#zoomOutIn").removeClass("in");
+                $("#zoomOutIn").css("display", "none");
+
+            });
+        });
+
+    </script>
+
+    <script type="text/javascript">
+        $(function () {
+            $(".form-control").focus(function () {
+                $(this).attr("rel", $(this).attr("placeholder"));
+                $(this).removeAttr("placeholder");
+            });
+            $(".form-control").blur(function () {
+                $(this).attr("placeholder", $(this).attr("rel"));
+                $(this).removeAttr("rel");
+            });
+        });
+    </script>
+
+</body>
+</html>

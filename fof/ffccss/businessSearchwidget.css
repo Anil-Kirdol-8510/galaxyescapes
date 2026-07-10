@@ -1,0 +1,1209 @@
+﻿body {
+}
+
+#divautocomplete::-webkit-scrollbar-thumb, #divautocompleteR::-webkit-scrollbar-thumb {
+    background: #e74f7f;
+}
+
+#divautocomplete::-webkit-scrollbar, #divautocompleteR::-webkit-scrollbar {
+    width: 3px;
+}
+
+#divautocomplete::-webkit-scrollbar-track, #divautocompleteR::-webkit-scrollbar-track {
+    background: #b1b1b1;
+}
+
+.check_box_maindiv {
+    width: fit-content;
+    position: relative;
+    float: right;
+}
+.switches-container {
+    width: 180px;
+    position: relative;
+    display: flex;
+    background: #1c3b51;
+    line-height: 29px;
+    border-radius: 7px;
+    padding: 4px 0px;
+    border: 1px solid white;
+}
+.check_box_maindiv .switches-container input {
+    height: 16px;
+    width: 16px;
+    border-radius: 0px;
+    margin: 2px 0 0;
+    cursor: pointer;
+    visibility: hidden;
+    position: absolute;
+    top: 0;
+}
+.check_box_maindiv label {
+    width: 50%;
+    padding: 0;
+    text-align: center;
+    font-size: 13px;
+    color: #ffffff;
+    margin: 0px 0px;
+    display: inline-block;
+    max-width: 100%;
+    margin-bottom: 0px;
+    font-weight: 500;
+    margin-left: 0px;
+    margin-top: 0px;
+    line-height: inherit;
+    cursor: pointer;
+}
+.switches-container input:nth-of-type(1):checked ~ .switch-wrapper {
+    transform: translateX(0%);
+}
+.switches-container input:nth-of-type(2):checked ~ .switch-wrapper {
+    transform: translateX(100%);
+}
+.switch-wrapper {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 50%;
+    padding: 2px;
+    z-index: 3;
+    transition: transform .5s cubic-bezier(.77, 0, .175, 1);
+}
+.switch {
+    border-radius: 5px;
+    background: #ffffff;
+    height: 100%;
+}
+.switches-container input:nth-of-type(1):checked ~ .switch-wrapper .switch div:nth-of-type(1) {
+    opacity: 1;
+}
+.switches-container input:nth-of-type(2):checked ~ .switch-wrapper .switch div:nth-of-type(2) {
+    opacity: 1;
+}
+
+.switch div {
+    width: 100%;
+    text-align: center;
+    opacity: 0; 
+    color: #1c3b51;
+    transition: opacity .2s cubic-bezier(.77, 0, .175, 1) .125s;
+    will-change: opacity;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 0px 0px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    line-height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+
+#divautocomplete, #divautocompleteR {
+    background-color: #ffffff;
+    position: relative;
+    text-align: left;
+    z-index: 999;
+    max-height: 267px;
+    overflow: auto;
+    border-radius: 15px;
+    padding: 10px 0px;
+    display: none;
+}
+ 
+#userlist {
+    padding: 0px;
+    margin-bottom: 0px; 
+}
+
+.tt-suggestion {
+    line-height: normal;
+    cursor: pointer;
+    padding: 6px 10px 6px 10px;
+    vertical-align: middle;
+    overflow: hidden;
+    zoom: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 400;
+}
+
+#userlist i {
+    rotate: -90deg;
+    margin-top: 0px;
+    padding-left: 0px;
+    margin-bottom: 0px !important;
+}
+
+.tt-suggestion .secspan {
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.tt-suggestion:hover {
+    background-color: #8e458a30 !important;
+}
+
+.txtbreakspan {
+    margin-top: 0px;
+    font-size: 14px;
+    font-weight: 700;
+    background: #8e458acc;
+    border-radius: 5px;
+    padding: 2px 6px;
+    color: white;
+}
+
+.tt-suggestion:hover .txtbreakspan {
+    background: #8e458a;
+}
+
+.tt-suggestion:hover text {
+    color: #8e458a;
+}
+
+.tt-suggestion i {
+    display: table-cell;
+    vertical-align: top;
+}
+
+.clear_btn:hover {
+    color: #fff;
+    background: #8e458a;
+    border: 1px solid #8e458a;
+}
+
+.clear_btn {
+    position: absolute;
+    right: 5px;
+    top: 10px;
+    color: #7a7a7a;
+    rotate: 45deg;
+    font-size: 25px;
+    cursor: pointer;
+    display: none;
+    height: 24px;
+    width: 24px;
+    line-height: 23px;
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 0px;
+    z-index: 910;
+}
+/*.wrapper-header-version-3 .visible-header-3 {
+    position: fixed !important;
+    top: 0px;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    -webkit-transition: .2s top cubic-bezier(.3,.73,.3,.74);
+    transition: 0.2s top cubic-bezier(.3,.73,.3,.74);
+    box-shadow: 0 1px 3px rgba(0,0,0,.118);
+    width: 100%;
+    backdrop-filter: saturate(200%) blur(20px) !important;
+    background: hsl(0deg 0% 100% / 84%) !important;
+    animation-name: header;
+    animation-duration: 0.3s;
+    transition: top .5s !important;
+    transition-timing-function: ease-in-out !important;
+}
+*/
+#form-inputs {
+    width: 100%; 
+    backdrop-filter: saturate(200%) blur(20px) !important;
+    /* background: hsl(0deg 0% 100% / 84%) !important;*/
+    background: hsl(303.33deg 33.64% 41.96% / 44%) !important;
+    border-radius: 20px 20px;
+    padding: 20px 10px;
+    height: auto;
+}
+
+
+.autocompletectF, .autocompletectT {
+    padding: 0px 18px 18px;
+    text-align: left;
+    font-size: 15px;
+}
+
+#redio-buttons .raund-trip {
+    height: 22px;
+    width: 16px;
+    float: left;
+    margin-left: 0px;
+    margin-top: 0px;
+    cursor: pointer;
+}
+
+.ui-datepicker .ui-datepicker-title {
+    color: #1c3b51 !important;
+}
+
+.ui-datepicker-calendar thead tr th {
+    color: #1c3b51 !important;
+}
+
+#redio-buttons .one-trip {
+    height: 22px;
+    width: 16px;
+    float: left;
+    margin-left: 10px;
+    margin-top: 0px;
+    cursor: pointer;
+}
+
+.redio-lebel {
+    color: #1c3b51;
+    float: left;
+    margin-left: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.datepicker-brder {
+    border-bottom: .1rem solid white !important; /*#cfcfcf*/
+}
+
+    .datepicker-brder:hover, .pax-border:hover {
+        border-bottom: .1rem solid #1c3b51 !important;
+    }
+
+.form-deaprt-from {
+    width: 50%;
+    float: left;
+    padding: 6px 0px;
+    position: relative;
+}
+
+.icons-spaces {
+    cursor: pointer !important;
+    padding-left: 30px !important;
+}
+
+.input-padding {
+    margin-top: 0px;
+    background-color: #80808000;
+    border: 0px;
+    border-bottom: none;
+    height: 40px;
+    color: #ffffff;
+    width: 100%;
+    font-size: 15px !important;
+    font-weight: 500;
+    padding: 5px 10px;
+    margin-bottom: 0px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.select-input {
+    margin-top: 15px;
+    background-color: #80808000;
+    height: 30px;
+    color: #2a2a2a;
+    padding: 1px;
+    width: 100%;
+    font-size: 14px !important;
+    cursor: pointer;
+}
+.multiinputform .datepicker-brder:first-child::before {
+    content: '';
+    display: block;
+    position: absolute;
+    height: 60%;
+    width: 1px;
+    background-color: white;
+    right: 0px;
+    top: 10px;
+}
+ 
+.form-date {
+    width: 95% !important;
+    margin-right: 5% !important; 
+}
+
+.to-date {
+    width: 95% !important;
+    margin-left: 5% !important;
+}
+
+.ffrms_ppd {
+    padding-left: 4px !important;
+    padding-right: 4px !important;
+}
+
+.pass_bx label {
+    font-size: 10px;
+    color: #000;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.input-group-addon, .input-group-btn {
+    width: 34px !important;
+}
+
+
+span, a, a:hover {
+    text-decoration: none;
+    color: inherit;
+}
+
+    a.add_btn, a.mns_btn {
+        color: #fff !important;
+        background: #1c3b51 !important;
+        padding: 3px 10px !important;
+        border: solid 1px #1c3b51 !important;
+        border-radius: 0 !important;
+    }
+
+    span, a, a:hover {
+        text-decoration: none;
+        color: inherit;
+    }
+
+input.add_num {
+    padding: 0;
+    height: 28px;
+    border: 1px solid #eaeaea;
+    box-shadow: inset 0 0px 0px #5d5d5d;
+    width: max-content;
+}
+
+.form-control {
+    box-shadow: none !important;
+}
+
+span, a, a:hover {
+    text-decoration: none;
+    color: inherit;
+}
+
+.input-padding option {
+    color: black;
+}
+
+.select-input option {
+    color: black;
+}
+
+.pass_bx {
+    margin: 5px 0;
+    width: 100%;
+    padding-left: 0px;
+    margin-top: 6px;
+} 
+
+.form-group label {
+    font-family: 'Poppins', sans-serif;
+}
+
+.pass_bx label {
+    font-size: 10px;
+    color: #000;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+} 
+label {
+    display: inline-block;
+    max-width: 100%;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.input-group-addon, .input-group-btn {
+    width: 34px !important;
+}
+ 
+@media screen and (max-width:1200px) and (min-width:767px) {
+    .col-xs-12 {
+        max-width: 100% !important;
+    }
+}
+
+.btn_dn {
+    margin: 15px 0px 0 0;
+}
+
+#redio-buttons input[type='radio'] {
+    accent-color: #8e458a;
+}
+
+input[disabled] {
+    border-bottom: 0px solid #ffffff29 !important;
+    color: #c1c1c1;
+    opacity: 0.5;
+    cursor: not-allowed !important;
+}
+
+.btn_dn button {
+    background: #1c3b51;
+    display: block;
+    width: auto;
+    color: #fff !important;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 4px;
+    letter-spacing: 1px;
+    font-size: 14px;
+    margin: 0;
+    border: none;
+    font-weight: 500;
+    border: 1px solid #1c3b51;
+}
+
+    .btn_dn button:hover {
+        box-shadow: 0px 2px 3px #383876;
+      
+    }
+    .btn_dn button:last-child {
+        background: none !important ;
+        border: 1px solid #1c3b51;
+        color: black !important;
+    }
+.btn_dn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+}
+.psg_dls {
+    width: 280px;
+    display: table;
+    background: #ffffff;
+    padding: 0px 15px 15px 15px;
+    position: absolute;
+    top: 55px;
+    left: -15px;
+    z-index: 9;
+    box-shadow: 0px 0px 3px black;
+    border-radius: 10px;
+}
+
+.ddn-menu {
+    margin: 22px 0px;
+    height: auto;
+    width: max-content;
+    background-color: #fff;
+    border: 1px solid #999;
+    -webkit-box-shadow: 0 5px 10px rgb(0 0 0 / 20%);
+    -moz-box-shadow: 0 5px 10px rgba(0,0,0,.2);
+    box-shadow: 0 5px 10px rgb(0 0 0 / 20%);
+    position: absolute;
+    top: 34px;
+    z-index: 99999999 !important;
+}
+
+.ui-datepicker .ui-datepicker-prev {
+    left: 2px;
+    width: 40px;
+    margin-top: 2px;
+}
+
+.ui-datepicker .ui-datepicker-next {
+    right: 2px;
+    width: 40px;
+    margin-top: 2px;
+}
+
+.ui-datepicker .ui-datepicker-header {
+    position: relative;
+    padding: 0px;
+    border: none;
+    background: #fff0 !important;
+    color: #626262;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.ui-state-default, .ui-widget-content {
+    border: none !important;
+    background: #ffffff !important;
+    font-weight: bold;
+    color: #1c94c4;
+}
+
+.ui-state-default {
+    width: 32px !important;
+    padding: 0.4em 0.2em !important;
+}
+
+.ui-state-hover, .ui-widget-content .ui-state-hover {
+    border: none !important;
+    color: #ffffff !important;
+    background-color: #8e458a !important;
+}
+
+.ui-state-default, .ui-widget-content .ui-state-default:hover {
+    color: #ffffff !important;
+}
+
+.ui-state-hover {
+    color: #fff !important;
+}
+
+.ui-widget.ui-widget-content {
+    box-shadow: 0px 0px 15px #c7c7c7;
+}
+
+.ui-widget-header .ui-datepicker-prev .ui-icon {
+    background-image: url("/Images/left-arrow.png") !important;
+    z-index: 99999;
+    background-position: bottom;
+    background-size: cover;
+    height: 13px !important;
+    width: 13px !important;
+    margin-top: -7px !important;
+    margin-left: -6px !important;
+}
+
+.ui-widget-header .ui-datepicker-next .ui-icon {
+    background-image: url("/Images/right-arrow.png") !important;
+    z-index: 99999;
+    background-position: bottom;
+    background-size: cover;
+    height: 13px !important;
+    width: 13px !important;
+    margin-top: -7px !important;
+    margin-left: -6px !important;
+}
+
+.ui-datepicker .ui-datepicker-next {
+    right: 0px !important;
+    top: 0px !important;
+    z-index: 99;
+    cursor: pointer;
+}
+
+.ui-datepicker .ui-datepicker-prev {
+    left: 0px !important;
+    top: 0px !important;
+    z-index: 99;
+    cursor: pointer;
+}
+
+    .ui-datepicker .ui-datepicker-next:hover, .ui-datepicker .ui-datepicker-prev:hover {
+        background: none !important;
+    }
+
+.ui-widget-content {
+    border: 1px solid #dddddd;
+    background: white !important;
+    color: #333333;
+}
+
+    .ui-state-default, .ui-widget-content .ui-state-default {
+        text-align: center;
+        font-size: 14px;
+        padding: 5px 0px !important;
+        color: #1c3b51 !important;
+        box-shadow: 0px 0px 2px gray;
+    }
+
+.depart-plan, .arrival-plan {
+    height: 40px;
+    filter: invert(1);
+    width: auto;
+}
+
+.margin-row {
+    margin-right: 0px !important;
+    margin-left: 0px !important;
+    padding: 0px 0px !important;
+}
+.depart-date, .return-date, .passangers-icon {
+    position: absolute;
+    font-size: 18px;
+    color: #ffffff;
+    top: 17px;
+}
+ 
+.return-date {   
+    left: 5%; 
+}
+
+.passangers-icon { 
+    left: 0%;
+}
+
+::placeholder {
+    color: #c6c6c6;
+}
+
+.btn-search-result:hover {
+    color: white;
+    border: 1.5px solid #1c3b51;
+}
+.btn-div {
+    padding: 0px 0px 0px 10px;
+    height: auto;
+}
+.btn-search-result {
+    width: 100%;
+    border-radius: 8px;
+    color: #fff;
+    background-color: #1c3b51;
+    border: 1px solid #ffffff;
+    font-size: 20px;
+    padding: 4px 0px;
+    height: 53px;
+    letter-spacing: 0.5px;
+}
+.airportpd {
+    display:block!important;
+    padding-top: 20px;
+}
+
+.main-border {
+    background-color: #ffffff00;
+    border: .1rem solid white;
+    border-radius: 1.4rem;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+}
+    .main-border:hover { 
+        border: .1rem solid #1c3b51;
+    }
+
+    .p-parent {
+        align-items: center;
+        cursor: pointer;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        padding: 3rem 1rem;
+        width: 100%;
+    }
+
+        .p-parent p {
+            margin: 0px;
+            font-size: 15px;
+            font-weight: 500;
+            color: #f3f3f3;
+        }
+
+        .p-parent p:first-child {
+            font-size: 30px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+.inputpardiv {
+    display: none;
+    position: absolute;
+    z-index: 9;
+    width: 100%;
+    background: white;
+    box-shadow: 0px 0px 8px #404040;
+    border-radius: 12px;
+    padding: 6px 0px;
+}
+
+    .inputpardiv input {
+        border-bottom: 1px solid #1c3b51;
+        padding-right: 35px;
+        color: #141414;
+    }
+.btnlefttext .cursive {
+    font-family: 'Great Vibes', cursive !important;
+    color: #1c3b51;
+    font-size: 2.5rem;
+    display: inline-block;
+    margin: 0 5px;
+    background: radial-gradient(#ffffff, #ffffff47);
+    padding: 3px 10px;
+    border-radius: 50px;
+    line-height: normal;
+    vertical-align: middle;
+    font-weight: 700;
+}
+
+.image {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    padding: 70px 0px;
+    position: relative;
+    z-index: 9;
+}
+    .image:before {
+        content: "";
+        display: block;
+        background-color: #00000040;
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: -2;
+        opacity: 0.5;
+    }
+.navbar-collapse .linksul:last-child {
+    display: none;
+}
+ 
+@media screen and (max-width: 768px) and (min-width: 100px) {
+    
+    .clear_btn {
+        right: 12px;
+        top: 13px;
+    }
+
+    #divautocomplete, #divautocompleteR {
+        margin-top: -5px;
+    }
+  
+}
+ 
+.adult-economy {
+    position: absolute;
+    top: 20px;
+    height: 30px;
+    right: 170px;
+}
+
+input:focus {
+    outline: none;
+}
+.searchdiv {
+    padding-left: 0px;
+    padding-right: 0px;
+}
+a {
+    text-decoration: none !important;
+}
+
+.fh5co-cover, .fh5co-hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%; 
+}
+.fh5co-cover {
+    padding: 40px 0px;
+}
+
+    .pax-border {
+        border-bottom: .1rem solid white;
+        padding-bottom: 6px;
+        position: relative;
+    }   
+@media screen and (min-width: 992px) {
+    .input-text-box {
+        width: 50%;
+        text-align: center;
+        float: left;
+        padding: 0px 10px;
+    }
+
+    .fromtoinput {
+        width: 50%;
+        float: left;
+    }
+
+    .multiinputform {
+        display: grid;
+        gap: 20px;
+        height: 100%;
+        padding: 0px 10px;
+    } 
+}
+@media screen and (max-width: 992px) {
+    .btn-div {
+        padding: 0px 0px 0px 15px; 
+        width: 50%;
+        float: left;
+    }
+    .btn-search-result {
+        margin-top: 0px;
+    }
+    .redio-button .btnlefttext {
+        font-size: 26px;
+    }
+    .input-group .form-control {
+        width: auto !important;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .redio-button .btnlefttext {
+        text-align: left;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .check_box_maindiv {
+        width: 100%;
+        float: none;
+        display: flow-root;
+    }
+    .searchdiv {
+        padding-left: 0px;
+        padding-right: 0px;
+    } 
+}
+ 
+@media screen and (max-width:768px) and (min-width:425px) { 
+    .text-center {
+        max-width: 100% !important;
+        flex: 0 0 auto !important;
+    }
+
+    .depart-plan {
+        top: 13px;
+    }
+
+    .input-icons {
+        left: 4%;
+    }
+
+    .arrival-plan {
+        top: 10px;
+    }
+
+    .depart-date {
+        top: 10px;
+    }
+
+    .return-date {
+        top: 10px;
+    }
+
+    .passangers-icon {
+        position: absolute;
+        top: 14px;
+        height: 18px;
+    }
+
+    .fh5co-cover, .fh5co-hero {
+        height: 485px;
+        /*z-index: -1;*/
+        background-size: cover;
+        display: flow-root; 
+    }
+}
+
+@media screen and (max-width:992px) and (min-width:768px) {
+    .container-width-header {
+        max-width: 830px !important;
+    }
+    .image, .fh5co-hero, .fh5co-cover {
+        height: 660px;
+        align-items: flex-end;
+    }
+    .content-top-head h1 {
+        font-size: 30px; 
+    }
+    .content-top-head h3 {
+        font-size: 18px !important; 
+    }
+    .navbar-collapse .navbar-nav li:last-child {
+        display: inline;
+    }
+    .fromtoinput {
+        width: 100%;
+        display: flex;
+        gap: 20px;
+    }
+
+    .input-text-box {
+        width: 50%;
+        float: left;
+    }
+    #form-inputs {  
+        padding: 20px 20px; 
+    }
+    .multiinputform {
+        flex-direction: column;
+        margin-top: 20px;
+    }
+    .ui-datepicker {
+        width: 20em!important;  
+    }
+        .ui-datepicker td {
+            border: 0;
+            padding: 5px!important;
+        }
+    .ui-state-default, .ui-widget-content .ui-state-default { 
+        font-size: 15px;
+        padding: 5px 5px !important; 
+    }
+    .colorlib-logo-phone {
+        margin: 0px 0px 0px 10px; 
+    }
+}
+
+@media screen and (max-width:768px) and (min-width:600px) {
+   
+    .multiinputform {
+        flex-direction: column;
+        margin-top: 20px;
+    }
+    .main-div-search-widget{
+        width:100%;
+    }
+    .image {
+        height: 630px;
+        padding: 40px 0px;
+        align-items: flex-end;
+    }
+    .content-top-head h1 {
+        font-size: 30px;
+    } 
+    .content-top-head h3 {
+        font-size: 18px !important;
+    }
+    .tt-suggestion .secspan { 
+        display: block;
+    }
+    .tt-suggestion { 
+        border-bottom: 1px solid lightgray;
+    }
+    .nav-bar-content ul li { 
+        font-size: 14px!important; 
+    }
+    .trust_logo img {
+        height: 26px !important; 
+    }
+    .top-social-icons { 
+        gap: 10px;
+    }
+    .top-social-icons {
+        margin-bottom: 0px;
+        display: flex;
+        gap: 10px;
+    }
+    .fromtoinput {
+        width: 100%;
+        display: flex;
+        gap: 20px;
+    }
+    .input-text-box {
+        width: 50%;
+        float: left;
+    }
+    #form-inputs {
+        padding: 20px 12px;
+    }
+    .depart-date, .return-date {
+        top: 17px;
+    }
+
+    .passangers-icon {
+        position: absolute;
+        top: 17px;
+        height: 18px;
+    }
+   
+}
+@media screen and (max-width:599px) and (min-width:200px) {
+    .multiinputform {
+        flex-direction: column;
+        margin-top: 20px;
+    }
+    #form-inputs {
+        padding: 20px 15px;
+    }
+    .image {
+        height: 670px;
+        padding: 30px 0px;
+        align-items: flex-end;
+    }
+    .fromtoinput {
+        width: 100%;
+        display: flex;
+        gap: 15px;
+        flex-direction: column;
+    }
+    .nav-bartop { 
+        display: none!important;
+    }
+    #form-inputs {
+        padding: 20px 15px;
+    } 
+    .input-text-box {
+        width: 100%;
+        float: left;
+    }
+    .p-parent {
+        padding: 1.5rem 1.5rem;
+    }
+    .main-div-search-widget {
+        width: 100%;
+    }
+    .content-top-head {
+        display: none;
+    }
+    .depart-date, .return-date {
+        top: 17px;
+    }
+
+    .passangers-icon {
+        position: absolute;
+        top: 17px;
+        height: 18px;
+    }
+    .depart-plan {
+        top: 13px;
+    }
+
+    .arrival-plan {
+        top: 10px;
+    }
+    .linksul li .top-social-icons a img {
+        height: 35px;
+    }
+ 
+    .navbar-collapse .linksul:last-child {
+        display: block!important;
+    }
+}
+ 
+    @media screen and (max-width:768px) and (min-width:550px) {
+        .image-side {
+            min-height: 250px;
+            order: -1;
+        }
+        .fh5co-cover, .fh5co-hero {
+            height: 485px;
+            /*z-index: -1;*/
+            background-size: cover;
+            display: flow-root;
+        }
+         
+        .input-icons {
+            left: 4%;
+        }
+
+        .select-input {
+            margin: 10px 0px;
+            width: 100%;
+            padding-right: 30px;
+            font-size: 14px !important;
+        } 
+    }
+
+    @media screen and (max-width:551px) and (min-width:425px) {
+        .select-input {
+            margin: 10px 0px;
+            width: 100%;
+            padding-right: 30px;
+            font-size: 14px !important;
+        }
+        .redio-button .btnlefttext, .cursive {
+            font-size: 22px;
+            line-height: 1; 
+        }
+        .image-side {
+            min-height: 200px;
+            order: -1;
+        }
+    }
+@media screen and (max-width:550px) {
+    
+    .fh5co-tours {
+        margin: 15px 0px;
+    }
+    .rows.pad-bot-redu {
+        padding-bottom: 20px;
+        padding-top: 20px;
+    }
+        .rows.pad-bot-redu .container .row:last-child {
+            display:none;
+        }
+}
+
+@media screen and (max-width:424px) and (min-width:280px) {
+    .form-deaprt-from {
+        width: 100%;
+    }
+
+    .image-side {
+        min-height: 180px;
+        order: -1;
+    }
+
+    .p-parent p:first-child {
+        line-height: 1;
+    }
+
+    .form-deaprt-from {
+        padding: 2px 0px;
+    }
+
+    .redio-button {
+        padding: 0px 0px;
+    }
+
+        .redio-button .btnlefttext, .cursive {
+            font-size: 20px;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+    .btn-div {
+        padding: 0px 0px 0px 0px;
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .image {
+        height: 680px !important;
+        padding: 30px 0px;
+    }
+
+    .multiinputform .datepicker-brder:first-child::before {
+        display: none;
+    }
+
+    .to-date {
+        width: 100% !important;
+        margin-left: 0% !important;
+    }
+
+    .return-date {
+        left: 0%;
+    }
+
+    .margin-row .fromtoinput:last-child {
+        gap: 0px !important;
+    }
+
+    .fh5co-cover, .fh5co-hero {
+        height: 530px;
+        /*z-index: -1;*/
+        background-size: cover;
+        display: flow-root;
+    }
+
+    .depart-plan {
+        top: 13px;
+        height: 27px;
+    }
+
+    .select-input {
+        margin: 10px 0px;
+        width: 100%;
+        padding-right: 30px;
+        font-size: 14px !important;
+    }
+
+    .text-center {
+        max-width: 100% !important;
+        flex: 0 0 auto !important;
+    }
+}

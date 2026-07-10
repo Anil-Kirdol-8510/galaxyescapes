@@ -1,0 +1,861 @@
+﻿
+
+
+
+<link href="~/ffccss/businessSearchwidget.css" rel="stylesheet" />
+<link href="~/Content/bootstrap-datepicker.min.css" rel="stylesheet" />
+
+<link href="~/Content/jquery-ui.structure.min.css" rel="stylesheet" />
+<link href="~/Content/jquery-ui.css" rel="stylesheet" />
+@*<link href="~/Content/jquery-ui.css" rel="stylesheet" />*@
+@*<link href="~/ffccss/bootstrap-cdn.min.css" rel="stylesheet" />*@
+
+@*<link href="~/Content/SearchWidget.css" rel="stylesheet" />*@
+<style>
+    .nav-tabs > li {
+        position: absolute !important;
+        top: -18px;
+        left: 25px;
+    }
+
+    .nav-tabs > li {
+        float: left;
+        margin-bottom: -1px;
+    }
+
+    .nav-tabs .active a {
+        border: none !important;
+        background: #8e458a !important;
+        color: #fff !important;
+        font-weight: bold;
+        -webkit-border-radius: 0;
+        -moz-border-radius: 0;
+        -ms-border-radius: 0;
+        border-radius: 12px;
+        padding: 8px 15px !important;
+        top: 0px;
+        left: 15px;
+    }
+
+    #redio-buttons {
+        margin-top: 15px;
+    }
+</style>
+<form action="~/flightsearch/index" method="post">
+    <div class="container">
+        <div id="form-inputs">
+            <ul class="nav nav-tabs" role="tablist">
+                <li role="presentation" class="active">
+                    <a href="#flights" aria-controls="flights" role="tab" data-toggle="tab">Flights</a>
+                </li>
+            </ul>
+            <div class="row">
+                <div id="redio-buttons" class="col-md-12">
+                    <input class="raund-trip" type="radio" id="raund" name="selected" checked="checked" />
+                    <label class="redio-lebel" for="raund">Return</label>
+                    <input class="one-trip" type="radio" id="oneWay" name="selected" />
+                    <label class="redio-lebel" for="oneWay">One Way</label>
+                </div>
+            </div>
+            <div class="row margin-row">
+                <div class="col-md-6 col-sm-6 input-text-box text-center">
+                    <img class="depart-plan input-icons" src="../../images/Untitled-1.png" />
+                    <input placeholder="From (city or airport)" name="TxtFlyingFrom" class="input-padding" ID="TxtFlyingFrom" autocomplete="off" />
+                    <div id="divautocomplete" class="tt-menu" style="display: none"></div>
+                    <span class="clear_btn" id="clear_Button1" title="Remove This Field">+</span>
+                </div>
+                <div class="col-md-6 col-sm-6 text-center">
+                    <img class="arrival-plan input-icons" src="../../images/Untitled-2.png" />
+                    <input placeholder="To (city or airport)" name="TxtGoingTo" class="input-padding" ID="TxtGoingTo" autocomplete="off" />
+                    <div id="divautocompleteR" class="tt-menu" style="display: none"></div>
+                    <span class="clear_btn" id="clear_Button2" title="Remove This Field">+</span>
+                </div>
+            </div>
+            <div class="row margin-row">
+                <div class="col-md-6 col-sm-6 text-center">
+                    <img class="depart-date input-icons" src="../../images/calender-icon.png" />
+                    <input ID="TxtDepartureDatee" class="input-padding icons-spaces" placeholder="Departure" autocomplete="off" name="TxtDepartureDatee" readonly />
+                    <input name="departuredate" id="depDt" type="hidden" value="23-Mar-2023">
+                </div>
+                <div class="col-md-6 col-sm-6 text-center">
+                    <img class="return-date input-icons" src="../../images/calender-icon.png" />
+                    <input ID="TxtReturnDatee" class="input-padding icons-spaces" placeholder="Return" autocomplete="off" name="TxtReturnDatee" readonly/>
+                    <div style="display: none;">
+                        <input type="checkbox" ID="FNonStop" class="shidebtn" Text="">
+                    </div>
+                </div>
+                <div class="row margin-row">
+                    <div class="col-md-6 col-sm-6 text-center">
+                        <input class="input-padding icons-spaces" type="text" value="1 Passenger" name="open" id="open" placeholder="Passanger" readonly="true" />
+                        <img class="passangers-icon input-icons" src="../../images/passenger-icon.png" />
+                        <div class="psg_dls col-md-12 col-sm-12" style="display: none;" id="divPassengerDDL">
+                            <div class="row margin-row">
+                                <input type="hidden" id="classtype" name="classtype" value="Economy" class="hidden" hidden>
+                                <input type="hidden" name="nearbyAirport" value="">
+                                <input type="hidden" name="flexiableDates" value="">
+                                <div class="col-sm-12 colsd">
+                                    <div class="row margin-row">
+                                        <div class="pass_bx">
+                                            <label>Adults <small>(+17 yrs)</small></label>
+                                            <div class="input-group number-spinner">
+                                                <span class="input-group-btn">
+                                                    <a class="btn mns_btn quantity-left-minus" data-dir="dwn"><i class="fa fa-minus"></i></a>
+                                                </span>
+                                                <input type="text" id="AdultPaxCount" runat="server" class="form-control text-center add_num" name="AdultPaxCount" value="1" readonly>
+                                                <span class="input-group-btn">
+                                                    <a class="btn add_btn quantity-right-plus" data-dir="up"><i class="fa fa-plus"></i></a>
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12">
+                                    <div class="row margin-row">
+                                        <div class="pass_bx">
+                                            <label>Child <small>(0-17 yrs)</small></label>
+                                            <div class="input-group number-spinner">
+                                                <span class="input-group-btn">
+                                                    <a class="btn mns_btn quantity-left-minus1" data-dir="dwn"><i class="fa fa-minus"></i></a>
+                                                </span>
+                                                <input type="text" runat="server" id="ChildPaxCount" class="form-control text-center add_num" name="ChildPaxCount" value="0" readonly>
+                                                <span class="input-group-btn">
+                                                    <a class="btn add_btn quantity-right-plus1" data-dir="up"><i class="fa fa-plus"></i></a>
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12">
+                                    <div class="row margin-row">
+                                        <div class="pass_bx">
+                                            <label>Infant <small>(Upto 2 yrs)</small></label>
+                                            <div class="input-group number-spinner">
+                                                <span class="input-group-btn">
+                                                    <a class="btn mns_btn quantity-left-minus2" data-dir="dwn"><i class="fa fa-minus"></i></a>
+                                                </span>
+                                                <input type="text" class="form-control text-center add_num" id="InfantLapPaxCount" runat="server" name="InfantLapPaxCount" value="0" readonly>
+                                                <span class="input-group-btn">
+                                                    <a class="btn add_btn quantity-right-plus2" data-dir="up"><i class="fa fa-plus"></i></a>
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-12 col-xs-12">
+                                    <div class="btn_dn">
+                                        <button type="button" class="don_clo">Done</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-sm-6 text-center"> 
+                        <select class="select-input icons-spaces res_hh" runat="server" name="ddlclasstype" id="ddlclasstype" placeholder="Class Type">
+                            <option value="Y" id="ddlEconomy">Economy</option>
+                            <option value="W" id="ddlPrimiumEconomy">Premium Economy </option>
+                            <option value="C" id="ddlBusiness">Business Class </option>
+                            <option value="F" id="ddlFirstClass">First Class </option>
+                        </select>
+                    </div>
+                </div>
+                <div class="row" id="btn">
+                    @*<%--  <button class="submit-btn" type="submit" value="submit">BOOK NOW</button>--%>*@
+                    <button ID="btnSearchFlight" onclick="return validate();" Class="submit-btn"> Search</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <input type="hidden" name="hdnTripType" value="R" id="hdnTripType" runat="server">
+    <input type="hidden" name="txtfromdatechange" value="O" id="journeyTypedxb" runat="server" />
+</form>
+
+
+<script src="~/Content/js/bootstrap.min.js"></script>
+<script src="~/Content/js/jquery-2.1.4.min.js"></script>
+<script src="~/Content/js/jquery-ui.min.js"></script> 
+<script src="../../Content/js/all.js"></script>
+
+<script>
+    $(document).ready(function () {
+        $("#raund").click(function () {
+            $("#hdnTripType").val("R");
+            $("#TxtReturnDatee").attr("disabled", false)
+        })
+
+        $("#oneWay").click(function () {
+            $("#hdnTripType").val("O");
+            $("#TxtReturnDatee").attr("disabled",true)
+        })
+    })
+</script>
+
+<script type="text/javascript">
+    jQuery.noConflict()(function ($) {
+        $(document).ready(function () {
+            var quantitiy = 0;
+            $('.quantity-right-plus').click(function (e) {
+                e.preventDefault();
+                var afaa = (parseInt($('#AdultPaxCount').val()) + parseInt($('#ChildPaxCount').val()) + parseInt($('#InfantLapPaxCount').val()));
+                if ((parseInt($('#AdultPaxCount').val()) + parseInt($('#ChildPaxCount').val()) + parseInt($('#InfantLapPaxCount').val())) < 9) {
+                    var quantity = parseInt($('#AdultPaxCount').val());
+                    $('#AdultPaxCount').val(quantity + 1);
+                    var ddlAdult = parseInt($('#AdultPaxCount').val());
+                    var ddlChild = parseInt($('#ChildPaxCount').val());
+                    var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    if (total > 1) {
+                        $("#open").val(total + " Passengers"); 
+                        if (total >= 9) {
+                            alert("You Cannot Enter More Than 9 Passengers")
+                        }
+                    }
+                    else {
+                        $("#open").val(total + " Passenger");
+                    } 
+                }
+            });
+
+            $('.quantity-left-minus').click(function (e) {
+                e.preventDefault();
+                var quantity = parseInt($('#AdultPaxCount').val());
+                if (quantity > 1) {
+                    $('#AdultPaxCount').val(quantity - 1);
+                    var ddlAdult = parseInt($('#AdultPaxCount').val());
+                    var ddlChild = parseInt($('#ChildPaxCount').val());
+                    var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    if (total > 1) {
+                        $("#open").val(total + " Passengers");
+                        if (total >= 9) {
+                            alert("You Cannot Enter More Than 9 Passengers")
+                        }
+                    }
+                    else {
+                        $("#open").val(total + " Passenger");
+                    }
+                }
+            });
+        });
+
+        $(document).ready(function () {
+            var quantitiy = 0;
+            $('.quantity-right-plus1').click(function (e) {
+                e.preventDefault();
+                if ((parseInt($('#AdultPaxCount').val()) + parseInt($('#ChildPaxCount').val()) + parseInt($('#InfantLapPaxCount').val())) < 9) {
+                    var quantity = parseInt($('#ChildPaxCount').val());
+                    $('#ChildPaxCount').val(quantity + 1);
+                    var ddlAdult = parseInt($('#AdultPaxCount').val());
+                    var ddlChild = parseInt($('#ChildPaxCount').val());
+                    var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    if (total > 1) {
+                        $("#open").val(total + " Passengers");
+                        if (total >= 9) {
+                            alert("You Cannot Enter More Than 9 Passengers")
+                        }
+                    }
+                    else {
+                        $("#open").val(total + " Passenger");
+                    }
+                }
+            });
+
+            $('.quantity-left-minus1').click(function (e) {
+                e.preventDefault();
+                var quantity = parseInt($('#ChildPaxCount').val());
+                if (quantity > 0) {
+                    $('#ChildPaxCount').val(quantity - 1);
+                    var ddlAdult = parseInt($('#AdultPaxCount').val());
+                    var ddlChild = parseInt($('#ChildPaxCount').val());
+                    var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    if (total > 1) {
+                        $("#open").val(total + " Passengers");
+                        if (total >= 9) {
+                            alert("You Cannot Enter More Than 9 Passengers")
+                        }
+                    }
+                    else {
+                        $("#open").val(total + " Passenger");
+                    }
+                }
+            });
+        });
+
+        $(document).ready(function () {
+            var quantitiy = 0;
+            $('.quantity-right-plus2').click(function (e) {
+                e.preventDefault();
+                if ((parseInt($('#AdultPaxCount').val()) + parseInt($('#ChildPaxCount').val()) + parseInt($('#InfantLapPaxCount').val())) < 9) {
+                    var quantity = parseInt($('#InfantLapPaxCount').val());
+                    $('#InfantLapPaxCount').val(quantity + 1);
+                    var ddlAdult = parseInt($('#AdultPaxCount').val());
+                    var ddlChild = parseInt($('#ChildPaxCount').val());
+                    var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    if (total > 1) {
+                        $("#open").val(total + " Passengers");
+                        if (total >= 9) {
+                            alert("You Cannot Enter More Than 9 Passengers")
+                        }
+                    }
+                    else {
+                        $("#open").val(total + " Passenger");
+                    }
+                }
+            });
+
+            $('.quantity-left-minus2').click(function (e) {
+                e.preventDefault();
+                var quantity = parseInt($('#InfantLapPaxCount').val());
+                if (quantity > 0) {
+                    $('#InfantLapPaxCount').val(quantity - 1);
+                    var ddlAdult = parseInt($('#AdultPaxCount').val());
+                    var ddlChild = parseInt($('#ChildPaxCount').val());
+                    var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    if (total > 1) {
+                        $("#open").val(total + " Passengers");
+                        if (total >= 9) {
+                            alert("You Cannot Enter More Than 9 Passengers")
+                        }
+                    }
+                    else {
+                        $("#open").val(total + " Passenger");
+                    }
+                }
+            });
+        });
+    });
+</script>
+<script type="text/javascript">
+    jQuery(function ($) {
+        var TxtFlyingFromm = document.getElementById("TxtFlyingFrom");
+        $('#clear_Button1').click(function () {
+            $('#TxtFlyingFrom').val("");
+            $('#clear_Button1').hide();
+        });
+
+        $('#TxtFlyingFrom').keypress(function () {
+            $('#clear_Button1').show();
+        });
+
+        $(function () {
+            $('#TxtFlyingFrom').on('input', function () {
+                var inputText = $(this).val();
+                if (inputText.trim() === '') {
+                    $('#clear_Button1').hide();
+                    $('#divautocomplete').hide();
+                    $('#divautocompleteR').hide();
+                } else {
+                    $('#clear_Button1').show();
+                }
+            });
+        });
+
+        var TxtGoingTo = document.getElementById("TxtGoingTo");
+        $('#clear_Button2').click(function () {
+            $('#TxtGoingTo').val("");
+            $('#clear_Button2').hide();
+        });
+
+        $('#TxtGoingTo').keypress(function () {
+            $('#clear_Button2').show();
+        });
+
+        $(function () {
+            $('#TxtGoingTo').on('input', function () {
+                var inputText = $(this).val();
+                if (inputText.trim() === '') {
+                    $('#clear_Button2').hide();
+                    $('#divautocomplete').hide();
+                    $('#divautocompleteR').hide();
+                } else {
+                    $('#clear_Button2').show();
+                }
+            });
+        });
+    });
+
+    function checkTripType(triptype) {
+        $('#hdnTripType').val(triptype);
+        if (triptype == "O") {
+            $('.btnonegrey').addClass('btnbgchange');
+            $('.btnreturnred').removeClass('btnbgchange');
+            $('.btnonmulticity').removeClass('btnbgchange');
+            $('#DepartureDate').addClass('roundtrip');
+            $('#defaultpagebox').show();
+            $('#returndate').hide(); 
+        }
+        if (triptype == "R") {
+            $('.btnonegrey').removeClass('btnbgchange');
+            $('#DepartureDate').removeClass('roundtrip');
+            $('.btnreturnred').addClass('btnbgchange');
+            $('#returndate').show();
+            $('#defaultpagebox').show(); 
+        }
+    }
+</script>
+<script type="text/javascript">
+    jQuery(function ($) {
+        document.addEventListener('mouseup', function (e) {
+            var container = document.getElementById('divPassengerDDL');
+            if (!container.contains(e.target)) {
+                container.style.display = 'none';
+            }
+        });
+        $('#TxtFlyingFrom').keyup(function () {
+            if ($('#TxtFlyingFrom').val().length > 2) {
+                $.ajax({
+                    url: "@Url.Action("GetAutoCompleteData", "Home")",
+                    data: "{'prefix':'" + $('#TxtFlyingFrom').val() + "'}",
+                    dataType: "json",
+                    type: "POST",
+                    contentType: "application/json; charset=utf-8",
+                    success: function (data) {
+                        var val = '<ul id="userlist"> ';
+                        if (data.data != "") {
+                            var itemval = data.data.split('+');
+                            for (var i = 1; i < itemval.length; i++) {
+                                var item = itemval[i].split(':')[0];
+                                var country = itemval[i].split(':')[1];
+                                var code = itemval[i].split(':')[2];
+                                var txtgoingto = itemval[i].split(':')[3];
+                                val += '<li class=tt-suggestion><i class="fa fa-plane"></i><text><span class="blttxt">' + item + '</span>' + ' ' + country + '<span class="txtbreakspan"  id="undefineddata1"> ' + code + '</span> </text><p style="display:none;"> ' + txtgoingto + '</p></li>'
+                            }
+                        }
+                        val += '</ul>'
+                        $('#divautocomplete').show();
+                        $('#divautocomplete').html(val);
+                        $('#userlist li').click(function () {
+                            if ($("#undefineddata1").text() === " undefined") {
+                                $('#TxtFlyingFrom').val('');
+                                $('#divautocomplete').hide();
+                                $('#clear_Button1').hide();
+                            }
+                            else {
+                                $('#TxtFlyingFrom').val($(this).text());
+                                $('#divautocomplete').hide();
+                            }
+                        })
+                    },
+                    error: function (response) {
+                        alert(response.responseText);
+                    }
+                });
+            }
+        })
+        $(document).mouseup(function (e) {
+            var closediv = $("#divautocomplete");
+            if (closediv.has(e.target).length == 0) {
+                closediv.hide();
+            }
+        });
+    });
+
+</script>
+<script type="text/javascript">
+    jQuery(function ($) {
+        $('#TxtGoingTo').keyup(function () {
+            if ($('#TxtGoingTo').val().length > 2) {
+                $.ajax({
+                    url: "@Url.Action("GetAutoCompleteData", "Home")",
+                    data: "{'prefix':'" + $('#TxtGoingTo').val() + "'}",
+                    dataType: "json",
+                    type: "POST",
+                    contentType: "application/json; charset=utf-8",
+                    success: function (data) {
+                        var val = '<ul id="userlist"> ';
+                        if (data.data != "") {
+                            var itemval = data.data.split('+');
+                            for (var i = 1; i < itemval.length; i++) {
+                                var item = itemval[i].split(':')[0];
+                                var country = itemval[i].split(':')[1];
+                                var code = itemval[i].split(':')[2];
+                                var txtgoingto = itemval[i].split(':')[3];
+                                val += '<li class=tt-suggestion><i class="fa fa-plane"></i><text><span class="blttxt">' + item + '</span>' + ' ' + country + '<span class="txtbreakspan" id="undefineddata2"> ' + code + '</span> </text><p style="display:none;"> ' + txtgoingto + '</p></li>'
+                            }
+                        }
+                        val += '</ul>'
+                        $('#divautocompleteR').show();
+                        $('#divautocompleteR').html(val);
+                        $('#userlist li').click(function () {
+                            if ($("#undefineddata2").text() === " undefined") {
+                                $('#TxtGoingTo').val('');
+                                $('#divautocompleteR').hide();
+                                $('#clear_Button2').hide();
+                            }
+                            else
+                            $('#TxtGoingTo').val($(this).text());
+                            $('#divautocompleteR').hide();
+                        })
+                    },
+                });
+            }
+        })
+        $(document).mouseup(function (e) {
+            var closediv = $("#divautocompleteR");
+            if (closediv.has(e.target).length == 0) {
+                closediv.hide();
+            }
+        });
+    });
+</script>
+
+<script type="text/javascript">
+    jQuery.noConflict()(function ($) {
+        //window.addEventListener('mouseup', function (event) {
+        //    var pol = document.getElementsByClassName("ddl-menu-drp")[0];
+        //    if (event.target != pol && event.target.parentNode != pol) {
+        //        pol.style.display = none;
+        //    }
+        //});
+        //document.addEventListener('mouseup', function (e) {
+        //    var container = document.getElementById('divPassengerDDL');
+        //    if (!container.contains(e.target)) {
+        //        container.style.display = none;
+        //    }
+        //});
+        $("#ddlclasstype").change(function () {
+            var Economy = $('#ddlclasstype').val();
+            $('#classtype').val(Economy);
+        })
+
+        $(document).ready(function () { 
+            $("#btnTravellers,.btnTravellersspn").click(function () {
+                $('#divPassengerDDL').show();
+            });
+
+            $(".iconflip").click(function () {
+                var deaprt = $("#TxtFlyingFromm").val();
+                var returntype = $('#TxtGoingToo').val();
+                var returntype1 = $('#txtgoto').val();
+                var depart2 = $('#txtflyfrom').val();
+                $('#TxtGoingToo').val(deaprt);
+                $("#TxtFlyingFromm").val(returntype);
+                $('#txtflyfrom').val(returntype1);
+                $('#txtgoto').val(depart2);
+            });
+
+            $("#ddlclasstype,.ddlclasstypespn").click(function () {
+                $('.ddl-menu-drp').show();
+            });
+        });
+    });
+</script>
+<script>
+    jQuery.noConflict()(function ($) {
+        $(document).ready(function () { 
+            var quantitiy = 0;
+            $('.quantity-right-plus').click(function (e) {
+
+                // Stop acting like a button
+                e.preventDefault();
+                // Get the field name
+                var afaa = (parseInt($('#ddlAdult').val()) + parseInt($('#ddlChild').val()) + parseInt($('#ddlInfant').val()));
+
+                if ((parseInt($('#ddlAdult').val()) + parseInt($('#ddlChild').val()) + parseInt($('#ddlInfant').val())) <= 10) {
+                    var quantity = parseInt($('#ddlAdult').val());
+
+                    // If is not undefined
+                    $('#ddlAdult').val(quantity + 1);
+                    var ddlAdult = parseInt($('#ddlAdult').val());
+                    var ddlChild = parseInt($('#ddlChild').val());
+                    var ddlInfant = parseInt($('#ddlInfant').val());;
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    // $("#text1").text("ddlAdult " + ddlAdult + ", ddlChild " + ddlChild + ", ddlInfant " + ddlInfant);
+                    if (total > 1) {
+                        $("#open").val(total + " Passengers");
+                    }
+                    else {
+                        $("#open").val(total + " Passenger");
+
+                    }
+                    // Increment
+                }
+            });
+
+            $('.quantity-left-minus').click(function (e) {
+                // Stop acting like a button
+                e.preventDefault();
+                // Get the field name 
+                var quantity = parseInt($('#ddlAdult').val());
+
+                // If is not undefined
+
+                // Increment
+                if (quantity > 1) {
+                    $('#ddlAdult').val(quantity - 1);
+
+                    var ddlAdult = parseInt($('#ddlAdult').val());
+                    var ddlChild = parseInt($('#ddlChild').val());
+                    var ddlInfant = parseInt($('#ddlInfant').val());;
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    // $("#text1").text("ddlAdult " + ddlAdult + ", ddlChild " + ddlChild + ", ddlInfant " + ddlInfant);
+                    if (total > 1) {
+                        $("#open").val(total + " Passengers");
+                    }
+                    else {
+                        $("#open").val(total + " Passenger");
+
+                    }
+                }
+
+            });
+
+        });
+
+        $(document).ready(function () {
+
+            var quantitiy = 0;
+            $('.quantity-right-plus1').click(function (e) {
+
+                // Stop acting like a button
+                e.preventDefault();
+                if ((parseInt($('#ddlAdult').val()) + parseInt($('#ddlChild').val()) + parseInt($('#ddlInfant').val())) <= 10) {
+                    // Get the field name
+                    var quantity = parseInt($('#ddlChild').val());
+
+                    // If is not undefined
+
+                    $('#ddlChild').val(quantity + 1);
+
+                    var ddlAdult = parseInt($('#ddlAdult').val());
+                    var ddlChild = parseInt($('#ddlChild').val());
+                    var ddlInfant = parseInt($('#ddlInfant').val());;
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    // $("#text1").text("ddlAdult " + ddlAdult + ", ddlChild " + ddlChild + ", ddlInfant " + ddlInfant);
+                    if (total > 1) {
+                        $("#open").val(total + " Passengers");
+                    }
+                    else {
+                        $("#open").val(total + " Passenger");
+
+                    }
+                }
+                // Increment
+
+            });
+
+            $('.quantity-left-minus1').click(function (e) {
+                e.preventDefault();
+                var quantity = parseInt($('#ddlChild').val());
+
+                if (quantity > 0) {
+                    $('#ddlChild').val(quantity - 1);
+                    var ddlAdult = parseInt($('#ddlAdult').val());
+                    var ddlChild = parseInt($('#ddlChild').val());
+                    var ddlInfant = parseInt($('#ddlInfant').val());;
+
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    if (total > 1) {
+                        $("#open").val(total + " Passengers");
+                    }
+                    else {
+                        $("#open").val(total + " Passenger");
+                    }
+                }
+            });
+
+        });
+
+        $(document).ready(function () {
+
+            var quantitiy = 0;
+            $('.quantity-right-plus2').click(function (e) {
+
+                // Stop acting like a button
+                e.preventDefault();
+                if ((parseInt($('#ddlAdult').val()) + parseInt($('#ddlChild').val()) + parseInt($('#ddlInfant').val())) <= 10) {
+                    // Get the field name
+                    var quantity = parseInt($('#ddlInfant').val());
+
+                    // If is not undefined
+
+                    $('#ddlInfant').val(quantity + 1);
+
+                    var ddlAdult = parseInt($('#ddlAdult').val());
+                    var ddlChild = parseInt($('#ddlChild').val());
+                    var ddlInfant = parseInt($('#ddlInfant').val());;
+
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    // $("#text1").text("ddlAdult " + ddlAdult + ", ddlChild " + ddlChild + ", ddlInfant " + ddlInfant);
+                    if (total > 1) {
+                        $("#open").val(total + " Passengers");
+                    }
+                    else {
+                        $("#open").val(total + " Passenger");
+
+                    }
+
+                    // Increment
+                }
+            });
+
+            $('.quantity-left-minus2').click(function (e) {
+                // Stop acting like a button
+                e.preventDefault();
+                // Get the field name
+
+                var quantity = parseInt($('#ddlInfant').val());
+
+                // If is not undefined
+
+                // Increment
+                if (quantity > 0) {
+                    $('#ddlInfant').val(quantity - 1);
+
+                    var ddlAdult = parseInt($('#ddlAdult').val());
+                    var ddlChild = parseInt($('#ddlChild').val());
+                    var ddlInfant = parseInt($('#ddlInfant').val());;
+
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    // $("#text1").text("ddlAdult " + ddlAdult + ", ddlChild " + ddlChild + ", ddlInfant " + ddlInfant);
+                    if (total > 1) {
+                        $("#open").val(total + " Passengers");
+                    }
+                    else {
+                        $("#open").val(total + " Passenger");
+
+                    }
+                }
+
+            });
+
+        });
+    });
+</script>
+<script>
+    jQuery.noConflict()(function ($) {
+        $("#open").click(function () {
+
+            $(".psg_dls").show();
+
+        });
+
+        $(".don_clo").click(function () {
+            $(".psg_dls").hide();
+        });
+    });
+</script>
+<script type="text/javascript">
+    function validate() {
+        var Ret = $('#TxtFlyingFrom').val();
+        var maxLenthFrom = document.getElementById("TxtFlyingFrom").value.length
+        var spandata = $("#undefineddata1").text();
+        if (Ret == "") {
+            alert("Please Enter Leaving From !!!");
+            $('#TxtFlyingFrom').focus();
+            return false;
+        } else if (typeof spandata === 'undefined' || spandata.includes("undefined")) {
+            alert("Please Enter Valid Leaving From !!!");
+            $('#TxtFlyingFrom').focus();
+            return false;
+        } else if (maxLenthFrom < 5) {
+            alert("Please Enter Valid Leaving From !!!");
+            $('#TxtFlyingFrom').focus();
+            return false;
+        }
+
+        var Ret = $('#TxtGoingTo').val();
+        var maxLenthTo = document.getElementById("TxtGoingTo").value.length
+        var spandata2 = $("#undefineddata2").text();
+        if (Ret == "") {
+            alert("Please Enter Going To !!!");
+            $('#TxtGoingTo').focus();
+            return false;
+        } else if (typeof spandata2 === 'undefined' || spandata2.includes("undefined")) {
+            alert("Please Enter Valid Going To !!!");
+            $('#TxtGoingTo').focus();
+            return false;
+        } else if (maxLenthTo < 5) {
+            alert("Please Enter Valid Going To !!!");
+            $('#TxtGoingTo').focus();
+            return false;
+        }
+        var Ret = $('#TxtDepartureDatee').val();
+        if (Ret == "") {
+            alert("Please Enter Departure Date !!!");
+            $('#TxtDepartureDatee').focus();
+            return false;
+        }
+        if ($("#hdnTripType").val() != "O") {
+            var Ret = $('#TxtReturnDatee').val();
+            if (Ret == "") {
+                alert("Please Enter Return Date !!!");
+                $('#TxtReturnDatee').focus();
+                return false;
+            }
+        }
+    }
+</script>
+<script type="text/javascript">
+    jQuery(function ($) {
+        var mobileType = @ViewBag.MobileType;
+        var month = 2;
+        if (mobileType) {
+            month = 1;
+        }
+
+        var endDatePickerTimeout;
+        $(document).ready(function () {
+            $("#TxtDepartureDatee").datepicker({
+                dateFormat: 'dd/mm/yy',
+                minDate: 0,
+                maxDate: "+366D",
+                numberOfMonths: month,
+                onSelect: function (selectedDate) {
+                    clearTimeout(endDatePickerTimeout);
+                    $('#txtfromdatechange').val(selectedDate);
+                    if ($('#hdnTripType').val() != "O") {
+                        $("#TxtReturnDatee").datepicker("option", "minDate", selectedDate);
+                        endDatePickerTimeout = setTimeout(function () {
+                            $("#TxtReturnDatee").datepicker("show");
+                        }, 100);
+                    }
+                }
+            });
+
+            $("#TxtReturnDatee").datepicker({
+                dateFormat: 'dd/mm/yy',
+                minDate: 0,
+                maxDate: "+366D",
+                numberOfMonths: month,
+                defaultDate: new Date(), // Set default date to today
+                onSelect: function (selectedDate) {
+                    $('#TxtReturnDatee').val(selectedDate);
+                }
+            });
+            // Set the minimum date for both datepickers to today
+            var today = new Date();
+            $("#TxtDepartureDatee, #TxtReturnDatee").datepicker("option", "minDate", today);
+
+            // Hide past dates on the end datepicker beforeShowDay
+            $("#TxtReturnDatee").datepicker("option", "beforeShowDay", function (date) {
+                return [today <= date];
+            });
+
+            // Show datepicker on input click
+            $("#TxtDepartureDatee, #TxtReturnDatee").on('click', function () {
+                $(this).datepicker("show");
+            });
+
+            $('#oneWay').click(function () {
+                $('#txtToDate').prop('disabled', true);
+                $('#journeyType').val("O");
+                $('#journeyTypedxb').val("O");
+            });
+
+            $('#raund').click(function () {
+                $('#txtToDate').prop('disabled', false);
+                $('#journeyType').val("R");
+                $('#journeyTypedxb').val("R");
+            });
+
+        });
+    });
+
+</script>
+
+
+

@@ -1,0 +1,103 @@
+﻿
+.sitemaptopdiv {
+    text-align: center;
+}
+    .sitemaptopdiv h3 strong {
+        text-align: center;
+        color: #1c3b51;
+    }
+    /*.sitemaptopdiv h3 strong {
+    border-bottom: 2px solid #8e458a;
+}*/
+    .sitemapContent h3 {
+        background: #8e458a;
+        display: inline-block;
+        clear: both;
+        font-size: 15px;
+        border-radius: 20px;
+        padding: 11px 25px;
+        color: #fff;
+        margin-bottom: 15px;
+    }
+
+.sitemapContent ul {
+    text-transform: capitalize;
+    display: inline-block;
+    width: 100%;
+    border-bottom: 1px solid #8e458a;
+    padding-bottom: 17px;
+    list-style: none;
+    padding-left: 0px;
+}
+.sitemapContentBusiness ul li {
+    width: 33% ;
+}
+.sitemapContent ul li {
+    float: left;
+    width: 33%;
+    padding-bottom: 12px;
+}
+
+        .sitemapContent ul li a {
+            /*    font-size: 14px;*/
+            color: #2f2f2f;
+            font-weight: 400;
+            display: inline-block;
+            padding: 0px 5px 0px 0px;
+            background-position: top 8px left;
+            transition: all .4s;
+            text-decoration: none !important;
+        }
+
+            .sitemapContent ul li a:hover {
+                color: #d94c80;
+                text-decoration: underline !important;
+            }
+
+            .sitemapContent ul li a img {
+                width: 30px;
+                margin-right: 10px;
+            }
+@media screen and (max-width:450px){
+    .sitemapContent ul li {
+        width: 50%;
+    }
+        .sitemapContent ul li a {
+            text-indent: -38px;
+            padding-left: 38px;
+            width: 100%;
+        }
+            .sitemapContent ul li a img {
+                margin-right: 4px;
+            }
+            .airline-heading {
+                margin-left: 0px;
+            }
+    .sitemapContentBusiness ul li {
+        width: 100% !important;
+    }
+    .first_class_content ul li {
+        width: 100% !important;
+    }
+}
+
+@media screen and (max-width:655px) and (min-width:450px) {
+    .sitemapContent ul li {
+        float: right!important;
+        width: 50%;
+        font-size: 14px;
+        padding-bottom: 12px;
+    }
+    .airline-heading {
+        margin-left: 20px;
+    }
+}
+
+@media screen and (max-width:992px) and (min-width:655px){
+    .sitemapContent ul li {
+        float: right;
+        width: 33.33333%;
+        font-size: 14px;
+        padding-bottom: 12px;
+    }
+}

@@ -1,0 +1,2002 @@
+﻿
+@{
+    ViewBag.Title = "hotellist";
+    //Layout = null;
+}
+
+<meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0, shrink-to-fit=no" />
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="~/assets/css/bootstrap.min.css">
+    <link rel="icon" type="image/x-icon" href="~/assets/img/logo/favicon.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-select@1.13.9/dist/css/bootstrap-select.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Lato:400,700|Montserrat:400,500,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/assets/css/caleran.min.css">
+    <link href="css/jquery-ui.min.css" rel="stylesheet" type="text/css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="~/assets/css/all-fontawesome.min.css">
+    <link rel="stylesheet" href="~/assets/css/magnific-popup.min.css">
+    <link rel="stylesheet" href="~/assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="~/assets/css/nice-select.min.css">
+    <link rel="stylesheet" href="~/assets/css/jquery-ui.min.css">
+    <link rel="stylesheet" href="~/assets/css/jquery.timepicker.min.css">
+    <link rel="stylesheet" href="~/assets/css/style.css">
+
+<link rel="stylesheet" href="~/assets/css/hotel-result.css">
+<link rel="stylesheet" href="~/assets/css/owl.carousel_new.css">
+<link rel="stylesheet" href="~/assets/css/main.css">
+<style>
+    select {
+        background-color: #f1f1f1;
+        color: #555;
+        padding: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        cursor: pointer;
+        width: 55%;
+        appearance: auto;
+        -webkit-appearance: auto;
+        -moz-appearance: auto;
+        font-size: 16px;
+        font-weight: 400;
+    }
+</style>
+<main class="main">
+    <section class="flightmodify py-159">
+        <div class="slider-wrapper modify">
+            <div class="searchDetail se-fixed-width">
+                <h1>Holidays in Dubai, United Arab Emirates</h1>
+                <div class="searchDetail-row">
+                    <div class="searchDetail-txt"><bdo>LON</bdo> <i class="fa fa-chevron-right" aria-hidden="true"></i> <bdo>DXB</bdo> <i class="fa fa-plane" aria-hidden="true"></i> <span>Fri 22 Sep 2023</span> <i class="fa fa-plane" aria-hidden="true"></i> <span>Sun 27 Sep 2023</span> | <i class="fa fa-male" aria-hidden="true"></i> <bdo>X 1</bdo></div>
+                    <a href="javascript:void(0);" id="modifyBtn">MODIFY <i class="fa fa-angle-down"></i></a>
+                </div>
+                <div class="booking-engine" id="modifyDiv" style="border: 2px solid rgb(46, 85, 134); display: none;">
+                    <div class="se-fixed-width">
+                        <div class="search-area">
+                            <div class="container">
+
+                                <!-- hotel search -->
+                                <div class="search-box hotel-search">
+                                    <div class="search-form">
+                                        <form action="#">
+                                            <div class="hotel-search-wrapper pt-20">
+                                                <div class="row">
+                                                    <div class="col-lg-4">
+                                                        <div class="form-group">
+                                                            <label>Destination</label>
+                                                            <div class="form-group-icon">
+                                                                <input type="text" name="destination" class="form-control" value="Reserva Ecologica">
+                                                                <i class="fal fa-earth-americas"></i>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-4">
+                                                        <div class="form-group">
+                                                            <div class="search-form-date">
+                                                                <div class="search-form-journey">
+                                                                    <label>Check In</label>
+                                                                    <div class="form-group-icon">
+                                                                        <input type="text" name="journey-date" class="form-control date-picker journey-date">
+                                                                        <i class="fal fa-calendar-days"></i>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="search-form-return">
+                                                                    <label>Check Out</label>
+                                                                    <div class="form-group-icon">
+                                                                        <input type="text" name="return-date" class="form-control date-picker return-date">
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-4">
+                                                        <div class="form-group dropdown passenger-box">
+                                                            <div class="passenger-class" role="menu" data-bs-toggle="dropdown" aria-expanded="false">
+                                                                <label>Rooms, Guests, <p class="passenger-class-name">Double Room</p></label>
+                                                                <div class="form-group-icon">
+                                                                    <div class="passenger-total">
+                                                                        <span class="passenger-total-room">2</span> Rooms,
+                                                                        <span class="passenger-total-amount">2</span> Guests
+                                                                    </div>
+                                                                    <i class="fal fa-user-tie-hair"></i>
+                                                                </div>
+                                                            </div>
+                                                            <div class="dropdown-menu dropdown-menu-end">
+                                                                <div class="dropdown-item">
+                                                                    <div class="passenger-item">
+                                                                        <div class="passenger-info">
+                                                                            <h6>Adults</h6>
+                                                                            <p>12+ Years</p>
+                                                                        </div>
+                                                                        <div class="passenger-qty">
+                                                                            <button type="button" class="minus-btn"><i class="far fa-minus"></i></button>
+                                                                            <input type="text" name="adult" class="qty-amount passenger-adult" value="2" readonly="">
+                                                                            <button type="button" class="plus-btn"><i class="far fa-plus"></i></button>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="dropdown-item">
+                                                                    <div class="passenger-item">
+                                                                        <div class="passenger-info">
+                                                                            <h6>Children</h6>
+                                                                            <p>2-12 Years</p>
+                                                                        </div>
+                                                                        <div class="passenger-qty">
+                                                                            <button type="button" class="minus-btn"><i class="far fa-minus"></i></button>
+                                                                            <input type="text" name="children" class="qty-amount passenger-children" value="0" readonly="">
+                                                                            <button type="button" class="plus-btn"><i class="far fa-plus"></i></button>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="dropdown-item">
+                                                                    <div class="passenger-item">
+                                                                        <div class="passenger-info">
+                                                                            <h6>Infant</h6>
+                                                                            <p>Below 2 Years</p>
+                                                                        </div>
+                                                                        <div class="passenger-qty">
+                                                                            <button type="button" class="minus-btn"><i class="far fa-minus"></i></button>
+                                                                            <input type="text" name="infant" class="qty-amount passenger-infant" value="0" readonly="">
+                                                                            <button type="button" class="plus-btn"><i class="far fa-plus"></i></button>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="dropdown-item">
+                                                                    <div class="passenger-item">
+                                                                        <div class="passenger-info">
+                                                                            <h6>Rooms</h6>
+                                                                        </div>
+                                                                        <div class="passenger-qty">
+                                                                            <button type="button" class="minus-btn"><i class="far fa-minus"></i></button>
+                                                                            <input type="text" name="room" class="qty-amount passenger-room" value="2" readonly="">
+                                                                            <button type="button" class="plus-btn"><i class="far fa-plus"></i></button>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="dropdown-item">
+                                                                    <h6 class="mb-3 mt-2">Room Type</h6>
+                                                                    <div class="passenger-class-info">
+                                                                        <div class="form-check">
+                                                                            <input class="form-check-input" type="radio" value="Single Room" name="room-type" id="room-type1">
+                                                                            <label class="form-check-label" for="room-type1">
+                                                                                Single Room
+                                                                            </label>
+                                                                        </div>
+                                                                        <div class="form-check">
+                                                                            <input class="form-check-input" checked="" type="radio" value="Double Room" name="room-type" id="room-type2">
+                                                                            <label class="form-check-label" for="room-type2">
+                                                                                Double Room
+                                                                            </label>
+                                                                        </div>
+                                                                        <div class="form-check">
+                                                                            <input class="form-check-input" type="radio" value="Deluxe Room" name="room-type" id="room-type3">
+                                                                            <label class="form-check-label" for="room-type3">
+                                                                                Deluxe Room
+                                                                            </label>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="search-btn">
+                                                    <button type="submit" class="theme-btn"><span class="far fa-search"></span>Search Now</button>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                                <!-- hotel search end -->
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- hotel list -->
+    <div class="hotel-list py-40">
+        <div class="container">
+            <div class="row">
+                <!-- hotel booking sidebar -->
+                <div class="col-lg-4 col-xl-3 mb-4">
+
+                    <div class="filter-area" id="filter">
+                        <div class="filter-head">
+                            <p>Filters</p>
+                            <button type="button" class="done_btn" id="clear_filter">Done</button>
+                        </div>
+                        <div class="search-result">
+                            <p>We found 220<em>results</em></p>
+                            <div class="reset_btn">Reset</div>
+                        </div>
+                        <!--<div class="search-result_new">
+                        <div class="res-text">1568 results</div>
+                        <div class="reset_btn">Reset</div>
+                        </div>-->
+                        <div id="filterinner" class="filter_inner">
+                            <div class="section">
+                                <div class="inner-content">
+                                    <div class="search-result-section">
+                                        <div class="search-result_new">
+                                            <div class="hotel-countres" style="display:block"> <span id="totalpackages">358</span> <em id="sp_msg">hotels</em> </div>
+                                            <div class="reset-all" id="btn_reset_hotel" onclick="javascript:Reset_Me(this);">Reset all</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="section">
+                                <div class="filter-heading" id="search_filter" onclick="toggleContent('search_hotel')">Hotel name <i class="fa-solid fa-angle-down"></i></div>
+                                <div class="search-section" id="search_hotel" style="display: block;">
+                                    <div class="search-bar">
+                                        <input id="filterByHotelName" onkeydown="return (event.keyCode!=13);" placeholder="search by hotel name" type="text" fdprocessedid="bpxq3f">
+                                        <!--<i class="fa-search fa fa-angle-down"></i>-->
+                                        <div id="divcleartextbox"><i class="zmdi zmdi-close fa fa-angle-down"></i></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="section">
+                                <div class="filter-heading" id="price_filter" onclick="toggleContent('price_details')">Price <i class="fa-solid fa-angle-down"></i></div>
+                                <div class="inner-content slide-holder" id="price_details">
+                                    <div id="amounts"> </div>
+                                    <div id="slider-range"></div>
+                                </div>
+                            </div>
+                            <div class="section">
+                                <div class="filter-heading" id="rating_filter">Star rating <i class="fa-solid fa-angle-down"></i></div>
+                                <div class="inner-content" id="rating_details">
+                                    <ul class="rating-widget">
+                                        <li>
+                                            <div class="checkbox">
+                                                <input id="rating-5" type="checkbox">
+                                                <label for="rating-5"></label>
+                                            </div>
+                                            <div class="group-star"> <i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i> </div>
+                                            24
+                                        </li>
+                                        <li>
+                                            <div class="checkbox">
+                                                <input id="rating-4" type="checkbox">
+                                                <label for="rating-4"></label>
+                                            </div>
+                                            <div class="group-star"> <i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i> </div>
+                                            38
+                                        </li>
+                                        <li>
+                                            <div class="checkbox">
+                                                <input id="rating-3" type="checkbox">
+                                                <label for="rating-3"></label>
+                                            </div>
+                                            <div class="group-star"> <i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i> </div>
+                                            75
+                                        </li>
+                                        <li>
+                                            <div class="checkbox">
+                                                <input id="rating-2" type="checkbox">
+                                                <label for="rating-2"></label>
+                                            </div>
+                                            <div class="group-star"> <i class="fa fa-star"></i> <i class="fa fa-star"></i> </div>
+                                            96
+                                        </li>
+                                        <li>
+                                            <div class="checkbox">
+                                                <input id="rating-1" type="checkbox">
+                                                <label for="rating-1"></label>
+                                            </div>
+                                            <div class="group-star"> <i class="fa fa-star"></i> </div>
+                                            157
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="section area">
+                                <div class="filter-heading" id="areas_filter">Areas <i class="fa fa-angle-down"></i></div>
+                                <div class="inner-content" id="areas_details">
+                                    <div class="search-section" id="search_hotel" style="display: block; padding: 0px;">
+                                        <div class="search-bar">
+                                            <input id="filterByHotelName" onkeydown="return (event.keyCode!=13);" placeholder="search by areas" type="text" fdprocessedid="bpxq3f">
+                                            <div id="divcleartextbox"><i class="zmdi zmdi-close fa fa-angle-down"></i></div>
+                                        </div>
+                                    </div>
+                                    <ul class="areas-widget">
+                                        <li>
+                                            <div class="checkbox">
+                                                <label for="Airport">
+                                                    <div class="type">Airport</div>
+                                                </label>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="checkbox">
+                                                <label for="Al Barsha">
+                                                    <div class="type">Al Barsha</div>
+                                                </label>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="checkbox">
+                                                <label for="Al Garhoud">
+                                                    <div class="type">Al Garhoud</div>
+                                                </label>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="checkbox">
+                                                <label for="Al Muhaisnah">
+                                                    <div class="type">Al Muhaisnah</div>
+                                                </label>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="checkbox">
+                                                <label for="Al Rigga Road, Deira">
+                                                    <div class="type">Al Rigga Road, Deira</div>
+                                                </label>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="checkbox">
+                                                <label for="Barsha Heights">
+                                                    <div class="type">Barsha Heights</div>
+                                                </label>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="checkbox">
+                                                <label for="Bur Dubai">
+                                                    <div class="type">Bur Dubai</div>
+                                                </label>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="checkbox">
+                                                <label for="Business Bay">
+                                                    <div class="type">Business Bay</div>
+                                                </label>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="checkbox">
+                                                <label for="Dubai Festival City">
+                                                    <div class="type">Dubai Festival City</div>
+                                                </label>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="checkbox">
+                                                <label for="Dubai Financial Centre">
+                                                    <div class="type">Dubai Financial Centre</div>
+                                                </label>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="show-all">Show all areas <i class="fa fa-long-arrow-down" aria-hidden="true"></i> </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- hotel booking list -->
+                <div class="col-lg-8 col-xl-9">
+                    <div class="col-md-12">
+                        <div class="booking-sort">
+
+                            <div class="sorting_search-container">
+                                <div id="filterShowHide" class="filter_btn">Filters</div>
+                                <div id="sortShowHide" class="sorting_btn">Sort</div>
+                                <ul class="sorting-section" id="sorting">
+                                    <li data-type="recommended-b" class="selected first">Recommended</li>
+                                    <li data-type="price-b">Price</li>
+                                    <li data-type="ratings-b">Ratings</li>
+                                    <li data-type="name-b">Name</li>
+                                    <div class="sorting-head">
+                                        <button type="button" class="done_btn" id="clear_sorting">Done</button>
+                                    </div>
+                                </ul>
+                                <div class="search-bar">
+                                    <input name="" type="text" placeholder="search by hotel name">
+                                    <i class="fa fa-search"></i>
+                                </div>
+                            </div>
+
+
+                        </div>
+                    </div>
+                    <div class="col-md-12">
+                        <div class="page-box sorting-text active" id="recommended-b">
+                            <div class="heads-area">
+                                <div class="hotel-name">Atlantis, The Palm</div>
+                                <div class="group-star">
+                                    <div class="star-5"></div>
+                                </div>
+                                <div class="location">Dubai Palm Jumeirah , Dubai</div>
+                            </div>
+                            <div class="price_gallery-area">
+                                <div class="gallery-section">
+                                    <div id="hotel-gallery" class="owl-carousel">
+                                        <div class="item"> <img src="assets/img/images/gallery-img1.jpg" alt="gallery" class="gallery_img-view"> </div>
+                                        <div class="item"> <img src="assets/img/images/gallery-img2.jpg" alt="gallery" class="gallery_img-view"> </div>
+                                        <div class="item"> <img src="assets/img/images/coming-soon.jpg" alt="gallery" class="gallery_img-view"> </div>
+                                    </div>
+                                    <div class="recommended">Recommended</div>
+                                </div>
+                                <div class="price-section">
+                                    <ul class="amenities">
+                                        <li data-toggle="tooltip" data-placement="top" title="WiFi"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Cafe"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Air Conditioner"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="24h Check In"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Bar"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Pool"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Gym"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Room Service"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Business Center"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Restaurant"></li>
+                                    </ul>
+                                    <ul class="area">
+                                        <li>City center</li>
+                                        <li>38 km From Dubai International Airport</li>
+                                    </ul>
+                                    <div class="price-box">
+                                        <p>Average Price Per Person</p>
+                                        <p class="tax">includes taxes &amp; fees</p>
+                                        <p class="price"><small>from</small> £559.69</p>
+                                        <p class="fare">Flights + 7 Nights</p>
+                                        <a href="/hotel-detail" type="button" class="continue_btn">Select</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="hotel_details-area">
+                                <div class="room-type">
+                                    <div class="type">Deluxe Suite Room Only</div>
+                                </div>
+                                <div class="buttons-area">
+                                    <div class="hd_btn click-p" data-type="flight-d"><i aria-hidden="true" class="fa fa-info-circle"></i>Flight details</div>
+                                    <div class="hd_btn" id="hd-button"><i class="fa fa-info-circle" aria-hidden="true"></i>Hotel details</div>
+                                    <div class="map_btn" id="map-button"><i class="fa fa-globe"></i>Map</div>
+                                </div>
+                            </div>
+                            <div class="c-popup" id="flight-d">
+                                <div class="innerb">
+                                    <div class="popup-head">
+                                        <h3>Hotel details </h3>
+                                        <div class="close-b">X</div>
+                                    </div>
+                                    <div class="textb">
+                                        <div class="flight-details-content" id="flight-details-area">
+                                            <div class="details-content">
+                                                <div class="heads-area">
+                                                    <div class="legs-title_container">
+                                                        <div class="legs-title">OUTBOUND</div>
+                                                    </div>
+                                                    <div class="depart-area">
+                                                        <div class="arr-section"> lhr</div>
+                                                        <div class="icon-bdr"><i class="fa fa-plane fa-rotate-45"></i></div>
+                                                        <div class="dep-section"> bkk</div>
+                                                    </div>
+                                                </div>
+                                                <div class="time_stop-container">
+                                                    <div class="arr-date">Tue 05 January</div>
+                                                    <div class="stopntime">
+                                                        <div class="total_time">Duration: 22h 55m</div>
+                                                    </div>
+                                                </div>
+                                                <div class="summary-section">
+                                                    <div class="details_area">
+                                                        <div class="airlines-section">
+                                                            <div class="alogo"> <img src="images/etihad-logo.jpg" alt="logo"> </div>
+                                                            <div class="mtexts">EY 201 Etihad Airways</div>
+                                                            <div class="operated">Operated by Jet Airways</div>
+                                                        </div>
+                                                        <div class="summary-details">
+                                                            <div class="arrives">
+                                                                <div class="heads-text">20:40 LHR</div>
+                                                                <div class="mtext_detail">Terminal 4  London Heathrow</div>
+                                                            </div>
+                                                            <div class="deps">
+                                                                <div class="heads-text">20:40 AUH</div>
+                                                                <div class="mtext_detail">Mon 06 Jan Terminal 4 Bangkok</div>
+                                                            </div>
+                                                            <div class="touchdown">Touchdown in Dubai for 2h 30m</div>
+                                                        </div>
+                                                        <div class="baggage_class">
+                                                            <div class="baggage"><i class="fa fa-suitcase"></i>30 KG, Cabin: 7 KG</div>
+                                                            <div class="clss">Economy</div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="stop-container"> <i class="fa fa-hourglass-half"></i>Stop: 01h 55m airport change between AUH &amp; XNB</div>
+                                                    <div class="details_area">
+                                                        <div class="airlines-section">
+                                                            <div class="alogo"> <img src="images/etihad-logo.jpg" alt="logo"> </div>
+                                                            <div class="mtexts">EY 201 Etihad Airways</div>
+                                                        </div>
+                                                        <div class="summary-details">
+                                                            <div class="arrives">
+                                                                <div class="heads-text">20:40 LHR</div>
+                                                                <div class="mtext_detail">Terminal 4  London Heathrow</div>
+                                                            </div>
+                                                            <div class="deps">
+                                                                <div class="heads-text">20:40 AUH</div>
+                                                                <div class="mtext_detail">Mon 06 Jan Terminal 4 Bangkok</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="baggage_class">
+                                                            <div class="baggage"><i class="fa fa-suitcase"></i>30 KG, Cabin: 7 KG</div>
+                                                            <div class="clss">Economy</div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="details-content">
+                                                <div class="heads-area">
+                                                    <div class="legs-title_container">
+                                                        <div class="legs-title">Return</div>
+                                                    </div>
+                                                    <div class="depart-area">
+                                                        <div class="arr-section"> lhr</div>
+                                                        <div class="icon-bdr"><i class="fa fa-plane fa-rotate-45"></i></div>
+                                                        <div class="dep-section"> bkk </div>
+                                                    </div>
+                                                </div>
+                                                <div class="time_stop-container">
+                                                    <div class="arr-date">Tue 05 January</div>
+                                                    <div class="stopntime">
+                                                        <div class="total_time">Duration: 22h 55m</div>
+                                                    </div>
+                                                </div>
+                                                <div class="summary-section">
+                                                    <div class="details_area">
+                                                        <div class="airlines-section">
+                                                            <div class="alogo"> <img src="images/etihad-logo.jpg" alt="logo"> </div>
+                                                            <div class="mtexts">EY 201 Etihad Airways</div>
+                                                            <div class="operated">Operated by Jet Airways</div>
+                                                        </div>
+                                                        <div class="summary-details">
+                                                            <div class="arrives">
+                                                                <div class="heads-text">20:40 LHR</div>
+                                                                <div class="mtext_detail">Terminal 4  London Heathrow</div>
+                                                            </div>
+                                                            <div class="deps">
+                                                                <div class="heads-text">20:40 AUH</div>
+                                                                <div class="mtext_detail">Mon 06 Jan Terminal 4 Bangkok</div>
+                                                            </div>
+                                                            <div class="touchdown">Touchdown in Dubai for 2h 30m</div>
+                                                        </div>
+                                                        <div class="baggage_class">
+                                                            <div class="baggage"><i class="fa fa-suitcase"></i>30 KG, Cabin: 7 KG</div>
+                                                            <div class="clss">Economy</div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="stop-container"> <i class="fa fa-hourglass-half"></i>Stop: 01h 55m airport change between AUH &amp; XNB</div>
+                                                    <div class="details_area">
+                                                        <div class="airlines-section">
+                                                            <div class="alogo"> <img src="images/etihad-logo.jpg" alt="logo"> </div>
+                                                            <div class="mtexts">EY 201 Etihad Airways</div>
+                                                        </div>
+                                                        <div class="summary-details">
+                                                            <div class="arrives">
+                                                                <div class="heads-text">20:40 LHR</div>
+                                                                <div class="mtext_detail">Terminal 4  London Heathrow</div>
+                                                            </div>
+                                                            <div class="deps">
+                                                                <div class="heads-text">20:40 AUH</div>
+                                                                <div class="mtext_detail">Mon 06 Jan Terminal 4 Bangkok</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="baggage_class">
+                                                            <div class="baggage"><i class="fa fa-suitcase"></i>30 KG, Cabin: 7 KG</div>
+                                                            <div class="clss">Economy</div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="hotels-details-content" id="hotel-details-area">
+                                <div class="content-area">
+                                    <h2>Atlantis, The Palm</h2>
+                                    <p>This hotel is located in the heart of Dubai city, just 10 minutes away from Dubai International Airport and within walking distance of famous shopping malls, business centres and wholesale markets. </p>
+                                    Facilities
+                                    <p>The hotel features 88 accommodation units. A lobby and a reception are available to guests. The upper floors are easily accessible using the lift. Amenities include a baggage storage service and a safe. The hotel offers a range of amenities for a comfortable stay, including gastronomic options such as a restaurant, a café, a bar and a pub. Shopping facilities are available. Among the additional services available are a babysitting service, medical assistance, room service and a laundry.</p>
+                                    Rooms
+                                    <p>All rooms feature air conditioning and a bathroom. Features include a fridge and a mini-fridge. An ironing set is also available to guests. Guests can enjoy a comfortable holiday with convenient amenities, including internet access, a telephone and a TV. The accommodation units include a bathroom with a shower. Sports/EntertainmentPool/billiards is among the leisure options available to guests.</p>
+                                    Meals
+                                    <p>Various meals and board options are bookable. Guests can choose from breakfast, brunch, dinner and half board.</p>
+                                    <h3>Hotel Facilities:</h3>
+                                    <ul class="amenities">
+                                        <li><em>WiFi</em></li>
+                                        <li><em>Cafe</em></li>
+                                        <li><em>Air Conditioner</em></li>
+                                        <li><em>24h Check in</em></li>
+                                        <li><em>Bar</em></li>
+                                        <li><em>Pool</em></li>
+                                        <li><em>Gym</em></li>
+                                        <li><em>Room service</em></li>
+                                        <li><em>Business Center</em></li>
+                                        <li><em>Restaurant</em></li>
+                                    </ul>
+                                    <ul class="others_amenities">
+                                        <li>Air Conditioning</li>
+                                        <li>Bar</li>
+                                        <li>Elevators</li>
+                                        <li>Laundry Service</li>
+                                        <li>Multilingual Staff</li>
+                                        <li>Restaurant</li>
+                                        <li>Safety Deposit Box</li>
+                                    </ul>
+                                    <div class="clearfix"></div>
+                                    <h2>Map</h2>
+                                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2484.3714479744485!2d-0.4800735842829476!3d51.48805077963205!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876718ea9f7b4e7%3A0x6b6be1390151f20c!2s2A%20Cambridge%20Cl%2C%20Harmondsworth%2C%20West%20Drayton%20UB7%200AN%2C%20UK!5e0!3m2!1sen!2sin!4v1666796941455!5m2!1sen!2sin" width="100%" height="350" frameborder="0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="border: 0;"></iframe>
+                                </div>
+                            </div>
+
+                            <!--<div class="flight-section">
+                            <div class="leftleg">
+                            <div class="heading">Outbound</div>
+                            <div class="flight-summary-section">
+                            <div class="airline-logo-container">
+                            <div class="airline-logo"><img src="images/etihad-logo.jpg"></div>
+                            </div>
+                            <div class="summary-details">
+                            <div class="deps">
+                            <div class="heads-text"><span class="time">20:40</span> LHR</div>
+                            <div class="text_details">London Heathrow</div>
+                            </div>
+                            <div class="arrives">
+                            <div class="heads-text"><span class="time">20:40</span> BKK</div>
+                            <div class="text_details">Bangkok</div>
+                            </div>
+                            </div>
+                            </div>
+                            </div>
+                            <div class="rightleg">
+                            <div class="heading">Return</div>
+                            <div class="flight-summary-section">
+                            <div class="airline-logo-container">
+                            <div class="airline-logo"><img src="images/etihad-logo.jpg"></div>
+                            </div>
+                            <div class="summary-details">
+                            <div class="deps">
+                            <div class="heads-text"><span class="time">20:40</span> BKK</div>
+                            <div class="text_details">Bangkok</div>
+                            </div>
+                            <div class="arrives">
+                            <div class="heads-text"><span class="time">20:40</span> LHR</div>
+                            <div class="text_details">London Heathrow</div>
+                            </div>
+                            </div>
+                            </div>
+                            </div>
+                            <div class="buttons-area">
+                            <div id="fd-button" class="fd_btn"><i aria-hidden="true" class="fa fa-info-circle"></i>Flight details</div>
+                            <div class="cf_btn"><i aria-hidden="true" class="fa fa-refresh"></i>Change flight</div>
+                            </div>
+                            </div>-->
+
+                            <div class="bottom-price-section">
+                                <div class="price-box">
+                                    <p>Average Price Per Person</p>
+                                    <p class="tax">includes taxes &amp; fees</p>
+                                    <p class="price"><small>from</small> £559.69</p>
+                                    <p class="fare">Flights + 7 Nights</p>
+                                    <button type="button" class="continue_btn">Continue <i class="fa fa-angle-double-right" aria-hidden="true"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="page-box sorting-text" id="price-b">
+                            <div class="heads-area">
+                                <div class="hotel-name">Adagio Apart Hotel Premium Dubai Al Barsh</div>
+                                <div class="group-star">
+                                    <div class="star-5"></div>
+                                </div>
+                                <div class="location">Dubai Palm Jumeirah , Dubai</div>
+                            </div>
+                            <div class="price_gallery-area">
+                                <div class="gallery-section">
+                                    <div id="hotel-gallery" class="owl-carousel">
+                                        <div class="item"> <img src="images/gallery-img1.jpg" alt="gallery" class="gallery_img-view"> </div>
+                                        <div class="item"> <img src="images/gallery-img2.jpg" alt="gallery" class="gallery_img-view"> </div>
+                                        <div class="item"> <img src="images/coming-soon.jpg" alt="gallery" class="gallery_img-view"> </div>
+                                    </div>
+                                    <div class="recommended">Recommended</div>
+                                </div>
+                                <div class="price-section">
+                                    <ul class="amenities">
+                                        <li data-toggle="tooltip" data-placement="top" title="WiFi"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Cafe"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Air Conditioner"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="24h Check In"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Bar"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Pool"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Gym"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Room Service"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Business Center"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Restaurant"></li>
+                                    </ul>
+                                    <ul class="area">
+                                        <li>City center</li>
+                                        <li>38 km From Dubai International Airport</li>
+                                    </ul>
+                                    <div class="price-box">
+                                        <p>Average Price Per Person</p>
+                                        <p class="tax">includes taxes &amp; fees</p>
+                                        <p class="price"><small>from</small> £559.69</p>
+                                        <p class="fare">Flights + 7 Nights</p>
+                                        <button type="button" class="continue_btn">Select</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="hotel_details-area">
+                                <div class="room-type">
+                                    <div class="type">Deluxe Suite Room Only</div>
+                                </div>
+                                <div class="buttons-area">
+                                    <div class="hd_btn click-p" data-type="flight-d"><i aria-hidden="true" class="fa fa-info-circle"></i>Flight details</div>
+                                    <div class="hd_btn" id="hd-button"><i class="fa fa-info-circle" aria-hidden="true"></i>Hotel details</div>
+                                    <div class="map_btn" id="map-button"><i class="fa fa-globe"></i>Map</div>
+                                </div>
+                            </div>
+                            <div class="c-popup" id="flight-d">
+                                <div class="innerb">
+                                    <div class="popup-head">
+                                        <h3>Hotel details </h3>
+                                        <div class="close-b">X</div>
+                                    </div>
+                                    <div class="textb">
+                                        <div class="flight-details-content" id="flight-details-area">
+                                            <div class="details-content">
+                                                <div class="heads-area">
+                                                    <div class="legs-title_container">
+                                                        <div class="legs-title">OUTBOUND</div>
+                                                    </div>
+                                                    <div class="depart-area">
+                                                        <div class="arr-section"> lhr London Heathrow </div>
+                                                        <div class="icon-bdr"><i class="fa fa-plane fa-rotate-45"></i></div>
+                                                        <div class="dep-section"> bkkBangkok </div>
+                                                    </div>
+                                                </div>
+                                                <div class="time_stop-container">
+                                                    <div class="arr-date">Tue 05 January</div>
+                                                    <div class="stopntime">
+                                                        <div class="total_time">Duration: 22h 55m</div>
+                                                    </div>
+                                                </div>
+                                                <div class="summary-section">
+                                                    <div class="details_area">
+                                                        <div class="airlines-section">
+                                                            <div class="alogo"> <img src="images/etihad-logo.jpg" alt="logo"> </div>
+                                                            <div class="mtexts">EY 201 Etihad Airways</div>
+                                                            <div class="operated">Operated by Jet Airways</div>
+                                                        </div>
+                                                        <div class="summary-details">
+                                                            <div class="arrives">
+                                                                <div class="heads-text">20:40 LHR</div>
+                                                                <div class="mtext_detail">Terminal 4  London Heathrow</div>
+                                                            </div>
+                                                            <div class="deps">
+                                                                <div class="heads-text">20:40 AUH</div>
+                                                                <div class="mtext_detail">Mon 06 Jan Terminal 4 Bangkok</div>
+                                                            </div>
+                                                            <div class="touchdown">Touchdown in Dubai for 2h 30m</div>
+                                                        </div>
+                                                        <div class="baggage_class">
+                                                            <div class="baggage"><i class="fa fa-suitcase"></i>30 KG, Cabin: 7 KG</div>
+                                                            <div class="clss">Economy</div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="stop-container"> <i class="fa fa-hourglass-half"></i>Stop: 01h 55m airport change between AUH &amp; XNB</div>
+                                                    <div class="details_area">
+                                                        <div class="airlines-section">
+                                                            <div class="alogo"> <img src="images/etihad-logo.jpg" alt="logo"> </div>
+                                                            <div class="mtexts">EY 201 Etihad Airways</div>
+                                                        </div>
+                                                        <div class="summary-details">
+                                                            <div class="arrives">
+                                                                <div class="heads-text">20:40 LHR</div>
+                                                                <div class="mtext_detail">Terminal 4  London Heathrow</div>
+                                                            </div>
+                                                            <div class="deps">
+                                                                <div class="heads-text">20:40 AUH</div>
+                                                                <div class="mtext_detail">Mon 06 Jan Terminal 4 Bangkok</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="baggage_class">
+                                                            <div class="baggage"><i class="fa fa-suitcase"></i>30 KG, Cabin: 7 KG</div>
+                                                            <div class="clss">Economy</div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="details-content">
+                                                <div class="heads-area">
+                                                    <div class="legs-title_container">
+                                                        <div class="legs-title">Return</div>
+                                                    </div>
+                                                    <div class="depart-area">
+                                                        <div class="arr-section"> lhr London Heathrow </div>
+                                                        <div class="icon-bdr"><i class="fa fa-plane fa-rotate-45"></i></div>
+                                                        <div class="dep-section"> bkk</div>
+                                                    </div>
+                                                </div>
+                                                <div class="time_stop-container">
+                                                    <div class="arr-date">Tue 05 January</div>
+                                                    <div class="stopntime">
+                                                        <div class="total_time">Duration: 22h 55m</div>
+                                                    </div>
+                                                </div>
+                                                <div class="summary-section">
+                                                    <div class="details_area">
+                                                        <div class="airlines-section">
+                                                            <div class="alogo"> <img src="images/etihad-logo.jpg" alt="logo"> </div>
+                                                            <div class="mtexts">EY 201 Etihad Airways</div>
+                                                            <div class="operated">Operated by Jet Airways</div>
+                                                        </div>
+                                                        <div class="summary-details">
+                                                            <div class="arrives">
+                                                                <div class="heads-text">20:40 LHR</div>
+                                                                <div class="mtext_detail">Terminal 4  London Heathrow</div>
+                                                            </div>
+                                                            <div class="deps">
+                                                                <div class="heads-text">20:40 AUH</div>
+                                                                <div class="mtext_detail">Mon 06 Jan Terminal 4 Bangkok</div>
+                                                            </div>
+                                                            <div class="touchdown">Touchdown in Dubai for 2h 30m</div>
+                                                        </div>
+                                                        <div class="baggage_class">
+                                                            <div class="baggage"><i class="fa fa-suitcase"></i>30 KG, Cabin: 7 KG</div>
+                                                            <div class="clss">Economy</div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="stop-container"> <i class="fa fa-hourglass-half"></i>Stop: 01h 55m airport change between AUH &amp; XNB</div>
+                                                    <div class="details_area">
+                                                        <div class="airlines-section">
+                                                            <div class="alogo"> <img src="images/etihad-logo.jpg" alt="logo"> </div>
+                                                            <div class="mtexts">EY 201 Etihad Airways</div>
+                                                        </div>
+                                                        <div class="summary-details">
+                                                            <div class="arrives">
+                                                                <div class="heads-text">20:40 LHR</div>
+                                                                <div class="mtext_detail">Terminal 4  London Heathrow</div>
+                                                            </div>
+                                                            <div class="deps">
+                                                                <div class="heads-text">20:40 AUH</div>
+                                                                <div class="mtext_detail">Mon 06 Jan Terminal 4 Bangkok</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="baggage_class">
+                                                            <div class="baggage"><i class="fa fa-suitcase"></i>30 KG, Cabin: 7 KG</div>
+                                                            <div class="clss">Economy</div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="hotels-details-content" id="hotel-details-area">
+                                <div class="content-area">
+                                    <h2>Atlantis, The Palm</h2>
+                                    <p>This hotel is located in the heart of Dubai city, just 10 minutes away from Dubai International Airport and within walking distance of famous shopping malls, business centres and wholesale markets. </p>
+                                    Facilities
+                                    <p>The hotel features 88 accommodation units. A lobby and a reception are available to guests. The upper floors are easily accessible using the lift. Amenities include a baggage storage service and a safe. The hotel offers a range of amenities for a comfortable stay, including gastronomic options such as a restaurant, a café, a bar and a pub. Shopping facilities are available. Among the additional services available are a babysitting service, medical assistance, room service and a laundry.</p>
+                                    Rooms
+                                    <p>All rooms feature air conditioning and a bathroom. Features include a fridge and a mini-fridge. An ironing set is also available to guests. Guests can enjoy a comfortable holiday with convenient amenities, including internet access, a telephone and a TV. The accommodation units include a bathroom with a shower. Sports/EntertainmentPool/billiards is among the leisure options available to guests.</p>
+                                    Meals
+                                    <p>Various meals and board options are bookable. Guests can choose from breakfast, brunch, dinner and half board.</p>
+                                    <h3>Hotel Facilities:</h3>
+                                    <ul class="amenities">
+                                        <li><em>WiFi</em></li>
+                                        <li><em>Cafe</em></li>
+                                        <li><em>Air Conditioner</em></li>
+                                        <li><em>24h Check in</em></li>
+                                        <li><em>Bar</em></li>
+                                        <li><em>Pool</em></li>
+                                        <li><em>Gym</em></li>
+                                        <li><em>Room service</em></li>
+                                        <li><em>Business Center</em></li>
+                                        <li><em>Restaurant</em></li>
+                                    </ul>
+                                    <ul class="others_amenities">
+                                        <li>Air Conditioning</li>
+                                        <li>Bar</li>
+                                        <li>Elevators</li>
+                                        <li>Laundry Service</li>
+                                        <li>Multilingual Staff</li>
+                                        <li>Restaurant</li>
+                                        <li>Safety Deposit Box</li>
+                                    </ul>
+                                    <div class="clearfix"></div>
+                                    <h2>Map</h2>
+                                </div>
+                            </div>
+                            <div class="bottom-price-section">
+                                <div class="price-box">
+                                    <p>Average Price Per Person</p>
+                                    <p class="tax">includes taxes &amp; fees</p>
+                                    <p class="price"><small>from</small> £559.69</p>
+                                    <p class="fare">Flights + 7 Nights</p>
+                                    <button type="button" class="continue_btn">Continue <i class="fa fa-angle-double-right" aria-hidden="true"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="page-box sorting-text" id="ratings-b">
+                            <div class="heads-area">
+                                <div class="hotel-name">Abidos Hotel Apartments Dubailand</div>
+                                <div class="group-star">
+                                    <div class="star-5"></div>
+                                </div>
+                                <div class="location">Dubai Palm Jumeirah , Dubai</div>
+                            </div>
+                            <div class="price_gallery-area">
+                                <div class="gallery-section">
+                                    <div id="hotel-gallery" class="owl-carousel">
+                                        <div class="item"> <img src="images/gallery-img1.jpg" alt="gallery" class="gallery_img-view"> </div>
+                                        <div class="item"> <img src="images/gallery-img2.jpg" alt="gallery" class="gallery_img-view"> </div>
+                                        <div class="item"> <img src="images/coming-soon.jpg" alt="gallery" class="gallery_img-view"> </div>
+                                    </div>
+                                    <div class="recommended">Recommended</div>
+                                </div>
+                                <div class="price-section">
+                                    <ul class="amenities">
+                                        <li data-toggle="tooltip" data-placement="top" title="WiFi"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Cafe"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Air Conditioner"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="24h Check In"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Bar"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Pool"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Gym"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Room Service"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Business Center"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Restaurant"></li>
+                                    </ul>
+                                    <ul class="area">
+                                        <li>City center</li>
+                                        <li>38 km From Dubai International Airport</li>
+                                    </ul>
+                                    <div class="price-box">
+                                        <p>Average Price Per Person</p>
+                                        <p class="tax">includes taxes &amp; fees</p>
+                                        <p class="price"><small>from</small> £559.69</p>
+                                        <p class="fare">Flights + 7 Nights</p>
+                                        <button type="button" class="continue_btn">Select</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="hotel_details-area">
+                                <div class="room-type">
+                                    <div class="type">Deluxe Suite Room Only</div>
+                                </div>
+                                <div class="buttons-area">
+                                    <div class="hd_btn click-p" data-type="flight-d"><i aria-hidden="true" class="fa fa-info-circle"></i>Flight details</div>
+                                    <div class="hd_btn" id="hd-button"><i class="fa fa-info-circle" aria-hidden="true"></i>Hotel details</div>
+                                    <div class="map_btn" id="map-button"><i class="fa fa-globe"></i>Map</div>
+                                </div>
+                            </div>
+                            <div class="c-popup" id="flight-d">
+                                <div class="innerb">
+                                    <div class="popup-head">
+                                        <h3>Hotel details </h3>
+                                        <div class="close-b">X</div>
+                                    </div>
+                                    <div class="textb">
+                                        <div class="flight-details-content" id="flight-details-area">
+                                            <div class="details-content">
+                                                <div class="heads-area">
+                                                    <div class="legs-title_container">
+                                                        <div class="legs-title">OUTBOUND</div>
+                                                    </div>
+                                                    <div class="depart-area">
+                                                        <div class="arr-section"> lhr</div>
+                                                        <div class="icon-bdr"><i class="fa fa-plane fa-rotate-45"></i></div>
+                                                        <div class="dep-section"> bkkBangkok </div>
+                                                    </div>
+                                                </div>
+                                                <div class="time_stop-container">
+                                                    <div class="arr-date">Tue 05 January</div>
+                                                    <div class="stopntime">
+                                                        <div class="total_time">Duration: 22h 55m</div>
+                                                    </div>
+                                                </div>
+                                                <div class="summary-section">
+                                                    <div class="details_area">
+                                                        <div class="airlines-section">
+                                                            <div class="alogo"> <img src="images/etihad-logo.jpg" alt="logo"> </div>
+                                                            <div class="mtexts">EY 201 Etihad Airways</div>
+                                                            <div class="operated">Operated by Jet Airways</div>
+                                                        </div>
+                                                        <div class="summary-details">
+                                                            <div class="arrives">
+                                                                <div class="heads-text">20:40 LHR</div>
+                                                                <div class="mtext_detail">Terminal 4  London Heathrow</div>
+                                                            </div>
+                                                            <div class="deps">
+                                                                <div class="heads-text">20:40 AUH</div>
+                                                                <div class="mtext_detail">Mon 06 Jan Terminal 4 Bangkok</div>
+                                                            </div>
+                                                            <div class="touchdown">Touchdown in Dubai for 2h 30m</div>
+                                                        </div>
+                                                        <div class="baggage_class">
+                                                            <div class="baggage"><i class="fa fa-suitcase"></i>30 KG, Cabin: 7 KG</div>
+                                                            <div class="clss">Economy</div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="stop-container"> <i class="fa fa-hourglass-half"></i>Stop: 01h 55m airport change between AUH &amp; XNB</div>
+                                                    <div class="details_area">
+                                                        <div class="airlines-section">
+                                                            <div class="alogo"> <img src="images/etihad-logo.jpg" alt="logo"> </div>
+                                                            <div class="mtexts">EY 201 Etihad Airways</div>
+                                                        </div>
+                                                        <div class="summary-details">
+                                                            <div class="arrives">
+                                                                <div class="heads-text">20:40 LHR</div>
+                                                                <div class="mtext_detail">Terminal 4  London Heathrow</div>
+                                                            </div>
+                                                            <div class="deps">
+                                                                <div class="heads-text">20:40 AUH</div>
+                                                                <div class="mtext_detail">Mon 06 Jan Terminal 4 Bangkok</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="baggage_class">
+                                                            <div class="baggage"><i class="fa fa-suitcase"></i>30 KG, Cabin: 7 KG</div>
+                                                            <div class="clss">Economy</div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="details-content">
+                                                <div class="heads-area">
+                                                    <div class="legs-title_container">
+                                                        <div class="legs-title">Return</div>
+                                                    </div>
+                                                    <div class="depart-area">
+                                                        <div class="arr-section"> lhr</div>
+                                                        <div class="icon-bdr"><i class="fa fa-plane fa-rotate-45"></i></div>
+                                                        <div class="dep-section"> bkk</div>
+                                                    </div>
+                                                </div>
+                                                <div class="time_stop-container">
+                                                    <div class="arr-date">Tue 05 January</div>
+                                                    <div class="stopntime">
+                                                        <div class="total_time">Duration: 22h 55m</div>
+                                                    </div>
+                                                </div>
+                                                <div class="summary-section">
+                                                    <div class="details_area">
+                                                        <div class="airlines-section">
+                                                            <div class="alogo"> <img src="images/etihad-logo.jpg" alt="logo"> </div>
+                                                            <div class="mtexts">EY 201 Etihad Airways</div>
+                                                            <div class="operated">Operated by Jet Airways</div>
+                                                        </div>
+                                                        <div class="summary-details">
+                                                            <div class="arrives">
+                                                                <div class="heads-text">20:40 LHR</div>
+                                                                <div class="mtext_detail">Terminal 4  London Heathrow</div>
+                                                            </div>
+                                                            <div class="deps">
+                                                                <div class="heads-text">20:40 AUH</div>
+                                                                <div class="mtext_detail">Mon 06 Jan Terminal 4 Bangkok</div>
+                                                            </div>
+                                                            <div class="touchdown">Touchdown in Dubai for 2h 30m</div>
+                                                        </div>
+                                                        <div class="baggage_class">
+                                                            <div class="baggage"><i class="fa fa-suitcase"></i>30 KG, Cabin: 7 KG</div>
+                                                            <div class="clss">Economy</div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="stop-container"> <i class="fa fa-hourglass-half"></i>Stop: 01h 55m airport change between AUH &amp; XNB</div>
+                                                    <div class="details_area">
+                                                        <div class="airlines-section">
+                                                            <div class="alogo"> <img src="images/etihad-logo.jpg" alt="logo"> </div>
+                                                            <div class="mtexts">EY 201 Etihad Airways</div>
+                                                        </div>
+                                                        <div class="summary-details">
+                                                            <div class="arrives">
+                                                                <div class="heads-text">20:40 LHR</div>
+                                                                <div class="mtext_detail">Terminal 4  London Heathrow</div>
+                                                            </div>
+                                                            <div class="deps">
+                                                                <div class="heads-text">20:40 AUH</div>
+                                                                <div class="mtext_detail">Mon 06 Jan Terminal 4 Bangkok</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="baggage_class">
+                                                            <div class="baggage"><i class="fa fa-suitcase"></i>30 KG, Cabin: 7 KG</div>
+                                                            <div class="clss">Economy</div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="hotels-details-content" id="hotel-details-area">
+                                <div class="content-area">
+                                    <h2>Atlantis, The Palm</h2>
+                                    <p>This hotel is located in the heart of Dubai city, just 10 minutes away from Dubai International Airport and within walking distance of famous shopping malls, business centres and wholesale markets. </p>
+                                    Facilities
+                                    <p>The hotel features 88 accommodation units. A lobby and a reception are available to guests. The upper floors are easily accessible using the lift. Amenities include a baggage storage service and a safe. The hotel offers a range of amenities for a comfortable stay, including gastronomic options such as a restaurant, a café, a bar and a pub. Shopping facilities are available. Among the additional services available are a babysitting service, medical assistance, room service and a laundry.</p>
+                                    Rooms
+                                    <p>All rooms feature air conditioning and a bathroom. Features include a fridge and a mini-fridge. An ironing set is also available to guests. Guests can enjoy a comfortable holiday with convenient amenities, including internet access, a telephone and a TV. The accommodation units include a bathroom with a shower. Sports/EntertainmentPool/billiards is among the leisure options available to guests.</p>
+                                    Meals
+                                    <p>Various meals and board options are bookable. Guests can choose from breakfast, brunch, dinner and half board.</p>
+                                    <h3>Hotel Facilities:</h3>
+                                    <ul class="amenities">
+                                        <li><em>WiFi</em></li>
+                                        <li><em>Cafe</em></li>
+                                        <li><em>Air Conditioner</em></li>
+                                        <li><em>24h Check in</em></li>
+                                        <li><em>Bar</em></li>
+                                        <li><em>Pool</em></li>
+                                        <li><em>Gym</em></li>
+                                        <li><em>Room service</em></li>
+                                        <li><em>Business Center</em></li>
+                                        <li><em>Restaurant</em></li>
+                                    </ul>
+                                    <ul class="others_amenities">
+                                        <li>Air Conditioning</li>
+                                        <li>Bar</li>
+                                        <li>Elevators</li>
+                                        <li>Laundry Service</li>
+                                        <li>Multilingual Staff</li>
+                                        <li>Restaurant</li>
+                                        <li>Safety Deposit Box</li>
+                                    </ul>
+                                    <div class="clearfix"></div>
+                                    <h2>Map</h2>
+                                </div>
+                            </div>
+                            <div class="bottom-price-section">
+                                <div class="price-box">
+                                    <p>Average Price Per Person</p>
+                                    <p class="tax">includes taxes &amp; fees</p>
+                                    <p class="price"><small>from</small> £559.69</p>
+                                    <p class="fare">Flights + 7 Nights</p>
+                                    <button type="button" class="continue_btn">Continue <i class="fa fa-angle-double-right" aria-hidden="true"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="page-box sorting-text" id="name-b">
+                            <div class="heads-area">
+                                <div class="hotel-name">Admiral Plaza Hotel</div>
+                                <div class="group-star">
+                                    <div class="star-5"></div>
+                                </div>
+                                <div class="location">Dubai Palm Jumeirah , Dubai</div>
+                            </div>
+                            <div class="price_gallery-area">
+                                <div class="gallery-section">
+                                    <div id="hotel-gallery" class="owl-carousel">
+                                        <div class="item"> <img src="images/gallery-img1.jpg" alt="gallery" class="gallery_img-view"> </div>
+                                        <div class="item"> <img src="images/gallery-img2.jpg" alt="gallery" class="gallery_img-view"> </div>
+                                        <div class="item"> <img src="images/coming-soon.jpg" alt="gallery" class="gallery_img-view"> </div>
+                                    </div>
+                                    <div class="recommended">Recommended</div>
+                                </div>
+                                <div class="price-section">
+                                    <ul class="amenities">
+                                        <li data-toggle="tooltip" data-placement="top" title="WiFi"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Cafe"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Air Conditioner"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="24h Check In"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Bar"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Pool"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Gym"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Room Service"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Business Center"></li>
+                                        <li data-toggle="tooltip" data-placement="top" title="Restaurant"></li>
+                                    </ul>
+                                    <ul class="area">
+                                        <li>City center</li>
+                                        <li>38 km From Dubai International Airport</li>
+                                    </ul>
+                                    <div class="price-box">
+                                        <p>Average Price Per Person</p>
+                                        <p class="tax">includes taxes &amp; fees</p>
+                                        <p class="price"><small>from</small> £559.69</p>
+                                        <p class="fare">Flights + 7 Nights</p>
+                                        <button type="button" class="continue_btn">Select</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="hotel_details-area">
+                                <div class="room-type">
+                                    <div class="type">Deluxe Suite Room Only</div>
+                                </div>
+                                <div class="buttons-area">
+                                    <div class="hd_btn click-p" data-type="flight-d"><i aria-hidden="true" class="fa fa-info-circle"></i>Flight details</div>
+                                    <div class="hd_btn" id="hd-button"><i class="fa fa-info-circle" aria-hidden="true"></i>Hotel details</div>
+                                    <div class="map_btn" id="map-button"><i class="fa fa-globe"></i>Map</div>
+                                </div>
+                            </div>
+                            <div class="c-popup" id="flight-d">
+                                <div class="innerb">
+                                    <div class="popup-head">
+                                        <h3>Hotel details </h3>
+                                        <div class="close-b">X</div>
+                                    </div>
+                                    <div class="textb">
+                                        <div class="flight-details-content" id="flight-details-area">
+                                            <div class="details-content">
+                                                <div class="heads-area">
+                                                    <div class="legs-title_container">
+                                                        <div class="legs-title">OUTBOUND</div>
+                                                    </div>
+                                                    <div class="depart-area">
+                                                        <div class="arr-section"> lhr</div>
+                                                        <div class="icon-bdr"><i class="fa fa-plane fa-rotate-45"></i></div>
+                                                        <div class="dep-section"> bkk</div>
+                                                    </div>
+                                                </div>
+                                                <div class="time_stop-container">
+                                                    <div class="arr-date">Tue 05 January</div>
+                                                    <div class="stopntime">
+                                                        <div class="total_time">Duration: 22h 55m</div>
+                                                    </div>
+                                                </div>
+                                                <div class="summary-section">
+                                                    <div class="details_area">
+                                                        <div class="airlines-section">
+                                                            <div class="alogo"> <img src="images/etihad-logo.jpg" alt="logo"> </div>
+                                                            <div class="mtexts">EY 201 Etihad Airways</div>
+                                                            <div class="operated">Operated by Jet Airways</div>
+                                                        </div>
+                                                        <div class="summary-details">
+                                                            <div class="arrives">
+                                                                <div class="heads-text">20:40 LHR</div>
+                                                                <div class="mtext_detail">Terminal 4  London Heathrow</div>
+                                                            </div>
+                                                            <div class="deps">
+                                                                <div class="heads-text">20:40 AUH</div>
+                                                                <div class="mtext_detail">Mon 06 Jan Terminal 4 Bangkok</div>
+                                                            </div>
+                                                            <div class="touchdown">Touchdown in Dubai for 2h 30m</div>
+                                                        </div>
+                                                        <div class="baggage_class">
+                                                            <div class="baggage"><i class="fa fa-suitcase"></i>30 KG, Cabin: 7 KG</div>
+                                                            <div class="clss">Economy</div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="stop-container"> <i class="fa fa-hourglass-half"></i>Stop: 01h 55m airport change between AUH &amp; XNB</div>
+                                                    <div class="details_area">
+                                                        <div class="airlines-section">
+                                                            <div class="alogo"> <img src="images/etihad-logo.jpg" alt="logo"> </div>
+                                                            <div class="mtexts">EY 201 Etihad Airways</div>
+                                                        </div>
+                                                        <div class="summary-details">
+                                                            <div class="arrives">
+                                                                <div class="heads-text">20:40 LHR</div>
+                                                                <div class="mtext_detail">Terminal 4  London Heathrow</div>
+                                                            </div>
+                                                            <div class="deps">
+                                                                <div class="heads-text">20:40 AUH</div>
+                                                                <div class="mtext_detail">Mon 06 Jan Terminal 4 Bangkok</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="baggage_class">
+                                                            <div class="baggage"><i class="fa fa-suitcase"></i>30 KG, Cabin: 7 KG</div>
+                                                            <div class="clss">Economy</div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="details-content">
+                                                <div class="heads-area">
+                                                    <div class="legs-title_container">
+                                                        <div class="legs-title">Return</div>
+                                                    </div>
+                                                    <div class="depart-area">
+                                                        <div class="arr-section"> lhr London Heathrow </div>
+                                                        <div class="icon-bdr"><i class="fa fa-plane fa-rotate-45"></i></div>
+                                                        <div class="dep-section"> bkk</div>
+                                                    </div>
+                                                </div>
+                                                <div class="time_stop-container">
+                                                    <div class="arr-date">Tue 05 January</div>
+                                                    <div class="stopntime">
+                                                        <div class="total_time">Duration: 22h 55m</div>
+                                                    </div>
+                                                </div>
+                                                <div class="summary-section">
+                                                    <div class="details_area">
+                                                        <div class="airlines-section">
+                                                            <div class="alogo"> <img src="images/etihad-logo.jpg" alt="logo"> </div>
+                                                            <div class="mtexts">EY 201 Etihad Airways</div>
+                                                            <div class="operated">Operated by Jet Airways</div>
+                                                        </div>
+                                                        <div class="summary-details">
+                                                            <div class="arrives">
+                                                                <div class="heads-text">20:40 LHR</div>
+                                                                <div class="mtext_detail">Terminal 4  London Heathrow</div>
+                                                            </div>
+                                                            <div class="deps">
+                                                                <div class="heads-text">20:40 AUH</div>
+                                                                <div class="mtext_detail">Mon 06 Jan Terminal 4 Bangkok</div>
+                                                            </div>
+                                                            <div class="touchdown">Touchdown in Dubai for 2h 30m</div>
+                                                        </div>
+                                                        <div class="baggage_class">
+                                                            <div class="baggage"><i class="fa fa-suitcase"></i>30 KG, Cabin: 7 KG</div>
+                                                            <div class="clss">Economy</div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="stop-container"> <i class="fa fa-hourglass-half"></i>Stop: 01h 55m airport change between AUH &amp; XNB</div>
+                                                    <div class="details_area">
+                                                        <div class="airlines-section">
+                                                            <div class="alogo"> <img src="images/etihad-logo.jpg" alt="logo"> </div>
+                                                            <div class="mtexts">EY 201 Etihad Airways</div>
+                                                        </div>
+                                                        <div class="summary-details">
+                                                            <div class="arrives">
+                                                                <div class="heads-text">20:40 LHR</div>
+                                                                <div class="mtext_detail">Terminal 4  London Heathrow</div>
+                                                            </div>
+                                                            <div class="deps">
+                                                                <div class="heads-text">20:40 AUH</div>
+                                                                <div class="mtext_detail">Mon 06 Jan Terminal 4 Bangkok</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="baggage_class">
+                                                            <div class="baggage"><i class="fa fa-suitcase"></i>30 KG, Cabin: 7 KG</div>
+                                                            <div class="clss">Economy</div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="hotels-details-content" id="hotel-details-area">
+                                <div class="content-area">
+                                    <h2>Atlantis, The Palm</h2>
+                                    <p>This hotel is located in the heart of Dubai city, just 10 minutes away from Dubai International Airport and within walking distance of famous shopping malls, business centres and wholesale markets. </p>
+                                    Facilities
+                                    <p>The hotel features 88 accommodation units. A lobby and a reception are available to guests. The upper floors are easily accessible using the lift. Amenities include a baggage storage service and a safe. The hotel offers a range of amenities for a comfortable stay, including gastronomic options such as a restaurant, a café, a bar and a pub. Shopping facilities are available. Among the additional services available are a babysitting service, medical assistance, room service and a laundry.</p>
+                                    Rooms
+                                    <p>All rooms feature air conditioning and a bathroom. Features include a fridge and a mini-fridge. An ironing set is also available to guests. Guests can enjoy a comfortable holiday with convenient amenities, including internet access, a telephone and a TV. The accommodation units include a bathroom with a shower. Sports/EntertainmentPool/billiards is among the leisure options available to guests.</p>
+                                    Meals
+                                    <p>Various meals and board options are bookable. Guests can choose from breakfast, brunch, dinner and half board.</p>
+                                    <h3>Hotel Facilities:</h3>
+                                    <ul class="amenities">
+                                        <li><em>WiFi</em></li>
+                                        <li><em>Cafe</em></li>
+                                        <li><em>Air Conditioner</em></li>
+                                        <li><em>24h Check in</em></li>
+                                        <li><em>Bar</em></li>
+                                        <li><em>Pool</em></li>
+                                        <li><em>Gym</em></li>
+                                        <li><em>Room service</em></li>
+                                        <li><em>Business Center</em></li>
+                                        <li><em>Restaurant</em></li>
+                                    </ul>
+                                    <ul class="others_amenities">
+                                        <li>Air Conditioning</li>
+                                        <li>Bar</li>
+                                        <li>Elevators</li>
+                                        <li>Laundry Service</li>
+                                        <li>Multilingual Staff</li>
+                                        <li>Restaurant</li>
+                                        <li>Safety Deposit Box</li>
+                                    </ul>
+                                    <div class="clearfix"></div>
+                                    <h2>Map</h2>
+                                </div>
+                            </div>
+                            <div class="bottom-price-section">
+                                <div class="price-box">
+                                    <p>Average Price Per Person</p>
+                                    <p class="tax">includes taxes &amp; fees</p>
+                                    <p class="price"><small>from</small> £559.69</p>
+                                    <p class="fare">Flights + 7 Nights</p>
+                                    <button type="button" class="continue_btn">Continue <i class="fa fa-angle-double-right" aria-hidden="true"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- pagination -->
+                        <div class="pagination-area">
+                            <div aria-label="Page navigation example">
+                                <ul class="pagination">
+                                    <li class="page-item">
+                                        <a class="page-link" href="#" aria-label="Previous">
+                                            <span aria-hidden="true"><i class="far fa-angle-double-left"></i></span>
+                                        </a>
+                                    </li>
+                                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                                    <li class="page-item">
+                                        <a class="page-link" href="#" aria-label="Next">
+                                            <span aria-hidden="true">
+                                                <i class="far fa-angle-double-right"></i>
+                                            </span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="pagination-showing">
+                                <p>Showing 1 - 6 of 24 Hotels</p>
+                            </div>
+                        </div>
+                        <!-- pagination end -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- hotel list end -->
+</main>
+
+<script src="assets/js/jquery-3.3.1.min.js"></script>
+<script src="assets/js/jquery-ui.min.js"></script>
+<script src="assets/js/owl.carousel.js"></script>
+<script src="assets/js/popper.min.js"></script>
+<script src="assets/js/bootstrap.min.js"></script>
+<script src="assets/js/owl.carousel.min.js"></script>
+<script src="assets/js/moment.min.js"></script>
+<script src="assets/js/jquery.hammer.js"></script>
+<script src="assets/js/caleran.min.js"></script>
+<script src="assets/js/bootstrap-select.min.js"></script>
+<script type="text/javascript" src="assets/js/jquery.ui.touch-punch.min.js" async></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/script.js" type="text/javascript"></script>
+<script src="assets/js/common.js" type="text/javascript"></script>
+
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/jquery.magnific-popup.min.js"></script>
+<script src="assets/js/jquery.appear.min.js"></script>
+<script src="assets/js/owl.carousel.min.js"></script>
+<script src="assets/js/counter-up.js"></script>
+<script src="assets/js/jquery-ui.min.js"></script>
+<script src="assets/js/wow.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/hotel-common.js"></script>
+<script>
+    $(function () {
+        $("#price-range").slider({
+            range: true, min: 0, max: 200000, values: [0, 200000], slide: function (event, ui) { $("#priceRange").val("$" + ui.values[0] + " - $" + ui.values[1]); }
+        });
+        $("#priceRange").val("$" + $("#price-range").slider("values", 0) + " - $" + $("#price-range").slider("values", 1));
+    });
+
+    var flightmatrix = $('#flightmatrix');
+
+    flightmatrix.owlCarousel({
+        loop: true,
+        margin: 0,
+        nav: false,
+        responsive: {
+            0: {
+                items: 1
+            },
+            600: {
+                items: 3
+            },
+            1000: {
+                items: 6
+            }
+        },
+        navText: ["<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><path d='M11.67 3.87L9.9 2.1 0 12l9.9 9.9 1.77-1.77L3.54 12z'/><path fill='none' d='M0 0h24v24H0z'/></svg>", "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><path d='M5.88 4.12L13.76 12l-7.88 7.88L8 22l10-10L8 2z'/><path fill='none' d='M0 0h24v24H0z'/></svg>"],
+    });
+
+    $('#fltmatrixprev').click(function () {
+        flightmatrix.trigger('prev.owl.carousel');
+    });
+
+    $('#fltmatrixnext').click(function () {
+        flightmatrix.trigger('next.owl.carousel');
+    });
+
+    $("._moreflts").on("click", function () {
+
+        $(this).parent("._flt_leg_options").toggleClass("active");
+
+    });
+
+    $(function () {
+        $(window).scroll(function () {
+            var aTop = $('.flightmodify').height();
+            var scroll = $(window).scrollTop();
+            if ((scroll >= aTop)) {
+                $('.flightmodify').addClass("fixed");
+            }
+
+            else {
+                $('.flightmodify').removeClass("fixed");
+            }
+        });
+    });
+
+    $(function () {
+        $(window).scroll(function () {
+            var aTop = $('.flightmodify-mobile').height();
+            var scroll = $(window).scrollTop();
+            if ((scroll >= aTop)) {
+                $('.flightmodify-mobile').addClass("fixed");
+            }
+
+            else {
+                $('.flightmodify-mobile').removeClass("fixed");
+            }
+        });
+    });
+
+    function openfilters() {
+        $("#sidebarfilters").addClass("active");
+    }
+
+    function closefilters() {
+        $("#sidebarfilters").removeClass("active");
+    }
+
+    function open_sorting_option() {
+
+        $("#sortingoptions").addClass("active");
+    }
+
+    function close_sorting_option() {
+        $("#sortingoptions").removeClass("active");
+    }
+
+    $('.triplist li').on('click', function () {
+
+        $("#modifytripselect").removeClass('show');
+        $("#modifytripselect").find(".dropdown-menu").removeClass('show');
+    });
+
+    $(function () {
+        $('input:radio[name="flighttriptype"]').change(function () {
+
+            if ($(this).val() == '1') {
+
+                $("#tripTypeWrapper").html("Onw Way");
+            }
+
+            else if ($(this).val() == '2') {
+                $("#tripTypeWrapper").html("Round Trip");
+            }
+
+            else {
+                $("#tripTypeWrapper").html("Multi City");
+            }
+
+        });
+    });
+
+    $('.flex_row .flex_cell').on("mouseover", function (event) {
+        var indexno = $(this).index();
+        $(".flex_row").each(function () {
+            $(this).find(".flex_cell").eq(indexno).addClass("hovered");
+        });
+        $(this).addClass("cellselected");
+        var x = $(this).offset();
+        var h = $(window).height();
+        var vw = $(window).width();
+        var tph = $("#flex_tootltip").height();
+        var tpw = $("#flex_tootltip").width();
+        var t = $(this).offset().top + tph;
+        var w = $(this).offset().left + tpw + 200;
+
+        if (!$(this).hasClass("_date")) {
+            if (t >= h && w < vw) {
+
+                $("#flex_tootltip").css({ "top": x.top - tph + 20 + "px", "left": x.left - 20 + "px", display: "block" });
+            }
+
+            else if (t <= h && w >= vw) {
+                $("#flex_tootltip").css({ "top": x.top - 26 + "px", "left": x.left - tpw - 145 + "px", display: "block" });
+
+            }
+
+            else if (t >= h && w >= vw) {
+
+                $("#flex_tootltip").css({ "top": x.top - tph + 20 + "px", "left": x.left - tpw - 145 + "px", display: "block" });
+            }
+
+            else {
+
+                $("#flex_tootltip").css({ "top": x.top - 26 + "px", "left": x.left - 20 + "px", display: "block" });
+            }
+        }
+
+    });
+
+    $('.flex_row').on("mouseover", function (event) {
+        var indexno = $(this).index();
+        $(".flex_row").eq(indexno).nextAll().find(".flex_cell").removeClass("hovered");
+    });
+
+    $('.flex_row .flex_cell').on("mouseleave", function (event) {
+        var indexno = $(this).index();
+        $(".flex_row").each(function () {
+            $(this).find(".flex_cell").eq(indexno).removeClass("hovered");
+        });
+        $(this).removeClass("cellselected");
+        $("#flex_tootltip").hide();
+    });
+    function showfarerules() {
+        $("#farerule-tab").trigger("click");
+
+        $("#flightinfomodal").modal("show");
+    }
+
+    function showbaggageinfo() {
+        $("#baggage-tab").trigger("click");
+        $("#flightinfomodal").modal("show");
+    }
+
+    function closemodifypaxdropdown() {
+        $("#paxdorpdown").removeClass("show")
+    }
+
+    $(document).ready(function () {
+        $("#filterBtn").click(function () {
+            $("body").addClass("filterBody");
+            var newHeight = $("body").height();
+            $(".filterDiv").height(newHeight - 73);
+            $(".filter").addClass("filterOpen");
+        });
+        $(".filterDone").on("click", function () {
+            $("body").removeClass("filterBody");
+            $(".filter").removeClass("filterOpen");
+        });
+
+        /*===== Passenger Class =====*/
+        $('#prsn_add').click(function () {
+            $("#prsn_popup").slideToggle("slow");
+        });
+        $('#prsn_done').click(function () {
+            $("#prsn_popup").slideUp("slow");
+        });
+        $('#prsn_add2').click(function () {
+            $("#prsn_popup2").slideDown("slow");
+        });
+        $('#prsn_done2').click(function () {
+            $("#prsn_popup2").slideUp("slow");
+        });
+        $(".inc_der").click(function () {
+            var fld = $(this).attr("data-field");
+            var fld_opt = $(this).attr("data-opt");
+            var adt = parseInt($("#flight_adult").val());
+            var chd = parseInt($("#flight_child").val());
+            var inf = parseInt($("#flight_infant").val());
+
+            if (fld == "adult") {
+                if (fld_opt == "+") {
+                    if ((adt + chd) < 9) {
+                        $("#flight_adult").val(adt + 1);
+                    }
+                }
+                else if (fld_opt == "-") {
+                    if (adt > 1) {
+                        $("#flight_adult").val(adt - 1);
+                    }
+                }
+            }
+            else if (fld == "child") {
+                if (fld_opt == "+") {
+                    if ((adt + chd) < 9) {
+                        $("#flight_child").val(chd + 1);
+                    }
+                }
+                else if (fld_opt == "-") {
+                    if (chd > 0) {
+                        $("#flight_child").val(chd - 1);
+                    }
+                }
+            }
+            else if (fld == "infant") {
+                if (fld_opt == "+") {
+                    if (adt > inf) {
+                        $("#flight_infant").val(inf + 1);
+                    }
+                }
+                else if (fld_opt == "-") {
+                    if (inf > 0) {
+                        $("#flight_infant").val(inf - 1);
+                    }
+                }
+            }
+
+            getPassenger();
+        });
+
+        $("#slider-range").slider({
+            range: true,
+            min: 939,
+            max: 10536,
+            values: [939, 10536],
+            slide: function (event, ui) {
+                $("#min_price_sp").html("£" + ui.values[0]);
+                $("#max_price_sp").html("£" + ui.values[1]);
+                $("#min_price").val(ui.values[0]);
+                $("#max_price").val(ui.values[1]);
+            },
+            stop: function (event, ui) {
+                changeFilter();
+            }
+        });
+
+        $("#detailBtn").click(function () {
+            $("#flightDetail_1").slideToggle();
+        });
+        $("#close_fltDlt").click(function () {
+            $("#flightDetail_1").slideUp();
+        });
+
+        $("#pax-content").on("click", function (event) {
+            $("#pax-detail").toggleClass("opened");
+            if ($(window).width() <= 610) {
+                if ($("#pax-detail").hasClass("opened")) {
+                    $("body").css({ height: "100%", width: "100%", overflow: "hidden", position: "fixed" });
+                }
+                else {
+                    $("body").css({ height: "100%", width: "100%", overflow: "", position: "" });
+                }
+            }
+            if ($(window).width() <= 610) {
+                if ($("#mopt_list").hasClass("opened")) {
+                    $("body").css({ height: "100%", width: "100%", overflow: "hidden", position: "fixed" });
+                }
+                else {
+                    $("body").css({ height: "100%", width: "100%", overflow: "", position: "" });
+                }
+            }
+
+            event.stopPropagation();
+        });
+
+    });
+
+</script>
+<script>
+    $(document).ready(function () {
+        $(".click-p").on("click", function () {
+            var curdata = "#" + $(this).attr("data-type");
+            $(curdata).fadeIn();
+        });
+        $(".c-popup .innerb .close-b").on("click", function () {
+            $(".c-popup").fadeOut();
+        });
+
+        $("#sorting li").on("click", function () {
+            $(".sorting_search-container .sorting-section li").removeClass("selected");
+            $(this).addClass("selected");
+            var curdatas = "#" + $(this).attr("data-type");
+            $(".page-box.sorting-text").removeClass("active");
+            $(curdatas).addClass("active");
+        });
+    });
+</script>
+<script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+<script>
+    $(document).ready(function () {
+
+        function initializeSlider(sliderId, minSelector, maxSelector) {
+            $(sliderId).slider({
+                range: true,
+                min: 0,
+                max: 1000,
+                values: [0, 1000],
+                slide: function (event, ui) {
+                    $(minSelector).text("£" + ui.values[0]);
+                    $(maxSelector).text("£" + ui.values[1]);
+                }
+            });
+
+            $(minSelector).text("£" + $(sliderId).slider("values", 0));
+            $(maxSelector).text("£" + $(sliderId).slider("values", 1));
+        }
+
+        initializeSlider("#slider-range", "#amounts #min-p", "#amounts #max-p");
+
+        function formatTime(minutes) {
+            const hrs = Math.floor(minutes / 60);
+            const mins = minutes % 60;
+            return `${hrs.toString().padStart(2, '0')}:${mins.toString().padStart(2, '0')}`;
+        }
+
+        function initializeTimeSlider(sliderId, startLabelId, endLabelId, options) {
+            $(sliderId).slider({
+                range: true,
+                min: options.min,
+                max: options.max,
+                values: options.values,
+                step: options.step,
+                slide: function (event, ui) {
+                    $(startLabelId).text(formatTime(ui.values[0]));
+                    $(endLabelId).text(formatTime(ui.values[1]));
+                }
+            });
+
+            const initialValues = $(sliderId).slider("values");
+            $(startLabelId).text(formatTime(initialValues[0]));
+            $(endLabelId).text(formatTime(initialValues[1]));
+        }
+
+        $(function () {
+            const totalMinutes = 24 * 60;
+
+            initializeTimeSlider("#time-slider", "#time-start", "#time-end", {
+                min: 0,
+                max: totalMinutes,
+                values: [0, totalMinutes],
+                step: 15
+            });
+
+            initializeTimeSlider("#Outbound-slide", "#Outbound-time #time-start", "#Outbound-time #time-end", {
+                min: 0,
+                max: totalMinutes,
+                values: [150, totalMinutes],
+                step: 15
+            });
+
+            initializeTimeSlider("#Outbound-slide2", "#Outbound-arr #time-start", "#Outbound-arr #time-end", {
+                min: 0,
+                max: totalMinutes,
+                values: [300, totalMinutes],
+                step: 15
+            });
+
+            initializeTimeSlider("#Outbound-slide2", "#Outbound-arr #time-start", "#Outbound-arr #time-end", {
+                min: 0,
+                max: totalMinutes,
+                values: [300, totalMinutes],
+                step: 15
+            });
+
+            initializeTimeSlider("#return-slider", "#return-depart .time-start", "#return-depart .time-end", {
+                min: 0,
+                max: totalMinutes,
+                values: [600, totalMinutes],
+                step: 15
+            });
+
+            initializeTimeSlider("#arrturn-slider", "#retur-arrive-t .time-start", "#retur-arrive-t .time-end", {
+                min: 0,
+                max: totalMinutes,
+                values: [330, totalMinutes],
+                step: 15
+            });
+
+        });
+
+        function initializeSlider2(sliderId, minSelector, maxSelector) {
+            $(sliderId).slider({
+                range: true,
+                min: 0,
+                max: 1000,
+                values: [0, 100],
+                slide: function (event, ui) {
+                    $(minSelector).text("£" + ui.values[0]);
+                    $(maxSelector).text("£" + ui.values[1]);
+                }
+            });
+
+            $(minSelector).text("£" + $(sliderId).slider("values", 0));
+            $(maxSelector).text("£" + $(sliderId).slider("values", 1));
+        }
+
+        initializeSlider2("#slider-price", ".range-cont #minPrice2", ".range-cont #maxPrice2");
+
+        $("#divModifySearch").on("click", function () {
+            $(this).toggleClass("active");
+            $(".mf-search").slideToggle();
+        });
+
+        $(".filter-heading").on("click", function () {
+            $(this).toggleClass("active");
+            $(this).siblings(".filter-content").slideToggle();
+        });
+
+        $(".change_button").on("click", function () {
+            $(".result-container").removeClass("active");
+            let curdatat = $(this).attr("data-type");
+            $(curdatat).addClass("active");
+        });
+
+    });
+
+    function SelectAllCheck() {
+        $(".checkBoxAirline").prop('checked', true);
+    }
+    function ClearAllCheck() {
+        $(".checkBoxAirline").removeAttr('checked', false);
+    }
+
+    $(document).ready(function () {
+        function moveHeaderRight() {
+            if ($(window).width() < 767) {
+                $(".header-new .nav-menu ul li").has(".dd-menu").append("<div class='arrows'><span><i class='fa-solid fa-angle-down' aria-hidden='true'></i></span></div>");
+                $(".header-new .nav-menu ul li").has(".dd-menu-small").append("<div class='arrows'><span><i class='fa-solid fa-angle-down' aria-hidden='true'></i></span></div>");
+
+                $(".header-new .header-left").append("<div class='overlaym'></div> <div class='close-m'><i class='fa fa-close' aria-hidden='true'></i></div>");
+                $(".header-new .nav-menu li .dd-menu .col h3").append("<i class='fa-solid fa-angle-down' aria-hidden='true'></i>");
+
+                $(".header-new .nav-menu ul li a").on("click", function () {
+                    $(".header-new .nav-menu ul li a").removeClass("actives");
+                    $(this).siblings(".dd-menu").slideToggle();
+                    $(this).siblings(".dd-menu-small").slideToggle();
+                    $(this).closest("li").siblings().find(".dd-menu").slideUp();
+                    $(this).closest("li").siblings().find(".dd-menu-small").slideUp();
+                });
+
+                $(".header-new .nav-menu li .dd-menu .col h3").on("click", function () {
+                    const $ul = $(this).next("ul");
+                    if (!$ul.is(":visible")) {
+                        $(".col ul").slideUp();
+                        $ul.slideDown();
+                    } else {
+                        $ul.slideUp();
+                    }
+                });
+
+                if (!$('.contact-info .header-r').length) {
+                    $('.header-r').appendTo('.contact-info');
+                }
+            } else {
+                if (!$('.header-l .header-r').length) {
+                    $('.header-r').appendTo('.header-l');
+                }
+            }
+        }
+
+        moveHeaderRight();
+
+        $(window).resize(function () {
+            moveHeaderRight();
+        });
+
+        $(".menu-icon").on("click", function () {
+            $(".nav-menu").addClass("active");
+        })
+
+        $(".header-new .header-left .close-m,.header-new .header-left .overlaym").on("click", function () {
+            $(".nav-menu").removeClass("active");
+        });
+
+        $("#flightfilterShowHide").on("click", function () {
+            $(".result-container .filter_section.flight-fil").addClass("active");
+        });
+
+        $("#flightResult .filter-head .done_btn").on("click", function () {
+            $(".result-container .filter_section.flight-fil").removeClass("active");
+        });
+    });
+
+</script>
+<script>
+    function openFunction() {
+        $("#divOverlay").show();
+        $("#res-menu").addClass("opened");
+    }
+    function closeFunction() {
+        $("#divOverlay").hide();
+        $("#res-menu").removeClass("opened");
+    }
+
+    $(".journey-date").datepicker("destroy");
+    $(".return-date").datepicker("destroy");
+
+    $(".journey-date, .return-date").datepicker({
+        dateFormat: "dd/mm/yy",
+        numberOfMonths: [1, 2],
+        minDate: 0
+    });
+
+    $('.flight-toggle').click(function () {
+        $(this).toggleClass('active');
+        $(this).next('.sub-menu').slideToggle();
+    });
+
+</script>

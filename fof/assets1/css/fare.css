@@ -1,0 +1,2679 @@
+﻿.page {
+    width: 100%;
+    overflow: hidden;
+    min-height: 500px;
+    position: relative;
+}
+
+input::placeholder {
+    opacity: 0.6
+}
+
+.fixed-width {
+    height: auto;
+    margin: 0 auto;
+    padding: 0;
+    width: 1170px;
+    position: relative;
+}
+
+.summary-heading {
+    position: relative;
+    padding-top: 15px;
+}
+
+.summary-heading .heading {
+    font-size: 28px;
+    color: #1d8ddd;
+    font-weight: 500;
+}
+
+.summary-heading .change-flight_btn {
+    display: inline-flex;
+    border-radius: 11px;
+    background: #e0eaf5;
+    line-height: 16px;
+    color: #1d8ddd;
+    font-size: 12px;
+    font-weight: 400;
+    padding: 2px 10px;
+    border: solid 1px #c1d6e5;
+    cursor: pointer;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+.summary-heading .change-flight_btn:hover {
+    border-color: #1d8ddd
+}
+
+.summary-heading .change-flight_btn i {
+    padding-left: 4px;
+    font-size: 10px;
+    line-height: 16px;
+}
+
+.summary-heading .change-flight_btn:active {
+    transform: scale(.9);
+    transition: 0.3s;
+}
+
+.summary-heading .change-flight_btn::after {
+    content: '\e3c9';
+    font-family: 'Material Symbols Outlined';
+    padding-left: 4px;
+    font-size: 15px;
+    line-height: 16px;
+}
+
+.container-fluids {
+    width: 100%;
+    margin: 0px auto;
+    background: #fff;
+    box-shadow: 0px 0px 3px 0px rgba(0, 0, 0, 0.15);
+}
+
+.main-header {
+    width: 100%;
+    background: #fff;
+    padding: 15px;
+    position: relative;
+    margin: 0px auto;
+    vertical-align: top;
+    max-width: 1600px;
+    overflow: hidden;
+}
+
+.main-header .logo {
+    width: auto;
+    float: left;
+    margin-top: 5px;
+}
+
+.main-header .logo img {
+    width: auto;
+    max-width: 100%
+}
+
+.main-header .callus {
+    width: auto;
+    float: right;
+    text-align: right;
+}
+
+.main-header .callus .number {
+    font-size: 20px;
+    color: #111;
+}
+
+.main-header .callus .number i {
+    font-size: 24px;
+    padding-right: 5px;
+    color: #111;
+    vertical-align: middle;
+}
+
+.main-header .callus p {
+    font-size: 9px;
+    color: #000;
+    padding-top: 3px;
+    text-align: right;
+}
+
+.main-header .callus .mobile-number {
+    display: none;
+}
+
+.main-header .callus .mobile-number i {
+    font-size: 28px;
+    color: #111;
+}
+
+/*.body-wrapper {width: 100%;position: relative;margin: 40px 0px;padding: 0px;}*/
+.body-wrapper .left-section {
+    position: relative;
+    width: 75%;
+    padding-right: 30px;
+    float: left;
+}
+
+.page-box {
+    width: 100%;
+    background: #fff;
+    position: relative;
+    -webkit-border-radius: 8px;
+    border-radius: 8px;
+    box-shadow: 0 0 4px 0 rgba(0, 0, 0, .2);
+    display: inline-block;
+    vertical-align: top;
+    margin-bottom: 30px;
+}
+
+/* Ishara - Start */
+.page-box .add-baggage-box {
+    margin-bottom: 0 !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+}
+
+.page-box .title-wrapper {
+    width: 100%;
+    border-bottom: solid 1px #e0e0e0;
+    padding: 15px;
+}
+
+/*.page-box .title {
+    font-size: 16px;
+    color: #111;
+    font-weight: 500;
+    width: auto;
+    border-bottom: none;
+    padding: 0;
+}*/
+
+
+.summary-container {
+    width: 100%;
+    padding: 14px;
+    overflow: hidden;
+    border-bottom: dashed 1px #d1d0d0;
+}
+
+.summary-container .alogo-area {
+    width: 25%;
+    float: left;
+    vertical-align: middle;
+    padding-top: 4px;
+}
+
+.summary-container .alogo-area .alogo {
+    width: 27px;
+    height: 27px;
+    margin-right: 12px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.summary-container .alogo-area .alogo img {
+    width: 100%;
+    max-width: 100%;
+    border: 1px solid #d2d2d2;
+}
+
+.summary-container .alogo-area .text {
+    font-size: 14px;
+    color: #343434;
+    font-weight: 500;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.summary-container .alogo-area .text em {
+    display: block;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 13px;
+}
+
+.summary-container .detail-area {
+    width: 75%;
+    float: left;
+    vertical-align: middle;
+}
+
+.summary-container .detail-area .depart-summary {
+    width: 30%;
+    float: left;
+}
+
+.summary-container .detail-area .depart-summary .iata-code {
+    font-size: 15px;
+    color: #343434;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.summary-container .detail-area .depart-summary .iata-code em {
+    font-style: normal;
+    color: #343434;
+}
+
+.summary-container .detail-area .depart-summary .port-name {
+    font-size: 13px;
+    color: #666;
+    padding-top: 2px;
+    line-height: normal;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.summary-container .detail-area .divider-area {
+    width: 40%;
+    float: left;
+    padding: 0px 10% 0 6%;
+    text-align: center;
+    position: relative;
+    line-height: 1;
+}
+
+.summary-container .detail-area .divider-area .time-summary {
+    font-size: 12px;
+    color: #4d4d4d;
+    padding-bottom: 3px;
+}
+
+.summary-container .detail-area .divider-area .divider {
+    width: 100%;
+    height: 2px;
+    background: #cacaca;
+    position: relative;
+}
+
+.summary-container .detail-area .divider-area .divider:after {
+    content: '\f072';
+    font-family: 'FontAwesome';
+    font-size: 17px;
+    color: #666;
+    position: absolute;
+    top: -8px;
+    right: -20px;
+}
+
+.summary-container .detail-area .divider-area .stops-summary {
+    font-size: 12px;
+    color: #333;
+    margin-top: 3px;
+}
+
+.summary-container .detail-area .arrive-summary {
+    width: 30%;
+    float: right;
+    text-align: right;
+}
+
+.summary-container .detail-area .arrive-summary .iata-code {
+    font-size: 16px;
+    color: #343434;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.summary-container .detail-area .arrive-summary .iata-code em {
+    font-style: normal;
+    color: #343434;
+}
+
+.summary-container .detail-area .arrive-summary .port-name {
+    font-size: 13px;
+    color: #666;
+    padding-top: 2px;
+    line-height: normal;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.summary-container.inboundbg {
+    background: #f5f5f5;
+    border-radius: 0px;
+    border-bottom: none;
+    border-top: dashed 1px #d1d0d0;
+}
+
+/*.summary-container:nt{background: #f5f5f5; border-radius:0px; border-bottom:none; border-top:dashed 1px #d1d0d0;}*/
+.upgrade-box-container {
+    width: 100%;
+    margin: 0px;
+    padding: 14px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.upgrade-box-container .upgrade-box {
+    width: auto;
+    background: #fff;
+    border: solid 1px #e4e4e4;
+    border-radius: 5px;
+    padding: 0px;
+}
+
+.upgrade-box-container .upgrade-box.active {
+    border: solid 2px #1d8ddd;
+}
+
+.upgrade-box-container .upgrade-box .box-details {
+    width: 100%;
+    margin: 0px;
+    padding: 12px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.upgrade-box-container .upgrade-box .heading {
+    font-size: 16px;
+    color: #1d8ddd;
+    font-weight: 500;
+    padding-bottom: 5px;
+}
+
+.upgrade-box-container .upgrade-box .air-logo-section {
+    width: 100%;
+    display: inline-block;
+}
+
+.upgrade-box-container .upgrade-box .air-logo-section .airlogo {
+    width: auto;
+    float: left;
+}
+
+.upgrade-box-container .upgrade-box .air-logo-section .airlogo img {
+    width: auto;
+    max-width: 100%;
+    display: inline-block;
+}
+
+.upgrade-box-container .upgrade-box .air-logo-section .airlogo em {
+    display: inline-block;
+    font-size: 13px;
+    color: #111;
+    font-style: normal;
+    vertical-align: top;
+    line-height: 27px;
+    padding-left: 5px;
+}
+
+.upgrade-box-container .upgrade-box .air-logo-section .journey-type {
+    width: auto;
+    float: right;
+    -webkit-background: linear-gradient(#fff, #f2f2f2);
+    background: linear-gradient(#fff, #f2f2f2);
+    padding: 5px 15px;
+    border: solid 1px #e5e5e5;
+    border-radius: 5px;
+    font-size: 12px;
+    color: #555;
+}
+
+.upgrade-box-container .upgrade-box .listing {
+    width: auto;
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    min-height: 205px;
+    max-height: 205px;
+    overflow-y: auto;
+}
+
+.upgrade-box-container .upgrade-box .listing li {
+    list-style: none;
+    position: relative;
+    padding: 8px 0px;
+    border-bottom: dotted 1px #d7d7d7;
+}
+
+.upgrade-box-container .upgrade-box .listing li i {
+    font-size: 26px;
+    color: #555;
+    line-height: normal;
+    display: inline-block;
+    width: 14%;
+    vertical-align: top;
+}
+
+.upgrade-box-container .upgrade-box .listing li .details {
+    font-size: 12px;
+    color: #111;
+    font-weight: 500;
+    display: inline-block;
+    width: 86%;
+    vertical-align: top;
+}
+
+.upgrade-box-container .upgrade-box .listing li .details em {
+    font-style: normal;
+    font-size: 12px;
+    color: #999;
+    font-weight: normal;
+    display: block;
+}
+
+.upgrade-box-container .upgrade-box .listing li:last-child {
+    border-bottom: none;
+}
+
+.upgrade-box-container .upgrade-box .box-details.return {
+    background: #f8f8f8;
+    border-top: solid 1px #eee;
+}
+
+.upgrade-box-container .upgrade-box .price-details {
+    width: 100%;
+    font-size: 16px;
+    color: #111;
+    text-align: center;
+    padding: 12px 0px;
+    font-weight: 500;
+}
+
+.upgrade-box-container .upgrade-box .price-details em {
+    font-size: 10px;
+    color: #999;
+    text-align: center;
+    font-style: normal;
+    display: block;
+    font-weight: normal;
+}
+
+.upgrade-box-container .upgrade-box .btn-container {
+    width: 100%;
+    padding: 0px 14px 14px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.upgrade-box-container .upgrade-box .btn-container .select_btn {
+    width: 100%;
+    /*background: #f6fafd;*/
+    background: #fff;
+    padding: 10px 0px;
+    text-align: center;
+    color: #3e679c;
+    font-size: 15px;
+    font-weight: 400;
+    cursor: pointer;
+    font-family: "Barlow", sans-serif;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    border: solid 1px #b6cae6;
+    -moz-border-radius: 2px;
+    -webkit-border-radius: 2px;
+    border-radius: 2px;
+}
+
+.upgrade-box-container .upgrade-box .btn-container .select_btn.active {
+    /*background: #0090ff;color: #fff;border: solid 1px #0090ff;background: #fff;*/
+    text-align: center;
+    font-weight: 500 !important;
+    border: solid 1px #0090ff;
+    color: #0090ff;
+    background: #f6fafd;
+}
+
+.owl-theme .owl-dots {
+    padding: 14px 0 0;
+    margin-top: 0;
+}
+
+.owl-theme .owl-dots .owl-dot span {
+    background: #0090ff;
+    opacity: 0.5;
+    margin: 5px 4px;
+    width: 12px;
+    height: 12px;
+    cursor: pointer;
+}
+
+.owl-theme .owl-dots .owl-dot.active span,
+.owl-theme .owl-dots .owl-dot:hover span {
+    opacity: 1;
+    background: #0680df;
+}
+
+.body-wrapper .right-section {
+    position: relative;
+    width: 25%;
+    margin: 0px;
+    padding: 0px;
+    float: left;
+}
+
+.body-wrapper .right-section .info-box {
+    background: #fff;
+    position: relative;
+    box-shadow: 0 0 4px 0 rgba(0, 0, 0, .2);
+    border-radius: 6px;
+}
+
+.body-wrapper .right-section .info-box .title {
+    font-size: 18px;
+    color: #111;
+    font-weight: 500;
+    padding: 15px 13px 0px;
+}
+
+.body-wrapper .right-section .info-box .top-details {
+    padding: 8px 13px;
+    border-bottom: 1px dotted #ccc;
+    display: inline-block;
+    width: 100%;
+    vertical-align: top;
+}
+
+.body-wrapper .right-section .info-box .top-details li {
+    padding: 2px 0px;
+}
+
+.body-wrapper .right-section .info-box .top-details li i {
+    font-size: 20px;
+    color: #666;
+    display: inline-block;
+    min-width: 26px;
+}
+
+.body-wrapper .right-section .info-box .top-details li em {
+    display: inline-block;
+    font-size: 13px;
+    color: #333;
+    font-style: normal;
+    line-height: 20px;
+    vertical-align: top;
+}
+
+.body-wrapper .right-section .info-box .right-section_detail {
+    padding: 13px;
+    border-bottom: 1px dotted #ccc;
+    display: inline-block;
+    width: 100%;
+    vertical-align: top;
+}
+
+/* Ishara - Start */
+.body-wrapper .right-section .info-box .right-section_detail:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+/* Ishara - End */
+.body-wrapper .right-section .info-box .right-title {
+    font-size: 14px;
+    color: #343434;
+    font-weight: 500;
+    padding-bottom: 4px;
+}
+
+.body-wrapper .right-section .info-box .detailed-section {
+    width: 100%;
+    margin: 0px;
+    padding: 6px 0px;
+    overflow: hidden;
+}
+
+.body-wrapper .right-section .info-box .detailed-section .items {
+    font-size: 13px;
+    color: #444;
+    float: left;
+}
+
+.body-wrapper .right-section .info-box .detailed-section .items strong {
+    font-weight: 500;
+}
+
+.body-wrapper .right-section .info-box .detailed-section .details-area {
+    width: 100%;
+    border: solid 1px #eee;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+.body-wrapper .right-section .info-box .detailed-section .details-area li {
+    width: 25%;
+    float: left;
+    border-right: solid 1px #eee;
+    padding: 4px 6px;
+}
+
+.body-wrapper .right-section .info-box .detailed-section .details-area li p {
+    font-size: 11px;
+    color: #111;
+}
+
+.body-wrapper .right-section .info-box .detailed-section .details-area li p em {
+    font-style: normal;
+    display: block;
+    font-weight: 500;
+    text-transform: none;
+    font-size: 12px;
+    padding-top: 3px;
+}
+
+.body-wrapper .right-section .info-box .detailed-section .details-area li:last-child {
+    border-right: none;
+}
+
+.body-wrapper .right-section .info-box .detailed-section .value {
+    font-size: 13px;
+    color: #444;
+    float: right;
+    text-align: right;
+}
+
+.body-wrapper .right-section .info-box .detailed-section:last-child {
+    padding-bottom: 0px;
+}
+
+.body-wrapper .right-section .info-box .total-price-details {
+    width: 100%;
+    margin: 0px;
+    padding: 12px 13px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.body-wrapper .right-section .info-box .total-price-details .price-text {
+    font-size: 14px;
+    color: #343434;
+    float: left;
+}
+
+.body-wrapper .right-section .info-box .total-price-details .price-value {
+    font-size: 16px;
+    color: #111;
+    float: right;
+    font-weight: 500;
+}
+
+.body-wrapper .right-section .info-box .continue_btn-container {
+    width: 100%;
+    padding: 5px 13px 15px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.body-wrapper .right-section .info-box .continue_btn-container .continue_btn {
+    width: 100%;
+    background: #1d8ddd;
+    padding: 10px 0px;
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: "Barlow", sans-serif;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    border: none;
+    -moz-border-radius: 2px;
+    -webkit-border-radius: 2px;
+    border-radius: 2px;
+}
+
+.body-wrapper .right-section .info-box .continue_btn-container .continue_btn i {
+    font-size: 22px;
+    vertical-align: middle;
+}
+
+.body-wrapper .right-section .info-box .continue_btn-container .continue_btn:hover {
+    background: #0864a5;
+}
+
+.footer-container {
+    width: 100%;
+    background: #fff;
+    border-top: solid 1px #e4e4e4;
+    padding: 20px 0px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.footer-container .footer-text {
+    text-align: center;
+}
+
+.footer-container p {
+    font-size: 13px;
+    line-height: 20px;
+    color: #666;
+    padding-bottom: 5px;
+    text-align: center;
+}
+
+.footer-container p a {
+    color: #666;
+    text-decoration: underline;
+}
+
+.footer-container p a:hover {
+    text-decoration: none;
+}
+
+.footer-container .footer-img {
+    text-align: center;
+}
+
+.footer-container .footer-img img {
+    display: inline-block;
+    width: auto;
+    max-width: 100%;
+    max-height: 28px;
+}
+
+.footer-container .footer-img img+img {
+    padding-left: 10px;
+}
+
+.no-option {
+    width: 100%;
+    padding: 20px 0px;
+    text-align: center;
+}
+
+.no-option i {
+    font-size: 100px;
+    color: #f0a61f
+}
+
+.no-option p {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.no-option .continue_btn {
+    width: auto;
+    background: #1d8ddd;
+    padding: 10px 30px;
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: "Barlow", sans-serif;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    border: none;
+    -moz-border-radius: 2px;
+    -webkit-border-radius: 2px;
+    border-radius: 2px;
+}
+
+.no-option .continue_btn i {
+    font-size: 22px;
+    vertical-align: middle;
+    color: #fff;
+}
+
+.no-option .continue_btn:hover {
+    background: #0864a5;
+}
+
+.page-box .toggle-box {
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
+}
+
+.detail-container {
+    width: 100%;
+    padding: 1em 0px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.detail-container .airline-summary {
+    width: 35%;
+    float: left;
+    text-align: right;
+}
+
+.detail-container .airline-summary .alogo {
+    width: 100%;
+    margin-bottom: 4px;
+}
+
+.detail-container .airline-summary .alogo img {
+    width: 27px;
+    height: 27px;
+    border: solid 1px #d2d2d2 !important;
+}
+
+.detail-container .airline-summary .airline-code {
+    font-size: 16px;
+    color: #343434;
+    font-weight: 400;
+    display: block;
+}
+
+.detail-container .airline-summary .airline-name {
+    font-size: 14px;
+    color: #555;
+    display: block;
+    padding: 6px 0px;
+}
+
+.detail-container .airline-summary .airline-number {
+    font-size: 11px;
+    color: #808080;
+    display: block;
+    text-transform: uppercase;
+    padding-bottom: 5px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    padding-left: 10px;
+}
+
+.detail-container .airline-summary .operated-airline {
+    font-size: 12px;
+    color: #808080;
+    display: block;
+    padding-bottom: 5px;
+}
+
+.detail-container .airline-summary .cabin-class {
+    font-size: 12px;
+    color: #343434;
+    display: block;
+}
+
+.detail-container .detail-summary {
+    width: 65%;
+    float: left;
+}
+
+.detail-container .detail-summary .depart-info {
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
+    position: relative;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.detail-container .detail-summary .depart-info .time-section {
+    width: 40%;
+    float: left;
+    position: relative;
+    padding: 0px 10px;
+}
+
+.detail-container .detail-summary .depart-info .time-section .depart-time {
+    padding-right: 16px;
+    line-height: 20px;
+    font-size: 16px;
+    color: #343434;
+    font-weight: 400;
+    text-align: right;
+}
+
+.detail-container .detail-summary .depart-info .time-section .depart-time em {
+    font-size: 12px;
+    color: #e62d2d;
+    font-weight: 400;
+    display: block;
+    font-style: normal;
+}
+
+.detail-container .detail-summary .depart-info .time-section .depart-time:after {
+    content: '';
+    width: 1px;
+    height: 100%;
+    background: #808080;
+    top: 12px;
+    right: 5px;
+    position: absolute;
+}
+
+.detail-container .detail-summary .depart-info .place-details {
+    width: 60%;
+    float: left;
+    padding-left: 12px;
+    line-height: 20px;
+    position: relative;
+}
+
+.detail-container .detail-summary .depart-info .place-details .rounded-circle {
+    width: 9px;
+    height: 9px;
+    border: solid 1px #808080;
+    position: absolute;
+    top: 4px;
+    border-radius: 50%;
+    left: -10px;
+}
+
+.detail-container .detail-summary .depart-info .place-details .port-wrapper {
+    width: auto;
+    margin: 0px;
+    padding: 0px;
+}
+
+.detail-container .detail-summary .depart-info .place-details .port-wrapper .port-name {
+    font-size: 15px;
+    color: #524c61;
+    font-weight: 400;
+}
+
+.detail-container .detail-summary .depart-info .place-details .port-wrapper .port-name .iata-code {
+    color: #343434;
+    font-weight: 500;
+}
+
+.detail-container .detail-summary .depart-info .place-details .port-wrapper .port-name em {
+    font-size: 13px;
+    color: #555;
+    font-weight: 400;
+    display: block;
+    font-style: normal;
+}
+
+.detail-container .detail-summary .blank-info {
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
+    position: relative;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.detail-container .detail-summary .blank-info .time-section {
+    width: 40%;
+    float: left;
+    position: relative;
+    padding: 10px 10px;
+}
+
+.detail-container .detail-summary .blank-info .time-section .depart-time {
+    padding-right: 16px;
+    line-height: 20px;
+    font-size: 16px;
+    color: #343434;
+    font-weight: 400;
+    text-align: right;
+}
+
+.detail-container .detail-summary .blank-info .time-section .depart-time:after {
+    content: '';
+    width: 1px;
+    height: 100%;
+    background: #808080;
+    top: -8px;
+    right: 5px;
+    position: absolute;
+}
+
+.detail-container .detail-summary .blank-info .touchdown-details {
+    width: 60%;
+    float: left;
+    line-height: 20px;
+    position: relative;
+    padding: 10px 0px 10px 12px;
+}
+
+.detail-container .detail-summary .blank-info .touchdown-details:before {
+    content: '';
+    width: 1px;
+    height: 100%;
+    background: #808080;
+    top: 0px;
+    left: -6px;
+    position: absolute;
+}
+
+.detail-container .detail-summary .blank-info .touchdown-details .touch-content {
+    font-size: 12px;
+    color: #808080;
+    font-weight: 400;
+    padding-bottom: 5px;
+    line-height: normal;
+}
+
+.detail-container .detail-summary .arrive-info {
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
+    position: relative;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.detail-container .detail-summary .arrive-info .time-section {
+    width: 40%;
+    float: left;
+    position: relative;
+    padding: 0px 10px;
+}
+
+.detail-container .detail-summary .arrive-info .time-section .depart-time {
+    padding-right: 16px;
+    line-height: 20px;
+    font-size: 16px;
+    color: #343434;
+    font-weight: 400;
+    text-align: right;
+}
+
+.detail-container .detail-summary .arrive-info .time-section .depart-time em {
+    font-size: 12px;
+    color: #e62d2d;
+    font-weight: 400;
+    display: block;
+    font-style: normal;
+}
+
+.detail-container .detail-summary .arrive-info .time-section .depart-time:after {
+    content: '';
+    width: 1px;
+    height: 14px;
+    background: #808080;
+    top: -8px;
+    right: 5px;
+    position: absolute;
+}
+
+.detail-container .detail-summary .arrive-info .place-details {
+    width: 60%;
+    float: left;
+    padding-left: 12px;
+    line-height: 20px;
+    position: relative;
+}
+
+.detail-container .detail-summary .arrive-info .place-details .rounded-circle {
+    width: 9px;
+    height: 9px;
+    border: solid 1px #808080;
+    position: absolute;
+    top: 5px;
+    border-radius: 50%;
+    left: -10px;
+}
+
+.detail-container .detail-summary .arrive-info .place-details .port-wrapper {
+    width: auto;
+    margin: 0px;
+    padding: 0px;
+}
+
+.detail-container .detail-summary .arrive-info .place-details .port-wrapper .port-name {
+    font-size: 15px;
+    color: #524c61;
+    font-weight: 400;
+}
+
+.detail-container .detail-summary .arrive-info .place-details .port-wrapper .iata-code {
+    color: #343434;
+    font-weight: 500;
+}
+
+.detail-container .detail-summary .arrive-info .place-details .port-wrapper .port-name em {
+    font-size: 13px;
+    color: #555;
+    font-weight: 400;
+    display: block;
+    font-style: normal;
+}
+
+.detail-container .baggage-summary {
+    width: 25%;
+    float: left;
+    position: relative;
+}
+
+.detail-container .baggage-summary .baggage-details {
+    font-size: 13px;
+    color: #07133e;
+    display: table;
+    padding: 5px 16px;
+    border-radius: 20px;
+    line-height: 20px;
+    -webkit-box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.15);
+    box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.15);
+    float: right;
+    margin-right: 15px;
+}
+
+.detail-container .baggage-summary .baggage-details:before {
+    content: '\e6fb';
+    font-family: "Material Symbols Outlined";
+    font-size: 19px;
+    vertical-align: middle;
+    font-weight: 400;
+    padding-right: 5px;
+}
+
+.detail-container .baggage-summary .baggage-details i {
+    font-size: 19px;
+    vertical-align: middle;
+    font-weight: 400;
+    padding-right: 5px;
+    color: #555;
+}
+
+.detail-container .baggage-summary .buy-baggage {
+    font-size: 14px;
+    color: #69c067;
+    cursor: pointer;
+    display: inline-block;
+    margin: 12px 0px 0;
+    line-height: 20px;
+    font-weight: 500;
+    padding-left: 15px;
+    text-decoration: underline;
+}
+
+.detail-container .baggage-summary .diff-date-summary {
+    font-size: 13px;
+    color: #343434;
+}
+
+.stopover-container {
+    width: 100%;
+    display: inline-block;
+    border-bottom: dashed 1px #a4a4a4;
+    height: 12px;
+    text-align: center;
+    margin-bottom: 12px;
+    vertical-align: top;
+}
+
+.stopover-container .stopover {
+    text-align: center;
+    padding: 0px 6px;
+    background: #fff;
+    line-height: 20px;
+    font-size: 14px;
+    color: #343434;
+    display: inline-block;
+}
+
+.stopover-container .stopover:before {
+    content: '\f017';
+    font-family: 'Fontawesome';
+    margin-right: 5px;
+    font-size: 18px;
+}
+
+.stopover-container .stopover em {
+    font-size: 11px;
+    color: #ca0000;
+    padding-left: 0.25em;
+    text-transform: uppercase;
+    font-style: normal;
+}
+
+.page-box .view-all-section {
+    width: 100%;
+    background: none;
+    border: none;
+    border-top: solid 1px #e4e4e4;
+    margin: 0px;
+    padding: 12px 15px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.page-box .view-all-section .show-details {
+    width: auto;
+    vertical-align: top;
+    text-align: center;
+}
+
+.page-box .view-all-section .show-details .show-details_btn {
+    font-size: 15px;
+    color: #1d8ddd;
+    cursor: pointer;
+    background: none;
+    border: none;
+    font-family: "Barlow", sans-serif;
+    font-weight: 500
+}
+
+.seatlefts {
+    background: #FFF5E2;
+    color: #F6A201;
+    border: dashed 1px #F6A201;
+    margin-bottom: 0;
+    margin-top: 30px;
+}
+
+@media screen and (max-width:1200px) {
+    .fixed-width {
+        width: 94%;
+    }
+
+    .body-wrapper .left-section {
+        width: 70%;
+    }
+
+    .body-wrapper .right-section {
+        width: 30%;
+    }
+}
+
+@media screen and (max-width:1024px) {
+    .fixed-width {
+        width: 100%;
+    }
+
+    .summary-heading {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .body-wrapper .left-section {
+        width: 100%;
+        padding: 0px;
+        padding-right: 0px;
+    }
+
+    .body-wrapper .right-section {
+        width: 100%;
+        position: relative;
+       /* padding: 0px 20px;*/
+        margin-bottom: 30px;
+    }
+
+    label {
+        color: #999;
+        cursor: pointer;
+        font-weight: 500 !important;
+        font-size: 12px !important;
+    }
+}
+
+@media screen and (max-width:767px) {
+    .summary-container {
+        padding: 10px 14px;
+    }
+
+    .summary-heading .heading {
+        font-size: 20px;
+    }
+
+    .summary-heading .heading span {
+        width: 100%;
+        display: inline-block;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .summary-heading .change-flight_btn {
+        margin-left: 0px;
+        margin-top: 5px;
+        display: block;
+        max-width: 120px;
+    }
+
+    .summary-heading .change-flight_btn::after {
+        vertical-align: text-bottom;
+    }
+
+    .summary-container .alogo-area {
+        width: 100%;
+        float: none;
+        padding: 0 0 8px;
+    }
+
+    .summary-container .alogo-area .alogo {
+        display: none;
+    }
+
+    .summary-container .alogo-area .text {
+        background: #ededed;
+        padding: 8px 10px;
+        border-radius: 4px;
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    .summary-container .alogo-area .text em {
+        float: right;
+    }
+
+    .summary-container .detail-area {
+        width: 100%;
+        float: none;
+    }
+
+    .detail-container .baggage-summary {
+        width: 30%;
+        margin-top: 15px;
+    }
+
+    .detail-container .baggage-summary .baggage-details {
+        margin: 0px;
+    }
+
+    .detail-container .airline-summary {
+        width: 30%;
+    }
+
+    .detail-container .detail-summary {
+        width: 70%;
+    }
+
+    .detail-container .detail-summary .depart-info .time-section {
+        width: 30%;
+    }
+
+    .detail-container .detail-summary .depart-info .place-details {
+        width: 70%;
+    }
+
+    .detail-container .detail-summary .blank-info .time-section {
+        width: 30%;
+    }
+
+    .detail-container .detail-summary .arrive-info .time-section {
+        width: 30%;
+    }
+
+    .detail-container .detail-summary .arrive-info .place-details {
+        width: 70%;
+    }
+}
+
+@media screen and (max-width:480px) {
+
+    .summary-container .detail-area .depart-summary .port-name,
+    .summary-container .detail-area .arrive-summary .port-name {
+        display: none;
+    }
+
+    .summary-container .detail-area .depart-summary .iata-code em,
+    .summary-container .detail-area .arrive-summary .iata-code em {
+        display: block;
+        font-weight: normal;
+    }
+
+    .main-header .callus .number {
+        display: none;
+    }
+
+    .main-header .callus p {
+        display: none;
+    }
+
+    .main-header .callus .mobile-number {
+        display: block;
+        margin-top: 6px;
+    }
+
+    .detail-container {
+        padding: 15px;
+    }
+
+    .detail-container .airline-summary {
+        width: 100%;
+        margin-bottom: 15px;
+        text-align: left;
+    }
+
+    .detail-container .airline-summary .airline-code {
+        display: inline-block;
+    }
+
+    .detail-container .airline-summary .airline-name {
+        display: inline-block;
+        padding-top: 0px;
+    }
+
+    .detail-container .airline-summary .airline-number {
+        padding-left: 0px;
+    }
+
+    .detail-container .detail-summary {
+        width: 100%;
+    }
+
+    .detail-container .baggage-summary {
+        width: 100%;
+    }
+
+    .detail-container .baggage-summary .baggage-details {
+        float: none;
+    }
+}
+
+.cabin_tooltip {
+    display: none;
+    position: absolute;
+    top: 36px;
+    right: -10px;
+    width: 250px;
+    padding: 8px 10px;
+    border: 1px solid #cfcfcf;
+    border-radius: 2px;
+    background-color: #262626;
+    color: #fff;
+    font-size: 13px;
+    z-index: 101;
+    font-weight: normal;
+    line-height: 16px;
+    font-family: Exo, sans-serif;
+    text-align: right;
+    box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.2);
+}
+
+.cabin_tooltip::after,
+.cabin_tooltip::before {
+    display: block;
+    position: absolute;
+    top: -9px;
+    right: 5px;
+    bottom: 0;
+    width: 0;
+    height: 0;
+    border-width: 10px 8px 0;
+    border-style: solid;
+    border-color: #262626;
+    content: ''
+}
+
+.cabin_tooltip::after {
+    -webkit-transform: translateX(-33%) translateY(1px) rotate(180deg);
+    -ms-transform: translateX(-33%) translateY(1px) rotate(180deg);
+    transform: translateX(-33%) translateY(1px) rotate(180deg);
+    border-color: #262626 transparent transparent
+}
+
+.cabin_tooltip::before {
+    -webkit-transform: translateX(-33%) translateY(-1px) rotate(180deg);
+    -ms-transform: translateX(-33%) translateY(-1px) rotate(180deg);
+    transform: translateX(-33%) translateY(-1px) rotate(180deg);
+    border-color: #262626 transparent transparent
+}
+
+.stop_tooltip {
+    width: 200px;
+}
+
+/* Fare family redesign */
+#farefamilySection.ff-upgrade-shell {
+    background: #ffffff;
+    border: 1px solid #e2e7ee;
+    border-radius: 10px;
+    box-shadow: 0 0 5px 0 rgba(0, 0, 0, 0.20);
+    font-family: "Barlow", sans-serif;
+    margin-top: 0px;
+    overflow: hidden;
+    padding: 24px 28px 16px;
+}
+
+#farefamilySection .ff-upgrade-shell__panel {
+    position: relative;
+}
+
+#farefamilySection .ff-upgrade-head {
+    margin-bottom: 14px;
+    padding-right: 94px;
+}
+
+#farefamilySection .ff-upgrade-title {
+    color: #111;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: normal;
+    margin: 0 0 5px;
+}
+
+#farefamilySection .ff-upgrade-subtitle {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.45;
+    margin: 0;
+    max-width: 640px;
+}
+
+#farefamilySection .ff-upgrade-subtitle,
+#farefamilySection .card-name,
+#farefamilySection .ff-card__price-copy,
+#farefamilySection .ff-card__airline-name,
+#farefamilySection .leg-fare-name,
+#farefamilySection .leg-route,
+#farefamilySection .bag-detail,
+#farefamilySection .bag-tag,
+#farefamilySection .flex-label,
+#farefamilySection .flex-value,
+#farefamilySection .sma-body .flex-item>span:last-child,
+#farefamilySection .ff-card__button.select_btn,
+#farefamilySection .mixed-badge,
+#farefamilySection .ff-leg-tab,
+#farefamilySection .ff-rail-helper {
+    font-family: "Barlow", sans-serif;
+}
+
+#farefamilySection .ff-carousel-shell {
+    display: block;
+    padding-top: 2px;
+    position: relative;
+}
+
+#farefamilySection .ff-card-rail {
+    align-items: flex-start;
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    padding: 4px 2px 12px;
+    scroll-behavior: smooth;
+    scroll-padding-left: 2px;
+    scroll-snap-type: x mandatory;
+    scrollbar-color: #aab3bd #e6eaef;
+    scrollbar-width: thin;
+    width: 100%;
+}
+
+#farefamilySection .ff-card-rail::-webkit-scrollbar {
+    height: 10px;
+}
+
+#farefamilySection .ff-card-rail::-webkit-scrollbar-track {
+    background: #e6eaef;
+    border-radius: 999px;
+}
+
+#farefamilySection .ff-card-rail::-webkit-scrollbar-thumb {
+    background: linear-gradient(90deg, #b5bcc4 0%, #9ca5af 100%);
+    border-radius: 999px;
+}
+
+#farefamilySection .ff-rail-nav {
+    align-items: self-end;
+    background: rgba(255, 255, 255, 0.98);
+    border: 1px solid #dbe3ec;
+    border-radius: 999px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    color: #7a8591;
+    cursor: pointer;
+    display: inline-flex;
+    font-size: 48px;
+    height: 34px;
+    justify-content: center;
+    line-height: 40px;
+    min-width: 34px;
+    padding: 0;
+    position: absolute;
+    top: -48px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+    z-index: 3;
+}
+
+#farefamilySection .ff-rail-nav--prev {
+    right: 40px;
+}
+
+#farefamilySection .ff-rail-nav--next {
+    right: 0;
+}
+
+#farefamilySection .ff-rail-nav:hover {
+    box-shadow: 0 12px 22px rgba(15, 74, 142, 0.16);
+    transform: translateY(-1px);
+}
+
+#farefamilySection .ff-rail-nav[disabled] {
+    cursor: default;
+    opacity: 0.45;
+    transform: none;
+}
+
+#farefamilySection .fare-card {
+    align-self: flex-start;
+    background: #ffffff;
+    border: 1px solid #dfe6ee;
+    border-radius: 22px;
+    box-shadow: 0 4px 13px rgba(0, 0, 0, 0.07);
+    display: flex;
+    flex: 0 0 calc((100% - 20px) / 3);
+    flex-direction: column;
+    min-height: 540px;
+    min-width: 0;
+    overflow: hidden;
+    position: relative;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+#farefamilySection .fare-card.fare-card--extras-open {
+    height: auto;
+}
+
+#farefamilySection .fare-card:hover {
+    border-color: #bdd3e6;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.10);
+    transform: translateY(-2px);
+}
+
+    #farefamilySection .fare-card.selected {
+        border-color: #0f74bd;
+        box-shadow: inset 0 0 0 2px #0f74bd, 0 -6px 30px rgba(15, 116, 189, 0.22);
+    }
+
+#farefamilySection .selected-tick {
+    align-items: center;
+    background: linear-gradient(180deg, #37a0ee 0%, #2178b5 100%);
+    border: 3px solid #ffffff;
+    border-radius: 999px;
+    color: #ffffff;
+    display: none;
+    font-size: 18px;
+    font-weight: 900;
+    height: 34px;
+    justify-content: center;
+    position: absolute;
+    right: 14px;
+    top: 14px;
+    width: 34px;
+    z-index: 2;
+}
+
+#farefamilySection .fare-card.selected .selected-tick {
+    display: inline-flex;
+}
+
+#farefamilySection .card-shell {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+#farefamilySection .card-header {
+    border-bottom: 1px solid #e9edf2;
+    padding: 13px 15px 10px;
+}
+
+#farefamilySection .ff-card__title-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+#farefamilySection .card-radio-row {
+    align-items: center;
+    display: flex;
+    gap: 10px;
+}
+
+#farefamilySection .card-radio {
+    align-items: center;
+    border: 2px solid #a7bfd6;
+    border-radius: 999px;
+    display: inline-flex;
+    height: 18px;
+    justify-content: center;
+    width: 18px;
+}
+
+#farefamilySection .card-radio-inner {
+    background: transparent;
+    border-radius: 999px;
+    height: 7px;
+    width: 7px;
+}
+
+#farefamilySection .fare-card.selected .card-radio {
+    border-color: #2178b5;
+}
+
+#farefamilySection .fare-card.selected .card-radio-inner {
+    background: #2178b5;
+}
+
+#farefamilySection .card-name {
+    color: #23405f;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+#farefamilySection .ff-card__price-wrap {
+    align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+#farefamilySection .ff-card__price {
+    color: #2178b5;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1;
+}
+
+#farefamilySection .ff-card__price-copy {
+    color: #6d7885;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+#farefamilySection .ff-card__airline {
+    align-items: center;
+    display: flex;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+#farefamilySection .ff-card__logo {
+    border-radius: 999px;
+    height: 24px;
+    object-fit: contain;
+    width: 24px;
+}
+
+#farefamilySection .ff-card__airline-name {
+    color: #7b8794;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+#farefamilySection .card-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 8px;
+    padding: 9px 10px 8px;
+}
+
+#farefamilySection .ff-combined-section,
+#farefamilySection .leg-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#farefamilySection .leg-head {
+    background: #f8fafc;
+    border: 1px solid #e1e8ef;
+    border-radius: 14px;
+    padding: 10px 11px 9px;
+}
+
+#farefamilySection .leg-title,
+#farefamilySection .leg-fare-name,
+#farefamilySection .leg-route {
+    color: #23405f;
+}
+
+#farefamilySection .leg-title {
+    align-items: center;
+    display: flex;
+    font-size: 12px;
+    font-weight: 600;
+    gap: 8px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+#farefamilySection .leg-fare-name {
+    font-size: 12px;
+    font-weight: 500;
+    margin: 4px 0 2px;
+}
+
+#farefamilySection .leg-route {
+    color: #7b8794;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+#farefamilySection .info-section {
+    background: #ffffff;
+    border: 1px solid #e4e9ef;
+    border-radius: 15px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+    padding: 10px 10px 9px;
+}
+
+#farefamilySection .info-section-title {
+    align-items: center;
+    color: #2f4b67;
+    display: flex;
+    font-size: 11px;
+    font-weight: 600;
+    gap: 8px;
+    letter-spacing: 0.06em;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+#farefamilySection .icon-svg,
+#farefamilySection .icon-section,
+#farefamilySection .icon-plane,
+#farefamilySection .info-icon {
+    align-items: center;
+    color: #7f8894;
+    display: inline-flex;
+    justify-content: center;
+}
+
+#farefamilySection .icon-svg .material-symbols-outlined,
+#farefamilySection .icon-section .material-symbols-outlined,
+#farefamilySection .icon-plane .material-symbols-outlined {
+    font-size: 18px;
+    font-variation-settings: "FILL" 0, "wght" 250, "GRAD" 0, "opsz" 24;
+    line-height: 1;
+}
+
+#farefamilySection .info-section-title .icon-svg,
+#farefamilySection .info-section-title .icon-section {
+    color: #5a7692;
+    flex: 0 0 20px;
+    width: 20px;
+}
+
+#farefamilySection .icon-svg--item {
+    color: #6c829a;
+    flex: 0 0 20px;
+    height: 20px;
+    margin-top: 0;
+    width: 20px;
+}
+
+#farefamilySection .icon-svg--item .material-symbols-outlined {
+    font-size: 18px;
+    font-variation-settings: "FILL" 0, "wght" 250, "GRAD" 0, "opsz" 24;
+}
+
+#farefamilySection .info-icon {
+    background: #edf6ff;
+    border: 1px solid #c3ddfb;
+    border-radius: 999px;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 800;
+    height: 18px;
+    margin-left: auto;
+    width: 18px;
+}
+
+#farefamilySection .baggage-item,
+#farefamilySection .flex-item {
+    align-items: flex-start;
+    display: flex;
+    gap: 8px;
+}
+
+#farefamilySection .baggage-item+.baggage-item,
+#farefamilySection .flex-item+.flex-item {
+    margin-top: 8px;
+}
+
+#farefamilySection .bag-detail,
+#farefamilySection .flex-copy {
+    flex: 1;
+}
+
+#farefamilySection .bag-detail {
+    color: #304a64;
+    font-size: 12px;
+    font-weight: 500;
+    padding-top: 0;
+}
+
+#farefamilySection .bag-meta {
+    align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 6px;
+}
+
+#farefamilySection .bag-tag {
+    background: #edf5fb;
+    border: 1px solid #d3e2ef;
+    border-radius: 10px;
+    color: #2178b5;
+    display: inline-flex;
+    justify-content: flex-start;
+    max-width: 100%;
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 1.2;
+    padding: 6px 9px 5px;
+    text-align: left;
+    text-transform: none;
+    white-space: normal;
+    word-break: break-word;
+}
+
+#farefamilySection .bag-tag.red {
+    background: #fff5f4;
+    border-color: #f2cfcb;
+    color: #c85f55;
+}
+
+#farefamilySection .bag-tag.grey {
+    background: #f4f6f8;
+    border-color: #e2e7ec;
+    color: #7a8591;
+}
+
+#farefamilySection .flex-item {
+    background: #fff7f6;
+    border: 1px solid #f3d8d4;
+    border-radius: 14px;
+    padding: 9px 10px 8px;
+}
+
+#farefamilySection .flex-item--positive {
+    background: #f2faf3;
+    border-color: #d5e8d7;
+}
+
+#farefamilySection .flex-item--neutral {
+    background: #f5f8fb;
+    border-color: #dde5ee;
+}
+
+#farefamilySection .flex-label {
+    color: #7c8794;
+    display: block;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    margin-bottom: 2px;
+    text-transform: uppercase;
+}
+
+#farefamilySection .flex-value {
+    color: #304a64;
+    display: -webkit-box;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.25;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+#farefamilySection .icon-check,
+#farefamilySection .icon-cross,
+#farefamilySection .icon-warn {
+    align-items: center;
+    border-radius: 999px;
+    display: inline-flex;
+    font-size: 13px;
+    font-weight: 900;
+    height: 20px;
+    justify-content: center;
+    line-height: 1;
+    width: 20px;
+}
+
+#farefamilySection .icon-check {
+    color: #4b9a61;
+}
+
+#farefamilySection .icon-cross {
+    color: #d7655d;
+}
+
+#farefamilySection .icon-warn {
+    color: #d69539;
+}
+
+#farefamilySection .sma-toggle {
+    cursor: pointer;
+    margin-bottom: 0;
+}
+
+#farefamilySection .sma-chevron {
+    background: #edf4fa;
+    border-radius: 999px;
+    color: #7f8894;
+    font-size: 10px;
+    height: 20px;
+    line-height: 20px;
+    margin-left: auto;
+    text-align: center;
+    transition: transform 0.2s ease;
+    width: 20px;
+}
+
+#farefamilySection .sma-toggle.open .sma-chevron {
+    transform: rotate(180deg);
+}
+
+#farefamilySection .sma-body {
+    display: none;
+    padding-top: 8px;
+}
+
+#farefamilySection .sma-body.open {
+    display: block;
+}
+
+#farefamilySection .sma-body .flex-item {
+    align-items: center;
+    background: #f8fafc;
+    border: 1px solid #e4ebf1;
+    border-radius: 12px;
+    gap: 8px;
+    padding: 8px 10px;
+}
+
+#farefamilySection .sma-body .flex-item+.flex-item {
+    margin-top: 8px;
+}
+
+#farefamilySection .sma-body .flex-item:hover {
+    background: #f3f7fa;
+    border-color: #d7e1ea;
+}
+
+#farefamilySection .sma-body .icon-check,
+#farefamilySection .sma-body .icon-cross,
+#farefamilySection .sma-body .icon-warn {
+    flex: 0 0 auto;
+}
+
+#farefamilySection .sma-body .icon-check {
+    background: #eef7ef;
+}
+
+#farefamilySection .sma-body .icon-cross {
+    background: #fdf1ef;
+}
+
+#farefamilySection .sma-body .icon-warn {
+    background: #fbf5e9;
+}
+
+#farefamilySection .sma-body .flex-item>span:last-child {
+    color: #304a64;
+    display: -webkit-box;
+    flex: 1;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.25;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+#farefamilySection .card-footer {
+    margin-top: auto;
+    padding: 0 12px 12px;
+}
+
+#farefamilySection .ff-card__button.select_btn {
+    -webkit-appearance: none;
+    appearance: none;
+    background: linear-gradient(180deg, #6f88a0 0%, #55708a 100%);
+    border: 0;
+    border-radius: 14px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    height: 40px;
+    letter-spacing: -0.01em;
+    padding: 0 16px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    width: 100%;
+}
+
+#farefamilySection .ff-card__button.select_btn:hover {
+    box-shadow: 0 10px 22px rgba(33, 79, 126, 0.18);
+    transform: translateY(-1px);
+}
+
+#farefamilySection .ff-card__button.select_btn.active,
+#farefamilySection .fare-card.selected .ff-card__button.select_btn {
+    background: linear-gradient(180deg, #37a0ee 0%, #2178b5 100%);
+    box-shadow: 0 10px 24px rgba(33, 120, 181, 0.22);
+}
+
+#farefamilySection .mixed-badge {
+    align-items: center;
+    background: #f2f6fa;
+    border: 1px solid #dde5ed;
+    border-radius: 999px;
+    color: #2f6f9e;
+    display: inline-flex;
+    font-size: 10px;
+    font-weight: 500;
+    gap: 6px;
+    margin-bottom: 2px;
+    max-width: 100%;
+    overflow: hidden;
+    padding: 5px 9px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-transform: uppercase;
+}
+
+#farefamilySection .mixed-card-switcher {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#farefamilySection .ff-leg-tabs {
+    align-items: center;
+    background: #f3f6f9;
+    border: 1px solid #dfe6ee;
+    border-radius: 14px;
+    display: inline-flex;
+    gap: 4px;
+    padding: 4px;
+}
+
+#farefamilySection .ff-leg-tab {
+    background: transparent;
+    border: 0;
+    border-radius: 10px;
+    color: #7a8794;
+    cursor: pointer;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    line-height: 1;
+    padding: 8px 11px;
+    text-transform: uppercase;
+    transition: background 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+}
+
+#farefamilySection .ff-leg-tab.active {
+    background: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    color: #4f657c;
+}
+
+#farefamilySection .ff-leg-panel {
+    display: none;
+}
+
+#farefamilySection .ff-leg-panel.active {
+    display: block;
+}
+
+#farefamilySection .ff-leg-panel.active .leg-head {
+    border-color: #cfe0eb;
+    box-shadow: 0 6px 14px rgba(33, 120, 181, 0.08);
+}
+
+#farefamilySection .ff-rail-helper {
+    background: #f2f6fa;
+    border-radius: 999px;
+    color: #5f7387;
+    display: inline-flex;
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 6px;
+    padding: 6px 14px;
+}
+
+#farefamilySection .fare-card.selected .card-name {
+    color: #23405f;
+}
+
+#farefamilySection .fare-card.selected .ff-card__price {
+    color: #2178b5;
+}
+
+@media (max-width: 1199px) {
+    #farefamilySection.ff-upgrade-shell {
+        padding: 22px 20px 16px;
+    }
+
+    #farefamilySection .ff-upgrade-head {
+        padding-right: 82px;
+    }
+
+    #farefamilySection .ff-upgrade-title {
+        font-size: 16px;
+    }
+
+    #farefamilySection .fare-card {
+        flex-basis: calc((100% - 10px) / 2);
+    }
+}
+
+@media (max-width: 991px) {
+    #farefamilySection.ff-upgrade-shell {
+        margin-top: 16px;
+        padding: 18px 16px 14px;
+    }
+
+    #farefamilySection .ff-upgrade-head {
+        margin-bottom: 12px;
+        padding-right: 0;
+    }
+
+    #farefamilySection .ff-upgrade-title {
+        font-size: 16px;
+        margin-bottom: 4px;
+    }
+
+    #farefamilySection .ff-upgrade-subtitle {
+        font-size: 12px;
+        max-width: none;
+        padding-right: 0;
+    }
+
+    #farefamilySection .ff-carousel-shell {
+        padding: 42px 0 0;
+    }
+
+    #farefamilySection .ff-card-rail {
+        gap: 12px;
+        padding: 4px 0 12px;
+        scroll-padding-left: 0;
+    }
+
+    #farefamilySection .ff-rail-nav {
+        display: inline-flex;
+        height: 36px;
+        min-width: 36px;
+        top: 0;
+        bottom: auto;
+        transform: none;
+        z-index: 4;
+    }
+
+    #farefamilySection .ff-rail-nav--prev {
+        left: auto;
+        right: 44px;
+    }
+
+    #farefamilySection .ff-rail-nav--next {
+        left: auto;
+        right: 0;
+    }
+
+    #farefamilySection .ff-rail-nav[disabled] {
+        transform: none;
+    }
+
+    #farefamilySection .fare-card {
+        flex: 0 0 min(82vw, 320px);
+        min-height: 0;
+    }
+
+    #farefamilySection .selected-tick {
+        font-size: 16px;
+        height: 30px;
+        right: 12px;
+        top: 12px;
+        width: 30px;
+    }
+
+    #farefamilySection .card-header {
+        padding: 12px 13px 10px;
+    }
+
+    #farefamilySection .card-body {
+        gap: 7px;
+        padding: 8px 9px 8px;
+    }
+
+    #farefamilySection .leg-head,
+    #farefamilySection .info-section {
+        border-radius: 12px;
+    }
+
+    #farefamilySection .ff-leg-tabs {
+        display: flex;
+        width: 100%;
+    }
+
+    #farefamilySection .ff-leg-tab {
+        flex: 1 1 0;
+        justify-content: center;
+        text-align: center;
+    }
+
+    #farefamilySection .ff-card__button.select_btn {
+        height: 42px;
+    }
+
+    #farefamilySection .ff-rail-helper {
+        display: inline-flex;
+        font-size: 11px;
+        margin-top: 4px;
+        padding: 6px 12px;
+    }
+}
+
+@media (max-width: 767px) {
+    #farefamilySection.ff-upgrade-shell {
+        border-radius: 8px;
+        padding: 14px 10px 10px;
+    }
+
+    #farefamilySection .ff-upgrade-title {
+        font-size: 16px;
+    }
+
+    #farefamilySection .ff-upgrade-subtitle {
+        font-size: 12px;
+    }
+
+    #farefamilySection .fare-card {
+        flex-basis: min(86vw, 308px);
+        border-radius: 18px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
+    }
+
+    #farefamilySection .ff-card__price {
+        font-size: 20px;
+    }
+
+    #farefamilySection .card-name {
+        font-size: 14px;
+    }
+
+    #farefamilySection .ff-card__price-copy,
+    #farefamilySection .ff-card__airline-name,
+    #farefamilySection .leg-fare-name,
+    #farefamilySection .bag-detail,
+    #farefamilySection .flex-value,
+    #farefamilySection .sma-body .flex-item>span:last-child {
+        font-size: 12px;
+    }
+
+    #farefamilySection .leg-title,
+    #farefamilySection .info-section-title {
+        font-size: 10px;
+    }
+
+    #farefamilySection .leg-route,
+    #farefamilySection .flex-label,
+    #farefamilySection .bag-tag,
+    #farefamilySection .ff-leg-tab,
+    #farefamilySection .mixed-badge {
+        font-size: 9px;
+    }
+
+    #farefamilySection .leg-head {
+        padding: 9px 10px 8px;
+    }
+
+    #farefamilySection .info-section {
+        padding: 9px 9px 8px;
+    }
+
+    #farefamilySection .flex-item,
+    #farefamilySection .sma-body .flex-item {
+        padding: 8px 9px;
+    }
+
+    #farefamilySection .bag-tag {
+        padding: 5px 8px 4px;
+    }
+
+    #farefamilySection .card-footer {
+        padding: 0 9px 9px;
+    }
+
+    #farefamilySection .ff-card__button.select_btn {
+        border-radius: 12px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    #farefamilySection.ff-upgrade-shell {
+        border-radius: 6px;
+        margin-top: 14px;
+        padding: 12px 8px 8px;
+    }
+
+    #farefamilySection .ff-upgrade-head {
+        margin-bottom: 8px;
+    }
+
+    #farefamilySection .ff-upgrade-title {
+        font-size: 16px;
+    }
+
+    #farefamilySection .ff-upgrade-subtitle {
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    #farefamilySection .ff-card-rail {
+        gap: 8px;
+        padding: 2px 0 8px;
+    }
+
+    #farefamilySection .fare-card {
+        flex: 0 0 calc(100% - 2px);
+        max-width: none;
+        min-width: 0;
+        border-radius: 16px;
+    }
+
+    #farefamilySection .selected-tick {
+        font-size: 14px;
+        height: 28px;
+        right: 10px;
+        top: 10px;
+        width: 28px;
+    }
+
+    #farefamilySection .card-header {
+        padding: 10px 10px 8px;
+    }
+
+    #farefamilySection .card-radio-row {
+        gap: 8px;
+    }
+
+    #farefamilySection .card-radio {
+        height: 16px;
+        width: 16px;
+    }
+
+    #farefamilySection .card-radio-inner {
+        height: 6px;
+        width: 6px;
+    }
+
+    #farefamilySection .ff-leg-tabs {
+        gap: 2px;
+        padding: 2px;
+    }
+
+    #farefamilySection .ff-leg-tab {
+        padding: 7px 6px;
+    }
+
+    #farefamilySection .mixed-badge,
+    #farefamilySection .ff-rail-helper {
+        white-space: normal;
+        text-align: center;
+    }
+
+    #farefamilySection .ff-rail-helper {
+        border-radius: 10px;
+        display: block;
+        font-size: 11px;
+        line-height: 1.35;
+        margin-top: 4px;
+        padding: 6px 10px;
+    }
+
+    #farefamilySection .ff-card__price {
+        font-size: 19px;
+    }
+
+    #farefamilySection .ff-card__airline {
+        gap: 6px;
+        margin-top: 3px;
+    }
+
+    #farefamilySection .ff-card__logo {
+        height: 20px;
+        width: 20px;
+    }
+
+    #farefamilySection .card-body {
+        gap: 6px;
+        padding: 7px 8px 7px;
+    }
+
+    #farefamilySection .leg-head,
+    #farefamilySection .info-section {
+        border-radius: 11px;
+    }
+
+    #farefamilySection .leg-head {
+        padding: 8px 9px 7px;
+    }
+
+    #farefamilySection .info-section {
+        padding: 8px 8px 7px;
+    }
+
+    #farefamilySection .baggage-item,
+    #farefamilySection .flex-item {
+        gap: 8px;
+    }
+
+    #farefamilySection .bag-meta {
+        margin-top: 5px;
+    }
+
+    #farefamilySection .flex-item,
+    #farefamilySection .sma-body .flex-item {
+        border-radius: 10px;
+        padding: 7px 8px;
+    }
+
+    #farefamilySection .card-footer {
+        padding: 0 8px 8px;
+    }
+
+    #farefamilySection .ff-card__button.select_btn {
+        height: 38px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 375px) {
+    #farefamilySection.ff-upgrade-shell {
+        padding: 10px 6px 8px;
+    }
+
+    #farefamilySection .fare-card {
+        flex-basis: calc(100% - 1px);
+    }
+
+    #farefamilySection .ff-upgrade-title {
+        font-size: 16px;
+    }
+
+    #farefamilySection .ff-upgrade-subtitle {
+        font-size: 12px;
+    }
+
+    #farefamilySection .card-name {
+        font-size: 13px;
+    }
+
+    #farefamilySection .ff-card__price {
+        font-size: 18px;
+    }
+
+    #farefamilySection .leg-title,
+    #farefamilySection .info-section-title,
+    #farefamilySection .ff-leg-tab,
+    #farefamilySection .mixed-badge,
+    #farefamilySection .bag-tag,
+    #farefamilySection .flex-label {
+        font-size: 11px;
+    }
+}
+
+.timer-main-wrapper {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 0px 15px 0 rgba(69, 88, 115, .35);
+}
+
+.timer-icon-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 50px;
+    background-color: #FCF2F2;
+    min-height: stretch;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.timer-text-wrapper {
+    padding: 15px;
+    width: 100%;
+}
+
+.timer-text-wrapper .tmain-text {
+    font-size: 14px;
+    color: #CC0001;
+    font-weight: 600;
+}
+
+.timer-text-wrapper .tsmall-text {
+    font-size: 12px;
+    color: #2F2A32;
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
+}
+
+.timer-icon-wrapper i {
+    color: #CC0001;
+    font-size: 24px;
+}
+
+.timer-input {
+    width: 2.6em;
+    border: none;
+    background: transparent;
+    color: #CC0001;
+    font-weight: bold;
+}
+
+.fa-backpack:before {content: "\f5d4";font-size: 11px;}
+.fa-suitcase:before{content: "\f0f2";font-size: 11px;}
+.fa-suitcase-rolling:before {content: "\f5c1";font-size: 12px;}
+
+.theme-btn {font-size: 16px;color: #fff;padding: 11px 20px;transition: all 0.5s;text-transform: capitalize;position: relative;border-radius: 4px;font-weight: 500;cursor: pointer;text-align: center;overflow: hidden;border: none;background: #ff7800;box-shadow: 0 3px 24px rgb(0 0 0 / 12%);/* z-index: 1; */}
+.theme-btn:hover {color:#fff}
+@media (max-width: 768px) {
+.ff-card-grid.ff-card-rail {display: flex !important;flex-wrap: nowrap !important;overflow-x: auto !important;}
+.ff-card.fare-card {min-width: 90vw !important;max-width: 90vw !important;width: 90vw !important;flex-shrink: 0 !important;}
+.ff-carousel-shell {overflow: hidden !important;width: 100% !important;}
+.ff-upgrade-shell__panel {width: 102% !important;padding: 0px !important;}
+.page-box {width: 100% !important;overflow-x: hidden !important;}
+.fixed-width {width: 100% !important;display: block !important;}
+.left-section {width: 100% !important;}
+.right-section {width: 100% !important;margin-top: 20px;}}
+.by-box {border-radius: 6px;font-size: 14px;}
+.by-box label {display: contents;gap: 8px;cursor: pointer;}
+.by-box input[type="checkbox"] {width: 16px;height: 16px;}
+
+.bookingCheck * {pointer-events: none;display: flex;margin-right: 5px;line-height: 20px;}
+#bookingTerms:checked {background: #204677;font-weight: 600;}
+    #bookingTerms:checked::after {
+        content: '✓';
+        color: #fff;
+        align-items: center;
+        display: flex;
+        padding-left: 2px;
+        /* justify-content: center; */
+    }

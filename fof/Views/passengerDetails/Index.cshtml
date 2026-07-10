@@ -1,0 +1,1478 @@
+﻿@model fof.Models.passengerSearchDetails
+
+
+@{
+    ViewBag.Title = "Passenger Details";
+    Layout = null;
+}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0, shrink-to-fit=no" />
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link href="~/assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-select@1.13.9/dist/css/bootstrap-select.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900 display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="80x80" href="~/assets/images/favicon.png">
+    <link href="~/assets1/css/owl.carousel.min.css" rel="stylesheet">
+    <link href="~/assets1/css/caleran.min.css" rel="stylesheet">
+    <link href="~/assets1/css/jquery-ui.min.css" rel="stylesheet" type="text/css" />
+    <link href="~/assets1/css/booking.css" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <title>Passenger Details</title>
+
+</head>
+<body>
+    @{
+        var filteryourresult = fof.Models.UTM.FCcontentEN.filteryourresult;
+        var modifysearch = fof.Models.UTM.FCcontentEN.modifysearch;
+        var hoursaday = fof.Models.UTM.FCcontentEN.hoursaday;
+        var daysaweek = fof.Models.UTM.FCcontentEN.daysaweek;
+        var direct = fof.Models.UTM.FCcontentEN.direct;
+        var person = fof.Models.UTM.FCcontentEN.person;
+        var select = fof.Models.UTM.FCcontentEN.select;
+        var flightdetails = fof.Models.UTM.FCcontentEN.flightdetails;
+        var moreflights = fof.Models.UTM.FCcontentEN.moreflights;
+        var stop = fof.Models.UTM.FCcontentEN.stop;
+        var traveller = fof.Models.UTM.FCcontentEN.traveller;
+        var economy = fof.Models.UTM.FCcontentEN.economy;
+        var premiumeconomy = fof.Models.UTM.FCcontentEN.premiumeconomy;
+        var roundtrip = fof.Models.UTM.FCcontentEN.roundtrip;
+        var oneway = fof.Models.UTM.FCcontentEN.oneway;
+        var business = fof.Models.UTM.FCcontentEN.business;
+        var firstclass = fof.Models.UTM.FCcontentEN.firstclass;
+        var children = fof.Models.UTM.FCcontentEN.children;
+        var infant = fof.Models.UTM.FCcontentEN.infant;
+        var below = fof.Models.UTM.FCcontentEN.below;
+        var years = fof.Models.UTM.FCcontentEN.years;
+        var clearall = fof.Models.UTM.FCcontentEN.clearall;
+        var stops = fof.Models.UTM.FCcontentEN.stops;
+        var airlines = fof.Models.UTM.FCcontentEN.airlines;
+        var times = fof.Models.UTM.FCcontentEN.times;
+        var takeoff = fof.Models.UTM.FCcontentEN.takeoff;
+        var landing = fof.Models.UTM.FCcontentEN.landing;
+        var landingat = fof.Models.UTM.FCcontentSPN.landingat;
+        var price = fof.Models.UTM.FCcontentEN.price;
+        var selectall = fof.Models.UTM.FCcontentEN.selectall;
+        var Return = fof.Models.UTM.FCcontentEN.Return;
+        var ContactDetails = fof.Models.UTM.FCcontentEN.ContactDetails;
+        var LeadPassenger = fof.Models.UTM.FCcontentEN.LeadPassenger;
+        var Email = fof.Models.UTM.FCcontentEN.Email;
+        var VerifyEmailAddress = fof.Models.UTM.FCcontentEN.VerifyEmailAddress;
+        var MainContactNumber = fof.Models.UTM.FCcontentEN.MainContactNumber;
+        var Emailconfirmationmsg = fof.Models.UTM.FCcontentEN.Emailconfirmationmsg;
+        var MobileNumber = fof.Models.UTM.FCcontentEN.MobileNumber;
+        var MobileNobmsg = fof.Models.UTM.FCcontentEN.MobileNobmsg;
+        var paxnamemsg = fof.Models.UTM.FCcontentEN.paxnamemsg;
+        var checkboxhalfmsg = fof.Models.UTM.FCcontentEN.checkboxhalfmsg;
+        var Term = fof.Models.UTM.FCcontentEN.Term;
+        var Condition = fof.Models.UTM.FCcontentEN.Condition;
+        var Checkboxfullmesg = fof.Models.UTM.FCcontentEN.Checkboxfullmesg;
+        var Policy = fof.Models.UTM.FCcontentEN.Policy;
+        var Privacy = fof.Models.UTM.FCcontentEN.Privacy;
+        var ContinuetoBook = fof.Models.UTM.FCcontentEN.ContinuetoBook;
+        var PleaseWait = fof.Models.UTM.FCcontentEN.PleaseWait;
+        var Emailpax = (fof.Models.UTM.FCcontentEN.Emailpax);
+        var verifyEmailpax = (fof.Models.UTM.FCcontentEN.verifyEmailpax);
+        var vaidemail = (fof.Models.UTM.FCcontentEN.vaidemail);
+        var Mobilenumberpax = (fof.Models.UTM.FCcontentEN.Mobilenumberpax);
+        var ContactNumberpax = (fof.Models.UTM.FCcontentEN.ContactNumberpax);
+        var firstnamepax = (fof.Models.UTM.FCcontentEN.firstnamepax);
+        var lastnamepax = (fof.Models.UTM.FCcontentEN.lastnamepax);
+        var selectgenderpax = (fof.Models.UTM.FCcontentEN.selectgenderpax);
+        var daypax = (fof.Models.UTM.FCcontentEN.daypax);
+        var monthpax = (fof.Models.UTM.FCcontentEN.monthpax);
+        var yearpax = (fof.Models.UTM.FCcontentEN.yearpax);
+        var mailnotmatchpax = (fof.Models.UTM.FCcontentEN.mailnotmatchpax);
+        var titlepax = (fof.Models.UTM.FCcontentEN.titlepax);
+        var checkbox = (fof.Models.UTM.FCcontentEN.checkbox);
+        //var camp = "ffc_vj";
+        if (!string.IsNullOrEmpty(Model.HAP))
+        {
+            if (Model.HAP.ToLower().Contains("ffc_vj"))
+            {
+                filteryourresult = fof.Models.UTM.FCcontentSPN.filteryourresult;
+                modifysearch = fof.Models.UTM.FCcontentSPN.modifysearch;
+                hoursaday = fof.Models.UTM.FCcontentSPN.hoursaday;
+                daysaweek = fof.Models.UTM.FCcontentSPN.daysaweek;
+                direct = fof.Models.UTM.FCcontentSPN.direct;
+                person = fof.Models.UTM.FCcontentSPN.person;
+                select = fof.Models.UTM.FCcontentSPN.select;
+                flightdetails = fof.Models.UTM.FCcontentSPN.flightdetails;
+                moreflights = fof.Models.UTM.FCcontentSPN.moreflights;
+                stop = fof.Models.UTM.FCcontentSPN.stop;
+                traveller = fof.Models.UTM.FCcontentSPN.traveller;
+                economy = fof.Models.UTM.FCcontentSPN.economy;
+                premiumeconomy = fof.Models.UTM.FCcontentSPN.premiumeconomy;
+                roundtrip = fof.Models.UTM.FCcontentSPN.roundtrip;
+                oneway = fof.Models.UTM.FCcontentSPN.oneway;
+                business = fof.Models.UTM.FCcontentSPN.business;
+                firstclass = fof.Models.UTM.FCcontentSPN.firstclass;
+                children = fof.Models.UTM.FCcontentSPN.children;
+                infant = fof.Models.UTM.FCcontentSPN.infant;
+                below = fof.Models.UTM.FCcontentSPN.below;
+                years = fof.Models.UTM.FCcontentSPN.years;
+                clearall = fof.Models.UTM.FCcontentSPN.clearall;
+                stops = fof.Models.UTM.FCcontentSPN.stops;
+                airlines = fof.Models.UTM.FCcontentSPN.airlines;
+                times = fof.Models.UTM.FCcontentSPN.times;
+                takeoff = fof.Models.UTM.FCcontentSPN.takeoff;
+                landing = fof.Models.UTM.FCcontentSPN.landing;
+                landingat = fof.Models.UTM.FCcontentSPN.landingat;
+                price = fof.Models.UTM.FCcontentSPN.price;
+                selectall = fof.Models.UTM.FCcontentSPN.selectall;
+                Return = fof.Models.UTM.FCcontentSPN.Return;
+                ContactDetails = fof.Models.UTM.FCcontentSPN.ContactDetails;
+                Email = fof.Models.UTM.FCcontentSPN.Email;
+                VerifyEmailAddress = fof.Models.UTM.FCcontentSPN.VerifyEmailAddress;
+                vaidemail = fof.Models.UTM.FCcontentSPN.vaidemail;
+                MainContactNumber = fof.Models.UTM.FCcontentSPN.MainContactNumber;
+                Emailconfirmationmsg = fof.Models.UTM.FCcontentSPN.Emailconfirmationmsg;
+                MobileNumber = fof.Models.UTM.FCcontentSPN.MobileNumber;
+                MobileNobmsg = fof.Models.UTM.FCcontentSPN.MobileNobmsg;
+                paxnamemsg = fof.Models.UTM.FCcontentSPN.paxnamemsg;
+                checkboxhalfmsg = fof.Models.UTM.FCcontentSPN.checkboxhalfmsg;
+                Term = fof.Models.UTM.FCcontentSPN.Term;
+                Condition = fof.Models.UTM.FCcontentSPN.Condition;
+                Checkboxfullmesg = fof.Models.UTM.FCcontentSPN.Checkboxfullmesg;
+                Policy = fof.Models.UTM.FCcontentSPN.Policy;
+                ContinuetoBook = fof.Models.UTM.FCcontentSPN.ContinuetoBook;
+                PleaseWait = fof.Models.UTM.FCcontentSPN.PleaseWait;
+
+                Emailpax = (fof.Models.UTM.FCcontentSPN.Emailpax);
+                verifyEmailpax = (fof.Models.UTM.FCcontentSPN.verifyEmailpax);
+                Mobilenumberpax = (fof.Models.UTM.FCcontentSPN.Mobilenumberpax);
+                ContactNumberpax = (fof.Models.UTM.FCcontentSPN.ContactNumberpax);
+                firstnamepax = (fof.Models.UTM.FCcontentSPN.firstnamepax);
+                lastnamepax = (fof.Models.UTM.FCcontentSPN.lastnamepax);
+                selectgenderpax = (fof.Models.UTM.FCcontentSPN.selectgenderpax);
+                daypax = (fof.Models.UTM.FCcontentSPN.daypax);
+                monthpax = (fof.Models.UTM.FCcontentSPN.monthpax);
+                yearpax = (fof.Models.UTM.FCcontentSPN.yearpax);
+                mailnotmatchpax = (fof.Models.UTM.FCcontentSPN.mailnotmatchpax);
+                titlepax = (fof.Models.UTM.FCcontentSPN.titlepax);
+                checkbox = (fof.Models.UTM.FCcontentSPN.checkbox);
+            }
+
+        }
+    }
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="~/CardValidation/jquery.creditCardValidator.js"></script>
+    <script type="text/javascript">
+
+      function RemoveLoader() {
+          var btn = document.getElementById("btnSubmit_Click");
+          btn.disabled = false;
+          btn.innerHTML = 'Continue to Book<i class="fa fa-arrow-right ml-10" aria-hidden="true"></i>';
+          //RemoveLoader();
+        }
+
+
+        function validatePaxDetails() {
+            debugger
+          var isValid = true;
+
+          var btn = document.getElementById("btnSubmit_Click");
+          if (btn) {
+              btn.disabled = true;
+              btn.innerHTML = 'Please wait<span class="loading-dots"></span>';
+          }
+
+              $(".required-fields").text("");
+              $("#txtvalidator").val("true");
+              var txtEmail = $("#txtEmail").val();
+              var txtMobileNumber = $("#txtMobileNumber").val();
+              var ddlCountry = $("#phonecountryCode").val();
+              var adtcount = $("#adtcount").val();
+              var chdcount = $("#chdcount").val();
+              var infcount = $("#infcount").val();
+
+              if (txtEmail == "" || txtEmail == null) {
+                  $("#ReqtxtEmail").html('@Emailpax');
+                  $("#ReqtxtEmail").show();
+                  $("#txtvalidator").val("false");
+                  $("#txtEmail").focus();
+                  RemoveLoader();
+              }
+              if (!IsEmail(txtEmail)) {
+                  $("#ReqtxtEmail").show();
+                  $("#txtvalidator").val("false");
+                  $("#ReqtxtEmail").html('@vaidemail');
+                  $("#txtEmail").focus();
+                  RemoveLoader();
+              }
+
+              if (txtMobileNumber == "" || txtMobileNumber == null || $("#txtMobileNumber").val().length < 10) {
+                  $("#ReqtxtMobileNumber").show();
+                  $("#txtvalidator").val("false");
+                  $("#ReqtxtMobileNumber").html('@Mobilenumberpax');
+                  $("#txtMobileNumber").focus();
+                  RemoveLoader();
+              }
+
+                  /* validation for  Adult Pax*/
+  if (parseInt(adtcount) > 0) {
+      for (var i = 1; i <= parseInt(adtcount); i++) {
+          if ($("#dpdnTitleAdult" + i).val() == "0" || $("#dpdnTitleAdult" + i).val() == "" || $("#dpdnTitleAdult" + i).val() == null) {
+              $("#ReqdpdnTitleAdult" + i).show();
+              $("#txtvalidator").val("false");
+              $("#ReqdpdnTitleAdult" + i).html('@titlepax');
+              $("#dpdnTitleAdult" + i).focus();
+              RemoveLoader();
+          }
+          if ($("#txtFNameAdult" + i).val() == "" || $("#txtFNameAdult" + i).val() == null) {
+              $("#ReqtxtFNameAdult" + i).show();
+              $("#txtvalidator").val("false");
+              $("#ReqtxtFNameAdult" + i).html('@firstnamepax');
+              $("#txtFNameAdult" + i).focus();
+              RemoveLoader();
+          }
+          if ($("#txtLNameAdult" + i).val() == "" || $("#txtLNameAdult" + i).val() == null) {
+              $("#ReqtxtLNameAdult" + i).show();
+              $("#txtvalidator").val("false");
+              $("#ReqtxtLNameAdult" + i).html('@lastnamepax');
+              $("#txtLNameAdult" + i).focus();
+              RemoveLoader();
+          }
+          if ($("#DdlSexAdult" + i).val() == "0" || $("#DdlSexAdult" + i).val() == "" || $("#DdlSexAdult" + i).val() == null) {
+              $("#ReqDdlSexAdult" + i).show();
+              $("#txtvalidator").val("false");
+              $("#ReqDdlSexAdult" + i).html('@selectgenderpax');
+              $("#DdlSexAdult" + i).focus();
+              RemoveLoader();
+          }
+          if ($("#DDlDayAdult" + i).val() == "" || $("#DDlDayAdult" + i).val() == null) {
+              $("#ReqDDlDayAdult" + i).show();
+              $("#txtvalidator").val("false");
+              $("#ReqDDlDayAdult" + i).html('@daypax');
+              $("#DDlDayAdult" + i).focus();
+              RemoveLoader();
+          }
+          if ($("#DDLMonthAdult" + i).val() == "" || $("#DDLMonthAdult" + i).val() == null) {
+              $("#ReqDDLMonthAdult" + i).show();
+              $("#txtvalidator").val("false");
+              $("#ReqDDLMonthAdult" + i).html('@monthpax');
+              $("#DDLMonthAdult" + i).focus();
+              RemoveLoader();
+          }
+          if ($("#DDLYearAdult" + i).val() == "" || $("#DDLYearAdult" + i).val() == null) {
+              $("#ReqDDLYearAdult" + i).show();
+              $("#txtvalidator").val("false");
+              $("#ReqDDLYearAdult" + i).html('@yearpax');
+              $("#DDLYearAdult" + i).focus();
+              RemoveLoader();
+          }
+      }
+  }  /* validation for  Child Pax*/
+if (parseInt(chdcount) > 0) {
+    for (var i = (parseInt(adtcount) + 1); i <= (parseInt(adtcount) + parseInt(chdcount)); i++) {
+        if ($("#dpdnTitleChild" + i).val() == "0" || $("#dpdnTitleChild" + i).val() == "" || $("#dpdnTitleChild" + i).val() == null) {
+            $("#ReqdpdnTitleChild" + i).show();
+            $("#txtvalidator").val("false");
+            $("#ReqdpdnTitleChild" + i).html('@titlepax');
+            $("#dpdnTitleChild" + i).focus();
+            RemoveLoader();
+        }
+        if ($("#txtFNameChild" + i).val() == "" || $("#txtFNameChild" + i).val() == null) {
+            $("#ReqtxtFNameChild" + i).show();
+            $("#txtvalidator").val("false");
+            $("#ReqtxtFNameChild" + i).html('@firstnamepax');
+            $("#txtFNameChild" + i).focus();
+            RemoveLoader();
+        }
+        if ($("#txtLNameChild" + i).val() == "" || $("#txtLNameChild" + i).val() == null) {
+            $("#ReqtxtLNameChild" + i).show();
+            $("#txtvalidator").val("false");
+            $("#ReqtxtLNameChild" + i).html('@lastnamepax');
+            $("#txtLNameChild" + i).focus();
+            RemoveLoader();
+        }
+        if ($("#DdlSexChild" + i).val() == "0" || $("#DdlSexChild" + i).val() == "" || $("#DdlSexChild" + i).val() == null) {
+            $("#ReqDdlSexChild" + i).show();
+            $("#txtvalidator").val("false");
+            $("#ReqDdlSexChild" + i).html('@selectgenderpax');
+            $("#DdlSexChild" + i).focus();
+            RemoveLoader();
+        }
+        if ($("#DDlDayChild" + i).val() == "" || $("#DDlDayChild" + i).val() == null) {
+            $("#ReqDDlDayChild" + i).show();
+            $("#txtvalidator").val("false");
+            $("#ReqDDlDayChild" + i).html('@daypax');
+            $("#DDlDayChild" + i).focus();
+            RemoveLoader();
+        }
+        if ($("#DDLMonthChild" + i).val() == "" || $("#DDLMonthChild" + i).val() == null) {
+            $("#ReqDDLMonthChild" + i).show();
+            $("#txtvalidator").val("false");
+            $("#ReqDDLMonthChild" + i).html('@monthpax');
+            $("#DDLMonthChild" + i).focus();
+            RemoveLoader();
+        }
+        if ($("#DDLYearChild" + i).val() == "" || $("#DDLYearChild" + i).val() == null) {
+            $("#ReqDDLYearChild" + i).show();
+            $("#txtvalidator").val("false");
+            $("#ReqDDLYearChild" + i).html('@yearpax');
+            $("#DDLYearChild" + i).focus();
+            RemoveLoader();
+        }
+    }
+}
+
+              /* validation for  Infant Pax*/
+              if (parseInt(infcount) > 0) {
+                  for (var i = (parseInt(adtcount) + parseInt(chdcount) + 1); i <= (parseInt(adtcount) + parseInt(chdcount) + parseInt(infcount)); i++) {
+                      if ($("#dpdnTitleInfant" + i).val() == "0" || $("#dpdnTitleInfant" + i).val() == "" || $("#dpdnTitleInfant" + i).val() == null) {
+                          $("#ReqdpdnTitleInfant" + i).show();
+                          $("#txtvalidator").val("false");
+                          $("#ReqdpdnTitleInfant" + i).html('@titlepax');
+                          $("#dpdnTitleInfant" + i).focus();
+                          RemoveLoader();
+                      }
+                      if ($("#txtFNameInfant" + i).val() == "" || $("#txtFNameInfant" + i).val() == null) {
+                          $("#ReqtxtFNameInfant" + i).show();
+                          $("#txtvalidator").val("false");
+                          $("#ReqtxtFNameInfant" + i).html('@firstnamepax');
+                          $("#txtFNameInfant" + i).focus();
+                          RemoveLoader();
+                      }
+                      if ($("#txtLNameInfant" + i).val() == "" || $("#txtLNameInfant" + i).val() == null) {
+                          $("#ReqtxtLNameInfant" + i).show();
+                          $("#txtvalidator").val("false");
+                          $("#ReqtxtLNameInfant" + i).html('@lastnamepax');
+                          $("#txtLNameInfant" + i).focus();
+                          RemoveLoader();
+                      }
+                      if ($("#DdlSexInfant" + i).val() == "0" || $("#DdlSexInfant" + i).val() == "" || $("#DdlSexInfant" + i).val() == null) {
+                          $("#ReqDdlSexInfant" + i).show();
+                          $("#txtvalidator").val("false");
+                          $("#ReqDdlSexInfant" + i).html('@selectgenderpax');
+                          $("#DdlSexInfant" + i).focus();
+                          RemoveLoader();
+                      }
+                      if ($("#DDlDayInfant" + i).val() == "" || $("#DDlDayInfant" + i).val() == null) {
+                          $("#ReqDDlDayInfant" + i).show();
+                          $("#txtvalidator").val("false");
+                          $("#ReqDDlDayInfant" + i).html('@daypax');
+                          $("#DDlDayInfant" + i).focus();
+                          RemoveLoader();
+                      }
+
+                      if ($("#DDLMonthInfant" + i).val() == "" || $("#DDLMonthInfant" + i).val() == null) {
+                          $("#ReqDDLMonthInfant" + i).show();
+                          $("#txtvalidator").val("false");
+                          $("#ReqDDLMonthInfant" + i).html('@monthpax');
+                          $("#DDLMonthInfant" + i).focus();
+                          RemoveLoader();
+                      }
+
+                      if ($("#DDLYearInfant" + i).val() == "" || $("#DDLYearInfant" + i).val() == null) {
+                          $("#ReqDDLYearInfant" + i).show
+                          $("#txtvalidator").val("false");
+                          $("#ReqDDLYearInfant" + i).html('@yearpax');
+                          $("#DDLYearInfant" + i).focus();
+                          RemoveLoader();
+                      }
+                  }
+              }
+
+
+
+              @*if ($("#cbTermnCondition").prop('checked') == false) {
+                  $("#txtvalidator").val("false");
+                  $("#ReqcbTermnCondition").show();
+                  $("#ReqcbTermnCondition").html('@checkbox');//Please check this box.
+                  $("#cbTermnCondition").focus();
+                  RemoveLoader();
+              }*@
+
+              if ($("#txtvalidator").val() == "true") {
+                  var data = $("#PaxDetailsForm").serializeArray();
+                  var PaxType = "";
+                  var TITTLEDETAIL = "";
+                  var GENDERDETAIL = "";
+                  var FIRSTNAME = "";
+                  var LASTNAME = "";
+                  var MIDDLENAME = "";
+                  var DDLDAY = "";
+                  var DDLMONTH = "";
+                  var DDLYEAR = "";
+                  $(".lblPaxType").each(function () {
+                      if (PaxType == "") {
+                          PaxType = $(this).text();
+                      } else {
+                          PaxType += "," + $(this).text();
+                      }
+                  });
+                  //$(".tittledetail").each(function () {
+                  //    if (TITTLEDETAIL == "") {
+                  //        TITTLEDETAIL = $(this).val();
+                  //    } else {
+                  //        TITTLEDETAIL += "," + $(this).val();
+                  //    }
+                  //});
+                  var adultCount = parseInt($("#adtcount").val());
+                  var childCount = parseInt($("#chdcount").val());
+                  var infantCount = parseInt($("#infcount").val());
+                  var totalPassengers = adultCount + childCount + infantCount;
+                  for (var i = 1; i <= totalPassengers; i++) {
+                      // Find which type of passenger this index belongs to
+                      var titleValue = "";
+
+                      if (i <= adultCount) {
+                          titleValue = $("#dpdnTitleAdult" + i).val();
+                      } else if (i <= adultCount + childCount) {
+                          var childIndex = i - adultCount;
+                          titleValue = $("#dpdnTitleChild" + (adultCount + childIndex)).val();
+                      } else {
+                          var infantIndex = i - (adultCount + childCount);
+                          titleValue = $("#dpdnTitleInfant" + (adultCount + childCount + infantIndex)).val();
+                      }
+
+                      if (TITTLEDETAIL == "") {
+                          TITTLEDETAIL = titleValue;
+                      } else {
+                          TITTLEDETAIL += "," + titleValue;
+                      }
+                  }
+                  $(".firstName").each(function () {
+
+                      if (FIRSTNAME == "") {
+                          FIRSTNAME = $(this).val();
+                      } else {
+                          FIRSTNAME += "," + $(this).val();
+                      }
+                  });
+
+                  $(".MiddleName").each(function () {
+                      if (MIDDLENAME == "") {
+                          MIDDLENAME = $(this).val();
+                      } else {
+                          MIDDLENAME += "," + $(this).val();
+
+                      }
+                  });
+
+                  $(".lastName").each(function () {
+                      if (LASTNAME == "") {
+                          LASTNAME = $(this).val();
+                      } else {
+                          LASTNAME += "," + $(this).val();
+
+                      }
+                  });
+
+
+                  $(".genderdetail").each(function () {
+
+                      if (GENDERDETAIL == "") {
+                          GENDERDETAIL = $(this).val();
+                      } else {
+                          GENDERDETAIL += "," + $(this).val();
+                      }
+                  });
+                  $(".ddlDay").each(function () {
+
+                      if (DDLDAY == "") {
+                          DDLDAY = $(this).val();
+                      } else {
+                          DDLDAY += "," + $(this).val();
+                      }
+                  });
+                  $(".ddlMonth").each(function () {
+                      if (DDLMONTH == "") {
+                          DDLMONTH = $(this).val();
+
+                      } else {
+
+                          DDLMONTH += "," + $(this).val();
+                      }
+
+                  });
+                  $(".ddlYear").each(function () {
+                      if (DDLYEAR == "") {
+                          DDLYEAR = $(this).val();
+                      } else {
+                          DDLYEAR += "," + $(this).val();
+                      }
+                  });
+                  try {
+                      $.ajax({
+                          type: "POST",
+                          url: '/passengerDetails/SavePaxDetailsIn/',
+                          data: {
+                              __RequestVerificationToken: $('input[name="__RequestVerificationToken"]').val(),
+                              data: data,
+                              PaxType: PaxType,
+                              TITTLEDETAIL: TITTLEDETAIL,
+                              GENDERDETAIL: GENDERDETAIL,
+                              FIRSTNAME: FIRSTNAME,
+                              LASTNAME: LASTNAME,
+                              DDLDAY: DDLDAY,
+                              DDLMONTH: DDLMONTH,
+                              DDLYEAR: DDLYEAR,
+                              ContactNumber: $("#txtMobileNumber").val(),
+                              MobileNumber: $("#txtMobileNumber").val(),
+                              Email: $("#txtEmail").val(),
+                              hdnResultId: $("#hdnResultId").val(),
+                          },
+                          async: true,
+                          success: function (result) {
+                              if (result == "Success") {
+                                  $("#PaxDetailsForm").submit();
+                                  return true;
+                              } else {
+                                  RemoveLoader();
+                              }
+                          },
+                          error: function (jqXHR, textStatus, errorThrown) {
+                              console.error("AJAX request failed:", textStatus, errorThrown);
+                              RemoveLoader();
+                          }
+                      });
+                  } catch (error) {
+                      console.error("Error during AJAX call setup:", error);
+                      RemoveLoader();
+                  }
+
+                  //$.post('/passengerDetails/SavePaxDetailsIn/', data, function (result) {
+                  //    if (result == "Success") {
+                  //        $("#PaxDetailsForm").submit();
+                  //        return true;
+                  //    }
+                  //    else {
+                  //        $(".loader_parent_div").css("display", "none");
+                  //        $("body").css("overflow", "auto");
+                  //        return false;
+                  //    }
+                  //});
+              }
+              else {
+                  $(".loader_parent_div").css("display", "none");
+                  $("body").css("overflow", "auto");
+                  return false;
+              }
+          }
+          function isCharKey(event) {
+              if ((event.keyCode == 33) || (event.keyCode == 34) || (event.keyCode == 36) || (event.keyCode == 37) || (event.keyCode == 38) || (event.keyCode == 42) || (event.keyCode == 47) || (event.keyCode == 48) || (event.keyCode == 49) || (event.keyCode == 50) || (event.keyCode == 50) || (event.keyCode == 51) || (event.keyCode == 52) || (event.keyCode == 53) || (event.keyCode == 54) || (event.keyCode == 55) || (event.keyCode == 56) || (event.keyCode == 57) || (event.keyCode == 60) || (event.keyCode == 62) || (event.keyCode == 63) || (event.keyCode == 64) || (event.keyCode == 92) || (event.keyCode == 94) || (event.keyCode == 96) || (event.keyCode == 124) || (event.keyCode == 126)) {
+                  return false;
+              }
+              else {
+                  return true;
+              }
+          }
+          function isNumberKey(evt) {
+              var charCode = (evt.which) ? evt.which : evt.keyCode;
+              if (charCode > 31 && (charCode < 48 || charCode > 57))
+                  return false;
+              return true;
+          }
+          function IsEmail(email) {
+              var regex =
+                  /^([a-zA-Z0-9_\.\-\+])+\@@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/;
+              if (!regex.test(email)) {
+                  return false;
+              }
+              else {
+                  return true;
+              }
+          }
+          function ValidateEmail(e) {
+              return /^([\w-\.]+)@@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.)|(([\w-]+\.)+))([a-zA-Z]{2,4}|[0-9]{1,3})(\]?)$/.test(e)
+          }
+
+    </script>
+    @Html.Partial("~/Views/Shared/_header.cshtml")
+    <div class="flightsteps">
+        <ul class="_fltsteps">
+            <li class="active">
+                <span class="_count">1</span>
+                <span class="_atStep">Review your booking</span>
+            </li>
+            <li>
+                <span class="_count">2</span>
+                <span class="_atStep">Add travellers details</span>
+            </li>
+            <li>
+                <span class="_count">3</span>
+                <span class="_atStep">Make payment</span>
+            </li>
+        </ul>
+
+    </div>
+    @Html.AntiForgeryToken()
+    <form id="PaxDetailsForm" action="payment?&fID=@Model.hdnResultId&Provider=@Model.SearchDetails.Provider&ProdID=@Model.SearchDetails.SearchProd[0].ProdID&inx=@Model.SearchDetails.IndexNo" name="PaxDetailsForm" method="post">
+        <section class="flightreview">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-9 col-lg-100">
+                        <div class="_fltreview_top">
+                            <div class="_fltreview_heading">Itinerary Details</div>
+                            <a href="flightresult/@Model.hdnResultId" class="btn backtoflight">Change Flight</a>
+                        </div>
+                        <input type="hidden" id="txtvalidator" name="txtvalidator" value="true" />
+                        <div class="_reviewDOM">
+                            @Html.Raw(Model.fares)
+                        </div>
+
+                        <input type="hidden" name="hdnResultId" id="hdnResultId" value="@Model.hdnResultId" class="hidden" />
+                        <input type="hidden" name="txtpaxcount" value="@Model.paxcount" class="hidden" />
+                        <input type="hidden" name="txtadultcount" id="adtcount" value="@Model.adultcount" class="hidden" />
+                        <input type="hidden" name="txtchildcount" id="chdcount" value="@Model.chindcount" class="hidden" />
+                        <input type="hidden" name="txtinfantcount" id="infcount" value="@Model.infantcount" class="hidden" />
+                        <div class="_fltreview_heading mtb20">Enter Traveller Details @*<span> | <a href="javascript:;"> Sign in</a> to book faster</span>*@</div>
+
+                        <div class="_reviewDOM revbc">
+                            <div class="_fltCheckoutbox">
+                                <div class="_paxEntryBox">
+                                    <div class="row _paxentryrow" data-gutter="15">
+                                        <div class="fltchkheading">Contact information</div>
+                                        <div class="fltchkheadingtext">Your ticket and flights information will be sent here.</div>
+                                        <div class="fltchk_contactdiv">
+                                            <div class="row" data-gutter="15">
+                                                <div class="col-md-6 col-sm-6 col-12">
+                                                    <div class="form-group">
+                                                        <input type="email" class="form-control checkoutinput" name="txtEmail" ID="txtEmail" placeholder="Email Address">
+                                                        <span class="error" id="ReqtxtEmail"></span>
+                                                        @*<span class="required-fields" id="ReqtxtEmail"></span>*@
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-6 col-sm-6 col-12">
+                                                    <div class="form-group ">
+                                                        <div class="selectboxinput">
+                                                            <select name="phonecountryCode" class="selectpicker" id="phonecountryCode" data-width="80px">
+                                                                <option data-countrycode="DZ" value="213" title="+213">Algeria (+213)</option>
+                                                                <option data-countrycode="AD" value="376" title="+376">Andorra (+376)</option>
+                                                                <option data-countrycode="AO" value="244" title="+244">Angola (+244)</option>
+                                                                <option data-countrycode="AI" value="1264" title="+1264">Anguilla (+1264)</option>
+                                                                <option data-countrycode="AG" value="1268" title="+1268">Antigua &amp; Barbuda (+1268)</option>
+                                                                <option data-countrycode="AR" value="54" title="+54">Argentina (+54)</option>
+                                                                <option data-countrycode="AM" value="374" title="+374">Armenia (+374)</option>
+                                                                <option data-countrycode="AW" value="297" title="+297">Aruba (+297)</option>
+                                                                <option data-countrycode="AU" value="61" title="+61">Australia (+61)</option>
+                                                                <option data-countrycode="AT" value="43" title="+43">Austria (+43)</option>
+                                                                <option data-countrycode="AZ" value="994" title="+994">Azerbaijan (+994)</option>
+                                                                <option data-countrycode="BS" value="1242" title="+1242">Bahamas (+1242)</option>
+                                                                <option data-countrycode="BH" value="973" title="+973">Bahrain (+973)</option>
+                                                                <option data-countrycode="BD" value="880" title="+880">Bangladesh (+880)</option>
+                                                                <option data-countrycode="BB" value="1246" title="+1246">Barbados (+1246)</option>
+                                                                <option data-countrycode="BY" value="375" title="+375">Belarus (+375)</option>
+                                                                <option data-countrycode="BE" value="32" title="+32">Belgium (+32)</option>
+                                                                <option data-countrycode="BZ" value="501" title="+501">Belize (+501)</option>
+                                                                <option data-countrycode="BJ" value="229" title="+229">Benin (+229)</option>
+                                                                <option data-countrycode="BM" value="1441" title="+1441">Bermuda (+1441)</option>
+                                                                <option data-countrycode="BT" value="975" title="+975">Bhutan (+975)</option>
+                                                                <option data-countrycode="BO" value="591" title="+591">Bolivia (+591)</option>
+                                                                <option data-countrycode="BA" value="387" title="+387">Bosnia Herzegovina (+387)</option>
+                                                                <option data-countrycode="BW" value="267" title="+267">Botswana (+267)</option>
+                                                                <option data-countrycode="BR" value="55" title="+55">Brazil (+55)</option>
+                                                                <option data-countrycode="BN" value="673" title="+673">Brunei (+673)</option>
+                                                                <option data-countrycode="BG" value="359" title="+359">Bulgaria (+359)</option>
+                                                                <option data-countrycode="BF" value="226" title="+226">Burkina Faso (+226)</option>
+                                                                <option data-countrycode="BI" value="257" title="+257">Burundi (+257)</option>
+                                                                <option data-countrycode="KH" value="855" title="+855">Cambodia (+855)</option>
+                                                                <option data-countrycode="CM" value="237" title="+237">Cameroon (+237)</option>
+                                                                <option data-countrycode="CA" value="1" title="+1">Canada (+1)</option>
+                                                                <option data-countrycode="CV" value="238" title="+238">Cape Verde Islands (+238)</option>
+                                                                <option data-countrycode="KY" value="1345" title="+1345">Cayman Islands (+1345)</option>
+                                                                <option data-countrycode="CF" value="236" title="+236">Central African Republic (+236)</option>
+                                                                <option data-countrycode="CL" value="56" title="+56">Chile (+56)</option>
+                                                                <option data-countrycode="CN" value="86" title="+86">China (+86)</option>
+                                                                <option data-countrycode="CO" value="57" title="+57">Colombia (+57)</option>
+                                                                <option data-countrycode="KM" value="269" title="+269">Comoros (+269)</option>
+                                                                <option data-countrycode="CG" value="242" title="+242">Congo (+242)</option>
+                                                                <option data-countrycode="CK" value="682" title="+682">Cook Islands (+682)</option>
+                                                                <option data-countrycode="CR" value="506" title="+506">Costa Rica (+506)</option>
+                                                                <option data-countrycode="HR" value="385" title="+385">Croatia (+385)</option>
+                                                                <option data-countrycode="CU" value="53" title="+53">Cuba (+53)</option>
+                                                                <option data-countrycode="CY" value="90392" title="+90392">Cyprus North (+90392)</option>
+                                                                <option data-countrycode="CY" value="357" title="+357">Cyprus South (+357)</option>
+                                                                <option data-countrycode="CZ" value="42" title="+42">Czech Republic (+42)</option>
+                                                                <option data-countrycode="DK" value="45" title="+45">Denmark (+45)</option>
+                                                                <option data-countrycode="DJ" value="253" title="+253">Djibouti (+253)</option>
+                                                                <option data-countrycode="DM" value="1809" title="+1809">Dominica (+1809)</option>
+                                                                <option data-countrycode="DO" value="1809" title="+1809">Dominican Republic (+1809)</option>
+                                                                <option data-countrycode="EC" value="593" title="+593">Ecuador (+593)</option>
+                                                                <option data-countrycode="EG" value="20" title="+20">Egypt (+20)</option>
+                                                                <option data-countrycode="SV" value="503" title="+503">El Salvador (+503)</option>
+                                                                <option data-countrycode="GQ" value="240" title="+240">Equatorial Guinea (+240)</option>
+                                                                <option data-countrycode="ER" value="291" title="+291">Eritrea (+291)</option>
+                                                                <option data-countrycode="EE" value="372" title="+372">Estonia (+372)</option>
+                                                                <option data-countrycode="ET" value="251" title="+251">Ethiopia (+251)</option>
+                                                                <option data-countrycode="FK" value="500" title="+500">Falkland Islands (+500)</option>
+                                                                <option data-countrycode="FO" value="298" title="+298">Faroe Islands (+298)</option>
+                                                                <option data-countrycode="FJ" value="679" title="+679">Fiji (+679)</option>
+                                                                <option data-countrycode="FI" value="358" title="+358">Finland (+358)</option>
+                                                                <option data-countrycode="FR" value="33" title="+33">France (+33)</option>
+                                                                <option data-countrycode="GF" value="594" title="+594">French Guiana (+594)</option>
+                                                                <option data-countrycode="PF" value="689" title="+689">French Polynesia (+689)</option>
+                                                                <option data-countrycode="GA" value="241" title="+241">Gabon (+241)</option>
+                                                                <option data-countrycode="GM" value="220" title="+220">Gambia (+220)</option>
+                                                                <option data-countrycode="GE" value="7880" title="+7880">Georgia (+7880)</option>
+                                                                <option data-countrycode="DE" value="49" title="+49">Germany (+49)</option>
+                                                                <option data-countrycode="GH" value="233" title="+233">Ghana (+233)</option>
+                                                                <option data-countrycode="GI" value="350" title="+350">Gibraltar (+350)</option>
+                                                                <option data-countrycode="GR" value="30" title="+30">Greece (+30)</option>
+                                                                <option data-countrycode="GL" value="299" title="+299">Greenland (+299)</option>
+                                                                <option data-countrycode="GD" value="1473" title="+1473">Grenada (+1473)</option>
+                                                                <option data-countrycode="GP" value="590" title="+590">Guadeloupe (+590)</option>
+                                                                <option data-countrycode="GU" value="671" title="+671">Guam (+671)</option>
+                                                                <option data-countrycode="GT" value="502" title="+502">Guatemala (+502)</option>
+                                                                <option data-countrycode="GN" value="224" title="+224">Guinea (+224)</option>
+                                                                <option data-countrycode="GW" value="245" title="+245">Guinea - Bissau (+245)</option>
+                                                                <option data-countrycode="GY" value="592" title="+592">Guyana (+592)</option>
+                                                                <option data-countrycode="HT" value="509" title="+509">Haiti (+509)</option>
+                                                                <option data-countrycode="HN" value="504" title="+504">Honduras (+504)</option>
+                                                                <option data-countrycode="HK" value="852" title="+852">Hong Kong (+852)</option>
+                                                                <option data-countrycode="HU" value="36" title="+36">Hungary (+36)</option>
+                                                                <option data-countrycode="IS" value="354" title="+354">Iceland (+354)</option>
+                                                                <option data-countrycode="IN" value="91" title="+91">India (+91)</option>
+                                                                <option data-countrycode="ID" value="62" title="+62">Indonesia (+62)</option>
+                                                                <option data-countrycode="IR" value="98" title="+98">Iran (+98)</option>
+                                                                <option data-countrycode="IQ" value="964" title="+964">Iraq (+964)</option>
+                                                                <option data-countrycode="IE" value="353" title="+353">Ireland (+353)</option>
+                                                                <option data-countrycode="IL" value="972" title="+972">Israel (+972)</option>
+                                                                <option data-countrycode="IT" value="39" title="+39">Italy (+39)</option>
+                                                                <option data-countrycode="JM" value="1876" title="+1876">Jamaica (+1876)</option>
+                                                                <option data-countrycode="JP" value="81" title="+81">Japan (+81)</option>
+                                                                <option data-countrycode="JO" value="962" title="+962">Jordan (+962)</option>
+                                                                <option data-countrycode="KZ" value="7" title="+7">Kazakhstan (+7)</option>
+                                                                <option data-countrycode="KE" value="254" title="+254">Kenya (+254)</option>
+                                                                <option data-countrycode="KI" value="686" title="+686">Kiribati (+686)</option>
+                                                                <option data-countrycode="KP" value="850" title="+850">Korea North (+850)</option>
+                                                                <option data-countrycode="KR" value="82" title="+82">Korea South (+82)</option>
+                                                                <option data-countrycode="KW" value="965" title="+965">Kuwait (+965)</option>
+                                                                <option data-countrycode="KG" value="996" title="+996">Kyrgyzstan (+996)</option>
+                                                                <option data-countrycode="LA" value="856" title="+856">Laos (+856)</option>
+                                                                <option data-countrycode="LV" value="371" title="+371">Latvia (+371)</option>
+                                                                <option data-countrycode="LB" value="961" title="+961">Lebanon (+961)</option>
+                                                                <option data-countrycode="LS" value="266" title="+266">Lesotho (+266)</option>
+                                                                <option data-countrycode="LR" value="231" title="+231">Liberia (+231)</option>
+                                                                <option data-countrycode="LY" value="218" title="+218">Libya (+218)</option>
+                                                                <option data-countrycode="LI" value="417" title="+417">Liechtenstein (+417)</option>
+                                                                <option data-countrycode="LT" value="370" title="+370">Lithuania (+370)</option>
+                                                                <option data-countrycode="LU" value="352" title="+352">Luxembourg (+352)</option>
+                                                                <option data-countrycode="MO" value="853" title="+853">Macao (+853)</option>
+                                                                <option data-countrycode="MK" value="389" title="+389">Macedonia (+389)</option>
+                                                                <option data-countrycode="MG" value="261" title="+261">Madagascar (+261)</option>
+                                                                <option data-countrycode="MW" value="265" title="+265">Malawi (+265)</option>
+                                                                <option data-countrycode="MY" value="60" title="+60">Malaysia (+60)</option>
+                                                                <option data-countrycode="MV" value="960" title="+960">Maldives (+960)</option>
+                                                                <option data-countrycode="ML" value="223" title="+223">Mali (+223)</option>
+                                                                <option data-countrycode="MT" value="356" title="+356">Malta (+356)</option>
+                                                                <option data-countrycode="MH" value="692" title="+692">Marshall Islands (+692)</option>
+                                                                <option data-countrycode="MQ" value="596" title="+596">Martinique (+596)</option>
+                                                                <option data-countrycode="MR" value="222" title="+222">Mauritania (+222)</option>
+                                                                <option data-countrycode="YT" value="269" title="+269">Mayotte (+269)</option>
+                                                                <option data-countrycode="MX" value="52" title="+52">Mexico (+52)</option>
+                                                                <option data-countrycode="FM" value="691" title="+691">Micronesia (+691)</option>
+                                                                <option data-countrycode="MD" value="373" title="+373">Moldova (+373)</option>
+                                                                <option data-countrycode="MC" value="377" title="+377">Monaco (+377)</option>
+                                                                <option data-countrycode="MN" value="976" title="+976">Mongolia (+976)</option>
+                                                                <option data-countrycode="MS" value="1664" title="+1664">Montserrat (+1664)</option>
+                                                                <option data-countrycode="MA" value="212" title="+212">Morocco (+212)</option>
+                                                                <option data-countrycode="MZ" value="258" title="+258">Mozambique (+258)</option>
+                                                                <option data-countrycode="MN" value="95" title="+95">Myanmar (+95)</option>
+                                                                <option data-countrycode="NA" value="264" title="+264">Namibia (+264)</option>
+                                                                <option data-countrycode="NR" value="674" title="+674">Nauru (+674)</option>
+                                                                <option data-countrycode="NP" value="977" title="+977">Nepal (+977)</option>
+                                                                <option data-countrycode="NL" value="31" title="+31">Netherlands (+31)</option>
+                                                                <option data-countrycode="NC" value="687" title="+687">New Caledonia (+687)</option>
+                                                                <option data-countrycode="NZ" value="64" title="+64">New Zealand (+64)</option>
+                                                                <option data-countrycode="NI" value="505" title="+505">Nicaragua (+505)</option>
+                                                                <option data-countrycode="NE" value="227" title="+227">Niger (+227)</option>
+                                                                <option data-countrycode="NG" value="234" title="+234">Nigeria (+234)</option>
+                                                                <option data-countrycode="NU" value="683" title="+683">Niue (+683)</option>
+                                                                <option data-countrycode="NF" value="672" title="+672">Norfolk Islands (+672)</option>
+                                                                <option data-countrycode="NP" value="670" title="+670">Northern Marianas (+670)</option>
+                                                                <option data-countrycode="NO" value="47" title="+47">Norway (+47)</option>
+                                                                <option data-countrycode="OM" value="968" title="+968">Oman (+968)</option>
+                                                                <option data-countrycode="PW" value="680" title="+680">Palau (+680)</option>
+                                                                <option data-countrycode="PA" value="507" title="+507">Panama (+507)</option>
+                                                                <option data-countrycode="PG" value="675" title="+675">Papua New Guinea (+675)</option>
+                                                                <option data-countrycode="PY" value="595" title="+595">Paraguay (+595)</option>
+                                                                <option data-countrycode="PE" value="51" title="+51">Peru (+51)</option>
+                                                                <option data-countrycode="PH" value="63" title="+63">Philippines (+63)</option>
+                                                                <option data-countrycode="PL" value="48" title="+48">Poland (+48)</option>
+                                                                <option data-countrycode="PT" value="351" title="+351">Portugal (+351)</option>
+                                                                <option data-countrycode="PR" value="1787" title="+1787">Puerto Rico (+1787)</option>
+                                                                <option data-countrycode="QA" value="974" title="+974">Qatar</option>
+                                                                <option data-countrycode="RE" value="262" title="+262">Reunion (+262)</option>
+                                                                <option data-countrycode="RO" value="40" title="+40">Romania (+40)</option>
+                                                                <option data-countrycode="RU" value="7" title="+7">Russia (+7)</option>
+                                                                <option data-countrycode="RW" value="250" title="+250">Rwanda (+250)</option>
+                                                                <option data-countrycode="SM" value="378" title="+378">San Marino (+378)</option>
+                                                                <option data-countrycode="ST" value="239" title="+239">Sao Tome &amp; Principe (+239)</option>
+                                                                <option data-countrycode="SA" value="966" title="+966">Saudi Arabia (+966)</option>
+                                                                <option data-countrycode="SN" value="221" title="+221">Senegal (+221)</option>
+                                                                <option data-countrycode="CS" value="381" title="+381">Serbia (+381)</option>
+                                                                <option data-countrycode="SC" value="248" title="+248">Seychelles (+248)</option>
+                                                                <option data-countrycode="SL" value="232" title="+232">Sierra Leone (+232)</option>
+                                                                <option data-countrycode="SG" value="65" title="+65">Singapore (+65)</option>
+                                                                <option data-countrycode="SK" value="421" title="+421">Slovak Republic (+421)</option>
+                                                                <option data-countrycode="SI" value="386" title="+386">Slovenia (+386)</option>
+                                                                <option data-countrycode="SB" value="677" title="+677">Solomon Islands (+677)</option>
+                                                                <option data-countrycode="SO" value="252" title="+252">Somalia (+252)</option>
+                                                                <option data-countrycode="ZA" value="27" title="+27">South Africa (+27)</option>
+                                                                <option data-countrycode="ES" value="34" title="+34">Spain (+34)</option>
+                                                                <option data-countrycode="LK" value="94" title="+94">Sri Lanka (+94)</option>
+                                                                <option data-countrycode="SH" value="290" title="+290">St. Helena (+290)</option>
+                                                                <option data-countrycode="KN" value="1869" title="+1869">St. Kitts (+1869)</option>
+                                                                <option data-countrycode="SC" value="1758" title="+1758">St. Lucia (+1758)</option>
+                                                                <option data-countrycode="SD" value="249" title="+249">Sudan (+249)</option>
+                                                                <option data-countrycode="SR" value="597" title="+597">Suriname (+597)</option>
+                                                                <option data-countrycode="SZ" value="268" title="+268">Swaziland (+268)</option>
+                                                                <option data-countrycode="SE" value="46" title="+46">Sweden (+46)</option>
+                                                                <option data-countrycode="CH" value="41" title="+41">Switzerland (+41)</option>
+                                                                <option data-countrycode="SI" value="963" title="+963">Syria (+963)</option>
+                                                                <option data-countrycode="TW" value="886" title="+886">Taiwan (+886)</option>
+                                                                <option data-countrycode="TJ" value="7" title="+7">Tajikstan (+7)</option>
+                                                                <option data-countrycode="TH" value="66" title="+66">Thailand (+66)</option>
+                                                                <option data-countrycode="TG" value="228" title="+228">Togo (+228)</option>
+                                                                <option data-countrycode="TO" value="676" title="+676">Tonga (+676)</option>
+                                                                <option data-countrycode="TT" value="1868" title="+1868">Trinidad &amp; Tobago (+1868)</option>
+                                                                <option data-countrycode="TN" value="216" title="+216">Tunisia (+216)</option>
+                                                                <option data-countrycode="TR" value="90" title="+90">Turkey (+90)</option>
+                                                                <option data-countrycode="TM" value="7" title="+7">Turkmenistan (+7)</option>
+                                                                <option data-countrycode="TM" value="993" title="+993">Turkmenistan (+993)</option>
+                                                                <option data-countrycode="TC" value="1649" title="+1649">Turks &amp; Caicos Islands (+1649)</option>
+                                                                <option data-countrycode="TV" value="688" title="+688">Tuvalu (+688)</option>
+                                                                <option data-countrycode="UG" value="256" title="+256">Uganda (+256)</option>
+                                                                <option data-countrycode="GB" value="44" title="+44" selected>UK (+44)</option>
+                                                                <option data-countrycode="UA" value="380" title="+380">Ukraine (+380)</option>
+                                                                <option data-countrycode="AE" value="971" title="+971">United Arab Emirates (+971)</option>
+                                                                <option data-countrycode="UY" value="598" title="+598">Uruguay (+598)</option>
+                                                                <option data-countrycode="US" value="1" title="+1">USA (+1)</option>
+                                                                <option data-countrycode="UZ" value="7" title="+7">Uzbekistan (+7)</option>
+                                                                <option data-countrycode="VU" value="678" title="+678">Vanuatu (+678)</option>
+                                                                <option data-countrycode="VA" value="379" title="+379">Vatican City (+379)</option>
+                                                                <option data-countrycode="VE" value="58" title="+58">Venezuela (+58)</option>
+                                                                <option data-countrycode="VN" value="84" title="+84">Vietnam (+84)</option>
+                                                                <option data-countrycode="VG" value="84" title="+84">Virgin Islands - British (+1284)</option>
+                                                                <option data-countrycode="VI" value="84" title="+84">Virgin Islands - US (+1340)</option>
+                                                                <option data-countrycode="WF" value="681" title="+681">Wallis &amp; Futuna (+681)</option>
+                                                                <option data-countrycode="YE" value="969" title="+969">Yemen (North)(+969)</option>
+                                                                <option data-countrycode="YE" value="967" title="+967">Yemen (South)(+967)</option>
+                                                                <option data-countrycode="ZM" value="260" title="+260">Zambia (+260)</option>
+                                                                <option data-countrycode="ZW" value="263" title="+263">Zimbabwe (+263)</option>
+                                                            </select>
+                                                            <input maxlength="13" type="tel" class="form-control checkoutinput" ID="txtMobileNumber" name="txtMobileNumber" placeholder="Mobile Number">
+                                                            <span class="error" id="ReqtxtMobileNumber"></span>
+                                                            @*<span class="required-fields" id="ReqtxtMobileNumber"></span>*@
+
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            @*<div class="md-checkbox">
+                                                    <input id="SendonWhatsapp" type="checkbox">
+                                                    <label for="SendonWhatsapp" class="CountLabel">
+                                                        <span class="margin-left-20 sendonwhatsapp">
+                                                            Also send my booking details on WhatsApp <img src="assets/images/icons/whatsapp.svg" class="whatsappicon">
+                                                        </span>
+
+
+
+                                                    </label>
+
+                                                </div>*@
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
+
+                        @foreach (DataModel.Passenger pax in Model.SearchDetails.Passenger)
+                        {
+
+                            @Html.Partial("_PaxDetails", pax)
+                        }
+
+                        <div class="_reviewDOM revbc">
+                            <div class="_fltCheckoutbox">
+                                <div class="terms-box">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" id="cbTermnCondition" name="cbTermnCondition" checked style=" transform: scale(1.8); margin: 15px 7px 3px 0px; padding: 8px;" />
+
+                                        <span>
+                                            By checking this box you agree that you have read and accepted the
+                                            <a href="/terms">Terms and Conditions</a> and
+                                            <a href="/privacy">Privacy policy</a>.
+                                            You also acknowledge that this will serve as your electronic signature.
+                                        </span>
+                                    </label>
+                                    @*<button type="button" onclick="validatePaxDetails();" id="btnSubmit_Click">Submit</button>*@
+                                    <button type="button" ID="btnSubmit_Click" onclick="validatePaxDetails();" class="continue-btn">Continue to Book</button>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    @Html.Raw(Model.PricingSummary)
+
+                    @Html.Raw(Model.PricingDetails)
+
+                </div>
+            </div>
+        </section>
+    </form>
+    <style>
+        /* Force native checkbox rendering */
+        input[type="checkbox"] {
+            appearance: auto !important;
+            -webkit-appearance: checkbox !important;
+            width: 16px !important;
+            height: 16px !important;
+            opacity: 1 !important;
+            visibility: visible !important;
+        }
+    </style>
+    <script>
+        // Sirf numbers - copy paste bhi filter
+        $('#txtMobileNumber').on('input paste', function (e) {
+            var $this = $(this);
+            setTimeout(function () {
+                var onlyNumbers = $this.val().replace(/[^0-9]/g, '');
+                if ($this.val() !== onlyNumbers) {
+                    $this.val(onlyNumbers);
+                }
+            }, 0);
+        });
+    </script>
+    <script>
+        // Strict: Domain mein sirf letters allowed
+        $(document).ready(function () {
+            $('#txtEmail').on('blur', function () {
+                var email = $(this).val().trim();
+
+                // This regex ensures domain has only letters (a-z, A-Z)
+                var emailRegex = /^[a-zA-Z0-9._%+-]+@@[a-zA-Z][a-zA-Z.-]*[a-zA-Z]\.[a-zA-Z]{2,}$/;
+
+                $('.email-error').remove();
+
+                if (email && !emailRegex.test(email)) {
+                    $(this).after('<span class="email-error" style="color:red;font-size:12px;">❌ Valid email format: name@domain.com (no numbers in domain)</span>');
+                    $(this).css('border-color', 'red');
+                } else if (email) {
+                    $(this).css('border-color', 'green');
+                }
+            });
+        });
+    </script>
+    <script>
+        // Force DOM property
+        const cb = document.getElementById('myCheck');
+        cb.checked = true;
+        cb.indeterminate = false;
+
+        // Log to console
+        console.log('Checked property:', cb.checked);
+    </script>
+
+    <script>
+        // ======================== PRODUCTION READY NAME VALIDATION ========================
+        $(document).ready(function () {
+
+            var nameFields = ['.firstName', '.MiddleName', '.lastName'];
+
+            nameFields.forEach(function (selector) {
+                var $field = $(selector);
+                if ($field.length === 0) return;
+
+                // Real-time filtering
+                $field.on('input', function () {
+                    var raw = $(this).val();
+                    var filtered = raw.replace(/[^A-Za-z\s]/g, ''); // Only letters and spaces
+                    filtered = filtered.replace(/\s{2,}/g, ' ');    // Single spaces only
+                    if (raw !== filtered) {
+                        $(this).val(filtered);
+                    }
+                });
+
+                // Keypress blocking
+                $field.on('keypress', function (e) {
+                    var char = String.fromCharCode(e.which);
+                    if (!/^[A-Za-z\s]$/.test(char)) {
+                        e.preventDefault();
+                        return false;
+                    }
+                });
+
+                // Smart paste
+                $field.on('paste', function (e) {
+                    e.preventDefault();
+                    var text = (e.originalEvent.clipboardData || window.clipboardData).getData('text');
+                    var cleaned = text.replace(/[^A-Za-z\s]/g, '').replace(/\s{2,}/g, ' ');
+
+                    var start = this.selectionStart;
+                    var end = this.selectionEnd;
+                    var val = $(this).val();
+                    var newVal = val.substring(0, start) + cleaned + val.substring(end);
+                    newVal = newVal.replace(/[^A-Za-z\s]/g, '').replace(/\s{2,}/g, ' ');
+
+                    $(this).val(newVal);
+                    this.setSelectionRange(start + cleaned.length, start + cleaned.length);
+                });
+
+                // Trim spaces on blur
+                $field.on('blur', function () {
+                    $(this).val($(this).val().trim());
+                });
+            });
+        });
+    </script>
+    <div class="modal fade loginmodal" id="loginmodal" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-body">
+
+                    <div class="register__inner-container" id="signin" style="display:none">
+                        <div class="_header">
+                            <div class="_title">
+                                Sign in
+                            </div>
+
+                            <button type="button" class="close" data-dismiss="modal"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path><path d="M0 0h24v24H0z" fill="none"></path></svg></button>
+
+
+                        </div>
+
+                        <div class="register__inner-box">
+                            <div class="form-group">
+                                <input class="form-control" type="text" placeholder="Email Address">
+                                <span class="error">Error</span>
+                            </div>
+                            <div class="form-group">
+                                <input class="form-control" type="password" placeholder="Password">
+                                <span class="error">Error</span>
+                            </div>
+                        </div>
+                        <a href="javascript:;" class="register__form-forgot-password" onclick="forgetpassword();">Forget Passowrd</a>
+
+                        <button class="btn btn_form_action">Sign In</button>
+                        <div class="dont_haveaccount">
+                            Don't have an account?
+                            <a id="register-link" href="javascript:;" onclick="showcreataccount();">
+                                Create Account
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="register__inner-container" id="creataccount" style="display:none">
+                        <div class="_header">
+                            <div class="_title">
+                                Create Account
+                            </div>
+
+                            <button type="button" class="close" data-dismiss="modal"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path><path d="M0 0h24v24H0z" fill="none"></path></svg></button>
+
+
+                        </div>
+
+                        <div class="register__inner-box">
+                            <div class="form-group">
+                                <input class="form-control" type="text" placeholder="First Name">
+                                <span class="error">Error</span>
+                            </div>
+                            <div class="form-group">
+                                <input class="form-control" type="text" placeholder="Last Name">
+                                <span class="error">Error</span>
+                            </div>
+                            <div class="form-group">
+                                <input class="form-control" type="text" placeholder="Email Address">
+                                <span class="error">Error</span>
+                            </div>
+                            <div class="form-group">
+                                <input class="form-control" type="password" placeholder="Password">
+                                <span class="error">Error</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn_form_action">Create Account</button>
+                        <div class="dont_haveaccount">
+                            Already have an account?
+                            <a id="register-link" href="javascript:;" onclick="showlogin();">
+                                Sign In
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="register__inner-container" id="forgetpassword" style="display:none">
+                        <div class="_header">
+                            <div class="_title">
+                                Forget Password
+                            </div>
+
+                            <button type="button" class="close" data-dismiss="modal"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path><path d="M0 0h24v24H0z" fill="none"></path></svg></button>
+
+
+                        </div>
+
+                        <div class="register__inner-box">
+                            <p>
+                                Reset your password to continue enjoying faster checkouts and easy access to your trip info. Just enter your email so we can send a secure link.
+
+
+                            </p>
+
+                            <div class="form-group">
+                                <input class="form-control" type="text" placeholder="Email Address">
+                                <span class="error">Error</span>
+                            </div>
+
+                            <a href="javascript:;" class="register__form-forgot-password" onclick="showlogin();">Back to Login</a>
+                        </div>
+
+                        <button class="btn btn_form_action">Reset Password</button>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade loginmodal" id="loginmodal" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-body">
+
+                    <div class="register__inner-container" id="signin" style="display:none">
+                        <div class="_header">
+                            <div class="_title">
+                                Sign in
+                            </div>
+
+                            <button type="button" class="close" data-dismiss="modal"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path><path d="M0 0h24v24H0z" fill="none"></path></svg></button>
+
+
+                        </div>
+
+                        <div class="register__inner-box">
+                            <div class="form-group">
+                                <input class="form-control" type="text" placeholder="Email Address">
+                                <span class="error">Error</span>
+                            </div>
+                            <div class="form-group">
+                                <input class="form-control" type="password" placeholder="Password">
+                                <span class="error">Error</span>
+                            </div>
+                        </div>
+                        <a href="javascript:;" class="register__form-forgot-password" onclick="forgetpassword();">Forget Passowrd</a>
+
+                        <button class="btn btn_form_action">Sign In</button>
+                        <div class="dont_haveaccount">
+                            Don't have an account?
+                            <a id="register-link" href="javascript:;" onclick="showcreataccount();">
+                                Create Account
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="register__inner-container" id="creataccount" style="display:none">
+                        <div class="_header">
+                            <div class="_title">
+                                Create Account
+                            </div>
+
+                            <button type="button" class="close" data-dismiss="modal"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path><path d="M0 0h24v24H0z" fill="none"></path></svg></button>
+
+
+                        </div>
+
+                        <div class="register__inner-box">
+                            <div class="form-group">
+                                <input class="form-control" type="text" placeholder="First Name">
+                                <span class="error">Error</span>
+                            </div>
+                            <div class="form-group">
+                                <input class="form-control" type="text" placeholder="Last Name">
+                                <span class="error">Error</span>
+                            </div>
+                            <div class="form-group">
+                                <input class="form-control" type="text" placeholder="Email Address">
+                                <span class="error">Error</span>
+                            </div>
+                            <div class="form-group">
+                                <input class="form-control" type="password" placeholder="Password">
+                                <span class="error">Error</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn_form_action">Create Account</button>
+                        <div class="dont_haveaccount">
+                            Already have an account?
+                            <a id="register-link" href="javascript:;" onclick="showlogin();">
+                                Sign In
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="register__inner-container" id="forgetpassword" style="display:none">
+                        <div class="_header">
+                            <div class="_title">
+                                Forget Password
+                            </div>
+
+                            <button type="button" class="close" data-dismiss="modal"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path><path d="M0 0h24v24H0z" fill="none"></path></svg></button>
+
+
+                        </div>
+
+                        <div class="register__inner-box">
+                            <p>
+                                Reset your password to continue enjoying faster checkouts and easy access to your trip info. Just enter your email so we can send a secure link.
+
+
+                            </p>
+
+                            <div class="form-group">
+                                <input class="form-control" type="text" placeholder="Email Address">
+                                <span class="error">Error</span>
+                            </div>
+
+                            <a href="javascript:;" class="register__form-forgot-password" onclick="showlogin();">Back to Login</a>
+                        </div>
+
+                        <button class="btn btn_form_action">Reset Password</button>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="flightinfomodal" aria-hidden="true">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Flight Information</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#000000"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" /><path d="M0 0h24v24H0z" fill="none" /></svg>
+                        </span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="_fltRules_baggage">
+                        <div class="_flinfotabs">
+                            <ul class="nav nav-tabs" id="flightinfo" role="tablist">
+                                <li class="nav-item">
+                                    <a class="nav-link active" id="farerule-tab" data-toggle="tab" href="#farerule" role="tab" aria-controls="home" aria-selected="true">Fare Rules & Summary</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" id="baggage-tab" data-toggle="tab" href="#baggage" role="tab" aria-controls="profile" aria-selected="false">Baggage</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                        <div class="clearFix margin-top-20"></div>
+                        <div class="tab-content">
+                            <div class="tab-pane fade show active" id="farerule" role="tabpanel" aria-labelledby="home-tab">
+                                <div class="row">
+                                    <div class="col-md-7">
+                                        <div class="flysector-nav">
+                                            <ul class="nav nav-tabs" id="myTab" role="tablist">
+                                                <li class="nav-item">
+                                                    <a class="nav-link active" id="flysector1-tab" data-toggle="tab" href="#flysector1" role="tab" aria-controls="home" aria-selected="true">Dakar - Paris</a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a class="nav-link" id="flysector2-tab" data-toggle="tab" href="#flysector2" role="tab" aria-controls="profile" aria-selected="false">Paris - Dakar</a>
+                                                </li>
+
+                                            </ul>
+                                        </div>
+                                        <div class="tab-content">
+                                            <div class="tab-pane  show active" id="flysector1" role="tabpanel" aria-labelledby="flysector1-tab">
+                                                <div class="clearfix"></div>
+                                                <table class="table table-bordered table-white-lft table-center " cellspacing="0" cellpadding="0"><tbody><tr><th class="bold">Fee Type</th><th class="bold" width="25%">Adult</th><th class="bold" width="25%">Child</th><th class="bold" width="25%">Infant</th></tr><tr><td colspan="4" class="bg-white tdheading">Cancellation Fee&nbsp;</td></tr><tr><td class="bold">Before Departure</td><td width="25%">£ 260</td><td width="25%">£ 260</td><td width="25%">£ 260</td></tr><tr><td class="bold">No-Show</td><td>£ 640</td><td>£ 520</td><td>£ 260</td></tr><tr><td class="bold">After Departure</td><td>£ 260</td><td>£ 260</td><td>£ 260</td></tr></tbody></table>
+                                                <table class="table table-bordered table-white-lft table-center margin-top-20" cellspacing="0" cellpadding="0"><tbody><tr><td colspan="4" class="bg-white"><span class="tdheading">Change Fee </span><br><span class="nobold">(modification of date/flight no./same city airports or transporting airlines)</span></td></tr><tr><td class="bold">Before Departure</td><td width="25%">£ 370</td><td width="25%">£ 370</td><td width="25%">£ 370</td> </tr> <tr> <td class="bold">No-Show</td><td>£ 370</td><td>£ 370</td><td>£ 370</td> </tr><tr> <td class="bold">After Departure</td><td>£ 370</td><td>£ 370</td><td>£ 370</td></tr></tbody></table>
+                                                <table class="table table-bordered table-white-lft table-center margin-top-20" cellspacing="0" cellpadding="0"><tbody> <tr><td colspan="4" class="bg-white"><span class="tdheading">Ventura Service Fee</span> <br><span class="nobold">(charged per passenger in addition to airline fee as applicable)</span></td></tr><tr><td colspan="3" width="75%"> Cancellation Service Fee</td><td>£ 50</td></tr> <tr><td colspan="3">Rescheduling Service Fee </td><td>£ 50</td></tr> </tbody> <tbody><tr><td colspan="4" class="bg-white"><p>We would recommend that you reschedule/cancel your tickets at least 72 hours prior to the flight departure.</p></td></tr></tbody> </table>
+
+
+                                            </div>
+                                            <div class="tab-pane " id="flysector2" role="tabpanel" aria-labelledby="flysector2-tab">
+                                                <table class="table table-bordered table-white-lft table-center" cellspacing="0" cellpadding="0"><tbody><tr><th class="bold">Fee Type</th><th class="bold" width="25%">Adult</th><th class="bold" width="25%">Child</th><th class="bold" width="25%">Infant</th></tr><tr><td colspan="4" class="bg-white tdheading">Cancellation Fee&nbsp;</td></tr><tr><td class="bold">Before Departure</td><td width="25%">Non-Refundable	</td><td width="25%">Non-Refundable	</td><td width="25%">Non-Refundable	</td></tr><tr><td class="bold">No-Show</td><td>£ 640</td><td>£ 520</td><td>£ 260</td></tr><tr><td class="bold">After Departure</td><td>£ 260</td><td>£ 260</td><td>£ 260</td></tr></tbody></table>
+                                                <table class="table table-bordered table-white-lft table-center margin-top-20" cellspacing="0" cellpadding="0"><tbody><tr><td colspan="4" class="bg-white"><span class="tdheading">Change Fee </span><br><span class="nobold">(modification of date/flight no./same city airports or transporting airlines)</span></td></tr><tr><td class="bold">Before Departure</td><td width="25%">£ 370</td><td width="25%">Non-Refundable</td><td width="25%">Non-Refundable	</td> </tr> <tr> <td class="bold">No-Show</td><td>£ 370</td><td>Non-Refundable	</td><td>Non-Refundable	</td> </tr><tr> <td class="bold">After Departure</td><td>£ 370</td><td>£ 370</td><td>£ 370</td></tr></tbody></table>
+                                                <table class="table table-bordered table-white-lft table-center margin-top-20" cellspacing="0" cellpadding="0"><tbody> <tr><td colspan="4" class="bg-white"><span class="tdheading">Ventura Service Fee</span>  <br> <span class="nobold">(charged per passenger in addition to airline fee as applicable)</span></td></tr><tr><td colspan="3" width="75%"> Cancellation Service Fee</td><td>£ 50</td></tr> <tr><td colspan="3">Rescheduling Service Fee </td><td>£ 50</td></tr> </tbody> <tbody><tr><td colspan="4" class="bg-white"><p>We would recommend that you reschedule/cancel your tickets at least 72 hours prior to the flight departure.</p></td></tr></tbody> </table>
+                                            </div>
+                                        </div>
+
+                                        <p> <strong>*Please note:<strong>Ventura service fee is over and above the airline cancellation fee.</strong></strong></p>
+                                    </div>
+
+                                    <div class="col-md-5"> <div class="clearfix margin-top-44"></div> <table width="100%" cellspacing="0" cellpadding="0" class="table table-bordered table-white-lft table-center "><thead>   <tr>    <th>Fare Summary</th>    <th>ADT x1</th>    <th>CHD x1</th>    <th>CHD x1</th>     </tr> </thead> <tbody>     <tr>   <td>Base Fare</td> <td>£ 7,810</td> <td>£ 6,000</td> <td>£ 1,170</td>    </tr>   <tr> <td>Fee and Tax</td> <td>£ 1,700</td> <td>£ 1,310</td> <td>£ 300</td>  </tr>     </tbody>     <tbody>    <tr><td>Total</td> <td>£ 9,510</td> <td>£ 7,310</td> <td>£ 1,470</td>   </tr></tbody>  </table><p>*Total fare displayed above has been rounded off and may thus show a slight difference.</p> </div>
+                                </div>
+
+                            </div>
+                            <div class="tab-pane fade" id="baggage" role="tabpanel" aria-labelledby="profile-tab">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="baggagetable">
+                                            <div class="secterforbaggage">
+                                                <div class="flightway">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" class="fly-left" viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" /><path d="M0 0h24v24H0z" fill="none" /></svg>
+                                                </div><span class="flyaircity">Dakar - Paris</span>
+                                            </div><table width="100%" class="table table-bordered table-white-lft table-center centerall" cellspacing="0" cellpadding="0"><tbody><tr><th>Baggage Type</th><th>Check-In Baggage</th><th>Hand Baggage</th></tr><tr><td>Adult</td><td>1 Piece Per Person</td><td>7 Kgs</td></tr><tr><td>Child</td><td>1 Piece Per Person</td><td>7 Kgs</td></tr></tbody></table>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6"><div class="baggagetable"><div class="secterforbaggage"><div class="flightway"><svg xmlns="http://www.w3.org/2000/svg" class="fly-right" width="24" height="24" viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" /><path d="M0 0h24v24H0z" fill="none" /></svg></div><span class="flyaircity">Paris - Dakar</span></div><table width="100%" class="table table-bordered table-white-lft table-center centerall" cellspacing="0" cellpadding="0"><tbody><tr><th>Baggage Type</th><th>Check-In Baggage</th><th>Hand Baggage</th></tr><tr><td>Adult</td><td>1 Piece Per Person</td><td>7 Kgs</td></tr><tr><td>Child</td><td>1 Piece Per Person</td><td>7 Kgs</td></tr></tbody></table></div></div>
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="~/assets/js/jquery-3.3.1.min.js"></script>
+    <script src="~/assets/js/jquery-ui.min.js"></script>
+    <script src="~/assets/js/popper.min.js"></script>
+    <script src="~/assets/js/bootstrap.min.js"></script>
+    <script src="~/assets/js/owl.carousel.min.js"></script>
+    <script src="~/assets/js/moment.min.js"></script>
+    <script src="~/assets/js/jquery.hammer.js"></script>
+    <script src="~/assets/js/caleran.min.js"></script>
+    <script src="~/assets/js/bootstrap-select.min.js"></script>
+    <script type="text/javascript" src="~/assets/js/jquery.ui.touch-punch.min.js" async></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/assets/js/common.js"></script>
+    @*<script>
+        $(document).ready(function () {
+            GetAviateResponse();
+        })
+        function GetAviateResponse() {
+            debugger
+            var currentUrl = window.location.href;
+
+            var urlParams = new URLSearchParams(window.location.search);
+
+            var fID = urlParams.get('id');
+            var Provider = urlParams.get('sup');
+            var ProdID = urlParams.get('ProdID');
+            var inx = urlParams.get('inx');
+
+            var url = '@Url.Action("GetAviateResponse", "Payment")';
+
+            try {
+                $.ajax({
+                    type: "POST",
+                    url: url,
+                    data: {
+                        inx: inx,
+                        Provider: Provider,
+                        id: fID
+                    },
+                    success: function (result) {
+                        console.log(result);
+                    },
+                    error: function (xhr) {
+                        console.log(xhr.status);
+                        console.log(xhr.responseText);
+                    }
+                });
+            }
+            catch (error) {
+                console.error("Error during AJAX call setup:", error);
+                RemoveLoader();
+            }
+        }
+        </script>*@
+    <script>
+
+        $(document).ready(function () {
+
+            var $sticky = $('#stickyboxy');
+            var $stickyrStopper = $('.footer');
+
+
+            if (!!$sticky.offset() && $(window).width() > 1024) {
+
+                var generalSidebarHeight = $sticky.innerHeight();
+                var stickyTop = $sticky.offset().top;
+                var stickOffset = 0;
+                var stickyStopperPosition = $stickyrStopper.offset().top;
+                var stopPoint = stickyStopperPosition - generalSidebarHeight - stickOffset - 200;
+                var diff = stopPoint + stickOffset;
+
+                //$(window).scroll(function () { // scroll event
+
+                //var windowTop = $(window).scrollTop(); // returns number
+
+                //if (stopPoint < windowTop) {
+                //	$sticky.css({ position: 'absolute', top: diff });
+                //} else if (stickyTop < windowTop + stickOffset) {
+                //	$sticky.css({ position: 'fixed', top: stickOffset });
+                //} else {
+                //	$sticky.css({ position: 'absolute', top: 'initial' });
+                //}
+                //});
+            }
+        });
+        function showfarerules() {
+            $("#farerule-tab").trigger("click");
+
+            $("#flightinfomodal").modal("show");
+        }
+
+        function showbaggageinfo() {
+            $("#baggage-tab").trigger("click");
+            $("#flightinfomodal").modal("show");
+        }
+
+
+
+
+
+    </script>
+    <script>
+        document.querySelectorAll(".menu-link").forEach(function (menu) {
+            menu.addEventListener("click", function (e) {
+                let submenu = this.nextElementSibling;
+                if (submenu) {
+                    e.preventDefault();
+                    submenu.classList.toggle("open");
+                    if (submenu.style.display === "block") {
+                        submenu.style.display = "none";
+                    } else {
+                        submenu.style.display = "block";
+                    }
+
+                }
+
+            });
+
+        });
+    </script>
+    <script>
+        function toggleMenu() {
+            let menu = document.getElementById("mobileMenu");
+            let overlay = document.getElementById("overlay");
+
+            menu.classList.toggle("active");
+            overlay.classList.toggle("active");
+        }
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") {
+                document.getElementById("mobileMenu").classList.remove("active");
+                document.getElementById("overlay").classList.remove("active");
+            }
+
+        });
+    </script>
+
+
+    @Html.Partial("~/Views/Shared/_footer.cshtml")
+
+
+</body>
+</html>

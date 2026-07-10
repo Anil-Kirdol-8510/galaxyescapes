@@ -1,0 +1,885 @@
+﻿
+
+
+
+<link href="~/ffccss/businessSearchwidget.css" rel="stylesheet" />
+<link href="~/Content/bootstrap-datepicker.min.css" rel="stylesheet" />
+
+<link href="~/Content/jquery-ui.structure.min.css" rel="stylesheet" />
+<link href="~/Content/jquery-ui.css" rel="stylesheet" />
+
+<link href="~/Content/t-datepicker.min.css" rel="stylesheet" />
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<style>
+    .nav-tabs > li {
+        position: absolute !important;
+        top: -18px;
+        left: 25px;
+    }
+
+    .nav-tabs > li {
+        float: left;
+        margin-bottom: -1px;
+    }
+
+    .nav-tabs .active a {
+        border: none !important;
+        background: #8e458a !important;
+        color: #fff !important;
+        font-weight: bold;
+        -webkit-border-radius: 0;
+        -moz-border-radius: 0;
+        -ms-border-radius: 0;
+        border-radius: 12px;
+        padding: 8px 15px !important;
+        top: 0px;
+        left: 15px;
+    }
+
+    .redio-button {
+        margin-bottom: 15px;
+        padding: 0px 10px;
+        width: 100%;
+    }
+</style>
+
+
+@{
+    var filteryourresult = fof.Models.UTM.FCcontentEN.filteryourresult;
+    var modifysearch = fof.Models.UTM.FCcontentEN.modifysearch;
+    var hoursaday = fof.Models.UTM.FCcontentEN.hoursaday;
+    var daysaweek = fof.Models.UTM.FCcontentEN.daysaweek;
+    var direct = fof.Models.UTM.FCcontentEN.direct;
+    var person = fof.Models.UTM.FCcontentEN.person;
+    var select = fof.Models.UTM.FCcontentEN.select;
+    var flightdetails = fof.Models.UTM.FCcontentEN.flightdetails;
+    var moreflights = fof.Models.UTM.FCcontentEN.moreflights;
+    var stop = fof.Models.UTM.FCcontentEN.stop;
+    var traveller = fof.Models.UTM.FCcontentEN.traveller;
+    var economy = fof.Models.UTM.FCcontentEN.economy;
+    var premiumeconomy = fof.Models.UTM.FCcontentEN.premiumeconomy;
+    var roundtrip = fof.Models.UTM.FCcontentEN.roundtrip;
+    var oneway = fof.Models.UTM.FCcontentEN.oneway;
+    var business = fof.Models.UTM.FCcontentEN.business;
+    var firstclass = fof.Models.UTM.FCcontentEN.firstclass;
+    var children = fof.Models.UTM.FCcontentEN.children;
+    var infant = fof.Models.UTM.FCcontentEN.infant;
+    var below = fof.Models.UTM.FCcontentEN.below;
+    var years = fof.Models.UTM.FCcontentEN.years;
+    var clearall = fof.Models.UTM.FCcontentEN.clearall;
+    var stops = fof.Models.UTM.FCcontentEN.stops;
+    var airlines = fof.Models.UTM.FCcontentEN.airlines;
+    var times = fof.Models.UTM.FCcontentEN.times;
+    var takeoff = fof.Models.UTM.FCcontentEN.takeoff;
+    var landing = fof.Models.UTM.FCcontentEN.landing;
+    var landingat = fof.Models.UTM.FCcontentEN.landingat;
+    var price = fof.Models.UTM.FCcontentEN.price;
+    var selectall = fof.Models.UTM.FCcontentEN.selectall;
+    var Return = fof.Models.UTM.FCcontentEN.Return;
+    var Adult = fof.Models.UTM.FCcontentEN.Adult;
+    var child = fof.Models.UTM.FCcontentEN.Child;
+    var businessclass = fof.Models.UTM.FCcontentEN.businessclass;
+    var Search = fof.Models.UTM.FCcontentEN.Search;
+    var paxtypevalidation = fof.Models.UTM.FCcontentEN.paxtypevalidation;
+    var LeavingdValidation = fof.Models.UTM.FCcontentEN.LeavingdValidation;
+    var Validleavingcode = fof.Models.UTM.FCcontentEN.Validleavingcode;
+    var GoingdValidation = fof.Models.UTM.FCcontentEN.GoingdValidation;
+    var Validgoingcode = fof.Models.UTM.FCcontentEN.Validgoingcode;
+    var Departuredate = fof.Models.UTM.FCcontentEN.Departuredate;
+    var Returnvalidate = fof.Models.UTM.FCcontentEN.Returnvalidate;
+}
+<form action="~/flightsearch/index" method="post">
+    @Html.AntiForgeryToken()
+    <div class="searchdiv">
+        <div id="form-inputs">
+            <div class="row redio-button">
+                <div class="btnlefttext">
+                    Exclusive
+                    <span class="cursive">
+                        Flight
+                        Offers
+                    </span> Just for
+                    <span>You</span>
+                </div>
+                <div class="check_box_maindiv">
+                    <div class="switches-container">
+                        <input type="radio" id="raund" name="switchPlan" value="R" checked="checked" data-gtm-form-interact-field-id="1">
+                        <input type="radio" id="oneWay" name="switchPlan" value="O" data-gtm-form-interact-field-id="0">
+                        <label for="raund" id="txtround">Round Trip</label>
+                        <label for="oneWay" id="txtoneway">One Way</label>
+                        <div class="switch-wrapper">
+                            <div class="switch">
+                                <div>Round Trip</div>
+                                <div>One Way</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row margin-row">
+                <div class="fromtoinput">
+                    <div class="input-text-box">
+                        <div class="main-border">
+                            <div class="p-parent" onclick="openinputbox('From')">
+                                <p id="AircodeF"><i class="fa-solid fa-thin fa-plane-departure"></i></p>
+                                @*<img class="depart-plan input-icons" src="../../images/Untitled-1.png" />*@
+                                <p id="AirNameF">From (city or airport)</p>
+                            </div>
+                            <div class="inputpardiv" id="firstforminput">
+                                <input placeholder="From (city or airport)" name="TxtFlyingFrom" class="input-padding" ID="TxtFlyingFrom" autocomplete="off" />
+                                <div id="divautocomplete" class="tt-menu" style="display: none"></div>
+                                <span class="clear_btn" id="clear_Button1" title="Remove This Field">+</span>
+                                <div class="autocompletectF">
+                                    Please enter the city name or airport code
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="input-text-box">
+                        <div class="main-border">
+                            <div class="p-parent" onclick="openinputbox('To')">
+                                <p id="AircodeT"><i class="fa-solid fa-thin fa-plane-arrival"></i></p>
+                                @*<img class="arrival-plan input-icons" src="../../images/Untitled-2.png" />*@
+                                <p id="AirNameT">To (city or airport)</p>
+                            </div>
+                            <div class="inputpardiv" id="secondforminput">
+                                <input placeholder="To (city or airport)" name="TxtGoingTo" class="input-padding" ID="TxtGoingTo" autocomplete="off" />
+                                <div id="divautocompleteR" class="tt-menu" style="display: none"></div>
+                                <span class="clear_btn" id="clear_Button2" title="Remove This Field">+</span>
+                                <div class="autocompletectT">
+                                    Please enter the city name or airport code
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="fromtoinput multiinputform">
+                    <div class="row">
+                        <!--<div class="form-deaprt-from datepicker-brder">-->
+                        @*<img class="depart-date input-icons" src="../../images/calender-icon.png" />*@
+                        <!--<i class="fa-solid fa-calendar-days depart-date"></i>
+                            <input ID="TxtDepartureDatee" class="input-padding icons-spaces form-date" placeholder="Departure" autocomplete="off" name="TxtDepartureDatee" readonly />
+                            <input name="departuredate" id="depDt" type="hidden" value="23-Mar-2023">
+                        </div>
+                        <div class="form-deaprt-from datepicker-brder">-->
+                        @*<img class="return-date input-icons" src="../../images/calender-icon.png" />*@
+                        <!--<i class="fa-solid fa-calendar-days return-date"></i>
+                            <input ID="TxtReturnDatee" class="input-padding icons-spaces to-date" placeholder="Return" autocomplete="off" name="TxtReturnDatee" readonly />
+                            <div style="display: none;">
+                                <input type="checkbox" ID="FNonStop" class="shidebtn" Text="">
+                            </div>
+                        </div>-->
+                        <div class="input-parent w-dr-date">
+                            <div class="Flex_div">
+                                <div class="t-datepicker">
+                                    <div class="clear"></div>
+                                    <div class="t-check-in in-date scroll-to"></div>
+                                    <div class="t-check-out out-date scroll-to bfrds"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="form-deaprt-from pax-border">
+                            <input class="input-padding icons-spaces" type="text" value=" 1 Passenger | Economy" name="open" id="open" placeholder="Passanger" readonly="true" />
+                            @*<img class="passangers-icon input-icons" src="../../images/passenger-icon.png" />*@
+                            <i class="fa-solid fa-user-plus passangers-icon"></i>
+                            <div class="psg_dls col-md-12 col-sm-12" style="display: none;" id="divPassengerDDL">
+                                <div class="row margin-row">
+                                    <input type="hidden" id="classtype" name="classtype" value="Economy" class="hidden" hidden>
+                                    <input type="hidden" name="nearbyAirport" value="">
+                                    <input type="hidden" name="flexiableDates" value="">
+                                    <select class="select-input res_hh" runat="server" name="ddlclasstype" id="ddlclasstype" placeholder="Class Type">
+                                        <option value="Y" id="ddlEconomy">@economy</option>
+                                        <option value="W" id="ddlPrimiumEconomy">@premiumeconomy </option>
+                                        <option value="C" id="ddlBusiness">@businessclass </option>
+                                        <option value="F" id="ddlFirstClass">@firstclass </option>
+                                    </select>
+                                    <div class="pass_bx">
+                                        <label>@Adult</label>
+                                        <div class="input-group number-spinner">
+                                            <span class="input-group-btn">
+                                                <a class="btn mns_btn quantity-left-minus" data-dir="dwn"><i class="fa fa-minus"></i></a>
+                                            </span>
+                                            <input type="text" id="AdultPaxCount" runat="server" class="form-control text-center add_num" name="AdultPaxCount" value="1" readonly>
+                                            <span class="input-group-btn">
+                                                <a class="btn add_btn quantity-right-plus" data-dir="up"><i class="fa fa-plus"></i></a>
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="pass_bx">
+                                        <label>@child <small>(2-12 yrs)</small></label>
+                                        <div class="input-group number-spinner">
+                                            <span class="input-group-btn">
+                                                <a class="btn mns_btn quantity-left-minus1" data-dir="dwn"><i class="fa fa-minus"></i></a>
+                                            </span>
+                                            <input type="text" id="ChildPaxCount" class="form-control text-center add_num" name="ChildPaxCount" value="0" readonly>
+                                            <span class="input-group-btn">
+                                                <a class="btn add_btn quantity-right-plus1" data-dir="up"><i class="fa fa-plus"></i></a>
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="pass_bx">
+                                        <label>@infant <small>(Upto 2 yrs)</small></label>
+                                        <div class="input-group number-spinner">
+                                            <span class="input-group-btn">
+                                                <a class="btn mns_btn quantity-left-minus2" data-dir="dwn"><i class="fa fa-minus"></i></a>
+                                            </span>
+                                            <input type="text" class="form-control text-center add_num" id="InfantLapPaxCount" name="InfantLapPaxCount" value="0" readonly>
+                                            <span class="input-group-btn">
+                                                <a class="btn add_btn quantity-right-plus2" data-dir="up"><i class="fa fa-plus"></i></a>
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="btn_dn">
+                                        <button type="button" class="don_clo">Done</button>
+                                        <button type="button" class="don_clo">Close</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 btn-div" id="btn">
+                            <button ID="btnSearchFlight" onclick="return validate();" Class="btn-search-result"><i class="fa-solid fa-magnifying-glass"></i>&nbsp; @Search</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <input type="hidden" name="TxtDepartureDatee" value="0" id="TxtDepartureDatee" />
+        <input type="hidden" name="TxtReturnDatee" value="0" id="TxtReturnDatee" />
+
+    <input type="hidden" name="hdnTripType" value="R" id="hdnTripType">
+    <input type="hidden" name="txtfromdatechange" value="R" id="txtfromdatechange" />
+
+</form>
+
+<input type="hidden" name="fillpaxnum" value="1 Passenger" id="fillpaxnum">
+<input type="hidden" name="fillclasstype" value="Economy" id="fillclasstype">
+
+<script src="~/Content/js/bootstrap.min.js"></script>
+<script src="~/Content/js/jquery-2.1.4.min.js"></script>
+<script src="~/Content/js/jquery-ui.min.js"></script>
+<script src="../../Content/js/all.js"></script>
+<script src="~/Content/js/jquery-3.7.1.min.js"></script>
+<script src="~/Content/js/t-datepicker.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.30.1/moment.min.js"></script>
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        $("#raund").click(function () { 
+            var val1 = $(this).val();
+            $(".out-date").addClass("t-check-out");
+            $("#hdnTripType").val(val1);
+            $('#txtfromdatechange').val(val1);
+            $(".t-check-out").show();
+            $(".t-input-check-out").prop("disabled", false);
+            $("#TxtReturnDatee").prop("disabled", false);
+            $(".t-check-in").css("width", "50%");
+        });
+        $("#oneWay").click(function () {
+            var val = $(this).val();
+            $("#hdnTripType").val(val);
+            $("#txtfromdatechange").val(val);
+            $(".t-check-out").hide();
+            $(".out-date").removeClass("t-check-out");
+            $(".t-input-check-out").prop("disabled", true);
+            $("#TxtReturnDatee").prop("disabled", true);
+            $(".t-check-in").css("width", "100%");
+        });
+    })
+</script>
+<script>
+    /* $(document).ready(function () {*/
+    jQuery(function ($) {
+
+        $(".sub-navbar").hide();
+        $('.t-datepicker').tDatePicker({
+            numCalendar: 2
+        });
+        // Get today's date
+        var today = new Date()
+        var Date1 = new Date(today);
+        Date1.setDate(today.getDate() + 15);
+
+        // Add 7 days to today's date
+        var futureDate = new Date(Date1);
+        futureDate.setDate(Date1.getDate() + 7);
+        $('.t-datepicker').tDatePicker({
+            dateCheckIn: Date1,
+            dateCheckOut: futureDate,
+        });
+
+        var departdate = "", returndate = "";
+        departdate = $(".t-input-check-in").val();
+        returndate = $(".t-input-check-out").val();
+        $("#TxtDepartureDatee").val(departdate);
+        $("#TxtReturnDatee").val(returndate);
+
+
+        //$(function () {
+        //    var departdate = "", returndate = "";
+        //    $('.t-input-check-in').on('change', function () {
+        //        debugger;
+
+        //        // Small delay to ensure value updates before using it
+        //        setTimeout(() => {
+        //            const departdate = $(".t-input-check-in").val();
+        //            const returndate = $(".t-input-check-out").val();
+
+        //            $("#TxtDepartureDatee").val(departdate);
+        //            $("#TxtReturnDatee").val(returndate);
+        //        }, 10); // Short delay (10ms) for reliability
+        //    });
+
+        //    $('.t-input-check-out').on('change', function () {
+        //        debugger;
+        //        setTimeout(() => {
+        //            departdate = $(".t-input-check-in").val();
+        //            returndate = $(".t-input-check-out").val();
+        //            $("#TxtDepartureDatee").val(departdate);
+        //            $("#TxtReturnDatee").val(returndate);
+        //        })
+        //    })
+        //});
+
+    }); 
+</script>
+
+<script>
+    function openinputbox(val) {
+        if (val == "From") {
+            $("#secondforminput").hide();
+            $("#firstforminput").show();
+            $('#divautocomplete').show();
+            $('#autocompletectF').show();
+            $('#TxtFlyingFrom').focus();
+        }
+        else if (val == "To") {
+            $("#firstforminput").hide();
+            $("#secondforminput").show()
+            $('#divautocompleteR').show();
+            $('#autocompletectT').show();
+            $('#TxtGoingTo').focus();
+        } else {
+            $('#divautocomplete').hide();
+            $('#divautocompleteR').hide();
+        }
+    }
+</script>
+<script type="text/javascript">
+    jQuery.noConflict()(function ($) {
+        $(document).ready(function () {
+            var quantitiy = 0;
+            $('.quantity-right-plus').click(function (e) {
+                var classtype = $("#fillclasstype").val();
+                var classvalue;
+                e.preventDefault();
+                var afaa = (parseInt($('#AdultPaxCount').val()) + parseInt($('#ChildPaxCount').val()) + parseInt($('#InfantLapPaxCount').val()));
+                if ((parseInt($('#AdultPaxCount').val()) + parseInt($('#ChildPaxCount').val()) + parseInt($('#InfantLapPaxCount').val())) < 9) {
+                    var quantity = parseInt($('#AdultPaxCount').val());
+                    $('#AdultPaxCount').val(quantity + 1);
+                    var ddlAdult = parseInt($('#AdultPaxCount').val());
+                    var ddlChild = parseInt($('#ChildPaxCount').val());
+                    var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    if (total > 1) {
+                        classvalue = $("#fillpaxnum").val(total + " Passengers");
+                        $("#open").val(classvalue.val() + " | " + classtype);
+                        if (total >= 9) {
+                            alert(paxtypevalidation)
+                        }
+                    }
+                    else {
+                        classvalue = $("#fillpaxnum").val(total + " Passenger");
+                        $("#open").val(classvalue.val() + " | " + classtype);
+                    }
+                }
+            });
+
+            $('.quantity-left-minus').click(function (e) {
+                var classtype = $("#fillclasstype").val();
+                var classvalue;
+                e.preventDefault();
+                var quantity = parseInt($('#AdultPaxCount').val());
+                if (quantity > 1) {
+                    $('#AdultPaxCount').val(quantity - 1);
+                    var ddlAdult = parseInt($('#AdultPaxCount').val());
+                    var ddlChild = parseInt($('#ChildPaxCount').val());
+                    var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    if (total > 1) {
+                        classvalue = $("#fillpaxnum").val(total + " Passengers");
+                        $("#open").val(classvalue.val() + " | " + classtype);
+                        if (total >= 9) {
+                            alert(paxtypevalidation)
+                        }
+                    }
+                    else {
+                        classvalue = $("#fillpaxnum").val(total + " Passenger");
+                        $("#open").val(classvalue.val() + " | " + classtype);
+                    }
+                }
+            });
+        });
+
+        $(document).ready(function () {
+            var quantitiy = 0;
+            $('.quantity-right-plus1').click(function (e) {
+                var classtype = $("#fillclasstype").val();
+                var classvalue;
+                e.preventDefault();
+                if ((parseInt($('#AdultPaxCount').val()) + parseInt($('#ChildPaxCount').val()) + parseInt($('#InfantLapPaxCount').val())) < 9) {
+                    var quantity = parseInt($('#ChildPaxCount').val());
+                    $('#ChildPaxCount').val(quantity + 1);
+                    var ddlAdult = parseInt($('#AdultPaxCount').val());
+                    var ddlChild = parseInt($('#ChildPaxCount').val());
+                    var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    if (total > 1) {
+                        classvalue = $("#fillpaxnum").val(total + " Passengers");
+                        $("#open").val(classvalue.val() + " | " + classtype);
+                        if (total >= 9) {
+                            alert(paxtypevalidation)
+                        }
+                    }
+                    else {
+                        classvalue = $("#fillpaxnum").val(total + " Passenger");
+                        $("#open").val(classvalue.val() + " | " + classtype);
+                    }
+                }
+            });
+
+            $('.quantity-left-minus1').click(function (e) {
+                var classtype = $("#fillclasstype").val();
+                var classvalue;
+                e.preventDefault();
+                var quantity = parseInt($('#ChildPaxCount').val());
+                if (quantity > 0) {
+                    $('#ChildPaxCount').val(quantity - 1);
+                    var ddlAdult = parseInt($('#AdultPaxCount').val());
+                    var ddlChild = parseInt($('#ChildPaxCount').val());
+                    var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    if (total > 1) {
+                        classvalue = $("#fillpaxnum").val(total + " Passengers");
+                        $("#open").val(classvalue.val() + " | " + classtype);
+                        if (total >= 9) {
+                            alert(paxtypevalidation)
+                        }
+                    }
+                    else {
+                        classvalue = $("#fillpaxnum").val(total + " Passenger");
+                        $("#open").val(classvalue.val() + " | " + classtype);
+                    }
+                }
+            });
+        });
+
+        $(document).ready(function () {
+            var quantitiy = 0;
+            $('.quantity-right-plus2').click(function (e) {
+                var classtype = $("#fillclasstype").val();
+                e.preventDefault();
+                if ((parseInt($('#AdultPaxCount').val()) + parseInt($('#ChildPaxCount').val()) + parseInt($('#InfantLapPaxCount').val())) < 9) {
+                    var quantity = parseInt($('#InfantLapPaxCount').val());
+                    $('#InfantLapPaxCount').val(quantity + 1);
+                    var ddlAdult = parseInt($('#AdultPaxCount').val());
+                    var ddlChild = parseInt($('#ChildPaxCount').val());
+                    var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    if (total > 1) {
+                        classvalue = $("#fillpaxnum").val(total + " Passengers");
+                        $("#open").val(classvalue.val() + " | " + classtype);
+                        if (total >= 9) {
+                            alert(paxtypevalidation)
+                        }
+                    }
+                    else {
+                        classvalue = $("#fillpaxnum").val(total + " Passenger");
+                        $("#open").val(classvalue.val() + " | " + classtype);
+                    }
+                }
+            });
+
+            $('.quantity-left-minus2').click(function (e) {
+                var classtype = $("#fillclasstype").val();
+                e.preventDefault();
+                var quantity = parseInt($('#InfantLapPaxCount').val());
+                if (quantity > 0) {
+                    $('#InfantLapPaxCount').val(quantity - 1);
+                    var ddlAdult = parseInt($('#AdultPaxCount').val());
+                    var ddlChild = parseInt($('#ChildPaxCount').val());
+                    var ddlInfant = parseInt($('#InfantLapPaxCount').val());;
+                    var total = ddlAdult + ddlChild + ddlInfant;
+                    if (total > 1) {
+                        classvalue = $("#fillpaxnum").val(total + " Passengers");
+                        $("#open").val(classvalue.val() + " | " + classtype);
+                        if (total >= 9) {
+                            alert(paxtypevalidation)
+                        }
+                    }
+                    else {
+                        classvalue = $("#fillpaxnum").val(total + " Passenger");
+                        $("#open").val(classvalue.val() + " | " + classtype);
+                    }
+                }
+            });
+        });
+    });
+</script>
+<script type="text/javascript">
+    jQuery(function ($) { 
+        $('#clear_Button1').click(function () {
+            $('#TxtFlyingFrom').val("");
+            $('#divautocomplete').html(""); 
+            $('.autocompletectF').show(); 
+            $('#AircodeF').text("");
+            $('#AirNameF').text(""); 
+            $('#AircodeF').html("<i class='fa-solid fa-thin fa-plane-departure'></i>");
+            $('#AirNameF').text("From (city or airport)");
+            $('#clear_Button1').hide();
+        });
+
+        $('#TxtFlyingFrom').keypress(function () {
+            $('#clear_Button1').show();
+        });
+
+        $(function () {
+            $('#TxtFlyingFrom').on('input', function () {
+                var inputText = $(this).val();
+                if (inputText.trim() === '') {
+                    $('#clear_Button1').hide();
+                    $('#divautocomplete').hide();
+                    $('#divautocompleteR').hide();
+                } else {
+                    $('#clear_Button1').show();
+                }
+            });
+        }); 
+
+        $('#clear_Button2').click(function () {
+            $('#TxtGoingTo').val("");
+            $('#divautocompleteR').html(""); 
+            $('.autocompletectT').show(); 
+            $('#AircodeT').text("");
+            $('#AirNameT').text("");
+            $('#AircodeT').html("<i class='fa-solid fa-thin fa-plane-arrival'></i>");
+            $('#AirNameT').text("To (city or airport)");
+            $('#clear_Button2').hide();
+        });
+
+        $('#TxtGoingTo').keypress(function () {
+            $('#clear_Button2').show();
+        });
+
+        $(function () {
+            $('#TxtGoingTo').on('input', function () {
+                var inputText = $(this).val();
+                if (inputText.trim() === '') {
+                    $('#clear_Button2').hide();
+                    $('#divautocomplete').hide();
+                    $('#divautocompleteR').hide();
+                } else {
+                    $('#clear_Button2').show();
+                }
+            });
+        });
+    });
+
+    function checkTripType(triptype) {
+        $('#hdnTripType').val(triptype);
+        if (triptype == "O") {
+            $('.btnonegrey').addClass('btnbgchange');
+            $('.btnreturnred').removeClass('btnbgchange');
+            $('.btnonmulticity').removeClass('btnbgchange');
+            $('#DepartureDate').addClass('roundtrip');
+            $('#defaultpagebox').show();
+            $('#returndate').hide();
+        }
+        if (triptype == "R") {
+            $('.btnonegrey').removeClass('btnbgchange');
+            $('#DepartureDate').removeClass('roundtrip');
+            $('.btnreturnred').addClass('btnbgchange');
+            $('#returndate').show();
+            $('#defaultpagebox').show();
+        }
+    }
+</script>
+<script type="text/javascript">
+    jQuery(function ($) {
+        document.addEventListener('mouseup', function (e) {
+            var container = document.getElementById('divPassengerDDL');
+            if (!container.contains(e.target)) {
+                container.style.display = 'none';
+            }
+        });
+        $('#TxtFlyingFrom').keyup(function () {
+            if ($('#TxtFlyingFrom').val().length > 2) {
+                $.ajax({
+                    url: "@Url.Action("GetAutoCompleteData", "Home")",
+                    data: "{'prefix':'" + $('#TxtFlyingFrom').val() + "'}",
+                    dataType: "json",
+                    type: "POST",
+                    contentType: "application/json; charset=utf-8",
+                    success: function (data) {
+                        var val = '<ul id="userlist"> ';
+                        if (data.data != "") {
+                            var itemval = data.data.split('+');
+                            for (var i = 1; i < itemval.length; i++) {
+                                var item = itemval[i].split(':')[0];
+                                var country = itemval[i].split(':')[1];
+                                var code = itemval[i].split(':')[2];
+                                var txtgoingto = itemval[i].split(':')[3];
+                                val += '<li class=tt-suggestion><span class="txtbreakspan"  id="undefineddata1' + code + '"> ' + code + '</span> <text><span class="blttxt">' + item + '</span>' + ' <span class="secspan">' + country + '</span></text><p style="display:none;"> ' + txtgoingto + '</p></li>'
+                            }
+                        }
+                        val += '</ul>'
+                        $('#divautocomplete').show();
+                        $('.autocompletectF').hide();
+                        $('#divautocomplete').html(val);
+                       
+                        $('#userlist li').click(function () {
+                            if ($(this).find('.txtbreakspan').text() === " undefined") {
+                                $('#TxtFlyingFrom').val(''); 
+                                $('#divautocomplete').hide();
+                                $('.inputpardiv').hide();
+                                $('#clear_Button1').hide();
+                                $('.autocompletectF').show();
+                                $('#divautocomplete').html(""); 
+                            }
+                            else {
+                                var airportCodeElement = $(this).find('.txtbreakspan');
+                                var airportNameElement = $(this).find('.blttxt');
+                                var airportCode = airportCodeElement.text();
+                                var airportName = airportNameElement.text();
+                                $('#AircodeF').text(airportCode);
+                                $('#AirNameF').text(airportName);
+                                $('#TxtFlyingFrom').val($(this).text());
+                                $('#divautocomplete').hide();
+                                $('.inputpardiv').hide();
+                                $('#clear_Button1').show();
+                            }
+                        })
+                    },
+                    error: function (response) {
+                        alert(response.responseText);
+                    }
+                });
+            }
+            if (!this.value.trim() || this.value.length <= 2) { 
+                $('.autocompletectF').addClass("airportpd");
+            } else {
+                $('.autocompletectF').removeClass("airportpd");
+            }
+
+        })
+        $(document).mouseup(function (e) {
+            var closediv = $("#firstforminput");
+            if (closediv.has(e.target).length == 0) {
+                closediv.hide();
+            }
+        });
+    });
+
+</script>
+<script type="text/javascript">
+    jQuery(function ($) {
+        $('#TxtGoingTo').keyup(function () {
+            if ($('#TxtGoingTo').val().length > 2) {
+                $.ajax({
+                    url: "@Url.Action("GetAutoCompleteData", "Home")",
+                    data: "{'prefix':'" + $('#TxtGoingTo').val() + "'}",
+                    dataType: "json",
+                    type: "POST",
+                    contentType: "application/json; charset=utf-8",
+                    success: function (data) {
+                        var val = '<ul id="userlist"> ';
+                        if (data.data != "") {
+                            var itemval = data.data.split('+');
+                            for (var i = 1; i < itemval.length; i++) {
+                                var item = itemval[i].split(':')[0];
+                                var country = itemval[i].split(':')[1];
+                                var code = itemval[i].split(':')[2];
+                                var txtgoingto = itemval[i].split(':')[3];
+                                val += '<li class=tt-suggestion><span class="txtbreakspan"  id="undefineddata2' + code + '"> ' + code + '</span> <text><span class="blttxt">' + item + '</span>' + ' <span class="secspan">' + country + '</span></text><p style="display:none;"> ' + txtgoingto + '</p></li>'
+                            }
+                        }
+                        val += '</ul>'
+                        $('#divautocompleteR').show();
+                        $('.autocompletectT').hide();
+                        
+                        $('#divautocompleteR').html(val);
+                        $('#userlist li').click(function () {
+                            if ($(this).find('.txtbreakspan').text() === " undefined") {
+                                $('#TxtGoingTo').val(''); 
+                                $('#divautocompleteR').hide();
+                                $('#clear_Button2').hide();
+                                $('#secondforminput').hide();
+                                $('.autocompletectT').show();
+                                $('#divautocompleteR').html(""); 
+                            }
+                            else {
+                                var airportCodeElement = $(this).find('.txtbreakspan');
+                                var airportNameElement = $(this).find('.blttxt');
+                                var airportCode = airportCodeElement.text();
+                                var airportName = airportNameElement.text();
+                                $('#AircodeT').text(airportCode);
+                                $('#AirNameT').text(airportName);
+                                $('#TxtGoingTo').val($(this).text());
+                                $('#divautocompleteR').hide();
+                                $('#secondforminput').hide();
+                                $('#clear_Button2').show();
+                            }
+                        })
+                    },
+                });
+            }
+            if (!this.value.trim() || this.value.length <= 2) { 
+                $('.autocompletectT').addClass("airportpd");
+            } else {
+                $('.autocompletectT').removeClass("airportpd");
+            }
+        })
+        $(document).mouseup(function (e) {
+            var closediv = $("#secondforminput");
+            if (closediv.has(e.target).length == 0) {
+                closediv.hide();
+            }
+        });
+    });
+</script>
+
+<script type="text/javascript">
+    jQuery.noConflict()(function ($) { 
+        $("#ddlclasstype").change(function () { 
+            var Economy = $('#ddlclasstype').val();
+            //var Economy = $('#ddlclasstype').val();
+            var paxtypefill = $('#fillpaxnum').val();
+            $('#classtype').val(Economy);
+            if (Economy && Economy.includes("Y")) {
+                $('#fillclasstype').val("Economy");
+                $("#open").val(paxtypefill + " | Economy");
+            }
+            else if (Economy && Economy.includes("W")) {
+                $('#fillclasstype').val("Primium Economy");
+                $("#open").val(paxtypefill + " | Primium Economy");
+            }
+            else if (Economy && Economy.includes("C")) {
+                $('#fillclasstype').val("Business Class");
+                $("#open").val(paxtypefill + " | Business Class");
+            }
+            else if (Economy && Economy.includes("F")) {
+                $('#fillclasstype').val("First Class");
+                $("#open").val(paxtypefill + " | First Class");
+            } else {
+                $('#fillclasstype').val("Economy");
+                $("#open").val(paxtypefill + " | Economy");
+            }
+
+        })
+
+        $(document).ready(function () {
+            $("#btnTravellers,.btnTravellersspn").click(function () {
+                $('#divPassengerDDL').show();
+            });
+
+            $(".iconflip").click(function () {
+                var deaprt = $("#TxtFlyingFromm").val();
+                var returntype = $('#TxtGoingToo').val();
+                var returntype1 = $('#txtgoto').val();
+                var depart2 = $('#txtflyfrom').val();
+                $('#TxtGoingToo').val(deaprt);
+                $("#TxtFlyingFromm").val(returntype);
+                $('#txtflyfrom').val(returntype1);
+                $('#txtgoto').val(depart2);
+            });
+
+            $("#ddlclasstype,.ddlclasstypespn").click(function () {
+                $('.ddl-menu-drp').show();
+            });
+        });
+    });
+</script>
+
+<script>
+    jQuery.noConflict()(function ($) {
+        $("#open").click(function () {
+            $(".psg_dls").show();
+        });
+
+        $(".don_clo").click(function () {
+            $(".psg_dls").hide();
+        });
+    });
+</script>
+<script type="text/javascript">
+    function validate() {
+         var paxtypevalidation = '@(fof.Models.UTM.FCcontentEN.paxtypevalidation)';
+         var LeavingdValidation = '@(fof.Models.UTM.FCcontentEN.LeavingdValidation)';
+         var Validleavingcode = '@(fof.Models.UTM.FCcontentEN.Validleavingcode)';
+         var GoingdValidation = '@(fof.Models.UTM.FCcontentEN.GoingdValidation)';
+         var Validgoingcode = '@(fof.Models.UTM.FCcontentEN.Validgoingcode)';
+         var Departuredate = '@(fof.Models.UTM.FCcontentEN.Departuredate)';
+         var Returnvalidate = '@(fof.Models.UTM.FCcontentEN.Returnvalidate)'; 
+        var departdate = "", returndate = "";
+        departdate = $(".t-input-check-in").val()
+        returndate = $(".t-input-check-out").val() 
+        $("#TxtDepartureDatee").val(departdate)
+        $("#TxtReturnDatee").val(returndate)
+
+        var Ret = $('#TxtFlyingFrom').val();
+        var maxLenthFrom = document.getElementById("TxtFlyingFrom").value.length
+        var spandata = $("#undefineddata1").text();
+        if (Ret == "") {
+            alert(LeavingdValidation);
+            $('#TxtFlyingFrom').focus();
+            return false;
+        } else if (typeof spandata === 'undefined' || spandata.includes("undefined")) {
+            alert(Validleavingcode);
+            $('#TxtFlyingFrom').focus();
+            return false;
+        } else if (maxLenthFrom < 5) {
+            alert(Validleavingcode);
+            $('#TxtFlyingFrom').focus();
+            return false;
+        }
+
+        var Ret = $('#TxtGoingTo').val();
+        var maxLenthTo = document.getElementById("TxtGoingTo").value.length
+        var spandata2 = $("#undefineddata2").text();
+        if (Ret == "") {
+            alert(GoingdValidation);
+            $('#TxtGoingTo').focus();
+            return false;
+        } else if (typeof spandata2 === 'undefined' || spandata2.includes("undefined")) {
+            alert(GoingdValidation);
+            $('#TxtGoingTo').focus();
+            return false;
+        } else if (maxLenthTo < 5) {
+            alert(Validgoingcode);
+            $('#TxtGoingTo').focus();
+            return false;
+        }
+        var Ret = $('.t-input-check-in').val();
+        if (Ret == "") {
+            alert(Departuredate);
+            $('.t-input-check-in').focus();
+            return false;
+        }
+        if ($("#hdnTripType").val() != "O") {
+            var Ret = $('.t-input-check-out').val();
+            if (Ret == "") {
+                alert(Returnvalidate);
+                $('.t-input-check-out').focus();
+                return false;
+            }
+        }
+    }
+</script>
+ 

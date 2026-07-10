@@ -1,0 +1,108 @@
+﻿@model  fof.Models.searchengine
+@using DataModel;
+@{
+    ViewBag.Title = "Wait";
+    Layout = null;
+}
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="~/Content/js/jquery-2.1.4.min.js"></script>
+    <link href="~/feb-icon.png" rel="shortcut icon" type="image/x-icon" />
+    <link href="~/Content/wait.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+</head>
+<body>
+    <div class="parent-search">
+        <div class="loader-box">
+            <div>
+                <div class="svg-container">
+                    <svg width="100%" height="100%" viewBox="0 0 600 200">
+                        <defs>
+                            <path id="flightPath" d="M20,180 Q300,0 580,180" fill="none" stroke="#e2558380" stroke-width="3" />
+                        </defs>
+                        <use href="#flightPath" />
+                        <circle r="8" fill="#e25583" cx="20" cy="180" />
+                        <circle r="8" fill="#e25583" cx="580" cy="180" />
+
+                        <image href="/Content/images/plane.png" width="50" height="50">
+                            <animateMotion dur="30s" repeatCount="indefinite" rotate="auto">
+                                <mpath href="#flightPath" />
+                            </animateMotion>
+                        </image>
+                    </svg>
+                </div>
+            </div>
+            <div class="search-content">
+                <text x="10" y="195" font-size="14" fill="#00d9ff">
+                    <div>@Model.TxtFlyingFrom</div>
+                    <div>
+                        @{
+                            DateTime dt;
+                            bool ok = DateTime.TryParse(Model.TxtDepartureDatee, out dt);
+                        }
+
+                        @(ok ? dt.ToString("dd MMM yyyy") : "")
+                    </div>
+                </text>
+                <div class="loader"></div>
+                <text x="500" y="195" font-size="14" fill="#00d9ff">
+                    <div>@Model.TxtGoingTo</div>
+                    <div>
+                        @{
+                            DateTime dt2;
+                            bool ok2 = DateTime.TryParse(Model.TxtReturnDatee, out dt2);
+                        }
+
+                        @(ok2 ? dt2.ToString("dd MMM yyyy") : "")
+                    </div>
+                </text>
+            </div>
+            <h1>Searching for the Best Flight Deals...</h1>
+            <p>Fetching the lowest prices from thousands of airlines. Please wait a moment.</p>
+        </div>
+    </div>
+
+</body>
+</html>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.min.js" integrity="sha512-ykZ1QQr0Jy/4ZkvKuqWn4iF3lqPZyij9iRv6sGqLRdTPkY69YX6+7wvVGmsdBbiIfN/8OdsI7HABjvEok6ZopQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script language="javascript" type="text/javascript">
+window.onunload = function () { null }
+    $(function () {
+            IsResultAvailable();
+    });
+         @*function explode() {
+         window.location.href = "/flightresult/@Model.searchID";
+ }*@
+/* setTimeout(explode, 17000);*/
+    function IsResultAvailable() {
+        $.ajax({
+            url: "/flightsearch/IsResultAvailable",
+            type: "GET",
+            cache: false,
+            dataType: "json",
+            data: { flightGuid :'@Model.searchID'},
+            contentType: 'application/json; charset=utf-8',
+            success: function (data) {
+                if (data == "1") {
+                    window.location.href = "/@Model.SearchResult";
+                }
+                else {
+                    IsResultAvailable();
+                }
+
+            },
+
+        });
+
+    }
+</script>

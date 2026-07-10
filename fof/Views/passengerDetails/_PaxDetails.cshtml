@@ -1,0 +1,273 @@
+﻿@model DataModel.Passenger
+
+@{
+    var filteryourresult = fof.Models.UTM.FCcontentEN.filteryourresult;
+    var modifysearch = fof.Models.UTM.FCcontentEN.modifysearch;
+    var hoursaday = fof.Models.UTM.FCcontentEN.hoursaday;
+    var daysaweek = fof.Models.UTM.FCcontentEN.daysaweek;
+    var direct = fof.Models.UTM.FCcontentEN.direct;
+    var person = fof.Models.UTM.FCcontentEN.person;
+    var select = fof.Models.UTM.FCcontentEN.select;
+    var flightdetails = fof.Models.UTM.FCcontentEN.flightdetails;
+    var moreflights = fof.Models.UTM.FCcontentEN.moreflights;
+    var stop = fof.Models.UTM.FCcontentEN.stop;
+    var traveller = fof.Models.UTM.FCcontentEN.traveller;
+    var economy = fof.Models.UTM.FCcontentEN.economy;
+    var premiumeconomy = fof.Models.UTM.FCcontentEN.premiumeconomy;
+    var roundtrip = fof.Models.UTM.FCcontentEN.roundtrip;
+    var oneway = fof.Models.UTM.FCcontentEN.oneway;
+    var business = fof.Models.UTM.FCcontentEN.business;
+    var firstclass = fof.Models.UTM.FCcontentEN.firstclass;
+    var children = fof.Models.UTM.FCcontentEN.children;
+    var infant = fof.Models.UTM.FCcontentEN.infant;
+    var below = fof.Models.UTM.FCcontentEN.below;
+    var years = fof.Models.UTM.FCcontentEN.years;
+    var clearall = fof.Models.UTM.FCcontentEN.clearall;
+    var stops = fof.Models.UTM.FCcontentEN.stops;
+    var airlines = fof.Models.UTM.FCcontentEN.airlines;
+    var times = fof.Models.UTM.FCcontentEN.times;
+    var takeoff = fof.Models.UTM.FCcontentEN.takeoff;
+    var landing = fof.Models.UTM.FCcontentEN.landing;
+    var landingat = fof.Models.UTM.FCcontentSPN.landingat;
+    var price = fof.Models.UTM.FCcontentEN.price;
+    var selectall = fof.Models.UTM.FCcontentEN.selectall;
+    var Return = fof.Models.UTM.FCcontentEN.Return;
+    var ContactDetails = fof.Models.UTM.FCcontentEN.ContactDetails;
+    var LeadPassenger = fof.Models.UTM.FCcontentEN.LeadPassenger;
+    var Email = fof.Models.UTM.FCcontentEN.Email;
+    var VerifyEmailAddress = fof.Models.UTM.FCcontentEN.VerifyEmailAddress;
+    var MainContactNumber = fof.Models.UTM.FCcontentEN.MainContactNumber;
+    var Emailconfirmationmsg = fof.Models.UTM.FCcontentEN.Emailconfirmationmsg;
+    var MobileNumber = fof.Models.UTM.FCcontentEN.MobileNumber;
+    var MobileNobmsg = fof.Models.UTM.FCcontentEN.MobileNobmsg;
+    var paxnamemsg = fof.Models.UTM.FCcontentEN.paxnamemsg;
+    var travellermsg = fof.Models.UTM.FCcontentEN.travellermsg;
+    var title = fof.Models.UTM.FCcontentEN.Title;
+    var Gender = fof.Models.UTM.FCcontentEN.Gender;
+    var FirstMiddleName = fof.Models.UTM.FCcontentEN.FirstMiddleName;
+    var LastName = fof.Models.UTM.FCcontentEN.LastName;
+    var DateofBirth = fof.Models.UTM.FCcontentEN.DateofBirth;
+    var Day = fof.Models.UTM.FCcontentEN.Day;
+    var Month = fof.Models.UTM.FCcontentEN.Month;
+    var chdnote = fof.Models.UTM.PCcontentEN.chdnote;
+    var infnote = fof.Models.UTM.PCcontentEN.infnote;
+
+    var paxtitle = " <option Value=\"0\">Select</option><option Value=\"MR\">Mr</option>\r\n <option Value=\"MRS\">Mrs</option>\r\n <option Value=\"MS\">Ms</option>\r\n <option Value=\"MISS\">Miss</option>\r\n <option Value=\"DR\">Dr</option>\r\n <option Value=\"PROF\">Prof</option>\r\n <option Value=\"REV\">Rev</option>\r\n <option Value=\"SIR\">Sir</option>\r\n <option Value=\"HON\">Hon</option>";
+    var paxgender = "  <option Value=\"0\">Select</option>\r\n  <option Value=\"M\">Male</option>\r\n  <option Value=\"F\">Female</option>";
+    if (!string.IsNullOrEmpty(Model.Hap))
+    {
+        if (Model.Hap.ToLower().Contains("ffc_vj"))
+        {
+            filteryourresult = fof.Models.UTM.FCcontentSPN.filteryourresult;
+            modifysearch = fof.Models.UTM.FCcontentSPN.modifysearch;
+            hoursaday = fof.Models.UTM.FCcontentSPN.hoursaday;
+            daysaweek = fof.Models.UTM.FCcontentSPN.daysaweek;
+            direct = fof.Models.UTM.FCcontentSPN.direct;
+            person = fof.Models.UTM.FCcontentSPN.person;
+            select = fof.Models.UTM.FCcontentSPN.select;
+            flightdetails = fof.Models.UTM.FCcontentSPN.flightdetails;
+            moreflights = fof.Models.UTM.FCcontentSPN.moreflights;
+            stop = fof.Models.UTM.FCcontentSPN.stop;
+            traveller = fof.Models.UTM.FCcontentSPN.traveller;
+            economy = fof.Models.UTM.FCcontentSPN.economy;
+            premiumeconomy = fof.Models.UTM.FCcontentSPN.premiumeconomy;
+            roundtrip = fof.Models.UTM.FCcontentSPN.roundtrip;
+            oneway = fof.Models.UTM.FCcontentSPN.oneway;
+            business = fof.Models.UTM.FCcontentSPN.business;
+            firstclass = fof.Models.UTM.FCcontentSPN.firstclass;
+            children = fof.Models.UTM.FCcontentSPN.children;
+            infant = fof.Models.UTM.FCcontentSPN.infant;
+            below = fof.Models.UTM.FCcontentSPN.below;
+            years = fof.Models.UTM.FCcontentSPN.years;
+            clearall = fof.Models.UTM.FCcontentSPN.clearall;
+            stops = fof.Models.UTM.FCcontentSPN.stops;
+            airlines = fof.Models.UTM.FCcontentSPN.airlines;
+            times = fof.Models.UTM.FCcontentSPN.times;
+            takeoff = fof.Models.UTM.FCcontentSPN.takeoff;
+            landing = fof.Models.UTM.FCcontentSPN.landing;
+            landingat = fof.Models.UTM.FCcontentSPN.landingat;
+            price = fof.Models.UTM.FCcontentSPN.price;
+            selectall = fof.Models.UTM.FCcontentSPN.selectall;
+            Return = fof.Models.UTM.FCcontentSPN.Return;
+            ContactDetails = fof.Models.UTM.FCcontentSPN.ContactDetails;
+            Email = fof.Models.UTM.FCcontentSPN.Email;
+            VerifyEmailAddress = fof.Models.UTM.FCcontentSPN.VerifyEmailAddress;
+            MainContactNumber = fof.Models.UTM.FCcontentSPN.MainContactNumber;
+            Emailconfirmationmsg = fof.Models.UTM.FCcontentSPN.Emailconfirmationmsg;
+            MobileNumber = fof.Models.UTM.FCcontentSPN.MobileNumber;
+            MobileNobmsg = fof.Models.UTM.FCcontentSPN.MobileNobmsg;
+            paxnamemsg = fof.Models.UTM.FCcontentSPN.paxnamemsg;
+            travellermsg = fof.Models.UTM.FCcontentSPN.travellermsg;
+            title = fof.Models.UTM.FCcontentSPN.Title;
+            Gender = fof.Models.UTM.FCcontentSPN.Gender;
+            FirstMiddleName = fof.Models.UTM.FCcontentSPN.FirstMiddleName;
+            LastName = fof.Models.UTM.FCcontentSPN.LastName;
+            DateofBirth = fof.Models.UTM.FCcontentSPN.DateofBirth;
+            Day = fof.Models.UTM.FCcontentSPN.Day;
+            Month = fof.Models.UTM.FCcontentSPN.Month;
+            chdnote = fof.Models.UTM.PCcontentSPN.chdnote;
+            infnote = fof.Models.UTM.PCcontentSPN.infnote;
+            paxtitle = "  <option value='0'>seleccionar</option>\n  <option value='MR'>Sr</option>\n  <option value='MS'>Sra</option>\n  <option value='MISS'>Srta</option>\n  <option value='DR'>Dr</option>\n  <option value='PROF'>Prof</option>\n  <option value='REV'>Rev</option>\n  <option value='SIR'>Sir</option>\n  <option value='HON'>Hon</option></option>";
+            paxgender = " <option value=\"0\">Seleccionar</option> <option value=\"M\">Masculino</option><option value=\"F\">Femenino</option>";
+        }
+    } }
+<div class="_reviewDOM revbc">
+    <div class="_fltCheckoutbox">
+        <div class="fltchkheading">Traveller Information</div>
+        <div class="_paxEntryBox">
+    
+
+            @*<Label ID="lblPaxID">@Model.PaxId</Label>*@
+           <span class="txt-theme-blue font12">
+               <Label ID="lblPaxType" class="lblPaxType">  @traveller |  @Model.PaxType</Label>
+            </span>
+            <div class="row _paxentryrow" data-gutter="15">
+                <div class="col-md-4 col-sm-6 col-12">
+                    <div class="form-group">
+                        <div class="selectboxinput">
+                            <select name="dpdnTitle@(Model.PaxType)@(Model.PaxId)" class="selectpicker tittledetail" id="dpdnTitle@(Model.PaxType)@(Model.PaxId)" tabindex="-98" data-width="80px">
+                                <option value="Mr" title="Mr." selected>Mr.<small>(Male Above 12 Years)</small></option>
+                                <option value="Mrs" title="Mrs.">Mrs. <small> (Female Above 12 Years) </small></option>
+                            </select>
+                            <input type="text" class="form-control firstName" placeholder="First Name" name="txtFName@(Model.PaxType)@(Model.PaxId)" id="txtFName@(Model.PaxType)@(Model.PaxId)" />
+                            <span class="error" id="ReqtxtFName@(Model.PaxType)@(Model.PaxId)"></span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-sm-6 col-12">
+                    <div class="form-group">
+                        <input type="text" class="form-control MiddleName" placeholder="Middle Name" name="txtMName@(Model.PaxType)@(Model.PaxId)" id="txtMName@(Model.PaxType)@(Model.PaxId)" />
+                        <span class="error" id="ReqtxtMName@(Model.PaxType)@(Model.PaxId)"></span>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 col-12">
+                    <div class="form-group">
+                        <input type="text" class="form-control lastName" placeholder="Last Name" name="txtLName@(Model.PaxType)@(Model.PaxId)" id="txtLName@(Model.PaxType)@(Model.PaxId)" />
+                        <span class="error" id="ReqtxtLName@(Model.PaxType)@(Model.PaxId)"></span>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 col-12 select-wrapper selectboxinput">
+                    <select name="DdlSex@(Model.PaxType)@(Model.PaxId)" id="DdlSex@(Model.PaxType)@(Model.PaxId)" class="form-control cmre genderdetail">
+                        <option value="">Gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                    </select>
+                    <span class="error" id="ReqDdlSex@(Model.PaxType)@(Model.PaxId)">&nbsp;</span>
+                </div>
+                <div class="col-md-4 col-sm-6 col-12 ">
+                    <div class="dob-wrapper">
+                        <select name="DDlDay@(Model.PaxType)@(Model.PaxId)" id="DDlDay@(Model.PaxType)@(Model.PaxId)" class="date-field ddlDay">
+                            <option value="">DD</option>
+                            <option value="01">01</option>
+                            <option value="02">02</option>
+                            <option value="03">03</option>
+                            <option value="04">04</option>
+                            <option value="05">05</option>
+                            <option value="06">06</option>
+                            <option value="07">07</option>
+                            <option value="08">08</option>
+                            <option value="09">09</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+                            <option value="13">13</option>
+                            <option value="14">14</option>
+                            <option value="15">15</option>
+                            <option value="16">16</option>
+                            <option value="17">17</option>
+                            <option value="18">18</option>
+                            <option value="19">19</option>
+                            <option value="20">20</option>
+                            <option value="21">21</option>
+                            <option value="22">22</option>
+                            <option value="23">23</option>
+                            <option value="24">24</option>
+                            <option value="25">25</option>
+                            <option value="26">26</option>
+                            <option value="27">27</option>
+                            <option value="28">28</option>
+                            <option value="29">29</option>
+                            <option value="30">30</option>
+                            <option value="31">31</option>
+                        </select>
+                        <select name="DDLMonth@(Model.PaxType)@(Model.PaxId)" id="DDLMonth@(Model.PaxType)@(Model.PaxId)" class="date-field ddlMonth">
+                            <option value="">MM</option>
+                            <option value="01">01</option>
+                            <option value="02">02</option>
+                            <option value="03">03</option>
+                            <option value="04">04</option>
+                            <option value="05">05</option>
+                            <option value="06">06</option>
+                            <option value="07">07</option>
+                            <option value="08">08</option>
+                            <option value="09">09</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+                        </select>
+                        <select name="DDLYear@(Model.PaxType)@(Model.PaxId)" id="DDLYear@(Model.PaxType)@(Model.PaxId)" class="date-field year ddlYear">
+                            <option value="">YYYY</option>
+                            @if (Model.PaxType.ToLower() == "adult")
+                            {
+                                for (int i = DateTime.Now.Year - 12; i > DateTime.Now.Year - 110; i--)
+                                {
+                                    <option value="@i">@i</option>
+                                }
+                            }
+                            @if (Model.PaxType.ToLower() == "child")
+                            {
+                                for (int i = DateTime.Now.Year - 2; i > DateTime.Now.Year - 13; i--)
+                                {
+                                    <option value="@i">@i</option>
+                                }
+                            }
+                            @if (Model.PaxType.ToLower() == "infant")
+                            {
+                                for (int i = DateTime.Now.Year; i > DateTime.Now.Year - 2; i--)
+                                {
+                                    <option value="@i">@i</option>
+                                }
+                            }
+                        </select>
+                    </div>
+                    <span class="error" id="ReqDOB@(Model.PaxType)@(Model.PaxId)"></span>
+                    @if (Model.PaxType.ToLower() == "child")
+                    {
+                        <small>
+                            <label style="font-size: 10px !important; color: red; line-height: normal;">Child age should be between 2-12 years</label>
+                        </small>
+                    }
+                    @if (Model.PaxType.ToLower() == "infant")
+                    {
+                        <small>
+                            <label style="font-size: 10px !important; color: red; line-height: normal;">Infant age should be below 2 years</label>
+                        </small>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+$(document).ready(function () {
+
+    // ❌ Numbers block in name fields
+    $(".firstName, .MiddleName, .lastName").on("keypress", function (e) {
+        var charCode = e.which;
+
+        // Allow: A-Z, a-z, space
+        if (
+            (charCode >= 65 && charCode <= 90) ||
+            (charCode >= 97 && charCode <= 122) ||
+            charCode == 32
+        ) {
+            return true;
+        } else {
+            return false;
+        }
+    });
+
+});
+</script>

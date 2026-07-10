@@ -1,0 +1,168 @@
+﻿
+
+<link href="~/Content/bootstrap-theme.css" rel="stylesheet" />
+<link href="~/Content/bootstrap-theme.min.css" rel="stylesheet" />
+<link href="~/Content/bootstrap.css" rel="stylesheet" />
+<link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+<link href="~/Content/Site.css" rel="stylesheet" />
+<link href="~/Content/Style.css" rel="stylesheet" />
+<script src="~/Content/js/site.js"></script>
+<link href="~/Content/phoneicon.css" rel="stylesheet" />
+
+<link href="~/Content/searchresult.css" rel="stylesheet" />
+<link href="~/Content/styleresult.css" rel="stylesheet" />
+<link href="~/Content/contact.css" rel="stylesheet" />
+<link href="~/Content/waf_style.css" rel="stylesheet" />
+<link href="~/Content/modifysearch.css" rel="stylesheet" />
+<link href="~/Content/updatesearchresult.css" rel="stylesheet" />
+<link href="feb-icon.png" rel="shortcut icon" type="image/x-icon" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+    @@media screen and (max-width: 767px) and (min-width: 200px) {
+
+        .navbar-default .navbar-collapse, .navbar-default .navbar-form {
+            border-color: #e7e7e7;
+            margin-top: 4px;
+            -webkit-box-shadow: none;
+            border: none;
+            background: #fff;
+            border-bottom: none;
+        }
+    }
+</style>
+
+
+<div class="sub-header">
+    <div class="container">
+        <nav class="colorlib-nav" role="navigation">
+            <div class="top-menu">
+                <div class="container">
+                    <div class="row">
+                        <nav class="navbar navbar-default navbar-fixed-top">
+                            <div class="container">
+                                <div class="navbar-header">
+                                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+                                        <span class="sr-only">Toggle navigation</span>
+                                        <span class="icon-bar"></span>
+                                        <span class="icon-bar"></span>
+                                        <span class="icon-bar"></span>
+                                    </button>
+                                    <a class="navbar-brand" href="/">
+                                        <img class="logo5mg" src="~/images/logo.png" />
+                                        <img class="logo55mg" src="~/images/logo.png" style="display: none;" />
+                                    </a>
+                                </div>
+                                <div id="navbar" class="collapse navbar-collapse">
+                                    <ul class="nav navbar-nav navbar-right">
+                                        <li class="deislargsearch">
+                                            <div class="flexclass">
+                                                <div class="colficheader">
+                                                    <div class="" style="display: flex;">
+                                                        <div role="button" tabindex="0" class="fssw fssw-trip-type fssw-hide-below-s fssw-hasValue bkkhover">
+                                                            <span runat="server" id="txtheadtriptype" class="fssw-value" onclick="cssmodalfadeup()">Return</span>
+                                                        </div>
+                                                        <div class="UgY6-location">
+                                                            <div role="button" tabindex="0" class="fssw fssw-location-inline fssw-hide-below-s fssw-hasValue fssw-mod-multi-values">
+                                                                <div role="list" class="vvTc vvTc-mod-direction-default vvTc-mod-variant-single-brick-space vvTc-mod-ellipsis bkkhover">
+                                                                    <div role="listitem" class="vvTc-item">
+                                                                        <div class="vvTc-item-value" runat="server" id="txtheadflyfrom" onclick="cssmodalfadeup()"> Origin </div>
+                                                                        <div class="vvTc-item-close">
+                                                                            <div role="button" tabindex="-1" class="vvTc-item-button" aria-label="Remove">
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div role="listitem" tabindex="0" class="vvTc-item vvTc-mod-add-button" onclick="cssmodalfadeup()">
+                                                                        +
+                                                                    </div>
+                                                                </div>
+                                                                <div class="UgY6-switch-btn ">
+                                                                    <div role="button" tabindex="0" class=" jqOP jqOP-mod-variant-mcfly jqOP-mod-size-small jqOP-mod-radius-small jqOP-mod-shape-none jqOP-mod-alignment-center jqOP-mod-responsive jqOP-mod-shrink bkkhover" aria-label="Swap departure airport and destination airport">
+                                                                        <i class="fa fa-solid fa-right-left"></i>
+                                                                    </div>
+                                                                </div>
+                                                                <div role="list" class="vvTc vvTc-mod-direction-default vvTc-mod-variant-single-brick-space vvTc-mod-ellipsis bkkhover">
+                                                                    <div role="listitem" class="vvTc-item">
+                                                                        <div class="vvTc-item-value" runat="server" id="txtheadgoingto" onclick="cssmodalfadeup()"> Dest </div>
+                                                                        <div class="vvTc-item-close">
+                                                                            <div role="button" tabindex="-1" class="vvTc-item-button" aria-label="Remove">
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div role="listitem" tabindex="0" class="vvTc-item vvTc-mod-add-button" onclick="cssmodalfadeup()">
+                                                                        +
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div role="button" tabindex="0" class="fssw fssw-date-inline fssw-hasValue fssw-mod-multi-values bkkhover"><span runat="server" id="txtheaddate" class="fssw-value" onclick="cssmodalfadeup()">Fri 12/5 - Fri 13/5</span></div>
+                                                        <div role="button" tabindex="0" class="fssw fssw-travelersCabin fssw-hide-below-m fssw-hasValue bkkhover"><span runat="server" id="txtTravellersClassType" class="fssw-value" onclick="cssmodalfadeup()"> 1 adult, Economy</span></div>
+                                                    </div>
+                                                </div>
+                                                <div class="UgY6 UgY6-submit">
+                                                    <div class="Iqt3 Iqt3-mod-stretch Iqt3-mod-bold Button-No-Standard-Style Iqt3-mod-variant-solid Iqt3-mod-theme-progress-inverted Iqt3-mod-shape-square Iqt3-mod-shape-mod-default Iqt3-mod-spacing-default Iqt3-mod-size-medium Iqt3-mod-animation-search">
+                                                        <div class="Iqt3-button-container">
+                                                            <div class="Iqt3-button-content bkkhoverbtn" onclick="cssmodalfadeup()">
+                                                                Modify Search
+                                                            </div>
+                                                        </div>
+                                                        <div class="Iqt3-button-focus-outline"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="mobile-sec-edit" onclick="cssmodalfadeup()">
+                                            <div class="whitecolor">
+                                                <div class="editmenutg">
+                                                    <div class="txtnews"><span runat="server" id="sitesearchdetail"></span></div>
+                                                    <div class="margin-top-fx">
+                                                        <span id="sitesearchdate" runat="server"> </span><span class="clknotfix"><i class="fa fa-user"></i><label id="sitesearchpax" runat="server" class="leftpaddeq"></label></span>
+
+                                                    </div>
+                                                </div>
+                                                <div class="editpenperdiv"><i class="fa fa-solid fa-pen"></i></div>
+                                            </div>
+                                        </li>
+                                        <li class="sectionmobiledvi">
+                                            <div class="colorlib-logo-phone">
+                                                <a href="tel:@DataModel.WebsiteStaticData.ContactNo1" class="header-content2__call">
+                                                    <img class="call_img1" src="~/ffccss/images/icon/call-icon.png" />
+                                                    <div class="header-content2__call__phone-number">
+                                                        <span>@DataModel.WebsiteStaticData.ContactNo1</span>
+                                                        <span class="monumber_text">24 hours a day / 7 days a week</span>
+                                                    </div>
+                                                </a>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+
+
+    </div>
+</div>
+<script src="~/Scripts/bootstrap.js"></script>
+<script src="~/Scripts/jquery-3.4.1.js"></script>
+<script>
+    function cssmodalfadeup() {
+        $("#searchbar").slideToggle("slow");
+        $("#searchbar").addClass("in");
+    }
+    $(document).ready(function () {
+        $(".searchpopupmodelclose").click(function () {
+            $("#searchbar").slideToggle("slow");
+        });
+
+    });
+</script>
+

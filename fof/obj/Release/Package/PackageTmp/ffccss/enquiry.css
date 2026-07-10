@@ -1,0 +1,136 @@
+﻿body 
+     #fh5co-services, #fh5co-about, #fh5co-contact
+
+{
+    padding: 0px !important;
+}
+
+.top-header-text {
+    border-bottom: 2px solid #24d2f5;
+}
+
+.formHolder {
+    background-image: url(/content/images/maldives-island.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 70px 60px 20px 60px;
+    width: 100%;
+    text-align: center;
+    min-height: 700px;
+}
+
+    .formHolder ul {
+        background: rgba(255, 255, 255, 0.8);
+        width: 600px;
+    }
+
+    .formHolder ul {
+        padding: 20px 30px 20px 30px;
+        overflow: hidden;
+        margin: 0px auto 0px auto;
+        list-style: none;
+        border-radius: 20px;
+        margin-bottom: 30px;
+    }
+
+        .formHolder ul li {
+            padding-left: 0;
+            margin-left: 0;
+        }
+
+            .formHolder ul li, .formHolder ul li .dl {
+                width: 100%;
+                float: left;
+            }
+
+                .formHolder ul li .dl {
+                    padding: 0 5px 5px 5px;
+                    position: relative;
+                    margin-bottom: 0;
+                }
+
+                .formHolder ul li, .formHolder ul li .dl {
+                    width: 100%;
+                    float: left;
+                }
+
+                    .formHolder ul li label {
+                        font-size: 12px;
+                        color: rgb(24, 24, 24);
+                        text-align: left;
+                        display: block;
+                        margin: 0px;
+                        line-height: normal;
+                        margin-bottom: 4px;
+                        width: 100%;
+                    }
+
+                    .formHolder ul li select, .formHolder ul li textarea, .formHolder ul li input[type="email"], .formHolder ul li input[type="text"] {
+                        background: rgba(255, 255, 255, 0.4);
+                        border: solid 1px #919191;
+                        width: 100%;
+                        font-size: 14px;
+                        padding: 10px;
+                    }
+
+textarea {
+    font-size: 14px !important;
+    padding: 10px !important;
+}
+
+.formHolder ul li .error {
+    color: azure;
+    font-size: 10px;
+    float: left;
+    padding-top: 5px;
+    position: static;
+    background-color: #fff;
+    padding: 5px 0px 0 0px;
+    color: #610101;
+    text-transform: capitalize;
+}
+
+.formHolder ul li .error {
+    color: azure;
+    font-size: 10px;
+    float: left;
+    padding-top: 5px;
+    position: static;
+    background-color: #fff;
+    padding: 5px 0px 0 0px;
+    color: #610101;
+    text-transform: capitalize;
+}
+
+.formBox {
+    float: left;
+    width: 100%;
+}
+
+.formHolder ul li .formBox .dl {
+    width: 50%;
+    float: left;
+}
+
+.formHolder ul li .dl {
+    padding: 0 5px 5px 5px;
+    position: relative;
+    margin-bottom: 0;
+}
+
+    .formHolder ul li .dl select {
+        min-height: 29px !important;
+    }
+
+.formHolder #btnSubmit {
+    background: #d6461c;
+    border: 1px solid #d6461c;
+    color: #fff;
+    font-size: 17px;
+    border-radius: 30px;
+    cursor: pointer;
+    padding: 7px 30px;
+}
+
+

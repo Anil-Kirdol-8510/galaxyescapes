@@ -1,0 +1,569 @@
+﻿body
+
+.required {
+    font-size: x-small;
+}
+
+.destination {
+    text-align: right;
+}
+
+.maindv_sa01 {
+    float: right !important;
+    padding-bottom: 4px !important;
+    margin: 20px 0 !important;
+    /* background: #fff; */
+    width: 28%;
+    /* box-shadow: 0 1px 5px rgb(0 0 0 / 29%) !important; */
+    padding: 6px;
+  /*  box-shadow: 3px 3px 10px 1px #0000001a;*/
+}
+
+.maindv_headerpanel {
+    width: 100%;
+    height: auto;
+    background-color: #fff !important;
+    float: left;
+    padding: 12px;
+}
+
+
+.md_bookingtxt {
+    font-size: 17px;
+    text-transform: capitalize;
+    letter-spacing: 0.03em;
+    padding-top: 10px;
+    margin-bottom: 20px;
+}
+
+.fighttxt_sty {
+    width: 50%;
+    height: auto;
+    float: left;
+    font-size: 14px;
+}
+
+.flightdet_sa {
+    width: 50%;
+    height: auto;
+    float: left;
+    text-align: right;
+}
+
+.ft_txtsty {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px;
+    border: 1px solid #24d2f5;
+    color: #ffffff;
+    text-transform: uppercase;
+    cursor: pointer;
+    background: #24d2f5;
+}
+
+    .ft_txtsty:hover {
+        background: #5665b6;
+        border-color: #5665b6 !important;
+    }
+
+.img_icon_newsa01 {
+    width: 100%;
+    height: auto;
+    background-color: #fff !important;
+    float: left;
+    margin-top: 10px;
+}
+
+.img_dv20perc {
+    width: 20%;
+    height: auto;
+    float: left;
+    display: inline-grid
+}
+
+.dv_80perc {
+    width: 80%;
+    height: auto;
+    float: left;
+    line-height: 1em;
+    padding: 7px 0;
+}
+
+.fromto_txtsty {
+    color: #2d3e52;
+    font-size: 14px;
+    padding-left: 10px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.rtn_fltsa {
+    font-size: 10px;
+    color: #838383;
+    text-transform: uppercase;
+    padding-left: 10px;
+}
+
+.modify {
+    background-color: #24d2f5 !important;
+    border-color: #3fd8f6 !important;
+}
+
+    .modify:hover {
+        border-color: #5665b6 !important;
+    }
+
+.pricing_main_panel {
+    float: right !important;
+    background-color: #fff !important;
+    padding-bottom: 20px !important;
+    margin-top: 20px !important;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, .08) !important;
+}
+
+.first_headersa {
+    width: 100%;
+    height: auto;
+    background-color: #fff !important;
+    float: left;
+    margin-top: 10px;
+}
+
+.fh_50per {
+    width: 50%;
+    height: auto;
+    float: left;
+    line-height: 1em;
+}
+
+.fh_title {
+    color: #2d3e52;
+    font-size: 17px;
+    text-transform: capitalize;
+    letter-spacing: 0.03em;
+    font-weight: 600;
+    text-align: left;
+}
+
+.fh_prcidet {
+    font-size: 10px;
+    color: #838383;
+    text-transform: uppercase;
+}
+
+.fh_50percsecond {
+    width: 50%;
+    height: auto;
+    float: left;
+    line-height: 1em;
+}
+
+.fh_pay_sec {
+    font-size: 10px;
+    color: #838383;
+    text-transform: uppercase;
+    text-align: right !important;
+}
+
+.fh_price_dvsa {
+    color: #24d2f5;
+    font-size: 1.2667em;
+    text-transform: capitalize;
+    letter-spacing: 0.03em;
+    font-weight: 600;
+    text-align: right;
+}
+
+.bookingfeeinc {
+    width: 100%;
+    height: auto;
+    background-color: #fff !important;
+    float: left;
+    margin-top: 10px;
+    padding-bottom: 5px;
+    border-bottom: 1px dashed #ccc;
+}
+
+.bf_ptxt {
+    text-transform: uppercase;
+    font-size: 70%;
+    color: #3f3f3f;
+}
+
+.main_desc_dv {
+    width: 100%;
+    height: auto;
+    background-color: #fff !important;
+    float: left;
+    margin-top: 10px;
+}
+
+.desc_100perc_sa {
+    width: 100%;
+    float: left;
+    height: auto;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.desc_50perssa {
+    width: 50%;
+    height: auto;
+    float: left;
+    line-height: 1em;
+    text-align: left;
+}
+
+.desc_class_txt {
+    font-size: 0.6533em;
+    text-transform: uppercase;
+}
+
+.desc_2_50per {
+    width: 50%;
+    height: auto;
+    float: left;
+    line-height: 1em;
+    text-align: right;
+}
+
+.desc_2_txtsty {
+    font-size: 0.7em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #000000;
+}
+
+.pr_txtmaindv {
+    border-bottom: 1px dashed #ccc;
+    border-top: 1px dashed #ccc;
+    width: 100%;
+    float: left;
+    height: auto;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.adult_txtstysa {
+    width: 50%;
+    height: auto;
+    float: left;
+    line-height: 1em;
+    text-align: left;
+}
+
+.adult_styletext {
+    font-size: 0.6533em;
+    text-transform: uppercase;
+}
+
+.adl_pricetxtsa {
+    width: 50%;
+    height: auto;
+    float: left;
+    line-height: 1em;
+    text-align: right;
+}
+
+.adl_txtstylsa {
+    font-size: 0.7533em;
+    text-transform: uppercase;
+    color: #2b2b2b;
+}
+
+.total_pr_dv {
+    width: 100%;
+    height: auto;
+    background-color: #fff !important;
+    float: left;
+    margin-top: 30px;
+}
+
+.total_pr_left50 {
+    width: 50%;
+    height: auto;
+    float: left;
+    line-height: 1em;
+}
+
+.total_prtextsty {
+    color: #2d3e52;
+    font-size: 17px;
+    text-transform: capitalize;
+    letter-spacing: 0.03em;
+    font-weight: 600;
+    text-align: left;
+}
+
+.small_txtstysa {
+    font-size: 10px;
+    color: #838383;
+}
+
+.total_right50 {
+    width: 50%;
+    height: auto;
+    float: left;
+    line-height: 1em;
+}
+
+.total_rightpricedv {
+    color: #24d2f5;
+    font-size: 1.5em;
+    text-transform: capitalize;
+    letter-spacing: 0.03em;
+    font-weight: 600;
+    text-align: right;
+}
+
+
+body.modal-open {
+    padding-right: 0px !important;
+    overflow-y: auto;
+    position: static;
+}
+
+
+.title_dv {
+    width: 15%;
+    float: left;
+    height: auto;
+}
+
+@media screen and (max-width: 1201px) {
+    .title_dv {
+        width: 100%;
+        float: left;
+        height: auto;
+    }
+}
+
+.margin_left_dv {
+    margin-left: 15px;
+}
+
+
+@media screen and (max-width: 1201px) {
+
+    .margin_left_dv {
+        margin-left: 0px;
+    }
+}
+
+
+.firstname_dv {
+    width: 30%;
+    float: left;
+    height: auto;
+    margin-left: 15px;
+}
+
+
+@media screen and (max-width: 1201px) {
+
+    .firstname_dv {
+        width: 100%;
+        float: left;
+        height: auto;
+        margin-left: 0px;
+    }
+}
+
+.dob_dv {
+    width: 50%;
+    float: left;
+    height: auto;
+    margin-left: 0px;
+}
+
+@media screen and (max-width: 1201px) {
+
+    .dob_dv {
+        width: 100%;
+        float: left;
+        height: auto;
+        margin-left: 0px;
+    }
+}
+
+
+.main_container_dv {
+    width: 100%;
+    height: auto;
+    background-color: #fff !important;
+    float: left;
+    margin-top: 10px;
+}
+
+.blank_space {
+    width: 4%;
+    height: 1px;
+    float: left;
+    color: #fff;
+}
+
+.take_off_30_dv_main {
+    width: 30%;
+    height: auto;
+    float: left;
+}
+
+.takeoff_inner01 {
+    width: 100%;
+    height: auto;
+    float: left;
+    color: #24d2f5;
+    text-transform: uppercase;
+    font-size: .6333em;
+    line-height: 1.5em;
+    font-weight: bold;
+}
+
+.takeoff_dep_txt {
+    width: 100%;
+    height: auto;
+    float: left;
+    color: #3f3f3f;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1.5em;
+}
+
+.takeoff_dep_time {
+    width: 100%;
+    height: auto;
+    float: left;
+    color: #3f3f3f;
+    text-transform: uppercase;
+    font-size: 12px;
+    line-height: 1.5em;
+}
+
+.takeoff_depdate {
+    width: 100%;
+    height: auto;
+    float: left;
+    color: #3f3f3f;
+    text-transform: uppercase;
+    font-size: 11px;
+    line-height: 1.5em;
+}
+
+.layover_dv {
+    width: 25%;
+    height: auto;
+    float: left;
+    text-align: center;
+    font-size: 10px;
+}
+
+.landing_dv_main {
+    width: 37%;
+    height: auto;
+    float: left;
+    text-align: right;
+}
+
+.landing_dv01 {
+    width: 100%;
+    height: auto;
+    float: left;
+    color: #24d2f5;
+    text-transform: uppercase;
+    font-size: .6333em;
+    line-height: 1.5em;
+    font-weight: bold;
+}
+
+.landing_dest {
+    width: 100%;
+    height: auto;
+    float: left;
+    color: #3f3f3f;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1.5em;
+}
+
+.landing_time {
+    width: 100%;
+    height: auto;
+    float: left;
+    color: #3f3f3f;
+    text-transform: uppercase;
+    font-size: 12px;
+    line-height: 1.5em;
+}
+
+.landing_date {
+    width: 100%;
+    height: auto;
+    float: left;
+    color: #3f3f3f;
+    text-transform: uppercase;
+    font-size: 11px;
+    line-height: 1.5em;
+}
+
+
+#brb_dv {
+    display: none;
+}
+
+.pasdet_txt {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+@media screen and (max-width: 992px) {
+
+    .pasdet_txt {
+        color: #fff;
+        font-size: 18px;
+        font-weight: 600;
+        padding-top: 10px;
+        text-align: center;
+    }
+}
+
+.breadcrum_dv {
+    color: #fff;
+    font-size: .8333em;
+    font-weight: 400;
+    padding-top: 10px;
+    word-spacing: 3px;
+    text-align: right;
+    text-transform: uppercase;
+}
+
+.modal-backdrop {
+    background-color: #000;
+}
+
+@media screen and (max-width: 992px) {
+
+    .breadcrum_dv {
+        color: #fff;
+        font-size: .8333em;
+        font-weight: 400;
+        padding-top: 10px;
+        word-spacing: 3px;
+        text-align: center;
+        text-transform: uppercase;
+    }
+
+    .maindv_sa01 {
+        width: 100%;
+        float: none;
+    }
+
+    .leftpartpasx {
+        width: 100%;
+        float: none;
+    }
+}
+

@@ -1,0 +1,14 @@
+.tandc > ul{
+    display: inline-block;
+    width: 100%;
+}
+.tandc > ul > li > svg{
+    float: left;
+    width: 1rem;
+}
+.tandc > ul > li > span{
+    float: left;
+    width: 95%;
+    padding-left: 0.6rem;
+    line-height: 1.5rem;
+}

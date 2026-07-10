@@ -1,0 +1,566 @@
+﻿ 
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    @{
+        ViewBag.Title = Model.metatitle;
+    }
+
+    @section MetaContent{
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="@Model.metadescription" />
+        <title>@Model.metatitle</title>
+    }
+     
+    <link href="~/ffccss/css/icomoon.css" rel="stylesheet" />
+    <link href="~/ffccss/europe css/europe.css" rel="stylesheet" />
+    @*<link href="~/ffccss/flights-to-hawaiian-style.css" rel="stylesheet" />*@
+    <link href="~/feb-icon.png" rel="shortcut icon" type="image/x-icon" />
+
+    <style>
+        h1 {
+            color: #5a5a5a;
+            font-family: "Open Sans", Arial, sans-serif;
+            font-weight: 400;
+            margin: 0 0 11px 0 !important;
+        }
+        .mobileheader{
+            display:none;
+        }
+        @@media screen and (max-width:424px) and (min-width:280px) {
+            #form-inputs {
+                margin-top: 96px !important;
+            }
+
+            .submit-btn {
+                top: 510px !important;
+            }
+
+            .heading-section h3 {
+                font-size: 20px;
+            }
+
+            .mb-response {
+                width: 50%;
+                display: flex;
+            }
+
+            .liairline {
+                font-size: 13px;
+            }
+        }
+
+        @@media screen and (max-width: 767px) and (min-width: 425px) {
+            .top-dv-img-comntain {
+                background-repeat: round;
+                height: 680px;
+            }
+        }
+
+        @@media screen and (max-width:767px) and (min-width:25px) {
+
+            #form-inputs {
+                margin-top: 158px !important;
+            }
+
+            .heading-section h3 {
+                font-size: 28px;
+            }
+
+            .mb-response {
+                width: 50%;
+                display: flex;
+            }
+        }
+
+        @@media screen and (max-width:992px) and (min-width:768px) {
+            .content-top-head {
+                display: none;
+            }
+
+            .mb-response {
+                width: 50%;
+                display: flex;
+            }
+        }
+
+        @@media screen and (max-width:767px) and (min-width:520px) {
+            .content-top-head {
+                margin-top: -498px !important;
+                position: absolute !important;
+                margin-left: 87px !important;
+                padding-right: 20px;
+            }
+
+            .displh {
+                display: none;
+            }
+
+            .fh5co-cover, .fh5co-hero {
+                height: 550px !important;
+            }
+
+            .content-top-head h1 {
+                font-size: 27px !important;
+            }
+        }
+
+
+        @@media screen and (max-width: 424px) and (min-width: 280px) {
+            .top-dv-img-comntain {
+                height: 700px;
+            }
+        }
+
+        #tl_popupPOSDV {
+            display: none;
+        }
+
+        .iconn {
+            height: 71px;
+        }
+
+        .spnny {
+            font-size: 13px;
+        }
+
+        .hedr {
+            font-weight: 700;
+            font-size: 15px;
+            color: #1c3b51;
+        }
+
+        .mrginl {
+            margin-left: -27px;
+        }
+
+        @@media screen and (max-width: 768px) and (min-width: 76px) {
+            .mrginl {
+                display: none;
+            }
+        }
+
+        .whychooseus {
+            margin-top: 6px;
+            background: #ffffff;
+            box-shadow: 10px 10px 5px 12px lightblue;
+            /* border-bottom: 1px solid#0e5db6; */
+            box-shadow: 0px 1px 0px 1px #e0e0e0;
+        }
+
+        .whychoosebox {
+            display: flex;
+            justify-content: space-evenly;
+            padding: 1rem 0;
+        }
+
+        .whychoscontent {
+            text-align: center;
+            padding: 0 1rem;
+        }
+
+        .paragraph-color {
+            color: white;
+            margin-top: 15px !important;
+        }
+
+        .content-top-head {
+            margin-top: 209px;
+            position: absolute;
+            margin-left: 631px;
+            padding-right: 20px;
+        }
+
+            .content-top-head h1 {
+                font-size: 36px;
+                color: #ffffff;
+                font-weight: 700;
+                text-transform: capitalize !important;
+            }
+
+            .content-top-head h3 {
+                color: white;
+                font-size: 15px;
+            }
+
+        @@media screen and (max-width: 390px) and (min-width: 76px) {
+            .whychooseus {
+                margin-top: 6px;
+            }
+
+            .iconn {
+                height: 42px;
+            }
+        }
+
+        @@media screen and (max-width: 991px) and (min-width: 76px) {
+
+            .soar-high-h2 {
+                font-size: 19px;
+            }
+
+            .soar-high-h3 {
+                font-size: 15px;
+            }
+        }
+
+        .paragraph-color {
+            color: white;
+            margin-top: 15px;
+        }
+
+        #droupdownairlinee li a {
+            color: #767676;
+            padding: 5px 20px !important;
+        }
+
+            #droupdownairlinee li a:hover {
+                color: #21ced0;
+                background: none;
+            }
+
+        #fh5co-menu-wrap ul li ul {
+            width: max-content !important;
+        }
+
+        @@media screen and (max-width: 991px) and (min-width: 76px) {
+            .content-top-head {
+                display: none;
+            }
+        }
+
+        @@media screen and (max-width:767px) and (min-width:520px) {
+
+            .top-dv-img-comntain {
+                height: 670px !important;
+            }
+
+            #form-inputs {
+                margin-top: 31px !important;
+            }
+
+            .submit-btn {
+                width: 57% !important;
+                top: 551px !important;
+                right: 21%;
+                height: 36px;
+            }
+
+            .mobileheader {
+                margin: 66px 0 auto;
+                text-align: center;
+                color: white;
+                font-size: 30px;
+                font-weight: 600;
+            }
+            .mobileheader {
+                display: block;
+            }
+            .displh {
+                display: none;
+            }
+
+            .fh5co-cover, .fh5co-hero {
+                height: 550px !important;
+            }
+
+            .content-top-head h1 {
+                font-size: 27px !important;
+            }
+        }
+
+        @@media screen and (max-width:519px) and (min-width:46px) {
+            #form-inputs {
+                margin-top: 31px !important;
+            }
+
+            .top-dv-img-comntain {
+                height: 670px !important;
+            }
+
+            .submit-btn {
+                width: 57% !important;
+                top: 520px !important;
+                right: 21%;
+                height: 36px;
+            }
+
+            .mobileheader {
+                margin: 75px 0 auto;
+                text-align: center;
+                color: white;
+                font-size: 20px;
+                font-weight: 600;
+                display: block;
+                line-height: 32px;
+            }
+
+            .submit-btn {
+                width: 57% !important;
+                top: 532px !important;
+                right: 21%;
+            }
+        }
+
+        #morecontent {
+            display: none;
+        }
+
+        #read-more-btn {
+            color: #8e458a;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+            #read-more-btn:hover {
+                text-decoration: underline !important;
+            }
+
+        #read-less-btn {
+            color: #8e458a;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+            #read-less-btn:hover {
+                text-decoration: underline !important;
+            }
+
+        .destinations h2 {
+            max-width: fit-content;
+            color: #8e458a;
+            letter-spacing: 1px;
+            font-size: 20px;
+            margin-top: 16px;
+            font-weight:500;
+        }
+
+        .destinations p {
+            font-size: 14px !important;
+        }
+
+        .soar-high-content h2 {
+            margin: 0px !important;
+            margin-top: 0px !important;
+            font-weight: 700 !important;
+            color: white !important;
+            font-size: 22px !important;
+            letter-spacing: 0.8px !important;
+            text-align: left !important;
+            margin-bottom:10px!important;
+        }
+
+        .soar-high-content h3 {
+            color: white !important;
+        }
+
+        .soar-high-content p {
+            color: white !important;
+            margin-top: 5px !important;
+            font-size: 14px!important;
+        }
+
+        ul, ol {
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        .monumber_text {
+            width: 200px;
+            padding-left: 0px !important;
+            bottom: 6px !important;
+        }
+    </style>
+
+    <style>
+
+        @@media screen and (max-width: 551px) and (min-width: 425px) {
+            #form-inputs {
+                width: 390px;
+                background-color: #111010ad;
+                border-radius: 20px 20px;
+                position: unset;
+                top: 0px;
+                padding: 20px;
+                margin-top: 27px !important;
+                height: 448px;
+            }
+        }
+
+        @@media screen and (max-width: 424px) and (min-width: 280px) {
+            .submit-btn {
+                width: 57% !important;
+                top: 530px !important;
+                right: 21% !important;
+            }
+        }
+
+        @@media screen and (max-width: 768px) and (min-width: 550px) {
+            .submit-btn {
+                width: 47% !important;
+                top: 518px !important;
+                right: 26%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="fh5co-page">
+        <input type="hidden" name="journeyType" value="R" id="journeyType" runat="server" />
+        <div class="header-active">
+        </div>
+        <div class="top-dv-img-comntain" id="backgroundImagesDeals" runat="server">
+            <div class="container"> 
+                <h2 class="mobileheader">@Html.Raw(Model.bannerheading)</h2>
+                <div class="main-div-search-widget">
+                    <div class="search-widget"> 
+                        @Html.Partial("~/Views/Shared/_searchwidget.cshtml")
+                    </div> 
+                    <div class="content-top-head">
+                        <h1>@Html.Raw(Model.bannerheading)</h1>
+                        <h3>
+                            @Html.Raw(Model.bannersubheading)
+                        </h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="whychooseus">
+        <div class="container">
+            <div class="whychoosebox">
+                <div class="whychoscontent row">
+                    <div class="col-md-5">
+                        <img src="../content/images/deal.png" class="iconn" />
+                    </div>
+                    <div class="col-md-7 mrginl">
+                        <span class="hedr">Exclusive Deals</span><br />
+                        <span class="spnny">Access selected deals available with budget  </span>
+                    </div>
+                </div>
+                <div class="whychoscontent row">
+                    <div class="col-md-5">
+                        <img src="../content/images/cancelled.png" class="iconn" />
+                    </div>
+                    <div class="col-md-7 mrginl">
+                        <span class="hedr">Free Cancellation</span><br />
+                        <span class="spnny">
+                            Lock any airfare that sounds great. You don’t 
+                        </span>
+                    </div>
+                </div>
+                <div class="whychoscontent row">
+                    <div class="col-md-5">
+                        <img src="../content/images/24-hours-service.png" class="iconn" />
+                    </div>
+                    <div class="col-md-7 mrginl">
+                        <span class="hedr">24/7 Support</span><br />
+                        <span class="spnny">Call us anytime for any assistance. We </span>
+                    </div>
+                </div>
+                <div class="whychoscontent row">
+                    <div class="col-md-5">
+                        <img src="../content/images/easy-booking.png" class="iconn" />
+                    </div>
+                    <div class="col-md-7 mrginl">
+                        <span class="hedr">Easy Booking</span><br />
+                        <span class="spnny">
+                            Your personal and financial information
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="container mt-4">
+        <h2 class="class-header text-center text-uppercase">
+            <img class="heading_left_right1" src="~/ffccss/images/icon/line2.png" />
+                @Html.Raw(Model.topcontentheading)
+            <img class="heading_left_right1" src="~/ffccss/images/icon/line1.png" /> 
+        </h2>
+        <p class="paragraph-page text-center">@Html.Raw(Model.topcontent)</p>
+        <div style="height:105px;">
+            <h3 class="amenities-h3 text-center">Amenities</h3>
+            <h2 class="text-center" id="amenities-h1">Amenities</h2>
+        </div>
+        <div class="image-row">
+            <div class="image-container">
+                <img class="img-contain" src="../images/22222.jpg" />
+                <div class="image-caption">
+                    <button type="button" class="btn-black">Airport Lounge Access</button>
+                </div>
+            </div>
+            <div class="image-container">
+                <img class="img-contain" src="../images/Images-2.jpg" />
+                <div class="image-caption">
+                    <button type="button" class="btn-black">Fine Dining</button>
+                </div>
+            </div>
+            <div class="image-container">
+                <img class="img-contain" src="../images/Images-3.jpg" />
+                <div class="image-caption">
+                    <button type="button" class="btn-black">Bigger & Better Seat</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container contains-margin mt-3 mb-2 destinations">
+        <div class="destinations">
+            @Html.Raw(Model.maincontent)
+        </div>
+    </div>
+
+    <div class="container-fluid mt-5 display-width">
+        <div class="img-with-sour-flight">
+            <div class="soar-high-content">
+                @Html.Raw(Model.businesscontent)
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        @Html.Raw(Model.faq)
+    </div>
+    <p>&nbsp;</p>
+    <script>
+
+        function showReadMore() {
+            document.getElementById("dots").style.display = "none";
+            document.getElementById("morecontent").style.display = "block";
+            document.getElementById("read-more-btn").style.display = "none";
+        }
+
+        function showReadless() {
+            document.getElementById("dots").style.display = "inline";
+            document.getElementById("morecontent").style.display = "none";
+            document.getElementById("read-more-btn").style.display = "inline";
+        }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js" integrity="sha512-3gJwYpMe3QewGELv8k/BX9vcqhryRdzRMxVfq6ngyWXwo03GFEzjsUm8Q7RZcHPHksttq7/GFoxjCVUjkjvPdw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script type="text/javascript">
+        $('.faq_box h4').click(function () {
+            $('.faq_box h4.active').not(this).removeClass('active');
+            $(this).toggleClass('active');
+            $('.faq_box h4+.content-box').not($(this).next('.content-box')).slideUp(200);
+            $(this).next('.content-box').slideToggle(200)
+        });
+    </script>
+    <script>
+        function openNav() {
+            document.getElementById("mySidenav").style.width = "250px";
+        }
+
+        function closeNav() {
+            document.getElementById("mySidenav").style.width = "0";
+        }
+
+
+    </script>
+
+    <script src="/content/js/jquery.min.js"></script>
+    <script src="/content/js/jquery.stellar.min.js"></script>
+    <script src="/content/js/superfish.js"></script>
+    <script src="/content/js/bootstrap-datepicker.min.js"></script>
+    <script src="/content/js/main.js"></script>
+</body>
+</html>

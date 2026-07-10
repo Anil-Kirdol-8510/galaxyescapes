@@ -1,0 +1,452 @@
+﻿.t-check-in,
+.t-check-out,
+.t-datepicker {
+    display: inline-block;
+    position: relative;
+    float: left;
+}
+
+.t-datepicker {
+    clear: both;
+    width: 100%;
+    font-size: 14px;
+    line-height: 1.4em;
+    max-width: 650px;
+    padding: 6px 0px;
+}
+
+.t-check-in,
+.t-check-out {
+    border-width: 0px;
+    /* border-style: solid;*/
+    width: 50%;
+    /*box-sizing: border-box;*/
+}
+
+    .t-check-in .t-date-info-title,
+    .t-check-out .t-date-info-title {
+        /*position: absolute;*/
+        top: 5px;
+        left: 30px;
+        display: block;
+        font-weight: 500;
+        opacity: 1;
+        font-size: 14px;
+        cursor: pointer;
+        color: #d9d9d9;
+        margin: 0px;
+        padding-left: 6px;
+    }
+/*.t-dates.disabled {
+    color: rgb(175, 175, 175)!important;
+    border-bottom: 0.1rem solid rgb(175, 175, 175)!important;
+}*/
+    .t-check-in .fa,
+    .t-check-out .fa {
+        top: 1px;
+        position: relative;
+    }
+
+.borderfordate {
+    border-right-width: 1px;
+    border-radius: 4px 0 0 4px;
+}
+
+.t-picker-only {
+    border-radius: 4px;
+    width: 100%;
+}
+
+.t-check-out {
+    border-left-width: 0;
+    border-radius: 0 4px 4px 0;
+}
+
+    .t-check-out .t-datepicker-day {
+        left: -100%;
+    }
+
+.t-arrow-top {
+    top: 37px;
+    z-index: 9999;
+}
+
+    .t-arrow-top,
+    .t-arrow-top::after {
+        border-width: 10px;
+        border-style: solid;
+        border-color: transparent transparent #fff;
+        display: inline-block;
+        position: absolute;
+        display: none;
+    }
+
+        .t-arrow-top::after {
+            top: -9px;
+            left: -10px;
+            content: "";
+            border-width: 10px;
+            border-bottom-color: #fff;
+        }
+
+.t-dates {
+    margin-top: 0px;
+    padding: 8px 0px;
+    height: 40px;
+    box-sizing: border-box;
+    margin-right: 0px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 5px;
+    color: white !important;
+    border-bottom: .1rem solid white;
+}
+    .t-dates:hover {
+        border-bottom: .1rem solid #1c3b51;
+    }
+    .t-date-check-out {
+        padding-left: 10px;
+    }
+.out-date.bfrds {
+    border-left: 1px solid white !important;
+}
+.t-date-check-in {
+    padding-right: 10px;
+}
+.t-datepicker-day {
+    border-width: 1px;
+    border-style: solid;
+    top: 50px;
+    overflow: hidden;
+    position: absolute;
+    z-index: 9998;
+    padding: 10px 0;
+    border-radius: 4px;
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.25);
+}
+
+.t-table-wrap {
+    width: 100%;
+    padding: 0 10px;
+    font-size: inherit;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.t-datepicker-days {
+    width: 650px;
+}
+
+    .t-datepicker-days .t-table-wrap {
+        padding: 0;
+        width: 47%;
+        margin-left: 2%;
+    }
+@media (max-width: 1350px) {
+    .t-check-in .t-datepicker-day {
+        left: -40%;
+    }
+    .t-check-out .t-datepicker-day {
+        left: -135%;
+    }
+}
+@media (max-width: 1200px) {
+    .t-check-in .t-datepicker-day {
+        left: -95%;
+    }
+    .t-check-out .t-datepicker-day {
+        left: -180%;
+    }
+}
+@media (max-width: 992px) {
+    .t-check-in .t-datepicker-day {
+        left: -0%;
+    }
+    .t-check-out .t-datepicker-day {
+        left: -100%;
+    }
+}
+@media (max-width: 768px) {
+    .t-check-in .t-datepicker-day {
+        left: 0%;
+    }
+    .t-check-out .t-datepicker-day {
+        left: -0%;
+    }
+}
+
+@media (max-width: 480px) {
+    .t-datepicker-days {
+        width: 300px !important;
+        left: 10px;
+    }
+    .t-check-out .t-datepicker-day {
+        left: -151px !important;
+    }
+
+        .t-datepicker-days .t-table-wrap {
+            margin-left: 0;
+            width: 100%;
+            padding: 0 10px;
+        }
+}
+@media screen and (max-width: 424px) and (min-width: 250px) {
+    .t-datepicker-day {
+        transform: translate(-6%);
+    }
+    .t-datepicker-day {
+        width: 300px;
+        left: unset !important;
+        right: unset !important;
+        padding: 5px 0 !important;
+    }
+}
+@media (max-width: 320px) {
+    .t-datepicker-days {
+        width: 290px;
+    }
+    .t-next, .t-prev, .t-table-condensed td, .t-table-condensed th {
+        padding: 7px;
+    }
+    .t-day, .t-disabled, .t-end, .t-range, .t-start {
+        border-width: 4px!important;
+        border-style: solid;
+    }
+    .t-datepicker-days .t-table-wrap {
+        padding: 0 5px;
+    }
+}
+
+.t-table-condensed {
+    width: 100%;
+    border-spacing: 0;
+    border-collapse: collapse;
+    vertical-align: top;
+}
+
+    .t-next,
+    .t-prev,
+    .t-table-condensed td,
+    .t-table-condensed th {
+        text-align: center;
+        padding: 7px;
+    }
+
+.t-date-title {
+    clear: both;
+    width: 100%;
+    text-align: center;
+    display: inline-block;
+    margin: 0;
+    padding: 15px 0 10px;
+}
+
+.t-day,
+.t-disabled,
+.t-end,
+.t-range,
+.t-start {
+    border-width: 2px;
+    border-style: solid;
+}
+
+.t-arrow {
+    border: none;
+}
+
+.t-hover-day::after,
+.t-special-day:before {
+    content: "";
+    border-style: solid;
+}
+
+.t-arrow,
+.t-dates,
+.t-day,
+.t-end,
+.t-end-limit,
+.t-range,
+.t-start {
+    cursor: pointer;
+    color: #393939;
+    text-align: left;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.t-special-day {
+    position: relative;
+}
+
+    .t-special-day:before {
+        height: 3px;
+        width: 3px;
+        top: 0;
+        right: 0;
+        position: absolute;
+        display: block;
+        border-width: 3px;
+        -webkit-box-sizing: content-box;
+        -moz-box-sizing: content-box;
+        box-sizing: content-box;
+    }
+
+.t-hover-day {
+    position: relative;
+}
+
+.t-hover-day-content {
+    top: -30px;
+    width: 70px;
+    right: calc(50% - 35px);
+    position: absolute;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 5px;
+    border-radius: 4px;
+    z-index: 9999;
+}
+
+.t-hover-day::after {
+    position: absolute;
+    top: -8px;
+    right: calc(50% - 7px);
+    border-width: 7px;
+}
+
+.t-today .t-hover-day-content {
+    z-index: 9998;
+}
+
+.t-check-in .t-end-limit,
+.t-disabled {
+    opacity: 0.25;
+    cursor: auto;
+}
+
+
+
+
+
+.t-check-in,
+.t-check-out {
+    border-color: #ededed;
+}
+
+.t-check-in {
+    border-right-color: #e8e8e8;
+}
+
+.t-date-title {
+    color: #e91e63;
+}
+
+.t-special-day:before {
+    border-color: #e91e63 #e91e63 transparent transparent;
+}
+
+.t-datepicker-day {
+    border-color: #ededed;
+    background: #fff;
+}
+
+.t-day,
+.t-disabled,
+.t-end,
+.t-range,
+.t-start {
+    background: #fafafa;
+    border-color: #fff;
+}
+
+.t-disabled {
+    background: 0 0;
+}
+
+.t-highlighted {
+    color: #3d52a0;
+}
+
+    .t-highlighted.t-disabled {
+        background: #fafafa;
+    }
+
+.t-end,
+.t-end-limit,
+.t-start {
+    color: #fff;
+    background: #3d52a0;
+}
+
+.t-range,
+.t-range-limit {
+    color: #3d52a0;
+}
+
+.t-range {
+    background: #e9f8fe;
+}
+
+.t-range-limit {
+    background: #d1f0fc;
+}
+
+    .t-range-limit.t-end,
+    .t-range-limit.t-start {
+        color: #fff;
+        background: #89d9f8;
+    }
+
+.t-check-in .t-end,
+.t-check-out .t-start,
+.t-check-out tr ~ .t-end {
+    color: #fff;
+    background: #3d52a0;
+}
+
+.t-hover-day,
+.t-hover-day-content,
+.t-hover-day:hover {
+    color: #fff;
+    background: #3d52a0;
+}
+
+    .t-hover-day::after {
+        border-color: #3d52a0 transparent transparent;
+    }
+
+.t-today,
+.t-today .t-hover-day-content {
+    background: #7091e6;
+}
+
+    .t-today::after {
+        border-top-color: #7091e6;
+    }
+
+    .t-today:hover,
+    .t-today:hover .t-hover-day-content {
+        background: #3d52a0;
+    }
+
+        .t-today:hover::after {
+            border-top-color: #3d52a0;
+        }
+
+.t-end.t-today,
+.t-start.t-today {
+    color: #fff;
+}
+
+    .t-end.t-today,
+    .t-end.t-today .t-hover-day-content,
+    .t-start.t-today,
+    .t-start.t-today .t-hover-day-content {
+        background: #3d52a0;
+    }
+
+        .t-end.t-today::after,
+        .t-start.t-today::after {
+            border-top-color: #3d52a0;
+        }
